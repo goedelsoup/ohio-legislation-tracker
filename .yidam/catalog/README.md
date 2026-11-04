@@ -17,6 +17,7 @@ Sorted by: type, then slug.
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
 | [13abc-2024-01-11-ohsaa-trans-policy.md](13abc-2024-01-11-ohsaa-trans-policy.md) | document | OHSAA: seven approved transgender students playing in 2023-24; HB 68 would directly impact its policy in place since 2015. | yes | 1 | 1 | 0 |
+| [13abc-2026-11-election-results.md](13abc-2026-11-election-results.md) | dataset | 13abc (WTVG Toledo) results page, fetched Nov. 4, 2026 — unofficial November 3 general-election returns by race, including Ohio House District 88 — Click 23,930 (58.6%), Jones 16,927 (41.4%), about 98.5% in. | yes | 1 | 2 | 0 |
 | [acluohio-moe-v-yost-case-page.md](acluohio-moe-v-yost-case-page.md) | document | ACLU of Ohio case page for Moe v. Yost, with a running procedural narrative (latest update shown Dec 11, 2025). | yes | 1 | 1 | 0 |
 | [acluohio-moe-v-yost-stay-release.md](acluohio-moe-v-yost-stay-release.md) | document | ACLU of Ohio press release of April 29, 2025 on the Supreme Court of Ohio's stay in Moe v. Yost. | yes | 1 | 1 | 0 |
 | [axios-2025-04-09-hb8-takes-effect.md](axios-2025-04-09-hb8-takes-effect.md) | document | Axios Columbus, Apr. 9, 2025 — HB 8 takes effect; released-time policies due that day, parental-involvement policies due July 1; Columbus had not yet voted. | yes | 1 | 3 | 0 |

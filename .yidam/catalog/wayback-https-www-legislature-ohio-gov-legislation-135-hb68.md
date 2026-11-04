@@ -2,7 +2,7 @@
 name: wayback-https-www-legislature-ohio-gov-legislation-135-hb68
 description: Wayback capture of legislature.ohio.gov's HB 68 (135th GA) status page, 2026-02-09 — a JavaScript shell holding no status data.
 type: document
-obtained: false
+obtained: true
 ttl_days: 3650
 location:
   - kind: identifier

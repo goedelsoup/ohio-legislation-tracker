@@ -1,0 +1,15 @@
+class: committee
+label: House Public Health Policy Committee (135th GA)
+description: |
+  The House standing committee that heard HB 68. HB 68 was referred to it on February 28,
+  2023, and it reported the bill 7–6 on June 14, 2023 ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). The
+  one-vote margin is the closest of HB 68's recorded votes. Its chair and roster have not
+  been read [open].
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

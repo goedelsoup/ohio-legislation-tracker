@@ -2,7 +2,8 @@ class: legislator
 label: Rep. Gary Click
 description: |
   Republican member of the Ohio House from the 88th District (Sandusky and Seneca counties)
-  in the 135th General Assembly [inference]. He was the primary sponsor of HB 68 and a joint
+  in the 135th General Assembly [inference]. He was the primary sponsor of HB 68
+  ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md)) and a joint
   sponsor of HB 6 with Rep. Jena Powell [inference]. Whether he holds the same seat in the
   136th General Assembly is not recorded here [open].
 properties:

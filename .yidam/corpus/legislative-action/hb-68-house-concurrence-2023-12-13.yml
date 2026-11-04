@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 68 House concurrence in Senate amendments, 2023-12-13
+description: |
+  The House concurred in the Senate amendments, 62–27, the same day ([verified] —
+  [status](../../catalog/ohiohouse-135-hb68-status.md),
+  [votes](../../catalog/ohiohouse-135-hb68-votes.md)). This vote produced the text that
+  became [As Enrolled](../bill-version/hb-68-as-enrolled.yml) [inference].
+properties:
+  action_type: concurred
+  action_date: 2023-12-13
+  yeas: 62
+  nays: 27
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: acts-on
+  - target: ../bill-version/hb-68-as-enrolled.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,8 +1,9 @@
 class: committee
 label: Senate Government Oversight Committee (135th GA)
 description: |
-  The Senate standing committee that heard HB 68 after House passage. It reported the bill
-  on December 13, 2023, the day the full Senate passed it [inference]. Its chair and roster
+  The Senate standing committee that heard HB 68 after House passage. HB 68 was referred to
+  it on September 13, 2023, and it reported the bill 4–1 on December 13, 2023, the day the
+  full Senate passed it ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). Its chair and roster
   have not been read [open].
 properties:
   chamber: senate

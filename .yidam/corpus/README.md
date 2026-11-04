@@ -21,8 +21,8 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 1v / 1i / 0o | 21 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
-| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 5v / 4i / 0o | 49 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 2v / 0i / 1o | 48 |
+| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 7v / 1i / 0o | 59 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 2v / 0i / 1o | 49 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 2 | 1v / 0i / 1o | 17 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 0v / 1i / 0o | 15 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | 17 |
@@ -84,7 +84,8 @@ Sorted by: kind, then alphabetically.
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 1v / 2i / 0o | 19 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
-| [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 0v / 1i / 0o | 14 |
+| [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
+| [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 0v / 2i / 0o | 14 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 0v / 2i / 1o | 15 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 0v / 2i / 0o | 15 |
@@ -94,10 +95,21 @@ Sorted by: kind, then alphabetically.
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 0v / 1i / 0o | 25 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | 22 |
-| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 3 | 0v / 1i / 0o | 15 |
-| [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 1v / 1i / 1o | 18 |
-| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 1v / 3i / 0o | 43 |
-| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 2 | 0v / 2i / 0o | 16 |
+| [hb-68-effective-2024-04-24.yml](legislative-action/hb-68-effective-2024-04-24.yml) | legislative-action | HB 68 takes effect, 2024-04-24 | 2 | 1v / 0i / 0o | 14 |
+| [hb-68-house-committee-report-2023-06-14.yml](legislative-action/hb-68-house-committee-report-2023-06-14.yml) | legislative-action | HB 68 reported by House Public Health Policy, 2023-06-14 | 3 | 1v / 1i / 0o | 20 |
+| [hb-68-house-concurrence-2023-12-13.yml](legislative-action/hb-68-house-concurrence-2023-12-13.yml) | legislative-action | HB 68 House concurrence in Senate amendments, 2023-12-13 | 3 | 1v / 1i / 0o | 19 |
+| [hb-68-house-override-2024-01-10.yml](legislative-action/hb-68-house-override-2024-01-10.yml) | legislative-action | HB 68 veto overridden by the House, 2024-01-10 | 2 | 1v / 1i / 0o | 17 |
+| [hb-68-house-passage-2023-06-21.yml](legislative-action/hb-68-house-passage-2023-06-21.yml) | legislative-action | HB 68 passed by the House, 2023-06-21 | 2 | 1v / 0i / 0o | 16 |
+| [hb-68-house-referral-2023-02-28.yml](legislative-action/hb-68-house-referral-2023-02-28.yml) | legislative-action | HB 68 referred to House Public Health Policy, 2023-02-28 | 3 | 1v / 0i / 0o | 15 |
+| [hb-68-introduced-2023-02-27.yml](legislative-action/hb-68-introduced-2023-02-27.yml) | legislative-action | HB 68 introduced in the House, 2023-02-27 | 4 | 1v / 0i / 0o | 18 |
+| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 3 | 1v / 0i / 1o | 18 |
+| [hb-68-senate-introduction-2023-09-12.yml](legislative-action/hb-68-senate-introduction-2023-09-12.yml) | legislative-action | HB 68 introduced in the Senate, 2023-09-12 | 2 | 1v / 0i / 0o | 13 |
+| [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 2v / 0i / 0o | 18 |
+| [hb-68-senate-passage-2023-12-13.yml](legislative-action/hb-68-senate-passage-2023-12-13.yml) | legislative-action | HB 68 passed by the Senate, 2023-12-13 | 2 | 1v / 0i / 0o | 17 |
+| [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
+| [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
+| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 2v / 3i / 0o | 44 |
+| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 2 | 1v / 2i / 0o | 17 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 0v / 3i / 0o | 21 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 0v / 2i / 0o | 15 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 1v / 1i / 0o | 16 |

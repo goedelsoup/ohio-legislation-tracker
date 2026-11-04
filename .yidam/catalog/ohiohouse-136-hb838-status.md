@@ -1,10 +1,9 @@
 ---
 name: "Ohio House, HB 838 (136th GA) status"
-description: Draft.
+description: "Ohio House status page for HB 838: introduced 4/30/2026, referred to House Insurance 5/13/2026, no later action. Sole sponsor Josh Williams (HD44)."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb838/status
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio House status history for H.B. 838, read 2026-11-04:
+- 4/30/2026: Introduced.
+- 5/13/2026: Referred to the Insurance committee.
+
+No later action is listed. The primary sponsor is Josh Williams (District 44, R); there are no cosponsors.

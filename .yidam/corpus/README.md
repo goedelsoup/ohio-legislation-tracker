@@ -18,8 +18,8 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Lines |
 |---|---|---|---|---|---|
-| [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 1v / 1i / 0o | 21 |
-| [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
+| [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 5v / 2i / 0o | 37 |
+| [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 52 |

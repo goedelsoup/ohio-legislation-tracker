@@ -51,8 +51,8 @@ Sorted by: type, then slug.
 | [lis-136-sb1-04-ph.md](lis-136-sb1-04-ph.md) | document | The As Passed by House text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-05-en.md](lis-136-sb1-05-en.md) | document | The As Enrolled text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 8 | 0 |
-| [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | — | 3 | 0 |
-| [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH health-care-facility quality standard barring gender reassignment surgery for minors. | yes | — | 3 | 0 |
+| [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | 1 | 3 | 0 |
+| [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH quality standard for six kinds of non-hospital health-care facility (ambulatory surgical facilities and others) barring gender reassignment surgery, and any referral or information on where to get it, for minors; effective May 3, 2024, unchanged as of 2026-11-04. | yes | 1 | 3 | 0 |
 | [ohioag-2024-04-22-narrow-hb68-injunction.md](ohioag-2024-04-22-narrow-hb68-injunction.md) | document | AG release of April 22, 2024 — Yost filed an emergency motion in the Supreme Court of Ohio asking it to narrow Judge Holbrook's April 16 statewide order holding all of HB 68, as reaching beyond the two plaintiff families. | yes | 1 | 1 | 0 |
 | [ohioag-2025-10-20-hb68-merit-brief.md](ohioag-2025-10-20-hb68-merit-brief.md) | document | Merit brief of the State appellants in Moe v. Yost, Supreme Court of Ohio No. 2025-0472, filed October 20, 2025. | yes | 1 | 2 | 0 |
 | [ohioag-2026-06-wilson-begins-tenure.md](ohioag-2026-06-wilson-begins-tenure.md) | document | Ohio Attorney General's Office release of June 8, 2026 — Andy Wilson began serving as Ohio's 52nd attorney general that day, appointed by Gov. DeWine after Dave Yost resigned to join Alliance Defending Freedom. | yes | 1 | 2 | 0 |
@@ -69,8 +69,8 @@ Sorted by: type, then slug.
 | [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 1 | 0 |
 | [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
 | [orc-3109-054.md](orc-3109-054.md) | statute | Parental decisions regarding child's gender identity and gender transition — the HB 68 custody provision (135th GA). | yes | 1 | 3 | 0 |
-| [orc-3129-01.md](orc-3129-01.md) | statute | Definitions — the definitions for HB 68's Chapter 3129 (135th GA). | yes | 1 | 2 | 0 |
-| [orc-3129-02.md](orc-3129-02.md) | statute | Physician prohibitions — the gender-transition-services ban for minors enacted by HB 68 (135th GA). | yes | — | 7 | 0 |
+| [orc-3129-01.md](orc-3129-01.md) | statute | Definitions — the definitions for HB 68's Chapter 3129 (135th GA). | yes | 1 | 3 | 0 |
+| [orc-3129-02.md](orc-3129-02.md) | statute | Physician prohibitions — the gender-transition-services ban for minors enacted by HB 68 (135th GA). | yes | 1 | 8 | 0 |
 | [orc-3129-03.md](orc-3129-03.md) | statute | Mental health care — HB 68's consent and screening requirements for mental-health treatment of minors (135th GA). | yes | 1 | 2 | 0 |
 | [orc-3129-04.md](orc-3129-04.md) | statute | Permissible medical treatment — the exceptions to HB 68's prohibitions (135th GA). | yes | 1 | 2 | 0 |
 | [orc-3129-05.md](orc-3129-05.md) | statute | Enforcement — how HB 68's Chapter 3129 is enforced (135th GA). | yes | 1 | 4 | 0 |

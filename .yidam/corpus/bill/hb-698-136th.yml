@@ -53,6 +53,13 @@ description: |
   the delay is not for want of a hearing slot; it is a choice not to move the bill
   [inference]. Why is [open]. The 136th General Assembly ends December 31, 2026, and a bill
   not passed by then dies [inference].
+
+  **After the 2026 election.** The sponsor and committee chair, Tom Young, lost re-election in unofficial returns
+  ([verified] — [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)).
+  The lame-duck session is the bill's last chance to reach Governor DeWine. A successor in
+  the [137th](../general-assembly/137th-general-assembly.yml) would need a new sponsor and
+  would face a Democratic governor's veto with a House override no longer assured
+  [inference].
 properties:
   number: HB 698
   measure_type: bill

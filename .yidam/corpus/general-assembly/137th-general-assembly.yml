@@ -1,0 +1,29 @@
+class: general-assembly
+label: 137th Ohio General Assembly
+description: |
+  The 2027–2028 biennium, elected November 3, 2026 and not yet convened as of this node's
+  writing. It will sit alongside a Democratic governor, Amy Acton, who takes office in
+  January 2027 ([verified] — [Signal Ohio](../../catalog/signalohio-2026-11-04-acton-wins.md)).
+  Both chambers stay Republican ([verified] — same).
+
+  **The override arithmetic.** A vetoed bill becomes law only if three-fifths of the members
+  elected to each house repass it ([verified] —
+  [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). That is 60 House members and 20
+  Senators [inference]. Unofficial returns suggest Democrats gained ten to twelve House seats,
+  which would leave Republicans below 60 in the House. The
+  Senate result turns on one close race ([verified] —
+  [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)). If those
+  numbers hold:
+  - An Acton veto of a party-line bill would stand unless some Democrats vote to override
+    [inference].
+  - That would also hold for a successor to HB 693, HB 698 or a bill like HB 68.
+
+  The [135th General Assembly](135th-general-assembly.yml) enacted
+  [HB 68](../bill/hb-68-135th.yml) over DeWine's veto. A 137th could not do the same on
+  Republican votes alone [inference]. The final seat counts are [open] until recounts
+  and certification.
+properties:
+  number: 137
+links:
+  - target: ../general-assembly.ont.yml
+    relationship: instance-of

@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 12v / 1i / 0o | 92 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 6v / 6i / 2o | 97 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 79 |
-| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 3v / 0i / 1o | 49 |
+| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 3v / 0i / 1o | 51 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 64 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 4v / 1i / 0o | 63 |
@@ -44,6 +44,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | 19 |
 | [hb-693-as-introduced.yml](bill-version/hb-693-as-introduced.yml) | bill-version | HB 693 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 20 |
 | [hb-698-as-introduced.yml](bill-version/hb-698-as-introduced.yml) | bill-version | HB 698 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 20 |
+| [hb-8-as-enrolled.yml](bill-version/hb-8-as-enrolled.yml) | bill-version | Sub. HB 8 (135th) — As Enrolled | 2 | 2v / 0i / 0o | 20 |
 | [hb-96-as-enrolled.yml](bill-version/hb-96-as-enrolled.yml) | bill-version | HB 96 (136th GA), As Enrolled | 2 | 3v / 0i / 0o | 20 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 1i / 0o | 24 |
 | [sb-1-as-introduced.yml](bill-version/sb-1-as-introduced.yml) | bill-version | SB 1 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 14 |
@@ -86,6 +87,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 5v / 1i / 1o | 30 |
 | [hb-698-introduced-amends-3345-454.yml](code-change/hb-698-introduced-amends-3345-454.yml) | code-change | HB 698 As Introduced amends RC 3345.454 (proposed) | 3 | 1v / 1i / 0o | 23 |
 | [hb-698-introduced-repeals-3345-456.yml](code-change/hb-698-introduced-repeals-3345-456.yml) | code-change | HB 698 As Introduced repeals RC 3345.456 (proposed) | 3 | 1v / 1i / 0o | 19 |
+| [hb-8-enrolled-enacts-3313-473.yml](code-change/hb-8-enrolled-enacts-3313-473.yml) | code-change | HB 8 (135th) enacts RC 3313.473 | 3 | 8v / 2i / 0o | 31 |
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | 19 |
 | [hb-96-enrolled-enacts-123-30.yml](code-change/hb-96-enrolled-enacts-123-30.yml) | code-change | HB 96 (136th) enacts RC 123.30 | 3 | 3v / 0i / 0o | 21 |
@@ -137,7 +139,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 38 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
-| [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 3v / 1i / 0o | 30 |
+| [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 4v / 2i / 0o | 35 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | 35 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | 25 |
 | [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | 26 |
@@ -190,6 +192,7 @@ Sorted by: kind, then alphabetically.
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 26 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 32 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 4v / 3i / 1o | 29 |
+| [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 6v / 2i / 1o | 46 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | 31 |
 | [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 41 |
 | [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 5v / 2i / 1o | 48 |
@@ -234,6 +237,8 @@ Sorted by: kind, then alphabetically.
 | [hb-698-house-hearing-2026-05-19.yml](legislative-action/hb-698-house-hearing-2026-05-19.yml) | legislative-action | HB 698 third hearing in House Workforce and Higher Education, 2026-05-19 | 3 | 1v / 0i / 0o | 15 |
 | [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 14 |
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 16 |
+| [hb-8-effective-2025-04-09.yml](legislative-action/hb-8-effective-2025-04-09.yml) | legislative-action | HB 8 takes effect, 2025-04-09 | 2 | 1v / 0i / 0o | 15 |
+| [hb-8-signed-2025-01-08.yml](legislative-action/hb-8-signed-2025-01-08.yml) | legislative-action | HB 8 signed by Governor DeWine, 2025-01-08 | 2 | 2v / 1i / 0o | 18 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | 22 |
 | [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 4v / 1i / 0o | 34 |
 | [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 4 | 6v / 2i / 0o | 61 |

@@ -1,0 +1,16 @@
+class: code-change
+label: Sub. HB 68 As Enrolled enacts RC 3109.054
+description: |
+  The enrolled version of HB 68 enacts RC 3109.054 (Parental decisions regarding child's gender identity and gender transition). Codes.ohio.gov lists one version of the
+  section: "April 24, 2024 – Enacted by House Bill 68 - 135th General Assembly"
+  ([verified] — [RC 3109.054](../../catalog/orc-3109-054.md)). Whether the introduced
+  version carried it is not checked [open].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-68-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3109-054.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

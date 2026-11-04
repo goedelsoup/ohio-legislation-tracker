@@ -11,5 +11,15 @@ links:
     relationship: includes
   - target: ../code-section/rc-3701-13.yml
     relationship: includes
+  - target: ../code-section/rc-3129-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3129-03.yml
+    relationship: includes
+  - target: ../code-section/rc-3129-04.yml
+    relationship: includes
+  - target: ../code-section/rc-3129-05.yml
+    relationship: includes
+  - target: ../code-section/rc-3129-06.yml
+    relationship: includes
   - target: ../issue-area.ont.yml
     relationship: instance-of

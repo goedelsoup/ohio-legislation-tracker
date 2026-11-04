@@ -1,0 +1,22 @@
+class: code-section
+label: RC 3129.03 — Mental health care
+description: |
+  Effective April 24, 2024 ([verified] — [RC 3129.03](../../catalog/orc-3129-03.md)). A
+  mental health professional may not diagnose or treat a minor for a gender-related condition
+  without prior consent from a parent, custodian or guardian. The section applies
+  notwithstanding RC 5122.04, the minor-consent rule for outpatient mental-health services.
+  The professional must screen for co-occurring conditions and for histories of abuse and
+  trauma [verified]. It is outside Moe v. Yost, which did not challenge it
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) n.4).
+properties:
+  section_number: "3129.03"
+  chapter: "3129"
+  heading: Mental health care
+  current_as_of: 2024-04-24
+links:
+  - target: ../code-section/rc-3129-01.yml
+    relationship: cross-references
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

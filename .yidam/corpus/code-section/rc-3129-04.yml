@@ -1,0 +1,23 @@
+class: code-section
+label: RC 3129.04 — Permissible medical treatment
+description: |
+  The exceptions to the prohibitions, effective April 24, 2024
+  ([verified] — [RC 3129.04](../../catalog/orc-3129-04.md)). Treatment, including surgery,
+  drugs and hormones, remains lawful in three cases:
+  - a minor born with a medically verifiable disorder of sex development
+  - a diagnosed disorder of sexual development, confirmed by testing
+  - treating harm caused or worsened by gender transition services
+
+  The Tenth District read these exceptions as evidence that the ban targets the purpose of
+  treatment, not the treatment itself
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶1, n.6).
+properties:
+  section_number: "3129.04"
+  chapter: "3129"
+  heading: Permissible medical treatment
+  current_as_of: 2024-04-24
+links:
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

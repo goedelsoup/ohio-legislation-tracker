@@ -25,7 +25,7 @@ Sorted by: kind, then alphabetically.
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 5v / 5i / 2o | 89 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 7v / 4i / 1o | 72 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 54 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 7v / 0i / 0o | 75 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
 | [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
@@ -42,6 +42,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 15v / 6i / 2o | 117 |
+| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 36 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |

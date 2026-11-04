@@ -46,7 +46,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | 19 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 18v / 7i / 3o | 132 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 20v / 9i / 2o | 144 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 36 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | 16 |
 | [hb-327-introduced-repeals-3129-01.yml](code-change/hb-327-introduced-repeals-3129-01.yml) | code-change | HB 327 As Introduced repeals RC 3129.01 (proposed) | 3 | 2v / 0i / 0o | 16 |

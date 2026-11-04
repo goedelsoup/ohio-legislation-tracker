@@ -1,0 +1,9 @@
+format_version: 1
+phase: house-higher-ed-135th-roster
+type: Investigation
+input:
+  commit: 42fa5b3b1380f37453e9db3e400aadd29e103e92
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 3383760c21a3b2c631e9c73154b63d6915cea86493391b906821c31eccd5a19f
+  kuten: inquiry
+  kuten_revision: 2

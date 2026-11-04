@@ -1,0 +1,41 @@
+class: legislator
+label: Rep. Gayle Manning
+description: |
+  Republican member of the Ohio House from the 52nd District ([verified] —
+  [Education roster](../../catalog/ohiohouse-136-cmte-education.md)).
+
+  **135th GA.** She was vice chair of [House Higher Education](../committee/house-higher-education-135th.yml)
+  ([verified] — [SB 83 testimony](../../catalog/lis-135-sb83-testimony-tavenor-2023-11-29.md)).
+  On May 10, 2023 she voted "NO" on reporting [HB 6](../bill/hb-6-135th.yml), the Save
+  Women's Sports Act, with five other members ([verified] —
+  [House Journal](../../catalog/lis-135-journal-h-2023-05-10.md)). Three of those five,
+  Joseph A. Miller III, Abdullahi and Robinson, appear as Democrats on the 136th rosters
+  ([verified] — [Finance roster](../../catalog/ohiohouse-136-cmte-finance.md),
+  [Education roster](../../catalog/ohiohouse-136-cmte-education.md)). The parties of
+  Lightbody and Weinstein are not read here. She was the only signer of the no list
+  whom any read source marks Republican [inference].
+
+  **136th GA.** She voted to report [SB 1](../bill/sb-1-136th.yml) out of
+  [House Workforce and Higher Education](../committee/house-workforce-higher-education-136th.yml)
+  ([verified] — [journal](../../catalog/lis-136-journal-h-2025-03-19.md)). She sits on
+  [House Education](../committee/house-education-136th.yml) and
+  [House Finance](../committee/house-finance-136th.yml) as of November 4, 2026
+  ([verified] — [Education roster](../../catalog/ohiohouse-136-cmte-education.md),
+  [Finance roster](../../catalog/ohiohouse-136-cmte-finance.md)).
+properties:
+  chamber: house
+  district: 52
+  party: republican
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/house-higher-education-135th.yml
+    relationship: member-of
+  - target: ../committee/house-education-136th.yml
+    relationship: member-of
+  - target: ../committee/house-finance-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

@@ -3,9 +3,16 @@ label: HB 96 (136th GA) — operating appropriations for FY 2026–27
 description: |
   The 136th General Assembly's main operating budget. It makes operating appropriations for
   the biennium beginning July 1, 2025 and amends hundreds of sections across the Revised
-  Code ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)). In this corpus it
-  matters for one reason: it is the next bill after SB 1 to amend two of SB 1's sections,
-  RC 3345.382 and 3345.591 (see [the enrolled version](../bill-version/hb-96-as-enrolled.yml)).
+  Code ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)). It matters here for
+  two reasons:
+  - It is the next bill after SB 1 to amend two of SB 1's sections, RC 3345.382 and 3345.591
+    (see [the enrolled version](../bill-version/hb-96-as-enrolled.yml)).
+  - It carried LGBTQ-related policy. It enacted [RC 9.05](../code-section/rc-9-05.yml),
+    which defines sex code-wide and declares two unchangeable sexes, and
+    [RC 123.30](../code-section/rc-123-30.yml), which limits flags on state buildings. Its
+    uncodified sections bar some ODH shelter and Medicaid mental-health funds from uses
+    that promote social gender transition (see the
+    [veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml)).
   Its other provisions are not seeded.
 
   The lifecycle, all from the House status page ([verified] —

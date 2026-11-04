@@ -4,9 +4,11 @@ description: |
   The enrolled text of HB 96, which both chambers agreed to in conference on June 25, 2025
   and which the Governor signed, with line-item vetoes, on June 30, 2025 ([verified] —
   [status](../../catalog/ohiohouse-136-hb96-status.md)). Its long title amends 3345.382 and
-  3345.591 ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)). Those are the
-  only two of the corpus's code sections it touches. Its effect on them is read from the
-  codes.ohio.gov version effective September 30, 2025, not from the enrolled PDF. The earlier
+  3345.591 ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)). It also enacts
+  RC 9.05 and 123.30, read from the enrolled PDF at pp. 14–15 and 228 and checked against
+  codes.ohio.gov ([verified] — [enrolled text](../../catalog/lis-136-hb96-07-en.md)). Its
+  effect on 3345.382 and 3345.591 is read from the codes.ohio.gov version effective
+  September 30, 2025. The earlier
   versions are not seeded.
 properties:
   version_label: As Enrolled

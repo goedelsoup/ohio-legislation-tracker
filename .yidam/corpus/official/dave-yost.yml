@@ -1,0 +1,25 @@
+class: official
+label: Dave Yost, Attorney General of Ohio (to June 2026)
+description: |
+  Ohio Attorney General until June 2026, and the named defendant in
+  [Moe v. Yost](../challenge/moe-v-yost.yml) with the State Medical Board and the State
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶2). His office
+  sought to narrow the trial court's HB 68 order in April 2024 ([verified] —
+  [AG release](../../catalog/ohioag-2024-04-22-narrow-hb68-injunction.md)). He certified the
+  [SB 1 referendum](../challenge/sb-1-referendum-2025.yml)'s title and summary by May 5,
+  2025 ([verified] — [OCJ](../../catalog/ocj-2025-05-05-sb1-referendum-signatures.md)).
+
+  He resigned to join the Alliance Defending Freedom, and [Andy Wilson](andy-wilson.yml)
+  began serving on June 8, 2026 ([verified] —
+  [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). The day his
+  resignation took effect is not stated there. Secondary reports say June 7. So
+  `left_office` is held at month precision, and `took_office` is absent [open].
+properties:
+  left_office: 2026-06
+links:
+  - target: ../organization/ohio-attorney-general.yml
+    relationship: holds
+    claim_tag: verified
+    source: ohioag-2026-06-wilson-begins-tenure
+  - target: ../official.ont.yml
+    relationship: instance-of

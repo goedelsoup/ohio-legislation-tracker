@@ -1,0 +1,26 @@
+class: official
+label: Mike DeWine, Governor of Ohio
+description: |
+  Governor of Ohio throughout the period this corpus tracks.
+  - **HB 68:** he signed the veto message on December 29, 2023, as "Mike DeWine, Governor"
+    ([verified] — [House Journal, Jan. 10, 2024](../../catalog/lis-135-journal-h-2024-01-10.md)).
+  - **HB 8:** he signed it in January 2025 ([verified] —
+    [The Hill](../../catalog/thehill-2025-01-hb8-signed.md)).
+  - **HB 96:** his administration, styled "DeWine-Tressel", issued the line-item veto
+    statement read into the House Journal ([verified] —
+    [House Journal, July 21, 2025](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  - **Attorney general:** in June 2026 he appointed [Andy Wilson](andy-wilson.yml) after
+    [Dave Yost](dave-yost.yml) resigned ([verified] —
+    [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)).
+
+  The date he took office has not been read from a source here, so `took_office` is absent
+  [open]. His term ends in January 2027 [inference]. Who succeeds him, after the November 3, 2026
+  election, has not been read [open].
+properties: {}
+links:
+  - target: ../organization/governor-of-ohio.yml
+    relationship: holds
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
+  - target: ../official.ont.yml
+    relationship: instance-of

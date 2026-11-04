@@ -18,7 +18,14 @@ properties:
     description: The date the challenge was filed or initiated.
   - name: forum
     type: string
-    description: Where it is decided (a court by name, the ballot, the General Assembly).
+    description: Where it is decided, by name only (a court, the ballot, the General Assembly); a court is also a heard-in edge.
+  - name: case_number
+    type: string
+    retrievable: true
+    description: The docket number in the forum now hearing it, for litigation.
+  - name: decided
+    type: date
+    description: The date of the ruling, vote or certification that ended it; absent while pending.
   - name: outcome
     type: string
     values: [pending, upheld, struck-down, partially-struck, certified-for-ballot, failed, withdrawn]
@@ -32,3 +39,27 @@ edges:
     target: code-change
     direction: out
     description: The specific provision a challenge targets, where it is narrower than the whole bill.
+  - relationship: brought-by
+    target: organization
+    direction: out
+    description: A party that filed or initiated the challenge.
+  - relationship: brought-by
+    target: legislator
+    direction: out
+    description: A member who initiated or leads it, as for a veto-override attempt.
+  - relationship: defended-by
+    target: organization
+    direction: out
+    description: A named defendant or respondent, or the office defending the law.
+  - relationship: defended-by
+    target: official
+    direction: out
+    description: An executive officer named as defendant or respondent.
+  - relationship: supported-by
+    target: organization
+    direction: out
+    description: An organization backing a side without being a party — counsel, petition organizer, amicus; which is said in prose.
+  - relationship: heard-in
+    target: organization
+    direction: out
+    description: The court now hearing it.

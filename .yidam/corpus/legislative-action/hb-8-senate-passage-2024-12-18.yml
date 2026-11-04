@@ -20,5 +20,25 @@ properties:
 links:
   - target: ../bill/hb-8-135th.yml
     relationship: acts-on
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-s-2024-12-18
+  - target: ../legislator/jerry-cirino.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-s-2024-12-18
+  - target: ../legislator/kristina-roegner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-s-2024-12-18
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-s-2024-12-18
+  - target: ../legislator/terry-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-s-2024-12-18
   - target: ../legislative-action.ont.yml
     relationship: instance-of

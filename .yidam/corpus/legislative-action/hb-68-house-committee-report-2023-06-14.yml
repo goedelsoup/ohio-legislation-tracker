@@ -18,5 +18,13 @@ links:
     relationship: taken-by
   - target: ../bill-version/hb-68-as-reported-house-committee.yml
     relationship: produced
+  - target: ../legislator/andrea-white.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-135-journal-h-2023-06-14
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: inference
+    source: lis-135-journal-h-2023-06-14
   - target: ../legislative-action.ont.yml
     relationship: instance-of

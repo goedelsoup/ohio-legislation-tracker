@@ -1,0 +1,21 @@
+class: candidacy
+label: Kristina Roegner, Ohio Treasurer Republican primary, 2026
+description: |
+  Sen. [Kristina Roegner](../legislator/kristina-roegner.yml) ran for Ohio Treasurer rather than for
+  her Senate seat. Former Rep. Jay Edwards "edged out" her in the Republican primary, and she
+  conceded that night ([verified] —
+  [Ohio Capital Journal](../../catalog/ocj-2026-05-05-treasurer-primary.md)). The source read
+  gives no vote totals [open]. A statewide office sits in no General Assembly, so there is no
+  for-term-in edge.
+properties:
+  election_date: 2026-05-05
+  contest: primary
+  office: statewide
+  result: lost
+links:
+  - target: ../legislator/kristina-roegner.yml
+    relationship: run-by
+    claim_tag: verified
+    source: ocj-2026-05-05-treasurer-primary
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

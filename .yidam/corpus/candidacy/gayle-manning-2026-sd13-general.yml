@@ -1,0 +1,27 @@
+class: candidacy
+label: Gayle Manning, 13th Senate District general election, 2026
+description: |
+  Rep. [Gayle Manning](../legislator/gayle-manning.yml) moved from the House to the Senate,
+  beating Democratic Rep. Joe Miller 73,773 to 71,639 in unofficial results from the Huron and
+  Lorain county boards ([verified] —
+  [Sandusky Register](../../catalog/sanduskyregister-2026-11-manning-wins-senate.md)). Her
+  legislator node keeps `chamber: house` until she takes the seat; this candidacy is where the
+  change of chamber is recorded.
+properties:
+  election_date: 2026-11-03
+  contest: general
+  office: state-senate
+  district: 13
+  result: won
+  votes: 73773
+links:
+  - target: ../legislator/gayle-manning.yml
+    relationship: run-by
+    claim_tag: verified
+    source: sanduskyregister-2026-11-manning-wins-senate
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: sanduskyregister-2026-11-manning-wins-senate
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

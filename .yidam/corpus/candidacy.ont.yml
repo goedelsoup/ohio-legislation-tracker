@@ -1,0 +1,49 @@
+class: candidacy
+label: Candidacy
+foundational_type:
+  ontology: ufo
+  type: event
+  iri: https://purl.org/nemo/gufo#Event
+description: |
+  One person's run in one election contest — a primary or a general — for a legislative seat
+  or a statewide office. It is how a member's chamber, district and continuity change between
+  assemblies: a member who loses, retires into another race, or moves chambers does so
+  through a candidacy, and the legislator's own properties describe only the seat held now.
+properties:
+  - name: election_date
+    type: date
+    required: true
+    description: The election day.
+  - name: contest
+    type: string
+    required: true
+    values: [primary, general, special]
+    description: Which election this was.
+  - name: office
+    type: string
+    required: true
+    values: [state-house, state-senate, statewide]
+    description: The office sought; a statewide race names the office in prose.
+  - name: district
+    type: number
+    description: The House or Senate district, for a legislative seat.
+  - name: result
+    type: string
+    values: [won, lost, pending]
+    description: The outcome as reported, unofficial unless the prose says certified.
+  - name: votes
+    type: number
+    description: The candidate's own vote total as reported.
+  - name: vote_share
+    type: number
+    unit: percent
+    description: The candidate's share of the vote as reported.
+edges:
+  - relationship: run-by
+    target: legislator
+    direction: out
+    description: The member, sitting or former, who ran.
+  - relationship: for-term-in
+    target: general-assembly
+    direction: out
+    description: The assembly the seat sought sits in, for a legislative seat.

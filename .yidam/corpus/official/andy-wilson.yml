@@ -1,0 +1,24 @@
+class: official
+label: Andy Wilson, Attorney General of Ohio (from June 8, 2026)
+description: |
+  Ohio's 52nd attorney general. Governor [DeWine](mike-dewine.yml) appointed him after
+  [Dave Yost](dave-yost.yml) resigned, and he began serving on June 8, 2026. He spoke of
+  "the next seven months", the remainder of the term, which ends in January 2027. He had
+  been director of the Ohio Department of Public Safety ([verified] —
+  [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)).
+
+  If Moe v. Yost names Yost in his official capacity, Wilson is substituted as the defendant
+  automatically under the rules for public officers [inference]. The caption change has not
+  been read [open], so no defended-by edge points here yet. Democrat John Kulewicz
+  apparently won the November 3, 2026 election for the office ([verified] —
+  [WHIO](../../catalog/whio-2026-11-04-faber-concedes.md)). Wilson's tenure would then end
+  in January 2027 [inference].
+properties:
+  took_office: 2026-06-08
+links:
+  - target: ../organization/ohio-attorney-general.yml
+    relationship: holds
+    claim_tag: verified
+    source: ohioag-2026-06-wilson-begins-tenure
+  - target: ../official.ont.yml
+    relationship: instance-of

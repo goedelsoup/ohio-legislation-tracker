@@ -12,7 +12,7 @@ properties:
   - name: action_type
     type: string
     required: true
-    values: [introduced, referred, hearing, amended, substituted, reported, floor-vote, passed, concurred, conference-report, sent-to-governor, signed, vetoed, line-item-vetoed, override, filed-with-secretary-of-state, effective]
+    values: [introduced, referred, hearing, amended, substituted, reported, passed, concurred, conference-report, sent-to-governor, signed, vetoed, line-item-vetoed, override, filed-with-secretary-of-state, effective]
     description: What kind of step this was.
   - name: action_date
     type: date
@@ -41,6 +41,18 @@ edges:
     target: legislator
     direction: out
     description: The member who took the step (introduced, moved, or offered it).
+  - relationship: taken-by
+    target: official
+    direction: out
+    description: The executive officer who took the step — the governor's signature, veto or line-item veto.
+  - relationship: yea-by
+    target: legislator
+    direction: out
+    description: A member recorded voting yea on this roll call. Partial by design; the tally is in yeas.
+  - relationship: nay-by
+    target: legislator
+    direction: out
+    description: A member recorded voting nay on this roll call. Partial by design; the tally is in nays.
   - relationship: produced
     target: bill-version
     direction: out

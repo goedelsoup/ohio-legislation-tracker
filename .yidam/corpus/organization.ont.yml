@@ -10,7 +10,7 @@ description: |
 properties:
   - name: org_type
     type: string
-    values: [advocacy, trade-association, labor, business, state-agency, local-government, nonprofit, political-committee, other]
+    values: [advocacy, trade-association, labor, business, state-agency, court, local-government, nonprofit, political-committee, other]
     description: What kind of organization this is.
 edges:
   - relationship: testified-on

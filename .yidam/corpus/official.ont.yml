@@ -1,0 +1,32 @@
+class: official
+label: Official
+foundational_type:
+  ontology: ufo
+  type: role
+  iri: https://purl.org/nemo/gufo#Role
+description: |
+  A person in the role of holding an Ohio executive office — the governor, the attorney
+  general — for a dated tenure. A role, because the office outlasts the person: Yost and
+  Wilson are two holders of one attorney general's office, and the office is the
+  organization node they both hold. The governor signs, vetoes and line-item vetoes; the
+  attorney general certifies referendum summaries and defends the State in court.
+properties:
+  - name: party
+    type: string
+    values: [republican, democratic, independent, other]
+    description: Party affiliation while in office.
+  - name: took_office
+    type: date
+    description: The date this person's tenure in the office began.
+  - name: left_office
+    type: date
+    description: The date the tenure ended; absent while it continues.
+interval:
+  start: took_office
+  end: left_office
+  exclusive_over: holds
+edges:
+  - relationship: holds
+    target: organization
+    direction: out
+    description: The office held. One holder at a time, over took_office to left_office.

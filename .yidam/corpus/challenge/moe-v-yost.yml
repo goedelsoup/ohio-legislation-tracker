@@ -133,12 +133,29 @@ description: |
 properties:
   challenge_type: litigation
   filed: 2024-03-26
-  forum: Supreme Court of Ohio (case 2025-0472), on appeal from the Tenth District and Franklin County Common Pleas
+  forum: Supreme Court of Ohio
+  case_number: 2025-0472
   outcome: pending
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: contests
   - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
     relationship: contests
+  - target: ../organization/supreme-court-of-ohio.yml
+    relationship: heard-in
+    claim_tag: verified
+    source: scoohio-2025-ohio-2537
+  - target: ../official/dave-yost.yml
+    relationship: defended-by
+    claim_tag: verified
+    source: moe-v-yost-2025-ohio-914
+  - target: ../organization/state-medical-board-of-ohio.yml
+    relationship: defended-by
+    claim_tag: verified
+    source: moe-v-yost-2025-ohio-914
+  - target: ../organization/aclu-of-ohio.yml
+    relationship: supported-by
+    claim_tag: verified
+    source: moe-v-yost-2025-ohio-914
   - target: ../challenge.ont.yml
     relationship: instance-of

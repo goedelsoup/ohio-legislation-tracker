@@ -1,0 +1,23 @@
+class: candidacy
+label: Gary Click, 88th House District general election, 2026
+description: |
+  Rep. [Gary Click](../legislator/gary-click.yml) faced Democrat Aaron Jones, a Tiffin city
+  councilman, with a Libertarian write-in also running ([verified] —
+  [TiffinOhio.net](../../catalog/tiffinohio-2026-05-click-wins-hd88-primary.md)). No source read
+  reports the result, so `result` is absent [open].
+properties:
+  election_date: 2026-11-03
+  contest: general
+  office: state-house
+  district: 88
+links:
+  - target: ../legislator/gary-click.yml
+    relationship: run-by
+    claim_tag: verified
+    source: tiffinohio-2026-05-click-wins-hd88-primary
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: tiffinohio-2026-05-click-wins-hd88-primary
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

@@ -21,5 +21,9 @@ links:
     relationship: acts-on
   - target: ../bill-version/sb-1-as-enrolled.yml
     relationship: produced
+  - target: ../legislator/jerry-cirino.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-journal-s-2025-03-26
   - target: ../legislative-action.ont.yml
     relationship: instance-of

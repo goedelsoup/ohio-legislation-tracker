@@ -1,0 +1,25 @@
+class: candidacy
+label: Gary Click, 88th House District Republican primary, 2026
+description: |
+  Rep. [Gary Click](../legislator/gary-click.yml), HB 68's primary sponsor, beat Eric Watson 6,859
+  (52.28%) to 6,260 (47.72%) in unofficial returns ([verified] —
+  [TiffinOhio.net](../../catalog/tiffinohio-2026-05-click-wins-hd88-primary.md)).
+properties:
+  election_date: 2026-05-05
+  contest: primary
+  office: state-house
+  district: 88
+  result: won
+  votes: 6859
+  vote_share: 52.28
+links:
+  - target: ../legislator/gary-click.yml
+    relationship: run-by
+    claim_tag: verified
+    source: tiffinohio-2026-05-click-wins-hd88-primary
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: tiffinohio-2026-05-click-wins-hd88-primary
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

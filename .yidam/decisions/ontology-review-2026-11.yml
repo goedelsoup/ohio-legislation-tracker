@@ -1,0 +1,101 @@
+id: ontology-review-2026-11
+summary: Add official and candidacy classes, member vote edges, challenge party and court edges, and the structural edge vocabulary; retire the floor-vote action type
+amends: ontology
+context: |
+  A review of the ontology's use after 65 phases (2026-11-04) read the graph for relations
+  that live only in prose. It found 285 prose links between corpus nodes with no typed edge
+  behind them. Four clusters carried most of the weight:
+
+  - **Member votes.** 28 links from legislative-action prose to legislators: who voted yea
+    and nay on the HB 8 concurrence and Senate passage, SB 104 House passage and SB 34 Senate
+    passage, each [verified] from a journal or vote page. ontology.yml deferred a vote-cast
+    node "if member-level voting analysis becomes a question". Phases 59–60 asked it by name
+    (White, Manning, Blessing), so that trigger has fired.
+  - **Executive actors.** The governor's signatures, the HB 68 veto and the HB 96 line-item
+    veto had no taken-by edge, because no class could hold the governor. ontology.yml deferred
+    an official class "only if executive actors need edges of their own". They now do. The
+    attorney general's office also changed hands (Yost to Wilson, June 2026) while defending
+    Moe v. Yost, and an organization node cannot say who held it when.
+  - **Elections.** Seven 2026 results (Brenner, Roegner, Click, Fowler Arthur, Manning, King,
+    Thomas) and the 137th General Assembly were linked only in prose. Legislator properties
+    hold the current chamber and district only, so a chamber move such as Manning's
+    House-to-Senate win was inexpressible.
+  - **Challenge parties.** Moe v. Yost named its defendants, counsel and court in prose, and
+    its `forum` property held a court name, a case number and the appellate history in one
+    string.
+
+  The review also found no edge carrying its own standing. One companion-of edge, inferred
+  from a shared title, was asserted as flatly as an edge read off a status table.
+
+  Approved by the elector ("Proceed as recommended") on 2026-11-04.
+decision: |
+  New classes (13 → 15):
+    official   — UFO Role. A person holding an Ohio executive office. party, took_office,
+                 left_office; interval over took_office..left_office, exclusive over `holds`.
+                 official →holds→ organization (the office).
+    candidacy  — UFO Event. One run in one election contest. election_date, contest
+                 [primary, general, special], office [state-house, state-senate, statewide],
+                 district, result [won, lost, pending], votes, vote_share (percent).
+                 candidacy →run-by→ legislator; candidacy →for-term-in→ general-assembly.
+
+  New edges on existing classes:
+    legislative-action →taken-by→ official
+    legislative-action →yea-by→ legislator
+    legislative-action →nay-by→ legislator
+    challenge →brought-by→ organization | legislator
+    challenge →defended-by→ organization | official
+    challenge →supported-by→ organization
+    challenge →heard-in→ organization
+
+  New properties and values:
+    challenge.case_number (string, retrievable); challenge.decided (date)
+    organization.org_type gains `court`
+
+  Retired: legislative-action.action_type `floor-vote`. No instance used it; passed,
+  concurred and override are each a floor vote already, and two names for one step would
+  split the same query.
+
+  New file .yidam/corpus/universal.yml declares edge_claims.structural: instance-of, concerns,
+  includes, introduced-in, version-of, made-by, modifies, acts-on, produced, constituted-in,
+  supersedes. `required` is not set.
+rationale: |
+  **Vote edges, not a vote-cast node.** A yea or nay carries no fact of its own beyond who,
+  which roll call and which way. Two edges say that, and they make the question phases 59–60
+  asked queryable in one hop. A Relator node earns its place only when a vote needs
+  properties: an explanation of vote, an abstention, or a pair. Add it then. The edges are
+  partial by design. The tally stays in yeas and nays; the edges record the members this
+  corpus has identified, and an absent edge means "not identified", not "did not vote".
+
+  **An official is a Role holding an organization.** The attorney general's office already
+  existed as an organization, and it administers sections. Making the person a Role that
+  holds it, under a dated interval exclusive over `holds`, lets `interval-overlap` refuse two
+  attorneys general at once. It also puts Wilson's substitution for Yost in the graph rather
+  than only in prose. The governor's office gets an organization node on the same pattern.
+
+  **Candidacy, not tenure on serves-in.** The review proposed interval fields on serves-in. A
+  link carries only target, relationship, claim_tag and source, so that is not expressible.
+  Per-assembly tenure would need a Relator node per seat-term, which is about 30 nodes
+  restating what serves-in already says. Candidacy is the event that actually changes a seat,
+  it is what the 2026 sources report, and it gives the 137th General Assembly its first typed
+  inbound edges. A seat-term Relator is deferred until a question needs chamber per assembly
+  that a candidacy cannot answer.
+
+  **Challenge edges by side, not a role-bearing party-to.** A link cannot carry a role, so a
+  single party-to edge would push plaintiff/defendant back into prose. Separate brought-by,
+  defended-by and supported-by edges keep the side typed. heard-in makes the court a node,
+  and case_number takes the docket number out of forum.
+
+  **Structural edges declared; required not set.** The prelude keeps the two keys separate
+  so that a gate does not arrive as a side effect of naming a vocabulary. About 230 existing
+  empirical edges carry no tag. Turning `required` on now would bury real findings under
+  warnings that can be fixed only by re-reading each edge's source. New edges are tagged from
+  here on. `required: true` waits for a backfill phase.
+
+  Considered and not adopted:
+  - `conflicts-with` for HB 327's proposed repeals of HB 68's enactments. The edge means an
+    RC 1.52 harmonization between concurrent amendments. A later repeal of an earlier
+    enactment is not one, and both already reach the shared code-section.
+  - Committee succession and officer edges (succeeded-by, vice-chairs, dated chairs). Two
+    prose instances do not yet justify them.
+  - Retiring `substituted`. A substitute bill is an ordinary Ohio step, unused so far only
+    because the corpus records it through bill-version supersedes.

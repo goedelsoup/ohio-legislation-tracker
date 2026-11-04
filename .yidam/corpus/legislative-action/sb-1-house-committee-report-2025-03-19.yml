@@ -26,5 +26,13 @@ links:
     relationship: taken-by
   - target: ../bill-version/sb-1-as-reported-house-committee.yml
     relationship: produced
+  - target: ../legislator/gayle-manning.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-journal-h-2025-03-19
+  - target: ../legislator/tom-young.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-journal-h-2025-03-19
   - target: ../legislative-action.ont.yml
     relationship: instance-of

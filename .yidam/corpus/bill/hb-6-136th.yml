@@ -32,6 +32,10 @@ links:
     relationship: introduced-in
   - target: ../legislator/tom-young.yml
     relationship: sponsored-by
+  - target: ../bill/sb-1-136th.yml
+    relationship: companion-of
+    claim_tag: inference
+    source: ohiohouse-136-hb6
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../bill.ont.yml

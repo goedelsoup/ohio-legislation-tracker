@@ -1,0 +1,24 @@
+class: candidacy
+label: Angela King, 84th House District general election, 2026
+description: |
+  Rep. [Angela King](../legislator/angela-king.yml), HB 249's lead sponsor, won re-election with
+  79.7% against Democrat Arienne Childrey in unofficial returns ([verified] —
+  [Lima News](../../catalog/limaohio-2026-11-03-king-re-elected.md)).
+properties:
+  election_date: 2026-11-03
+  contest: general
+  office: state-house
+  district: 84
+  result: won
+  vote_share: 79.7
+links:
+  - target: ../legislator/angela-king.yml
+    relationship: run-by
+    claim_tag: verified
+    source: limaohio-2026-11-03-king-re-elected
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: limaohio-2026-11-03-king-re-elected
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

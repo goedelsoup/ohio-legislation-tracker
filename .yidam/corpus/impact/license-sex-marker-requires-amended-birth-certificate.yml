@@ -1,0 +1,54 @@
+class: impact
+label: Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate
+description: |
+  **What changed.** In August 2026 the [Ohio BMV](../organization/ohio-bureau-of-motor-vehicles.yml)
+  told deputy registrars it would no longer accept its Declaration of Gender Change form,
+  Form 2369. A sex-marker change on a driver's license, identification card or driving record
+  now requires an amended birth certificate issued by the Ohio Department of Health ([verified] —
+  [The Buckeye Flame](../../catalog/buckeyeflame-2026-08-19-bmv-sex-marker.md),
+  [Spectrum News 1](../../catalog/spectrum-2026-09-09-bmv-gender-marker.md)). The form had let
+  a person change the marker "under the guidance and direction of a qualified and licensed
+  professional". Name changes are not affected. No announcement was made, and the legislators
+  the Buckeye Flame asked had not heard of it [verified].
+
+  **Why this is an impact of HB 96.** The BMV gives RC [9.05](../code-section/rc-9-05.yml) as
+  its reason. Its spokesperson wrote that the form "is not compatible with Ohio Revised Code
+  Sec. 9.05" [verified]. Section 9.05 declares two sexes that "are not changeable", but it says
+  nothing about licenses, forms or agencies [verified]. So the statute did not require this
+  step. The BMV chose it and attributes it to the section. The `arises-from` edge is therefore
+  [inference]. It is the first effect of 9.05 that this corpus records as administrative
+  rather than statutory.
+
+  **Who it reaches.** It reaches transgender Ohioans who want a license matching their gender
+  and have not already changed it. The BMV form was the route; now the route runs through a
+  probate court and ODH:
+  - Advocates say most counties will not correct a birth certificate's sex. TransOhio lists
+    nine "friendly" probate courts. Adkison of TransOhio says 82 of 88 counties make it "nearly
+    impossible", and Keeton of Trans Unity Coalition Ohio says only 7 or 8 will ([verified] that
+    they say so — same sources).
+  - Advocates say a mismatched license can out a person and endanger them in police stops.
+    Rep. [Gary Click](../legislator/gary-click.yml) calls the change common sense ([verified]
+    that each says so — Spectrum News 1).
+
+  Unknowns, each [open]:
+  - How many people the form served each year.
+  - Whether licenses already changed under the form stay as issued.
+  - Whether ODH and the probate courts will go on issuing amended birth certificates under
+    9.05. HB 798, introduced March 31, 2026, would ban sex-marker changes on birth and death
+    certificates. The report on it is
+    [The Buckeye Flame](../../catalog/buckeyeflame-2026-03-31-hb-798.md), and the bill text is
+    not read here.
+  - Whether the threatened court challenge is filed.
+properties:
+  affected: transgender Ohioans seeking a driver's license, ID card or driving record that shows a changed sex
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/hb-96-enrolled-enacts-9-05.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: buckeyeflame-2026-08-19-bmv-sex-marker
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

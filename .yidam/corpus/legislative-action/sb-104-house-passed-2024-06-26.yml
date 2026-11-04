@@ -11,9 +11,17 @@ description: |
     [Josh Williams](../legislator/josh-williams.yml), [Jim Thomas](../legislator/jim-thomas.yml)
     and [Tom Young](../legislator/tom-young.yml).
   - **Nays** include [Darnell Brewer](../legislator/darnell-brewer.yml).
+
+  The facilities provisions came in minutes earlier through Rep. Bird's
+  [amendment 2621](sb-104-house-amendment-2621-2024-06-26.yml), adopted 59–32. A motion to
+  adjourn before the passage vote failed 30–61 ([verified] —
+  [House Journal](../../catalog/lis-135-journal-h-2024-06-26.md), pp. 1833–1834).
 properties:
   action_type: passed
   action_date: 2024-06-26
+  yeas: 60
+  nays: 31
+  journal_ref: House Journal, 135th GA, June 26, 2024, p. 1834
 links:
   - target: ../bill/sb-104-135th.yml
     relationship: acts-on

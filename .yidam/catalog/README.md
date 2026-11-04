@@ -38,7 +38,7 @@ Sorted by: type, then slug.
 | [lis-135-hb8-05-en.md](lis-135-hb8-05-en.md) | document | Sub. HB 8 (135th GA), As Enrolled — enacts RC 3313.473 (parental-involvement policy, incl. notice of a student's request to identify as another gender) and 3313.6030 (released time). | yes | 1 | 4 | 0 |
 | [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-h-2024-01-10.md](lis-135-journal-h-2024-01-10.md) | document | The House Journal for January 10, 2024 — prints Governor DeWine's HB 68 veto message and records the House override. | yes | 1 | 2 | 0 |
-| [lis-135-journal-h-2024-06-26.md](lis-135-journal-h-2024-06-26.md) | document | The Ohio House's official journal for Wednesday, June 26, 2024 (pp. ~1790–1835), recording the floor amendment that put the Protect All Students Act into SB 104. | yes | 1 | 4 | 0 |
+| [lis-135-journal-h-2024-06-26.md](lis-135-journal-h-2024-06-26.md) | document | The Ohio House's official journal for Wednesday, June 26, 2024 (pp. ~1790–1835), recording the floor amendment that put the Protect All Students Act into SB 104. | yes | 1 | 5 | 0 |
 | [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-01-03.md](lis-135-journal-s-2023-01-03.md) | document | The Senate Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 2 | 0 |
@@ -109,6 +109,7 @@ Sorted by: type, then slug.
 | [ohiohouse-135-sb104-votes.md](ohiohouse-135-sb104-votes.md) | document | SB 104 (135th GA) roll calls — Senate 32–0 (2/28/2024); House committee 13–0 (6/25/2024); House 60–31 (6/26/2024); Senate concurrence 24–7 (11/13/2024). | yes | 1 | 2 | 0 |
 | [ohiohouse-135-sb104.md](ohiohouse-135-sb104.md) | document | SB 104 (135th GA) bill page — College Credit Plus and the 'Protect All Students Act' (single-sex bathrooms); sponsors Cirino and Brenner; effective February 25, 2025. | yes | 1 | 1 | 0 |
 | [ohiohouse-136-cmte-children-human-services.md](ohiohouse-136-cmte-children-human-services.md) | document | House Children and Human Services roster (2026-11-04): Chair Salvo, Ranking Member Brewer; HB 327's sponsors and HB 68's sponsor Click are members. | yes | 1 | 4 | 0 |
+| [ohiohouse-136-cmte-education.md](ohiohouse-136-cmte-education.md) | document | The Ohio House Education Committee's page, with its roster, read November 4, 2026. | yes | 1 | 4 | 0 |
 | [ohiohouse-136-cmte-judiciary.md](ohiohouse-136-cmte-judiciary.md) | document | The Ohio House's Judiciary Committee page, read 2026-11-04: Chair Jim Thomas, Ranking Member Eric Synenberg, and ten other members; no vice chair listed. | yes | 1 | 5 | 0 |
 | [ohiohouse-136-cmte-workforce-higher-education.md](ohiohouse-136-cmte-workforce-higher-education.md) | document | The Ohio House's Workforce and Higher Education Committee page, read 2026-11-04: Chair Tom Young, Vice Chair Kevin Ritter, Ranking Member Munira Abdullahi, and ten other members. | yes | 1 | 4 | 0 |
 | [ohiohouse-136-hb1013-status.md](ohiohouse-136-hb1013-status.md) | document | HB 1013 (136th GA) status page, read 2026-11-04: introduced September 23, 2026 by Rep. Johnathan Newman; not yet referred. | yes | 1 | 2 | 0 |
@@ -132,7 +133,7 @@ Sorted by: type, then slug.
 | [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 17 | 0 |
 | [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 1 | 0 |
 | [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
-| [ohiohouse-136-sb34-committee.md](ohiohouse-136-sb34-committee.md) | document | The committee-activity page for SB 34 of the 136th GA. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-sb34-committee.md](ohiohouse-136-sb34-committee.md) | document | The committee-activity page for SB 34 of the 136th GA. | yes | 1 | 5 | 0 |
 | [ohiohouse-136-sb34-status.md](ohiohouse-136-sb34-status.md) | document | The status table for SB 34 of the 136th GA. | yes | 1 | 3 | 0 |
 | [ohiohouse-136-sb34-votes.md](ohiohouse-136-sb34-votes.md) | document | The recorded votes on SB 34 of the 136th GA. | yes | 1 | 2 | 0 |
 | [ohiohouse-136-sb34.md](ohiohouse-136-sb34.md) | document | The Ohio House's legislation page for SB 34 of the 136th GA, the Historical Educational Displays Act. | yes | 1 | 2 | 0 |

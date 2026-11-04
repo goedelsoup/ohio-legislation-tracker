@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2025/2025-Ohio-914.pdf
+artifacts:
+  - sha256: 269e123c730ad1b9408959ff25d800ab2408cf08d456a113f70e451bedcab812
+    bytes: 606024
+    media_type: application/pdf
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 The slip opinion as posted on the Supreme Court of Ohio's Reporter of Decisions. The case is

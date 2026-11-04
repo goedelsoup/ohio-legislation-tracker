@@ -9,7 +9,9 @@ description: |
   and moved the title amendments ([verified] —
   [journal](../../catalog/lis-136-journal-h-2025-03-19.md)). He was already chair: Speaker
   Huffman appointed him on January 17, 2025, and he called himself chair "again", after the
-  135th GA's Higher Education Committee ([verified] —
+  135th GA's [Higher Education Committee](../committee/house-higher-education-135th.yml), which
+  he chaired from January 2023 ([verified] —
+  [2023 release](../../catalog/ohiohouse-2023-01-young-higher-ed-chair.md);
   [release](../../catalog/ohiohouse-2025-young-appointed-chair.md)). The
   [committee](../committee/house-workforce-higher-education-136th.yml) minutes show him
   presiding over SB 1's first House hearing in early March 2025 ([verified] —
@@ -38,6 +40,10 @@ links:
     relationship: serves-in
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: chairs
+  - target: ../committee/house-higher-education-135th.yml
+    relationship: chairs
+  - target: ../committee/house-higher-education-135th.yml
+    relationship: member-of
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: member-of
   - target: ../committee/house-finance-136th.yml

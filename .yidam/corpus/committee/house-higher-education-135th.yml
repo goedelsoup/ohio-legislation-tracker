@@ -6,12 +6,23 @@ description: |
   - YEAS: Bird, Dean, Merrin, Pavliga, Santucci, Williams, Willis, Young.
   - NAYS: Abdullahi, Lightbody, Manning, J. Miller, Robinson, Weinstein.
 
-  Its chair and full roster have not been read [open]. Several of these members turn up
+  Its officers ([verified] — [Young release](../../catalog/ohiohouse-2023-01-young-higher-ed-chair.md),
+  [SB 83 testimony](../../catalog/lis-135-sb83-testimony-tavenor-2023-11-29.md)):
+  - **Chair:** [Tom Young](../legislator/tom-young.yml), appointed January 24, 2023.
+  - **Vice chair:** [Gayle Manning](../legislator/gayle-manning.yml), as of November 2023.
+  - **Ranking member:** "Miller" in the testimony. The journal's first-listed no vote is
+    Joseph A. Miller III, so it is likely he [inference].
+  The report on HB 6, printed in the [House Journal of May 10, 2023](../../catalog/lis-135-journal-h-2023-05-10.md),
+  carries the same fourteen names as the votes page. Young moved the title amendment adding
+  Bird, Dean and Williams as cosponsors ([verified] — same).
+  So the Republican vice chair voted against HB 6 in her own chair's committee. The full
+  roster beyond these fourteen voters is still unread [open]; an earlier draft had neither
+  chair nor officers. Several of these members turn up
   again in the 136th GA's [House Workforce and Higher Education
   Committee](house-workforce-higher-education-136th.yml), which reported SB 1. Young,
   Santucci and Williams voted yes there too ([verified] —
-  [journal](../../catalog/lis-136-journal-h-2025-03-19.md)). Manning, who voted
-  against HB 6 here, voted for SB 1 there.
+  [journal](../../catalog/lis-136-journal-h-2025-03-19.md)). [Manning](../legislator/gayle-manning.yml), who
+  voted against HB 6 here, voted for SB 1 there.
 properties:
   chamber: house
   committee_type: standing

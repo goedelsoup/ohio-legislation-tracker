@@ -1,0 +1,63 @@
+class: bill
+label: SB 104 (135th GA) — College Credit Plus; Protect All Students Act
+description: |
+  Introduced as a College Credit Plus bill by Sens. [Cirino](../legislator/jerry-cirino.yml)
+  and Brenner. It became the vehicle for Ohio's school and college bathroom law, RC
+  [3319.90](../code-section/rc-3319-90.yml) and [3345.90](../code-section/rc-3345-90.yml)
+  ([verified] — [bill page](../../catalog/ohiohouse-135-sb104.md)).
+
+  **How the bathroom rules got in.** All verified from the version texts:
+  - Neither the [introduced text](../../catalog/lis-135-sb104-00-in.md) nor the House Higher
+    Education Committee's substitute ([As Reported](../../catalog/lis-135-sb104-03-rh.md))
+    mentions biological sex.
+  - The "Am. Sub." text [As Passed by the House](../../catalog/lis-135-sb104-04-ph.md) adds
+    3319.90 and 3345.90 as "the Protect All Students Act".
+  - So the rules entered by House floor amendment on
+    [6/26/2024](../legislative-action/sb-104-house-passed-2024-06-26.yml).
+  - Who offered the amendment is not in a read source [open].
+
+  **The votes** ([verified] — [votes](../../catalog/ohiohouse-135-sb104-votes.md)):
+  - **Before the amendment:** Senate 32–0 on 2/28/2024 and House committee 13–0 on
+    6/25/2024. The committee yeas include four Democrats.
+  - **After it:** House 60–31 on 6/26/2024 and Senate concurrence 24–7 on 11/13/2024.
+  - The split after the amendment follows party lines by name [inference].
+
+  **Lifecycle** ([verified] — [status](../../catalog/ohiohouse-135-sb104-status.md)):
+  - Introduced 4/5/2023.
+  - Senate passed 2/28/2024.
+  - House passed 6/26/2024.
+  - Senate concurred 11/13/2024.
+  - Signed 11/26/2024 and effective 2/25/2025.
+
+  **Sponsors.** Rep. [Josh Williams](../legislator/josh-williams.yml) was the House sponsor.
+  House cosponsors include [Click](../legislator/gary-click.yml),
+  [Powell](../legislator/jena-powell.yml) and [Stewart](../legislator/brian-stewart.yml)
+  ([verified] — [As Passed by House](../../catalog/lis-135-sb104-04-ph.md)).
+
+  **Repeal.** Both sections would be repealed by [HB 327](hb-327-136th.yml) in the 136th
+  GA.
+properties:
+  number: SB 104
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Regards the College Credit Plus Program
+  introduced: 2023-04-05
+  stage: effective
+  stage_as_of: 2025-02-25
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../legislator/jena-powell.yml
+    relationship: sponsored-by
+  - target: ../legislator/brian-stewart.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

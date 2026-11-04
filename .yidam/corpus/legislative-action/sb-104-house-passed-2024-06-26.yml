@@ -1,0 +1,25 @@
+class: legislative-action
+label: SB 104 amended and passed by the House, 2024-06-26
+description: |
+  The House passed Am. Sub. SB 104 60–31 ([verified] —
+  [votes](../../catalog/ohiohouse-135-sb104-votes.md)). The text it passed carries the
+  single-sex facilities provisions, which the committee's text the day before did not
+  ([verified] — [As Reported](../../catalog/lis-135-sb104-03-rh.md),
+  [As Passed](../../catalog/lis-135-sb104-04-ph.md)).
+  - **Yeas** include [Click](../legislator/gary-click.yml),
+    [Powell](../legislator/jena-powell.yml), [Stewart](../legislator/brian-stewart.yml),
+    [Josh Williams](../legislator/josh-williams.yml), [Jim Thomas](../legislator/jim-thomas.yml)
+    and [Tom Young](../legislator/tom-young.yml).
+  - **Nays** include [Darnell Brewer](../legislator/darnell-brewer.yml).
+properties:
+  action_type: passed
+  action_date: 2024-06-26
+links:
+  - target: ../bill/sb-104-135th.yml
+    relationship: acts-on
+  - target: ../legislator/josh-williams.yml
+    relationship: taken-by
+  - target: ../bill-version/sb-104-as-passed-by-house.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

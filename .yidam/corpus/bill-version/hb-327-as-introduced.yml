@@ -19,7 +19,7 @@ description: |
   - [3319.90](../code-section/rc-3319-90.yml) and [3345.90](../code-section/rc-3345-90.yml),
     SB 104's single-sex facilities rules for schools and colleges
     ([RC 3319.90](../../catalog/orc-3319-90.md), [RC 3345.90](../../catalog/orc-3345-90.md)).
-  HB 8 and SB 104 themselves are not seeded [open].
+  See [HB 8](../bill/hb-8-135th.yml) and [SB 104](../bill/sb-104-135th.yml).
 properties:
   version_label: As Introduced
   version_date: 2025-06-03

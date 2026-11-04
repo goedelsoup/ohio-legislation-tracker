@@ -1,0 +1,19 @@
+class: bill-version
+label: Am. Sub. SB 104 (135th GA) As Passed by the House
+description: |
+  The House-passed text. It adds RC 3319.90 and 3345.90, the Protect All Students Act, to a
+  College Credit Plus bill, and amends 3314.03 and 3326.11 to apply the change to community
+  and STEM schools ([verified] — [As Passed by House](../../catalog/lis-135-sb104-04-ph.md)).
+
+  The Senate concurred in the House amendments on 11/13/2024 ([verified] —
+  [status](../../catalog/ohiohouse-135-sb104-status.md)), so the enrolled act carries this
+  text. The enrolled PDF was not read. That the enacted 3319.90 and 3345.90 match this text
+  is an inference from concurrence without further change [inference].
+properties:
+  version_label: As Passed by the House
+  version_date: 2024-06-26
+links:
+  - target: ../bill/sb-104-135th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

@@ -37,6 +37,9 @@ Sorted by: type, then slug.
 | [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 2 | 0 |
 | [lis-135-journal-s-2024-01-24.md](lis-135-journal-s-2024-01-24.md) | document | The Senate Journal for January 24, 2024 — the Senate's HB 68 override. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2024-12-30.md](lis-135-journal-s-2024-12-30.md) | document | The Senate Journal for December 30, 2024, the 135th General Assembly's last Senate day. | yes | 1 | 1 | 0 |
+| [lis-135-sb104-00-in.md](lis-135-sb104-00-in.md) | document | SB 104 (135th GA) As Introduced — a College Credit Plus bill by Sens. Cirino and Brenner; no single-sex facilities provisions. | yes | 1 | 1 | 0 |
+| [lis-135-sb104-03-rh.md](lis-135-sb104-03-rh.md) | document | Sub. SB 104 (135th GA) As Reported by the House Higher Education Committee — still College Credit Plus only; no facilities provisions. | yes | 1 | 2 | 0 |
+| [lis-135-sb104-04-ph.md](lis-135-sb104-04-ph.md) | document | Am. Sub. SB 104 (135th GA) As Passed by the House — adds 3319.90 and 3345.90, the 'Protect All Students Act'. | yes | 1 | 5 | 0 |
 | [lis-136-cmte-h-workforce-2025-03-11-minutes.md](lis-136-cmte-h-workforce-2025-03-11-minutes.md) | document | House Workforce and Higher Education minutes (filed with the 3/11/2025 meeting): Chair Young called SB 1's first House hearing, early March 2025. | yes | 1 | 2 | 0 |
 | [lis-136-cmte-s-higher-ed-2025-01-29-minutes.md](lis-136-cmte-s-higher-ed-2025-01-29-minutes.md) | document | Senate Higher Education minutes, Jan. 29, 2025: Chair Roegner called SB 1's first hearing; Rep. Josh Williams testified as a proponent. | yes | 1 | 3 | 0 |
 | [lis-136-hb1013-00-in.md](lis-136-hb1013-00-in.md) | document | HB 1013 (136th GA) as introduced, 34 pages: the Family Sovereignty Act, on custody to non-parents and who may file abuse complaints. It amends 3109.04 but touches no section seeded here. | yes | 1 | 1 | 0 |
@@ -79,6 +82,12 @@ Sorted by: type, then slug.
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 25 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
+| [ohiohouse-135-hb8-status.md](ohiohouse-135-hb8-status.md) | document | HB 8 (135th GA) status history — introduced 2/15/2023; House passed 6/21/2023; Senate passed and House concurred 12/18/2024; signed 1/8/2025; effective 4/9/2025. | yes | 1 | 1 | 0 |
+| [ohiohouse-135-hb8-votes.md](ohiohouse-135-hb8-votes.md) | document | HB 8 (135th GA) roll calls — House 65–29 (6/21/2023); Senate 24–7 and House concurrence 57–31 (12/18/2024). | yes | 1 | 1 | 0 |
+| [ohiohouse-135-hb8.md](ohiohouse-135-hb8.md) | document | HB 8 (135th GA) bill page — 'Enact the Parents' Bill of Rights'; sponsors Swearingen (D89 R) and Carruthers (D47 R); long title enacting 3313.473 and 3313.6030. | yes | 1 | 1 | 0 |
+| [ohiohouse-135-sb104-status.md](ohiohouse-135-sb104-status.md) | document | SB 104 (135th GA) status history — Senate passed 2/28/2024; House passed 6/26/2024; Senate concurred 11/13/2024; signed 11/26/2024; effective 2/25/2025. | yes | 1 | 2 | 0 |
+| [ohiohouse-135-sb104-votes.md](ohiohouse-135-sb104-votes.md) | document | SB 104 (135th GA) roll calls — Senate 32–0 (2/28/2024); House committee 13–0 (6/25/2024); House 60–31 (6/26/2024); Senate concurrence 24–7 (11/13/2024). | yes | 1 | 2 | 0 |
+| [ohiohouse-135-sb104.md](ohiohouse-135-sb104.md) | document | SB 104 (135th GA) bill page — College Credit Plus and the 'Protect All Students Act' (single-sex bathrooms); sponsors Cirino and Brenner; effective February 25, 2025. | yes | 1 | 1 | 0 |
 | [ohiohouse-136-cmte-children-human-services.md](ohiohouse-136-cmte-children-human-services.md) | document | House Children and Human Services roster (2026-11-04): Chair Salvo, Ranking Member Brewer; HB 327's sponsors and HB 68's sponsor Click are members. | yes | 1 | 4 | 0 |
 | [ohiohouse-136-cmte-judiciary.md](ohiohouse-136-cmte-judiciary.md) | document | The Ohio House's Judiciary Committee page, read 2026-11-04: Chair Jim Thomas, Ranking Member Eric Synenberg, and ten other members; no vice chair listed. | yes | 1 | 5 | 0 |
 | [ohiohouse-136-cmte-workforce-higher-education.md](ohiohouse-136-cmte-workforce-higher-education.md) | document | The Ohio House's Workforce and Higher Education Committee page, read 2026-11-04: Chair Tom Young, Vice Chair Kevin Ritter, Ranking Member Munira Abdullahi, and ten other members. | yes | 1 | 4 | 0 |
@@ -110,7 +119,7 @@ Sorted by: type, then slug.
 | [orc-3129-06.md](orc-3129-06.md) | statute | Medicaid coverage — HB 68's Medicaid exclusion (135th GA). | yes | 1 | 3 | 0 |
 | [orc-3313-473.md](orc-3313-473.md) | document | Ohio Revised Code 3313.473, effective April 9, 2025 (HB 8, 135th GA) — school districts' parental-involvement policy; parent notification of a student's request to identify as another gender; no sexuality content in K–3. | yes | 1 | 3 | 0 |
 | [orc-3313-5320.md](orc-3313-5320.md) | statute | Interscholastic single-sex teams — the school-sports provision enacted by HB 68 (135th GA). | yes | — | 5 | 0 |
-| [orc-3319-90.md](orc-3319-90.md) | document | Ohio Revised Code 3319.90, effective February 25, 2025 (SB 104, 135th GA) — K–12 schools must designate multi-occupancy restrooms, locker rooms and overnight accommodations by biological sex. | yes | 1 | 3 | 0 |
+| [orc-3319-90.md](orc-3319-90.md) | document | Ohio Revised Code 3319.90, effective February 25, 2025 (SB 104, 135th GA) — K–12 schools must designate multi-occupancy restrooms, locker rooms and overnight accommodations by biological sex. | yes | 1 | 4 | 0 |
 | [orc-3333-045-2023-10-03.md](orc-3333-045-2023-10-03.md) | statute | RC 3333.045 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3333-045-2025-06-27.md](orc-3333-045-2025-06-27.md) | statute | RC 3333.045 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3335-02-2015-09-29.md](orc-3335-02-2015-09-29.md) | statute | RC 3335.02 as HB 64 (131st GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
@@ -147,7 +156,7 @@ Sorted by: type, then slug.
 | [orc-3345-591-2025-09-30.md](orc-3345-591-2025-09-30.md) | statute | RC 3345.591 as HB 96 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-80-2025-06-27.md](orc-3345-80-2025-06-27.md) | statute | RC 3345.80 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-88-2025-06-27.md](orc-3345-88-2025-06-27.md) | statute | RC 3345.88 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-90.md](orc-3345-90.md) | document | Ohio Revised Code 3345.90, effective February 25, 2025 (SB 104, 135th GA) — colleges must designate multi-occupancy student facilities by biological sex and may not knowingly allow cross-sex use. | yes | 1 | 3 | 0 |
+| [orc-3345-90.md](orc-3345-90.md) | document | Ohio Revised Code 3345.90, effective February 25, 2025 (SB 104, 135th GA) — colleges must designate multi-occupancy student facilities by biological sex and may not knowingly allow cross-sex use. | yes | 1 | 4 | 0 |
 | [orc-3350-10-2011-04-29.md](orc-3350-10-2011-04-29.md) | statute | RC 3350.10 as HB 139 (129th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3350-10-2025-06-27.md](orc-3350-10-2025-06-27.md) | statute | RC 3350.10 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3352-01-2005-03-31.md](orc-3352-01-2005-03-31.md) | statute | RC 3352.01 as SB 224 (125th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |

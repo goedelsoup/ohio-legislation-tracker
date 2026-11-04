@@ -1,6 +1,6 @@
 ---
 name: Doe No. 1 v. Bethel Local School District Board of Education (6th Cir. 2025), opinion
-description: Draft.
+description: "Not obtained: the fetch returned an empty (0-byte) page on 2026-11-04."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
@@ -16,4 +16,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The opinion page returned no content. Nothing here is cited.

@@ -16,9 +16,13 @@ Sorted by: type, then slug.
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [acluohio-moe-v-yost-case-page.md](acluohio-moe-v-yost-case-page.md) | document | ACLU of Ohio case page for Moe v. Yost, with a running procedural narrative (latest update shown Dec 11, 2025). | yes | 1 | 1 | 0 |
+| [acluohio-moe-v-yost-stay-release.md](acluohio-moe-v-yost-stay-release.md) | document | ACLU of Ohio press release of April 29, 2025 on the Supreme Court of Ohio's stay in Moe v. Yost. | yes | 1 | 1 | 0 |
+| [courtnewsohio-2026-0324-moe-v-yost-preview.md](courtnewsohio-2026-0324-moe-v-yost-preview.md) | document | Court News Ohio preview (March 17, 2026) of the Supreme Court's March 24, 2026 oral argument in Moe v. Yost. | yes | 1 | 1 | 0 |
 | [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 5 | 0 |
 | [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | — | 3 | 0 |
 | [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH health-care-facility quality standard barring gender reassignment surgery for minors. | yes | — | 3 | 0 |
+| [ohioag-2025-10-20-hb68-merit-brief.md](ohioag-2025-10-20-hb68-merit-brief.md) | document | Merit brief of the State appellants in Moe v. Yost, Supreme Court of Ohio No. 2025-0472, filed October 20, 2025. | yes | 1 | 1 | 0 |
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 18 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
@@ -57,6 +61,8 @@ Sorted by: type, then slug.
 | [orc-4117-14-2025-06-27.md](orc-4117-14-2025-06-27.md) | statute | RC 4117.14 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-4117-15-2023-10-03.md](orc-4117-15-2023-10-03.md) | statute | RC 4117.15 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-4117-15-2025-06-27.md](orc-4117-15-2025-06-27.md) | statute | RC 4117.15 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [scoohio-2025-ohio-1483.md](scoohio-2025-ohio-1483.md) | document | Supreme Court of Ohio case announcements of April 29, 2025 — includes the stay order in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
+| [scoohio-2025-ohio-2537.md](scoohio-2025-ohio-2537.md) | document | Supreme Court of Ohio case announcements of July 22, 2025 — includes acceptance of the appeal in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
 | [wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md](wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md) | document | Wayback capture of legislature.ohio.gov's HB 68 (135th GA) status page, 2026-02-09 — a JavaScript shell holding no status data. | yes | 1 | 1 | 0 |
 
 **Nodes** counts corpus instances that cite this entry, by a link, an edge `source:`, a quotation's `of:` or an evidenced list entry's `source` — the number every gate reads, and what `catalog-uncited` means by *no corpus node draws on this source*. **Elsewhere** counts other files under `.yidam/corpus/` that link here: class definitions and README prose. They are kept apart rather than summed, because a claim resting on a source and a page linking to one are different things. **Artifacts** counts what an entry records having obtained, by content address, and how many of those records name bytes — `1 of 2` is an entry that recorded two and gave a digest for one. It says nothing about whether the bytes are present or correct: that is a fact about the machine asking, and `yidam vault verify` is where it is answered.

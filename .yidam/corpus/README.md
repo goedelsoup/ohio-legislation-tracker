@@ -27,7 +27,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 7v / 4i / 1o | 72 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 54 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
-| [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 1v / 1i / 1o | 24 |
+| [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | 30 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
 | [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
@@ -52,8 +52,11 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-repeals-3129-04.yml](code-change/hb-327-introduced-repeals-3129-04.yml) | code-change | HB 327 As Introduced repeals RC 3129.04 (proposed) | 3 | 2v / 0i / 0o | 16 |
 | [hb-327-introduced-repeals-3129-05.yml](code-change/hb-327-introduced-repeals-3129-05.yml) | code-change | HB 327 As Introduced repeals RC 3129.05 (proposed) | 3 | 2v / 0i / 0o | 16 |
 | [hb-327-introduced-repeals-3129-06.yml](code-change/hb-327-introduced-repeals-3129-06.yml) | code-change | HB 327 As Introduced repeals RC 3129.06 (proposed) | 3 | 2v / 0i / 0o | 16 |
+| [hb-327-introduced-repeals-3313-473.yml](code-change/hb-327-introduced-repeals-3313-473.yml) | code-change | HB 327 As Introduced repeals RC 3313.473 (proposed) | 3 | 2v / 0i / 0o | 17 |
 | [hb-327-introduced-repeals-3313-5320.yml](code-change/hb-327-introduced-repeals-3313-5320.yml) | code-change | HB 327 As Introduced repeals RC 3313.5320 (proposed) | 3 | 2v / 0i / 0o | 16 |
+| [hb-327-introduced-repeals-3319-90.yml](code-change/hb-327-introduced-repeals-3319-90.yml) | code-change | HB 327 As Introduced repeals RC 3319.90 (proposed) | 3 | 2v / 0i / 0o | 17 |
 | [hb-327-introduced-repeals-3345-562.yml](code-change/hb-327-introduced-repeals-3345-562.yml) | code-change | HB 327 As Introduced repeals RC 3345.562 (proposed) | 3 | 2v / 0i / 0o | 16 |
+| [hb-327-introduced-repeals-3345-90.yml](code-change/hb-327-introduced-repeals-3345-90.yml) | code-change | HB 327 As Introduced repeals RC 3345.90 (proposed) | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |
@@ -110,7 +113,9 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 38 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
+| [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 3v / 1i / 0o | 30 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | 35 |
+| [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 3v / 0i / 0o | 24 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3335-09.yml](code-section/rc-3335-09.yml) | code-section | RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction | 2 | 1v / 0i / 0o | 15 |
@@ -136,6 +141,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 2v / 0i / 0o | 18 |
 | [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-90.yml](code-section/rc-3345-90.yml) | code-section | RC 3345.90 — Single-sex facilities and accommodations (higher education) | 2 | 2v / 0i / 0o | 21 |
 | [rc-3350-10.yml](code-section/rc-3350-10.yml) | code-section | RC 3350.10 — Northeast Ohio medical university | 2 | 1v / 0i / 0o | 15 |
 | [rc-3352-01.yml](code-section/rc-3352-01.yml) | code-section | RC 3352.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3356-01.yml](code-section/rc-3356-01.yml) | code-section | RC 3356.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |

@@ -24,6 +24,7 @@ Sorted by: kind, then alphabetically.
 | [hb-172-136th.yml](bill/hb-172-136th.yml) | bill | HB 172 (136th GA) — prohibit mental health services to minors without parental consent | 6 | 5v / 4i / 0o | 2v / 0i / 0o | 68 |
 | [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 4v / 3i / 0o | 2v / 0i / 0o | 66 |
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 2v / 0i / 0o | 59 |
+| [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 2v / 1i / 0o | 67 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 65 |
@@ -42,9 +43,11 @@ Sorted by: kind, then alphabetically.
 | [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 3v / 1i / 0o | 3v / 0i / 0o | 48 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
+| [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 2v / 1i / 0o | 2v / 1i / 0o | 45 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
 | [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
+| [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
 | [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | — | 23 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | — | 20 |
@@ -171,7 +174,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 30 |
 | [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 5v / 1i / 0o | — | 38 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 3v / 0i / 0o | — | 28 |
-| [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 2 | 4v / 0i / 0o | — | 24 |
+| [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 2 | 5v / 0i / 0o | — | 27 |
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
@@ -272,6 +275,8 @@ Sorted by: kind, then alphabetically.
 | [hb-190-introduced-2025-03-24.yml](legislative-action/hb-190-introduced-2025-03-24.yml) | legislative-action | HB 190 introduced in the House, 2025-03-24 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-249-house-passage-2026-03-25.yml](legislative-action/hb-249-house-passage-2026-03-25.yml) | legislative-action | HB 249 passed by the House, 2026-03-25 | 3 | 1v / 0i / 0o | — | 20 |
 | [hb-249-senate-referral-2026-04-15.yml](legislative-action/hb-249-senate-referral-2026-04-15.yml) | legislative-action | HB 249 referred to Senate Judiciary, 2026-04-15 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
+| [hb-300-house-referral-2025-05-28.yml](legislative-action/hb-300-house-referral-2025-05-28.yml) | legislative-action | HB 300 referred to House Health, 2025-05-28 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-300-introduced-2025-05-21.yml](legislative-action/hb-300-introduced-2025-05-21.yml) | legislative-action | HB 300 introduced in the House, 2025-05-21 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
@@ -341,11 +346,15 @@ Sorted by: kind, then alphabetically.
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 7 | 2v / 0i / 0o | 4v / 0i / 0o | 38 |
+| [sb-71-introduced-2025-02-04.yml](legislative-action/sb-71-introduced-2025-02-04.yml) | legislative-action | SB 71 introduced in the Senate, 2025-02-04 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [sb-71-senate-referral-2025-02-12.yml](legislative-action/sb-71-senate-referral-2025-02-12.yml) | legislative-action | SB 71 referred to Senate Health, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 8v / 0i / 0o | 6v / 0i / 0o | 63 |
 | [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | 4v / 0i / 0o | 48 |
 | [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 7 | 5v / 1i / 1o | 6v / 0i / 0o | 62 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 34 |
+| [beth-liston.yml](legislator/beth-liston.yml) | legislator | Sen. Beth Liston | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 6v / 0i / 0o | 45 |
+| [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 8v / 4i / 0o | 4v / 0i / 0o | 63 |
 | [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | 5v / 0i / 0o | 60 |
@@ -355,9 +364,10 @@ Sorted by: kind, then alphabetically.
 | [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 7 | 2v / 1i / 0o | 6v / 0i / 0o | 46 |
 | [johnathan-newman.yml](legislator/johnathan-newman.yml) | legislator | Rep. Johnathan Newman | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 26 |
 | [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 11v / 3i / 0o | 6v / 0i / 0o | 78 |
-| [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 11v / 3i / 1o | 5v / 0i / 0o | 70 |
+| [nickie-antonio.yml](legislator/nickie-antonio.yml) | legislator | Sen. Nickie J. Antonio | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 5 | 5v / 1i / 1o | 4v / 0i / 0o | 43 |
 | [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |

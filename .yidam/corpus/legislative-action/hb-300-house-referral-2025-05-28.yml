@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 300 referred to House Health, 2025-05-28
+description: |
+  Referred to the House Health Committee, the last action listed as of 2026-11-04 ([verified] — [status](../../catalog/ohiohouse-136-hb300-status.md); no meeting in [LIS](../../catalog/lis-136-hb300-meetings.md)).
+properties:
+  action_type: referred
+  action_date: 2025-05-28
+links:
+  - target: ../bill/hb-300-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb300-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

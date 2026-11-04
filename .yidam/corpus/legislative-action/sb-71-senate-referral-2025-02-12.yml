@@ -1,0 +1,16 @@
+class: legislative-action
+label: SB 71 referred to Senate Health, 2025-02-12
+description: |
+  Referred to the Senate Health Committee, the last action listed as of 2026-11-04 ([verified] — [status](../../catalog/ohiosenate-136-sb71-status.md); no meeting in [LIS](../../catalog/lis-136-sb71-meetings.md)).
+properties:
+  action_type: referred
+  action_date: 2025-02-12
+links:
+  - target: ../bill/sb-71-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiosenate-136-sb71-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: legislative-action
+label: SB 71 introduced in the Senate, 2025-02-04
+description: |
+  Introduced by Sens. Antonio and Liston ([verified] — [status](../../catalog/ohiosenate-136-sb71-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-02-04
+links:
+  - target: ../bill/sb-71-136th.yml
+    relationship: acts-on
+  - target: ../legislator/nickie-antonio.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiosenate-136-sb71-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

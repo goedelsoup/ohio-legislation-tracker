@@ -2,6 +2,11 @@ class: code-section
 label: RC 3345.456 — Collective bargaining of retrenchment policies
 description: |
   A narrow carve-back: where an existing agreement addresses retrenchment, bargaining over it continues only for faculty with 30 to 35 years of retirement service ([verified] — [RC 3345.456 as of 2025-06-27](../../catalog/orc-3345-456-2025-06-27.md)).
+
+  Pending: [HB 698](../code-change/hb-698-introduced-repeals-3345-456.yml) as introduced would
+  repeal this section and recast its 30-to-35-year carve-back as a term of the retrenchment
+  policy under 3345.454(C)(2) [inference]. It is in House committee, not enacted ([verified] —
+  [status](../../catalog/ohiohouse-136-hb698-status.md)).
 properties:
   section_number: "3345.456"
   chapter: "3345"

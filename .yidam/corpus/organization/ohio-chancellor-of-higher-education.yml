@@ -39,7 +39,26 @@ description: |
     chancellor [inference].
   - **Not yet read:** whether any FY2027 payment was in fact reduced [open].
 
-  The guidelines and approvals issued since June 27, 2025 have not been read [open].
+  ODHE told trustees in September 2025 that it was treating the set-aside as its own to
+  administer. Among its "guidelines in development" it listed an "SSI Set Aside Funding
+  (Section 381.250 of House Bill 96 …) Compliance Report (applies only to state
+  universities)" ([verified] — [ODHE presentation](../../catalog/odhe-2025-trustees-sb1-presentation.md)). That supports the inference that
+  the chancellor holds the determination. The report's form and any determination under it
+  have not been read [open].
+
+  The same presentation set deadlines for the SB 1 submissions: September 25 and 30, 2025;
+  December 31, 2025; and June 30, 2026. It planned general faculty-workload standards by
+  September 30, 2025 ([verified] — [ODHE presentation](../../catalog/odhe-2025-trustees-sb1-presentation.md)). The guidelines and approvals
+  actually issued have not been read [open]. ODHE's SB 1 page, which held them, returned 404
+  on 2026-11-04.
+
+  [HB 698](../bill/hb-698-136th.yml), pending in House committee, would widen and harden the
+  role ([verified] — [introduced text](../../catalog/lis-136-hb698-00-in.md)):
+  - The chancellor would receive annual compliance certifications, audit them, and judge
+    whether DEI staff were truly reassigned.
+  - The chancellor would determine each state university's compliance for the FY2027
+    set-aside by statute.
+  - The chancellor would lose the power to set faculty-workload standards (amended 3345.45).
 properties:
   org_type: state-agency
 links:

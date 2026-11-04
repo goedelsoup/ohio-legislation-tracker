@@ -48,6 +48,14 @@ description: |
     compliance. The condition itself was left in place ([verified] —
     [veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml)).
   - Whether any university lost funds under it has not been read [open].
+
+  A follow-on enforcement bill, [HB 698](hb-698-136th.yml), was introduced on February 12,
+  2026 by Rep. Tom Young and has sat in House committee since February 18 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb698-status.md)). It would:
+  - make SB 1 compliance an annual certification enforced by withholding SSI
+  - police reassignments of former DEI staff
+  - rewrite SB 1's own workload and retrenchment sections, 3345.45 and 3345.454
+  - repeal 3345.456
 properties:
   number: SB 1
   introduced: 2025-01-22

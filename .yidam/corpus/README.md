@@ -142,7 +142,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-45.yml](code-section/rc-3345-45.yml) | code-section | RC 3345.45 — Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding | 2 | 1v / 0i / 0o | 19 |
 | [rc-3345-451.yml](code-section/rc-3345-451.yml) | code-section | RC 3345.451 — Student and peer faculty evaluations | 2 | 1v / 0i / 0o | 14 |
 | [rc-3345-452.yml](code-section/rc-3345-452.yml) | code-section | RC 3345.452 — Faculty annual performance evaluations | 2 | 1v / 0i / 0o | 14 |
-| [rc-3345-453.yml](code-section/rc-3345-453.yml) | code-section | RC 3345.453 — Post-tenure review | 3 | 1v / 0i / 0o | 16 |
+| [rc-3345-453.yml](code-section/rc-3345-453.yml) | code-section | RC 3345.453 — Post-tenure review | 3 | 3v / 0i / 0o | 30 |
 | [rc-3345-454.yml](code-section/rc-3345-454.yml) | code-section | RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs | 3 | 1v / 0i / 0o | 21 |
 | [rc-3345-455.yml](code-section/rc-3345-455.yml) | code-section | RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-456.yml](code-section/rc-3345-456.yml) | code-section | RC 3345.456 — Collective bargaining of retrenchment policies | 4 | 1v / 1i / 0o | 23 |
@@ -175,6 +175,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 41 |
 | [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 5v / 2i / 1o | 48 |
 | [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 4v / 2i / 1o | 42 |
+| [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 6v / 2i / 1o | 43 |
 | [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 7v / 3i / 2o | 46 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 37 |
 | [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | 72 |

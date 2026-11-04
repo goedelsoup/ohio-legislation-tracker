@@ -66,6 +66,14 @@ description: |
   proponent testimony has not been brought forward by the chair, which suggests it is
   stalled [inference]. Why is [open]. The 136th General Assembly ends December 31, 2026, and
   a bill not passed by then dies [inference].
+
+  **After the 2026 election.** The lame-duck session is the last window in which this bill
+  could pass under the 136th General Assembly's supermajorities and reach Governor DeWine.
+  In unofficial returns the committee chair, Jim Thomas, lost re-election, and joint sponsor Josh Williams leaves
+  the House ([verified] — [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)).
+  A reintroduced version in the [137th](../general-assembly/137th-general-assembly.yml)
+  would face Governor-elect Acton's veto and a House that may lack the three-fifths needed
+  to override it [inference].
 properties:
   number: HB 693
   measure_type: bill

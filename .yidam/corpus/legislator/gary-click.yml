@@ -14,6 +14,10 @@ description: |
   [inference]. He is a joint primary sponsor, with [Josh Williams](josh-williams.yml), of
   [HB 693](../bill/hb-693-136th.yml), the Affirming Families First Act, which extends his
   HB 68 custody rule.
+
+  He sits on House [Children and Human Services](../committee/house-children-human-services-136th.yml),
+  the committee holding [HB 327](../bill/hb-327-136th.yml), the bill that would repeal HB 68
+  ([verified] — [roster](../../catalog/ohiohouse-136-cmte-children-human-services.md)).
 properties:
   chamber: house
   district: 88
@@ -23,5 +27,7 @@ links:
     relationship: serves-in
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
+  - target: ../committee/house-children-human-services-136th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -1,0 +1,9 @@
+format_version: 1
+phase: chancellor-appointment
+type: Investigation
+input:
+  commit: de28fb5f96fa9a7be50fee68a0798f4c0418094b
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 3383760c21a3b2c631e9c73154b63d6915cea86493391b906821c31eccd5a19f
+  kuten: inquiry
+  kuten_revision: 2

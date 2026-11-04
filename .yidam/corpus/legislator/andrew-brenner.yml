@@ -1,0 +1,27 @@
+class: legislator
+label: Sen. Andrew Brenner
+description: |
+  Republican Ohio Senator from the 19th District. He chairs the
+  [Senate Education Committee](../committee/senate-education-136th.yml) as of November 4,
+  2026 ([verified] — [roster](../../catalog/ohiosenate-136-cmte-education.md)).
+  - **SB 34:** he cosponsored it, and voted for it both in his committee and on the
+    floor ([verified] — [status](../../catalog/ohiohouse-136-sb34-status.md),
+    [votes](../../catalog/ohiohouse-136-sb34-votes.md)).
+  - **SB 104 (135th):** with [Cirino](jerry-cirino.yml), he was a joint sponsor of the
+    College Credit Plus bill that became the bathroom law ([verified] —
+    [House Journal, June 26, 2024](../../catalog/lis-135-journal-h-2024-06-26.md), which
+    lists "Senators Cirino, Brenner"). That the 135th's Brenner is the same senator is a
+    match by name [inference].
+properties:
+  chamber: senate
+  district: 19
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/senate-education-136th.yml
+    relationship: chairs
+  - target: ../committee/senate-education-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

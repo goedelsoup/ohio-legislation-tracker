@@ -1,0 +1,77 @@
+class: bill
+label: HB 693 (136th GA) — Affirming Families First Act
+description: |
+  House Bill 693 of the 136th General Assembly, introduced February 10, 2026 by Reps.
+  [Gary Click](../legislator/gary-click.yml) and [Josh Williams](../legislator/josh-williams.yml)
+  as joint primary sponsors, with 13 Republican cosponsors. It was referred to House
+  Judiciary on February 18, 2026, and no later action is listed as of November 4, 2026
+  ([verified] — [status](../../catalog/ohiohouse-136-hb693-status.md)).
+
+  It builds on [HB 68](hb-68-135th.yml), whose primary sponsor was also Click. HB 68 limited
+  what may be done to a minor in the direction of gender transition. HB 693 protects what a
+  parent may do in the other direction: "affirm a minor child's sex" ([verified] —
+  [introduced text](../../catalog/lis-136-hb693-00-in.md)).
+  - **Custody:** it extends 3109.054, HB 68's custody rule, to a parent's decision to affirm
+    the child's sex. A new 3109.04(F)(4) bars courts from treating affirmation as contrary
+    to the child's best interest.
+  - **Child welfare:**
+    - New 2151.032 declares that affirmation is never abuse or neglect.
+    - New 3129.11 bars a children services agency from investigating a report based solely
+      on it.
+    - Case plans may not require interventions "counter to affirming a child's sex"
+      (2151.412(L)).
+  - **State conduct:** new 3129.12 to 3129.26 bar the state from:
+    - adverse action against parents, foster carers or adoptive parents who affirm;
+    - withholding a child's health information from parents;
+    - changing a child's name or pronouns in records without permission;
+    - funding training that calls affirmation abuse.
+
+    Licensing boards may not require care inconsistent with a minor's sex, and contractors
+    must certify the content of their training.
+  - **Enforcement:** annual certifications go to the Governor, the General Assembly and the
+    Attorney General (3129.30). There is a private cause of action for damages and fees,
+    and the state waives sovereign immunity for it (3129.35, 3129.351).
+  - **Definitions:** it adds "female" and "male" to 3129.01 and narrows that section's scope
+    to 3129.01 to 3129.06.
+
+  Two of its provisions reach into sections this corpus tracks:
+  - It would amend [RC 3109.054](../code-section/rc-3109-054.yml)
+    ([change](../code-change/hb-693-introduced-amends-3109-054.yml)).
+  - It would amend [RC 3129.01](../code-section/rc-3129-01.yml)
+    ([change](../code-change/hb-693-introduced-amends-3129-01.yml)).
+
+  Its sweep is broad. "State" in 3129.10(H) includes courts, state universities, and any
+  contractor or volunteer acting as the state's agent. The immunity waiver would expose
+  public children services agencies and school districts to suit [inference]. No fiscal
+  note was obtained [open].
+
+  A second custody bill was introduced late in the session: HB 1013, Rep. Newman's Family
+  Sovereignty Act, introduced September 23, 2026. It also amends 3109.04, but on custody to
+  non-parents, and it does not touch 3109.054 or Chapter 3129 ([verified] —
+  [text](../../catalog/lis-136-hb1013-00-in.md), [status](../../catalog/ohiohouse-136-hb1013-status.md)).
+  If both advanced, their 3109.04 amendments would have to be reconciled [inference].
+
+  Nine months in committee without a report suggests the bill is stalled. The hearing record
+  has not been read [open]. The 136th General Assembly ends December 31, 2026, and a bill
+  not passed by then dies [inference].
+properties:
+  number: HB 693
+  measure_type: bill
+  originating_chamber: house
+  short_title: Affirming Families First Act
+  introduced: 2026-02-10
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+  - target: ../issue-area/family-law.yml
+    relationship: concerns
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

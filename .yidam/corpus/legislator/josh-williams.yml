@@ -1,0 +1,21 @@
+class: legislator
+label: Rep. Josh Williams
+description: |
+  Republican member of the Ohio House from the 44th District in the 136th General Assembly.
+  He is a joint primary sponsor of [HB 693](../bill/hb-693-136th.yml), the Affirming Families
+  First Act, with [Gary Click](gary-click.yml) ([verified] —
+  [status](../../catalog/ohiohouse-136-hb693-status.md)).
+
+  The House journal records a "Williams" voting yes when Workforce and Higher Education
+  reported SB 1 in March 2025 ([verified] —
+  [committee](../committee/house-workforce-higher-education-136th.yml)). Whether that is
+  this member has not been checked against the roster [open].
+properties:
+  chamber: house
+  district: 44
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

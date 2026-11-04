@@ -1,0 +1,28 @@
+class: code-change
+label: HB 693 As Introduced amends RC 3129.01 (proposed)
+description: |
+  Proposed, not enacted: HB 693 is in committee. Three changes ([verified] —
+  [introduced text](../../catalog/lis-136-hb693-00-in.md)):
+  - **Scope:** the definitions apply to "sections 3129.01 to 3129.06" rather than to "this
+    chapter". HB 68's definitions would therefore not govern the new 3129.10 to 3129.351.
+  - **New terms:** it defines "female" and "male", each by a reproductive system that
+    produces, transports and utilizes eggs or sperm. That holds "but for a congenital
+    anomaly or intentional or unintentional disruption."
+  - **Biological sex:** "birth sex" and "sex" become synonyms of it.
+
+  Nothing in 3129.02, 3129.03 or 3129.06 uses "female" or "male" [inference]. The new
+  definitions exist to be imported by 3129.10(B), so this amendment serves the new act and
+  does not change HB 68's prohibitions [inference].
+
+  The amended "biological sex" excludes subjective experience of gender "as those terms are
+  defined in section 3129.10". But 3129.10 defines no such terms [verified], so the
+  cross-reference points at nothing. It is a drafting defect [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-693-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3129-01.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

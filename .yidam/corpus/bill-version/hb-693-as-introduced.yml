@@ -1,0 +1,20 @@
+class: bill-version
+label: HB 693 (136th GA), As Introduced
+description: |
+  The introduced text of HB 693, 55 pages, introduced February 10, 2026 ([verified] —
+  [text](../../catalog/lis-136-hb693-00-in.md)).
+  - **Amends:** 2151.412, 2151.426, 3109.04, 3109.054 and 3129.01.
+  - **Enacts:** 2151.032; 3129.10 to 3129.351 (the Affirming Families First Act); and
+    4743.15.
+  - **Uncodified:** Section 3 sets out legislative findings, and Section 4 names the act.
+
+  Code-change nodes are kept only for the two seeded sections it would change, 3109.054 and
+  3129.01. The other sections it touches are not in the corpus.
+properties:
+  version_label: As Introduced
+  version_date: 2026-02-10
+links:
+  - target: ../bill/hb-693-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

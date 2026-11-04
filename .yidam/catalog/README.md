@@ -35,6 +35,8 @@ Sorted by: type, then slug.
 | [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 2 | 0 |
 | [lis-135-journal-s-2024-01-24.md](lis-135-journal-s-2024-01-24.md) | document | The Senate Journal for January 24, 2024 — the Senate's HB 68 override. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2024-12-30.md](lis-135-journal-s-2024-12-30.md) | document | The Senate Journal for December 30, 2024, the 135th General Assembly's last Senate day. | yes | 1 | 1 | 0 |
+| [lis-136-hb1013-00-in.md](lis-136-hb1013-00-in.md) | document | HB 1013 (136th GA) as introduced, 34 pages: the Family Sovereignty Act, on custody to non-parents and who may file abuse complaints. It amends 3109.04 but touches no section seeded here. | yes | 1 | 1 | 0 |
+| [lis-136-hb693-00-in.md](lis-136-hb693-00-in.md) | document | HB 693 (136th GA) as introduced, 55 pages: the Affirming Families First Act. It amends 3109.054 and 3129.01 and enacts a parental-affirmation chapter, 3129.10 to 3129.351, with a private right of action. | yes | 1 | 4 | 0 |
 | [lis-136-hb698-00-in.md](lis-136-hb698-00-in.md) | document | HB 698 (136th GA) as introduced, Rep. Young: the S.B. 1 Compliance Supplemental Appropriation Act. Requires annual SB 1 compliance certifications, a DEI-reassignment inventory and a retrenchment policy, all enforced by withholding the SSI set-aside. | yes | 1 | 6 | 0 |
 | [lis-136-hb96-07-en.md](lis-136-hb96-07-en.md) | document | Am. Sub. HB 96 as enrolled (3,000+ pages) — read here only for SECTION 381.250(B)(1)(c), which held $75M of FY2027 State Share of Instruction back from any state university not found in full compliance with SB 1's sections. | yes | 1 | 3 | 0 |
 | [lis-136-journal-h-2025-01-06.md](lis-136-journal-h-2025-01-06.md) | document | The House Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
@@ -66,6 +68,8 @@ Sorted by: type, then slug.
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
 | [ohiohouse-136-cmte-workforce-higher-education.md](ohiohouse-136-cmte-workforce-higher-education.md) | document | The Ohio House's Workforce and Higher Education Committee page, read 2026-11-04: Chair Tom Young, Vice Chair Kevin Ritter, Ranking Member Munira Abdullahi, and ten other members. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-hb1013-status.md](ohiohouse-136-hb1013-status.md) | document | HB 1013 (136th GA) status page, read 2026-11-04: introduced September 23, 2026 by Rep. Johnathan Newman; not yet referred. | yes | 1 | 1 | 0 |
+| [ohiohouse-136-hb693-status.md](ohiohouse-136-hb693-status.md) | document | HB 693 (136th GA) status page, read 2026-11-04: introduced February 10, 2026 by Reps. Gary Click and Josh Williams with 13 cosponsors; referred to House Judiciary on February 18, 2026; no later action listed. | yes | 1 | 6 | 0 |
 | [ohiohouse-136-hb698-status.md](ohiohouse-136-hb698-status.md) | document | HB 698 (136th GA) status page, read 2026-11-04: introduced February 12, 2026 by Rep. Tom Young; referred to Workforce and Higher Education on February 18, 2026; no later action listed. | yes | 1 | 9 | 0 |
 | [ohiohouse-136-hb96-status.md](ohiohouse-136-hb96-status.md) | document | The Ohio House's status page for HB 96 (136th GA) — dated actions from introduction through the Senate's veto overrides. | yes | 1 | 3 | 0 |
 | [ohiohouse-136-hb96.md](ohiohouse-136-hb96.md) | document | The Ohio House's page for HB 96 of the 136th General Assembly, the FY 2026–27 operating budget. | yes | 1 | 3 | 0 |
@@ -75,11 +79,11 @@ Sorted by: type, then slug.
 | [ohiosenate-136-cmte-higher-education.md](ohiosenate-136-cmte-higher-education.md) | document | The Ohio Senate's Higher Education Committee page, read 2026-11-04: Chair Jane M. Timken, Vice Chair Kristina D. Roegner, Ranking Member Catherine D. Ingram, and four other members. | yes | 1 | 2 | 0 |
 | [orc-3109-054.md](orc-3109-054.md) | statute | Parental decisions regarding child's gender identity and gender transition — the HB 68 custody provision (135th GA). | yes | 1 | 3 | 0 |
 | [orc-3129-01.md](orc-3129-01.md) | statute | Definitions — the definitions for HB 68's Chapter 3129 (135th GA). | yes | 1 | 3 | 0 |
-| [orc-3129-02.md](orc-3129-02.md) | statute | Physician prohibitions — the gender-transition-services ban for minors enacted by HB 68 (135th GA). | yes | 1 | 8 | 0 |
-| [orc-3129-03.md](orc-3129-03.md) | statute | Mental health care — HB 68's consent and screening requirements for mental-health treatment of minors (135th GA). | yes | 1 | 2 | 0 |
+| [orc-3129-02.md](orc-3129-02.md) | statute | Physician prohibitions — the gender-transition-services ban for minors enacted by HB 68 (135th GA). | yes | 1 | 9 | 0 |
+| [orc-3129-03.md](orc-3129-03.md) | statute | Mental health care — HB 68's consent and screening requirements for mental-health treatment of minors (135th GA). | yes | 1 | 3 | 0 |
 | [orc-3129-04.md](orc-3129-04.md) | statute | Permissible medical treatment — the exceptions to HB 68's prohibitions (135th GA). | yes | 1 | 2 | 0 |
 | [orc-3129-05.md](orc-3129-05.md) | statute | Enforcement — how HB 68's Chapter 3129 is enforced (135th GA). | yes | 1 | 4 | 0 |
-| [orc-3129-06.md](orc-3129-06.md) | statute | Medicaid coverage — HB 68's Medicaid exclusion (135th GA). | yes | 1 | 2 | 0 |
+| [orc-3129-06.md](orc-3129-06.md) | statute | Medicaid coverage — HB 68's Medicaid exclusion (135th GA). | yes | 1 | 3 | 0 |
 | [orc-3313-5320.md](orc-3313-5320.md) | statute | Interscholastic single-sex teams — the school-sports provision enacted by HB 68 (135th GA). | yes | — | 5 | 0 |
 | [orc-3333-045-2023-10-03.md](orc-3333-045-2023-10-03.md) | statute | RC 3333.045 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3333-045-2025-06-27.md](orc-3333-045-2025-06-27.md) | statute | RC 3333.045 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |

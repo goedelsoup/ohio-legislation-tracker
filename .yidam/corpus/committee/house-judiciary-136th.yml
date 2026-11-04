@@ -1,0 +1,19 @@
+class: committee
+label: House Judiciary Committee (136th GA)
+description: |
+  The House standing committee to which [HB 693](../bill/hb-693-136th.yml), the Affirming
+  Families First Act, was referred on February 18, 2026 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb693-status.md)). No report is listed as of
+  November 4, 2026.
+
+  Its chair and roster have not been read [open]. The committee page would settle both, in
+  the way the [Workforce and Higher Education roster](house-workforce-higher-education-136th.yml)
+  was settled.
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

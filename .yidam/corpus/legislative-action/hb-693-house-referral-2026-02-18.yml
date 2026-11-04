@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 693 referred to House Judiciary, 2026-02-18
+description: |
+  Referred to the House Judiciary Committee ([verified] —
+  [status](../../catalog/ohiohouse-136-hb693-status.md)). It is the last action listed as of
+  2026-11-04.
+properties:
+  action_type: referred
+  action_date: 2026-02-18
+links:
+  - target: ../bill/hb-693-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

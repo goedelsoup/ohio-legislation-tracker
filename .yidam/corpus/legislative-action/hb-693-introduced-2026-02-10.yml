@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 693 introduced in the House, 2026-02-10
+description: |
+  Introduced in the House with Gary Click and Josh Williams as joint primary sponsors
+  ([verified] — [status](../../catalog/ohiohouse-136-hb693-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2026-02-10
+links:
+  - target: ../bill/hb-693-136th.yml
+    relationship: acts-on
+  - target: ../legislator/gary-click.yml
+    relationship: taken-by
+  - target: ../legislator/josh-williams.yml
+    relationship: taken-by
+  - target: ../bill-version/hb-693-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

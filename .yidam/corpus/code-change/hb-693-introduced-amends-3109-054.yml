@@ -1,0 +1,23 @@
+class: code-change
+label: HB 693 As Introduced amends RC 3109.054 (proposed)
+description: |
+  Proposed, not enacted: HB 693 is in committee. HB 68's three protected parental decisions
+  become divisions (A)(1) to (3). The first is broadened from raising the child "in a manner
+  consistent with the child's biological sex" to also "affirm the child's sex". A new
+  division (B) imports that term's definition from new 3129.10 ([verified] —
+  [introduced text](../../catalog/lis-136-hb693-00-in.md)).
+
+  3129.10(A) defines affirmation to include using the child's legal name and sex-consistent
+  pronouns, and declining transition services [verified]. Much of it is already protected
+  under the existing (A) and (B) [inference]. The material addition is that the protection
+  now rests on a defined term that the rest of the act uses, so a custody court and a
+  children services agency would read the same standard [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-693-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3109-054.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

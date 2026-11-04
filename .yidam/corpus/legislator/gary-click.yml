@@ -5,14 +5,23 @@ description: |
   in the 135th General Assembly [inference]. He was the primary sponsor of HB 68
   ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md)) and one of 33 cosponsors of HB 6,
   whose primary sponsor was [Jena Powell](jena-powell.yml) ([verified] —
-  [HB 6 page](../../catalog/ohiohouse-135-hb6.md)). Whether he holds the same seat in the
-  136th General Assembly is not recorded here [open].
+  [HB 6 page](../../catalog/ohiohouse-135-hb6.md)).
+
+  He holds the 88th District seat in the 136th General Assembly. The HB 693 status page lists
+  him as "Gary Click District 88 R" ([verified] —
+  [status](../../catalog/ohiohouse-136-hb693-status.md)). That makes the 135th-GA district
+  and party above consistent with the current listing; they were earlier only inferred
+  [inference]. He is a joint primary sponsor, with [Josh Williams](josh-williams.yml), of
+  [HB 693](../bill/hb-693-136th.yml), the Affirming Families First Act, which extends his
+  HB 68 custody rule.
 properties:
   chamber: house
   district: 88
   party: republican
 links:
   - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
+  - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
   - target: ../legislator.ont.yml
     relationship: instance-of

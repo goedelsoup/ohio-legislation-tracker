@@ -1,0 +1,24 @@
+class: code-change
+label: HB 798 As Introduced amends RC 3345.90 (proposed)
+description: |
+  Proposed, not enacted: HB 798 is in committee. It makes the same moves for colleges as for
+  schools ([verified] — [introduced text](../../catalog/lis-136-hb798-00-in.md)), with old and
+  new words told apart by context [inference]:
+  - "Female", "male" and "sex" take RC [9.05](../code-section/rc-9-05.yml)'s meanings.
+  - The designation duty runs to "individuals" rather than "students".
+  - New (E) gives a private action for declaratory and injunctive relief against an
+    institution that permits, or fails to take reasonable steps to stop, opposite-sex use. It
+    also lies where a student is required to share overnight accommodations with the opposite
+    sex. Suits must be brought within two years, and a prevailing plaintiff recovers fees.
+  - New (F) has the Department of Higher Education issue model guidance.
+
+  Compare [the 3319.90 change](hb-798-introduced-amends-3319-90.yml).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-798-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-90.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

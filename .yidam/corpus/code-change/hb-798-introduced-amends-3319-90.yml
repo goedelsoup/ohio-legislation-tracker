@@ -1,0 +1,31 @@
+class: code-change
+label: HB 798 As Introduced amends RC 3319.90 (proposed)
+description: |
+  Proposed, not enacted: HB 798 is in committee. Read from the introduced text ([verified] —
+  [introduced text](../../catalog/lis-136-hb798-00-in.md)), with old and new words told apart
+  by context [inference]:
+  - **Definitions.** "Female", "male" and "sex" take their meanings from RC
+    [9.05](../code-section/rc-9-05.yml). They replace the section's own "biological sex"
+    definition, which let a person prove sex by a birth record issued at or near birth. Both
+    define sex by chromosomes, hormones, gonads and genitalia present at birth, so the change
+    mainly ties the section to 9.05 and drops the birth-record proof [inference].
+  - **Scope.** The designation duty runs to "individuals" rather than "students", and it now
+    covers overnight accommodations.
+  - **Enforcement.** New (F) gives anyone who meets a person of the opposite sex in a facility
+    designated for their own sex a private action for declaratory and injunctive relief. It
+    lies against a school that gave permission or failed to take reasonable steps. Suits must
+    be brought within two years, and a prevailing plaintiff recovers fees. New (G) has the
+    Department of Education and Workforce issue model guidance.
+
+  The current section states no penalty ([verified] —
+  [RC 3319.90](../code-section/rc-3319-90.yml)), so (F) would give it its first enforcement
+  mechanism [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-798-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3319-90.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -34,7 +34,7 @@ Sorted by: type, then slug.
 | [lis-135-journal-s-2024-01-24.md](lis-135-journal-s-2024-01-24.md) | document | The Senate Journal for January 24, 2024 — the Senate's HB 68 override. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2024-12-30.md](lis-135-journal-s-2024-12-30.md) | document | The Senate Journal for December 30, 2024, the 135th General Assembly's last Senate day. | yes | 1 | 1 | 0 |
 | [lis-136-journal-h-2025-01-06.md](lis-136-journal-h-2025-01-06.md) | document | The House Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
-| [lis-136-journal-h-2025-03-19.md](lis-136-journal-h-2025-03-19.md) | document | The House Journal for March 19, 2025 — SB 1's committee roll (9–4), six tabled floor amendments, and passage 59–34. | yes | 1 | 3 | 0 |
+| [lis-136-journal-h-2025-03-19.md](lis-136-journal-h-2025-03-19.md) | document | The House Journal for March 19, 2025 — SB 1's committee roll (9–4), six tabled floor amendments, and passage 59–34. | yes | 1 | 4 | 0 |
 | [lis-136-journal-s-2025-01-06.md](lis-136-journal-s-2025-01-06.md) | document | The Senate Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
 | [lis-136-journal-s-2025-02-12.md](lis-136-journal-s-2025-02-12.md) | document | The Senate Journal for February 12, 2025 — SB 1's committee report, six tabled floor amendments, and passage 21–11. | yes | 1 | 4 | 0 |
 | [lis-136-journal-s-2025-03-26.md](lis-136-journal-s-2025-03-26.md) | document | The Senate Journal for March 26, 2025 — concurrence in the House amendments 20–11, with both rolls, and the presiding officers' signatures. | yes | 1 | 2 | 0 |
@@ -48,6 +48,9 @@ Sorted by: type, then slug.
 | [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | — | 3 | 0 |
 | [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH health-care-facility quality standard barring gender reassignment surgery for minors. | yes | — | 3 | 0 |
 | [ohioag-2025-10-20-hb68-merit-brief.md](ohioag-2025-10-20-hb68-merit-brief.md) | document | Merit brief of the State appellants in Moe v. Yost, Supreme Court of Ohio No. 2025-0472, filed October 20, 2025. | yes | 1 | 2 | 0 |
+| [ohiohouse-135-hb6-status.md](ohiohouse-135-hb6-status.md) | document | The Ohio House's status history for HB 6 (135th GA): introduced 2023-02-15, referred to Higher Education 2023-02-16, reported 2023-05-10, and no later action. | yes | 1 | 5 | 0 |
+| [ohiohouse-135-hb6-votes.md](ohiohouse-135-hb6-votes.md) | document | The Ohio House's votes page for HB 6 (135th GA): the Higher Education Committee's 8–6 favorable-passage vote of 2023-05-10, by name. | yes | 1 | 3 | 0 |
+| [ohiohouse-135-hb6.md](ohiohouse-135-hb6.md) | document | The Ohio House's page for HB 6 of the 135th GA (Save Women's Sports Act): long title, current version, committee, primary sponsor and 33 cosponsors. | yes | 1 | 3 | 0 |
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 19 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |

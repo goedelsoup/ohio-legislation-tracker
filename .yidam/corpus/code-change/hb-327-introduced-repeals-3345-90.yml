@@ -1,0 +1,17 @@
+class: code-change
+label: HB 327 As Introduced repeals RC 3345.90 (proposed)
+description: |
+  Proposed, not enacted: HB 327 would repeal RC 3345.90 outright in its Section 3 ([verified] —
+  [introduced text](../../catalog/lis-136-hb327-00-in.md)). Unlike the other nine repeals, this
+  section came from SB 104 (135th), not HB 68 ([verified] — [RC 3345.90](../../catalog/orc-3345-90.md)). The bill
+  has had no hearing since its June 11, 2025 referral ([verified] —
+  [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)).
+properties:
+  change_type: repeal
+links:
+  - target: ../bill-version/hb-327-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-90.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

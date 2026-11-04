@@ -1,0 +1,24 @@
+class: code-section
+label: RC 3319.90 — Single-sex facilities and accommodations (schools)
+description: |
+  Effective February 25, 2025, from SB 104 of the 135th General Assembly ([verified] —
+  [RC 3319.90](../../catalog/orc-3319-90.md)). It covers public districts, community schools,
+  STEM schools, chartered nonpublic schools and educational service centers [verified].
+  - Every multi-occupancy student restroom, locker room, changing room and shower room must
+    be designated for one biological sex, including at school-sponsored activities.
+  - Cross-sex use and nongendered multi-occupancy facilities are barred.
+  - Overnight accommodations may not be shared across biological sex.
+  - Single-occupancy accommodation on request is permitted.
+  - There are exceptions for young children, disability assistance, staff on duty and
+    emergencies.
+  No penalty is stated in the section [verified].
+properties:
+  section_number: "3319.90"
+  chapter: "3319"
+  heading: Single-sex facilities and accommodations (schools)
+  current_as_of: 2025-02-25
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

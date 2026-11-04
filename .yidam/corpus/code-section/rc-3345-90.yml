@@ -1,0 +1,21 @@
+class: code-section
+label: RC 3345.90 — Single-sex facilities and accommodations (higher education)
+description: |
+  Effective February 25, 2025, from SB 104 of the 135th General Assembly ([verified] —
+  [RC 3345.90](../../catalog/orc-3345-90.md)). It is the college counterpart of
+  [RC 3319.90](rc-3319-90.yml) and borrows that section's definitions.
+  - Institutions must sign multi-occupancy student facilities for one biological sex.
+  - They may not knowingly permit cross-sex use.
+  - Nongendered multi-occupancy facilities are barred.
+  - Any policy must offer alternative accommodation.
+  Unlike 3319.90, it has no overnight-accommodation rule [verified].
+properties:
+  section_number: "3345.90"
+  chapter: "3345"
+  heading: Single-sex facilities and accommodations (higher education)
+  current_as_of: 2025-02-25
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

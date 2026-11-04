@@ -1,0 +1,16 @@
+# Apparatus every class may carry. See GRAPH.md, "What an edge rests on".
+edge_claims:
+  # Bookkeeping relationships: they file a node rather than assert something about the world.
+  # `required` is deliberately not set; see decisions/ontology-review-2026-11.yml.
+  structural:
+    - instance-of
+    - concerns
+    - includes
+    - introduced-in
+    - version-of
+    - made-by
+    - modifies
+    - acts-on
+    - produced
+    - constituted-in
+    - supersedes

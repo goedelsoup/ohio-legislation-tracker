@@ -22,12 +22,15 @@ Sorted by: type, then slug.
 | [lis-135-hb68-00-in.md](lis-135-hb68-00-in.md) | document | The As Introduced text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-135-hb68-01-rh.md](lis-135-hb68-01-rh.md) | document | The As Reported by the House Public Health Policy Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 2 | 0 |
 | [lis-135-hb68-02-ph.md](lis-135-hb68-02-ph.md) | document | The As Passed by the House text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
-| [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 2 | 0 |
+| [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 3 | 0 |
 | [lis-135-hb68-04-ps.md](lis-135-hb68-04-ps.md) | document | The As Passed by the Senate text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-135-hb68-05-en.md](lis-135-hb68-05-en.md) | document | The As Enrolled text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
+| [lis-135-journal-h-2024-01-10.md](lis-135-journal-h-2024-01-10.md) | document | The House Journal for January 10, 2024 — prints Governor DeWine's HB 68 veto message and records the House override. | yes | 1 | 2 | 0 |
 | [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-01-03.md](lis-135-journal-s-2023-01-03.md) | document | The Senate Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
+| [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 2 | 0 |
+| [lis-135-journal-s-2024-01-24.md](lis-135-journal-s-2024-01-24.md) | document | The Senate Journal for January 24, 2024 — the Senate's HB 68 override. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2024-12-30.md](lis-135-journal-s-2024-12-30.md) | document | The Senate Journal for December 30, 2024, the 135th General Assembly's last Senate day. | yes | 1 | 1 | 0 |
 | [lis-136-journal-h-2025-01-06.md](lis-136-journal-h-2025-01-06.md) | document | The House Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
 | [lis-136-journal-s-2025-01-06.md](lis-136-journal-s-2025-01-06.md) | document | The Senate Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |

@@ -1,0 +1,31 @@
+class: code-change
+label: HB 8 (135th) enacts RC 3313.473
+description: |
+  Enacted as passed, with no veto, effective April 9, 2025 ([verified] —
+  [As Enrolled](../../catalog/lis-135-hb8-05-en.md);
+  [status](../../catalog/ohiohouse-135-hb8-status.md)). District policies were due "not
+  later than the first day of July following the effective date" ([verified] — same). That
+  is July 1, 2025 [inference], the date Axios reported ([verified] —
+  [Axios](../../catalog/axios-2025-04-09-hb8-takes-effect.md)).
+
+  **What the exceptions leave out.** Division (F) is the only carve-out. It covers federal
+  and state health-privacy law, FERPA, victims' rights, court orders, nondisclosure
+  requests in a criminal investigation where "the student is the victim and a parent is the
+  alleged perpetrator", mandatory reporting, and ordinary mentoring and counseling
+  ([verified] — [As Enrolled](../../catalog/lis-135-hb8-05-en.md)). There is no exception
+  for a student who fears harm at home absent a court order or investigation [verified].
+  An NBC4 explainer described an exception "unless it results in abuse, abandonment or
+  neglect" ([verified] that it so reported —
+  [NBC4](../../catalog/nbc4-hb8-what-it-requires.md)). That exception is not in the
+  enacted text [verified]. Mandatory reporting under 2151.421 still runs alongside the
+  notice duty [verified]. In effect a school that suspects abuse reports to children
+  services, but the parental notice is not suspended by that report alone [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-8-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-473.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

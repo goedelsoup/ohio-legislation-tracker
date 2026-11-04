@@ -17,7 +17,12 @@ description: |
   - A student's well-being expressly includes "any request by a student to identify as a
     gender that does not align with the student's biological sex".
   Under (B)(2), then, a social transition at school must be reported to the parent
-  [inference]. It was enacted by [HB 8](../bill/hb-8-135th.yml) (135th). It is the school-side complement to HB 68's medical and custody provisions.
+  [inference]. Division (F) has no general exception for a student at risk at home; see
+  [the enactment](../code-change/hb-8-enrolled-enacts-3313-473.yml) ([verified] —
+  [As Enrolled](../../catalog/lis-135-hb8-05-en.md)). It was enacted by
+  [HB 8](../bill/hb-8-135th.yml) (135th). It is the school-side complement to HB 68's
+  medical and custody provisions [inference]. Its effect on transgender students is
+  [an impact](../impact/hb-8-gender-identity-disclosure.yml).
 properties:
   section_number: "3313.473"
   chapter: "3313"

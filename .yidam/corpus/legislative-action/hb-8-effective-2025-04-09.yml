@@ -1,0 +1,15 @@
+class: legislative-action
+label: HB 8 takes effect, 2025-04-09
+description: |
+  Effective April 9, 2025 ([verified] — [status](../../catalog/ohiohouse-135-hb8-status.md)).
+  Released-time religious-instruction policies were due that day. Columbus City Schools'
+  board had reviewed a parents'-rights policy but not yet voted ([verified] —
+  [Axios](../../catalog/axios-2025-04-09-hb8-takes-effect.md)).
+properties:
+  action_type: effective
+  action_date: 2025-04-09
+links:
+  - target: ../bill/hb-8-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

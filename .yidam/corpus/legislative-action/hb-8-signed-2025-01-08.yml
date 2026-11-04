@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 8 signed by Governor DeWine, 2025-01-08
+description: |
+  Sent to the Governor 12/30/2024 and signed 1/8/2025 ([verified] —
+  [status](../../catalog/ohiohouse-135-hb8-status.md)). DeWine signed it "quietly". Asked
+  about it, he said LGBTQ young people are "welcome in Ohio, welcome in our schools and we
+  want to protect them" ([verified] — [The Hill](../../catalog/thehill-2025-01-hb8-signed.md)).
+  Unlike HB 68 a year earlier, he did not veto it ([verified] — see
+  [the HB 68 veto](hb-68-veto-2023-12-29.yml)). With 57 House votes on concurrence, the
+  House was below the 60 needed to override, had he vetoed it [inference].
+properties:
+  action_type: signed
+  action_date: 2025-01-08
+links:
+  - target: ../bill/hb-8-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,0 +1,46 @@
+class: impact
+label: HB 8 requires schools to tell parents when a student asks to identify as another gender
+description: |
+  Every district's [RC 3313.473](../code-section/rc-3313-473.yml) policy must "promptly
+  notify" a parent of a substantial change in services or monitoring related to the
+  student's well-being. Well-being includes "any request by a student to identify as a
+  gender that does not align with the student's biological sex". Staff may not "directly or
+  indirectly" encourage a student to keep it from a parent ([verified] —
+  [As Enrolled](../../catalog/lis-135-hb8-05-en.md)).
+
+  **Who bears it.** Transgender and gender-nonconforming students who are not out at home,
+  and counselors and teachers who must notify. Ohio is one of nine states that require
+  disclosure "without exception" ([verified] that MAP so counts, as reported —
+  [The Hill](../../catalog/thehill-2025-01-hb8-signed.md)). No general exception for
+  risk at home was enacted ([verified] — see
+  [the enactment](../code-change/hb-8-enrolled-enacts-3313-473.yml)). School counselor,
+  psychologist and social-worker associations testified that it would deter students from
+  seeking help ([verified] — same; [Axios](../../catalog/axios-2025-04-09-hb8-takes-effect.md)).
+  For students with supportive families, the duty changes little [inference]. For those
+  without, it ends school as a confidential place to ask for a name or pronoun change
+  [inference].
+
+  **Proponents** frame it as a parent's "fundamental right to make decisions concerning the
+  upbringing, education, and care" of the child, in the act's own words (division (A))
+  [verified].
+
+  **It may be undone.** [HB 327](../bill/hb-327-136th.yml) would repeal 3313.473, but it is
+  in committee ([verified] — see that node).
+
+  Unknowns, each [open]:
+  - how many notifications districts have made;
+  - whether any district wrote a policy that softens the duty;
+  - whether anyone has sued. No source read here records a suit.
+properties:
+  affected: transgender and gender-nonconforming K-12 students in Ohio public schools, their parents, and school counselors and staff
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/hb-8-enrolled-enacts-3313-473.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../issue-area/family-law.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

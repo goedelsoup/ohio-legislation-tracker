@@ -170,6 +170,7 @@ Sorted by: kind, then alphabetically.
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 4v / 3i / 1o | 29 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | 31 |
 | [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 41 |
+| [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 6 | 5v / 2i / 1o | 50 |
 | [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 4v / 2i / 1o | 42 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 37 |
 | [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | 72 |

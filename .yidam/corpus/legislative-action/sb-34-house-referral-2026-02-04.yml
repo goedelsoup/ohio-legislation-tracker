@@ -2,7 +2,9 @@ class: legislative-action
 label: SB 34 referred to House Education, 2026-02-04
 description: |
   Introduced in the House on November 25, 2025 and referred to the House Education
-  Committee on February 4, 2026. No House hearing is listed as of November 4, 2026
+  Committee on February 4, 2026. The committee is chaired by
+  [Sarah Fowler Arthur](../legislator/sarah-fowler-arthur.yml) ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-education.md)). No House hearing is listed as of November 4, 2026
   ([verified] — [status](../../catalog/ohiohouse-136-sb34-status.md),
   [committee](../../catalog/ohiohouse-136-sb34-committee.md)).
 properties:
@@ -11,5 +13,7 @@ properties:
 links:
   - target: ../bill/sb-34-136th.yml
     relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
   - target: ../legislative-action.ont.yml
     relationship: instance-of

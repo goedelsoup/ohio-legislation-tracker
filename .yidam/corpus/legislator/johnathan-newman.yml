@@ -16,5 +16,7 @@ properties:
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
+  - target: ../committee/house-education-136th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

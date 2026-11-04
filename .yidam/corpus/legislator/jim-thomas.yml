@@ -24,5 +24,7 @@ links:
     relationship: chairs
   - target: ../committee/house-judiciary-136th.yml
     relationship: member-of
+  - target: ../committee/house-education-136th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

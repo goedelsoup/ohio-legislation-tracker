@@ -1,0 +1,37 @@
+# Capabilities of this repository's domain computer. Calculators below are declared and not
+# built: each has a contract (reads, writes, verb) and no `run`, so `yidam run` refuses them
+# by name until one is written. Approved in .yidam/decisions/proposals.yml.
+
+# Stage durations per bill (introduction→report, report→passage, …) placed against the
+# distribution of the same durations across other bills, via the vendored statistics domain
+# (mean, variance, z_score). Returns per-bill durations and z-scores.
+[capability.lifecycle-timing]
+kind   = "calculator"
+reads  = [".yidam/corpus/bill/**", ".yidam/corpus/legislative-action/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Code sections modified by more than one live bill version, the candidates for RC 1.52
+# harmonization. A grouping over `modifies` edges. Returns section → [code-change].
+[capability.section-collision]
+kind   = "calculator"
+reads  = [".yidam/corpus/code-change/**", ".yidam/corpus/code-section/**", ".yidam/corpus/bill/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Normalized edit distance between a section's text before and after a code-change, via the
+# similarity domain (edit_distance). Returns per-change magnitude in [0, 1].
+[capability.change-magnitude]
+kind   = "calculator"
+reads  = [".yidam/corpus/code-change/**", ".yidam/corpus/code-section/**", ".yidam/catalog/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Degree centrality over the actor graph: sponsored-by, testified-on, lobbied-on, and
+# contributed-to edges. Uses the graph-metrics domain (degree_centrality). Returns a score
+# per legislator and organization.
+[capability.influence-centrality]
+kind   = "calculator"
+reads  = [".yidam/corpus/legislator/**", ".yidam/corpus/organization/**", ".yidam/corpus/bill/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"

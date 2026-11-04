@@ -1,0 +1,23 @@
+class: bill-version
+label: HB 838 (136th GA), As Introduced
+description: |
+  The introduced text of HB 838, introduced April 30, 2026 ([verified] —
+  [text](../../catalog/lis-136-hb838-00-in.md);
+  [status](../../catalog/ohiohouse-136-hb838-status.md)).
+  - **Enacts:** 9.051 (no surgery coverage in state or local employee plans, with an annual
+    compliance certification), 5164.21 (no Medicaid coverage) and 5747.506 (a 25% cut in
+    local government fund payments for twelve months for noncompliance).
+  - **Amends:** 4117.10, so that 9.051 prevails over later bargaining agreements, and
+    5747.50 to 5747.53 to route the cut.
+  - **Uncodified:** Section 3 applies 9.051 to plans entered on or after the effective date.
+
+  None of the sections it touches is seeded, so it has no code-change node. It defines its
+  key term by cross-reference to RC [3129.01](../code-section/rc-3129-01.yml) [verified].
+properties:
+  version_label: As Introduced
+  version_date: 2026-04-30
+links:
+  - target: ../bill/hb-838-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

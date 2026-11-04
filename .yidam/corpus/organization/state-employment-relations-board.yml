@@ -1,0 +1,22 @@
+class: organization
+label: State Employment Relations Board
+description: |
+  The state agency that administers Ohio's public-employee collective bargaining law,
+  Chapter 4117 [inference]. In RC 4117.14 it receives notice of offers to bargain and, when
+  the parties cannot agree, intervenes on any party's request in the dispute-settlement
+  procedures. Under RC 4117.15 it gives priority to unfair-labor-practice charges during those
+  procedures ([verified] — [RC 4117.14](../../catalog/orc-4117-14-2025-06-27.md),
+  [RC 4117.15](../../catalog/orc-4117-15-2025-06-27.md)). SB 1's amendments did not change
+  these roles: SERB appears the same number of times in the 2023 and 2025 texts of both
+  sections ([verified] — [RC 4117.14 baseline](../../catalog/orc-4117-14-2023-10-03.md)).
+  Since SB 1 bars state-university faculty from striking, SERB's procedures are now the only
+  path for those faculty units to resolve an impasse [inference].
+properties:
+  org_type: state-agency
+links:
+  - target: ../code-section/rc-4117-14.yml
+    relationship: administers
+  - target: ../code-section/rc-4117-15.yml
+    relationship: administers
+  - target: ../organization.ont.yml
+    relationship: instance-of

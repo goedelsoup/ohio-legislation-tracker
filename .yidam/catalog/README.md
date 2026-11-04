@@ -31,10 +31,10 @@ Sorted by: type, then slug.
 | [lis-136-sb1-03-rh.md](lis-136-sb1-03-rh.md) | document | The As Reported by House Committee text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 3 | 0 |
 | [lis-136-sb1-04-ph.md](lis-136-sb1-04-ph.md) | document | The As Passed by House text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-05-en.md](lis-136-sb1-05-en.md) | document | The As Enrolled text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
-| [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 5 | 0 |
+| [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 8 | 0 |
 | [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | — | 3 | 0 |
 | [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH health-care-facility quality standard barring gender reassignment surgery for minors. | yes | — | 3 | 0 |
-| [ohioag-2025-10-20-hb68-merit-brief.md](ohioag-2025-10-20-hb68-merit-brief.md) | document | Merit brief of the State appellants in Moe v. Yost, Supreme Court of Ohio No. 2025-0472, filed October 20, 2025. | yes | 1 | 1 | 0 |
+| [ohioag-2025-10-20-hb68-merit-brief.md](ohioag-2025-10-20-hb68-merit-brief.md) | document | Merit brief of the State appellants in Moe v. Yost, Supreme Court of Ohio No. 2025-0472, filed October 20, 2025. | yes | 1 | 2 | 0 |
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 18 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
@@ -46,11 +46,11 @@ Sorted by: type, then slug.
 | [orc-3129-02.md](orc-3129-02.md) | statute | Physician prohibitions — the gender-transition-services ban for minors enacted by HB 68 (135th GA). | yes | — | 7 | 0 |
 | [orc-3129-03.md](orc-3129-03.md) | statute | Mental health care — HB 68's consent and screening requirements for mental-health treatment of minors (135th GA). | yes | 1 | 2 | 0 |
 | [orc-3129-04.md](orc-3129-04.md) | statute | Permissible medical treatment — the exceptions to HB 68's prohibitions (135th GA). | yes | 1 | 2 | 0 |
-| [orc-3129-05.md](orc-3129-05.md) | statute | Enforcement — how HB 68's Chapter 3129 is enforced (135th GA). | yes | 1 | 2 | 0 |
+| [orc-3129-05.md](orc-3129-05.md) | statute | Enforcement — how HB 68's Chapter 3129 is enforced (135th GA). | yes | 1 | 4 | 0 |
 | [orc-3129-06.md](orc-3129-06.md) | statute | Medicaid coverage — HB 68's Medicaid exclusion (135th GA). | yes | 1 | 2 | 0 |
 | [orc-3313-5320.md](orc-3313-5320.md) | statute | Interscholastic single-sex teams — the school-sports provision enacted by HB 68 (135th GA). | yes | — | 5 | 0 |
 | [orc-3333-045-2023-10-03.md](orc-3333-045-2023-10-03.md) | statute | RC 3333.045 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
-| [orc-3333-045-2025-06-27.md](orc-3333-045-2025-06-27.md) | statute | RC 3333.045 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3333-045-2025-06-27.md](orc-3333-045-2025-06-27.md) | statute | RC 3333.045 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3335-02-2015-09-29.md](orc-3335-02-2015-09-29.md) | statute | RC 3335.02 as HB 64 (131st GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3335-02-2025-06-27.md](orc-3335-02-2025-06-27.md) | statute | RC 3335.02 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3335-09-2015-09-29.md](orc-3335-09-2015-09-29.md) | statute | RC 3335.09 as HB 64 (131st GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
@@ -66,22 +66,22 @@ Sorted by: type, then slug.
 | [orc-3344-01-2005-03-31.md](orc-3344-01-2005-03-31.md) | statute | RC 3344.01 as SB 224 (125th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3344-01-2025-06-27.md](orc-3344-01-2025-06-27.md) | statute | RC 3344.01 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-0216-2025-06-27.md](orc-3345-0216-2025-06-27.md) | statute | RC 3345.0216 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-0217-2025-06-27.md](orc-3345-0217-2025-06-27.md) | statute | RC 3345.0217 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-0217-2025-06-27.md](orc-3345-0217-2025-06-27.md) | statute | RC 3345.0217 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 4 | 0 |
 | [orc-3345-0218-2025-06-27.md](orc-3345-0218-2025-06-27.md) | statute | RC 3345.0218 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-0219-2025-06-27.md](orc-3345-0219-2025-06-27.md) | statute | RC 3345.0219 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-029-2025-06-27.md](orc-3345-029-2025-06-27.md) | statute | RC 3345.029 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-382-2025-06-27.md](orc-3345-382-2025-06-27.md) | statute | RC 3345.382 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3345-0219-2025-06-27.md](orc-3345-0219-2025-06-27.md) | statute | RC 3345.0219 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-029-2025-06-27.md](orc-3345-029-2025-06-27.md) | statute | RC 3345.029 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-382-2025-06-27.md](orc-3345-382-2025-06-27.md) | statute | RC 3345.382 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-45-2017-09-29.md](orc-3345-45-2017-09-29.md) | statute | RC 3345.45 as HB 49 (132nd GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
-| [orc-3345-45-2025-06-27.md](orc-3345-45-2025-06-27.md) | statute | RC 3345.45 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-451-2025-06-27.md](orc-3345-451-2025-06-27.md) | statute | RC 3345.451 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3345-45-2025-06-27.md](orc-3345-45-2025-06-27.md) | statute | RC 3345.45 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-451-2025-06-27.md](orc-3345-451-2025-06-27.md) | statute | RC 3345.451 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-452-2025-06-27.md](orc-3345-452-2025-06-27.md) | statute | RC 3345.452 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-453-2025-06-27.md](orc-3345-453-2025-06-27.md) | statute | RC 3345.453 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-454-2025-06-27.md](orc-3345-454-2025-06-27.md) | statute | RC 3345.454 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3345-454-2025-06-27.md](orc-3345-454-2025-06-27.md) | statute | RC 3345.454 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-455-2025-06-27.md](orc-3345-455-2025-06-27.md) | statute | RC 3345.455 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-456-2025-06-27.md](orc-3345-456-2025-06-27.md) | statute | RC 3345.456 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-562.md](orc-3345-562.md) | statute | Intercollegiate single-sex teams — the college-sports provision enacted by HB 68 (135th GA). | yes | 1 | 2 | 0 |
-| [orc-3345-591-2025-06-27.md](orc-3345-591-2025-06-27.md) | statute | RC 3345.591 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-80-2025-06-27.md](orc-3345-80-2025-06-27.md) | statute | RC 3345.80 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3345-591-2025-06-27.md](orc-3345-591-2025-06-27.md) | statute | RC 3345.591 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-80-2025-06-27.md](orc-3345-80-2025-06-27.md) | statute | RC 3345.80 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-88-2025-06-27.md](orc-3345-88-2025-06-27.md) | statute | RC 3345.88 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3350-10-2011-04-29.md](orc-3350-10-2011-04-29.md) | statute | RC 3350.10 as HB 139 (129th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3350-10-2025-06-27.md](orc-3350-10-2025-06-27.md) | statute | RC 3350.10 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
@@ -97,10 +97,10 @@ Sorted by: type, then slug.
 | [orc-3362-01-2025-06-27.md](orc-3362-01-2025-06-27.md) | statute | RC 3362.01 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3364-01-2006-07-01.md](orc-3364-01-2006-07-01.md) | statute | RC 3364.01 as HB 478 (126th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3364-01-2025-06-27.md](orc-3364-01-2025-06-27.md) | statute | RC 3364.01 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-4117-14-2023-10-03.md](orc-4117-14-2023-10-03.md) | statute | RC 4117.14 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
-| [orc-4117-14-2025-06-27.md](orc-4117-14-2025-06-27.md) | statute | RC 4117.14 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-4117-14-2023-10-03.md](orc-4117-14-2023-10-03.md) | statute | RC 4117.14 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 2 | 0 |
+| [orc-4117-14-2025-06-27.md](orc-4117-14-2025-06-27.md) | statute | RC 4117.14 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 4 | 0 |
 | [orc-4117-15-2023-10-03.md](orc-4117-15-2023-10-03.md) | statute | RC 4117.15 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
-| [orc-4117-15-2025-06-27.md](orc-4117-15-2025-06-27.md) | statute | RC 4117.15 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-4117-15-2025-06-27.md](orc-4117-15-2025-06-27.md) | statute | RC 4117.15 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [scoohio-2025-ohio-1483.md](scoohio-2025-ohio-1483.md) | document | Supreme Court of Ohio case announcements of April 29, 2025 — includes the stay order in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
 | [scoohio-2025-ohio-2537.md](scoohio-2025-ohio-2537.md) | document | Supreme Court of Ohio case announcements of July 22, 2025 — includes acceptance of the appeal in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
 | [wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md](wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md) | document | Wayback capture of legislature.ohio.gov's HB 68 (135th GA) status page, 2026-02-09 — a JavaScript shell holding no status data. | yes | 1 | 1 | 0 |

@@ -1,0 +1,20 @@
+class: organization
+label: Ohio Attorney General
+description: |
+  The state's chief legal officer, a state agency. HB 68 gave the Attorney General power to
+  sue to enforce compliance with RC 3129.02 (the ban on gender-transition care for minors)
+  and 3129.03 (the mental-health provisions), and preserved the office's existing powers to
+  bring or join proceedings ([verified] — [RC 3129.05(C)](../../catalog/orc-3129-05.md)).
+
+  Attorney General Yost is the named defendant in Moe v. Yost
+  ([verified] — [10th Dist. opinion](../../catalog/moe-v-yost-2025-ohio-914.md)), and the
+  office filed the State's merit brief in the Supreme Court of Ohio on October 20, 2025
+  ([verified] — [merit brief](../../catalog/ohioag-2025-10-20-hb68-merit-brief.md)).
+  Whether it has brought any enforcement action under 3129.05(C) has not been checked [open].
+properties:
+  org_type: state-agency
+links:
+  - target: ../code-section/rc-3129-05.yml
+    relationship: administers
+  - target: ../organization.ont.yml
+    relationship: instance-of

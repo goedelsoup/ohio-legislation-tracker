@@ -11,9 +11,15 @@ description: |
     The text layer does not show what is struck, so dropping the repealed sections from
     those lists is [inference].
 
-  Code-change nodes are kept for the nine seeded sections it would repeal. 3313.473,
-  3319.90 and 3345.90 are not in the corpus, and what they provide has not been read here
-  [open].
+  All twelve repeals have code-change nodes. Nine come from HB 68. The other three come from
+  two other 135th GA laws, so the bill reaches beyond HB 68 [verified]:
+  - [3313.473](../code-section/rc-3313-473.yml), HB 8's school parental-involvement policy,
+    including parent notification of a gender-identity request
+    ([RC 3313.473](../../catalog/orc-3313-473.md)).
+  - [3319.90](../code-section/rc-3319-90.yml) and [3345.90](../code-section/rc-3345-90.yml),
+    SB 104's single-sex facilities rules for schools and colleges
+    ([RC 3319.90](../../catalog/orc-3319-90.md), [RC 3345.90](../../catalog/orc-3345-90.md)).
+  HB 8 and SB 104 themselves are not seeded [open].
 properties:
   version_label: As Introduced
   version_date: 2025-06-03

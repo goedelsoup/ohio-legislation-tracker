@@ -1,0 +1,13 @@
+class: organization
+label: U.S. District Court for the Southern District of Ohio
+description: |
+  The federal trial court for southern Ohio, including Columbus, Cincinnati and Dayton. Judge
+  Matthew McFarland heard [Rice v. Schell](../challenge/rice-v-schell.yml) there and
+  terminated it in July 2026 ([verified] —
+  [The College Fix](../../catalog/collegefix-2026-07-08-judge-upholds-anti-dei-law.md)).
+  Appeals go to the Sixth Circuit [inference].
+properties:
+  org_type: court
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

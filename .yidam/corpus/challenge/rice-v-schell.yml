@@ -1,0 +1,52 @@
+class: challenge
+label: Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026)
+description: |
+  The first lawsuit over SB 1 found by this corpus. It contests an institution's
+  implementation of SB 1, not the statute on its face.
+  - **The suit.** On February 12, 2026, Darryl Rice, a tenured associate professor of
+    management at [Miami University](../organization/miami-university.yml), sued over Miami's
+    closure of DEI-related offices, committees, programs and events. The closures followed
+    Miami's implementation of [SB 1](../bill/sb-1-136th.yml). He claimed they burdened
+    protected speech and removed service work that had counted toward his faculty duties.
+    Miami answered that it had made institutional decisions about what programs to keep
+    ([verified] — [Duke tracker](../../catalog/duke-campus-speech-rice-v-schell.md)).
+  - **The court.** It was heard in the
+    [Southern District of Ohio](../organization/us-district-court-southern-district-of-ohio.yml)
+    by Judge Matthew McFarland, who first denied a temporary restraining order ([verified] —
+    [The College Fix](../../catalog/collegefix-2026-07-08-judge-upholds-anti-dei-law.md)).
+  - **The result.** The claims were dismissed for want of a constitutional injury. Rice
+    kept his post and duties, faced no discipline, and remained free to teach, research and
+    publish on DEI ([verified] — both sources). A July 2, 2026 opinion disposed of his
+    remaining motions and said "this matter is terminated from the court's docket"
+    ([verified] — The College Fix, quoting the opinion).
+
+  The Duke tracker dates the dismissal May 12, 2026, and The College Fix reports the July 2
+  opinion. Both may be true: a dismissal in May and a ruling on the motions that followed in
+  July [inference]. The docket would settle it; neither the docket nor the opinion was read
+  [open].
+
+  **What it decided about SB 1.** Nothing on the merits. The ruling turned on injury and on
+  a university's discretion over its own programs. The College Fix headline says the law was
+  "upheld", but the grounds it quotes do not support that reading [inference]. Who "Schell"
+  is, the case number, and whether Rice appealed are [open].
+properties:
+  challenge_type: litigation
+  filed: 2026-02-12
+  forum: U.S. District Court for the Southern District of Ohio
+  decided: 2026-07-02
+  outcome: failed
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: contests
+    claim_tag: inference
+    source: duke-campus-speech-rice-v-schell
+  - target: ../organization/miami-university.yml
+    relationship: defended-by
+    claim_tag: verified
+    source: duke-campus-speech-rice-v-schell
+  - target: ../organization/us-district-court-southern-district-of-ohio.yml
+    relationship: heard-in
+    claim_tag: verified
+    source: collegefix-2026-07-08-judge-upholds-anti-dei-law
+  - target: ../challenge.ont.yml
+    relationship: instance-of

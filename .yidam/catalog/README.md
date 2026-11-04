@@ -22,9 +22,9 @@ Sorted by: type, then slug.
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 18 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
-| [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 2 | 0 |
-| [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 1 | 0 |
-| [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 2 | 0 |
+| [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 16 | 0 |
+| [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 8 | 0 |
+| [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
 | [orc-3109-054.md](orc-3109-054.md) | statute | Parental decisions regarding child's gender identity and gender transition — the HB 68 custody provision (135th GA). | yes | 1 | 3 | 0 |
 | [orc-3129-01.md](orc-3129-01.md) | statute | Definitions — the definitions for HB 68's Chapter 3129 (135th GA). | yes | 1 | 2 | 0 |
 | [orc-3129-02.md](orc-3129-02.md) | statute | Physician prohibitions — the gender-transition-services ban for minors enacted by HB 68 (135th GA). | yes | — | 7 | 0 |
@@ -36,7 +36,7 @@ Sorted by: type, then slug.
 | [orc-3333-045-2023-10-03.md](orc-3333-045-2023-10-03.md) | statute | RC 3333.045 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3333-045-2025-06-27.md](orc-3333-045-2025-06-27.md) | statute | RC 3333.045 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-0216-2025-06-27.md](orc-3345-0216-2025-06-27.md) | statute | RC 3345.0216 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-0217-2025-06-27.md](orc-3345-0217-2025-06-27.md) | statute | RC 3345.0217 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3345-0217-2025-06-27.md](orc-3345-0217-2025-06-27.md) | statute | RC 3345.0217 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-0218-2025-06-27.md](orc-3345-0218-2025-06-27.md) | statute | RC 3345.0218 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-0219-2025-06-27.md](orc-3345-0219-2025-06-27.md) | statute | RC 3345.0219 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-029-2025-06-27.md](orc-3345-029-2025-06-27.md) | statute | RC 3345.029 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |

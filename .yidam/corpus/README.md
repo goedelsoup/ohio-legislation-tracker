@@ -85,8 +85,9 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
+| [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 1v / 0i / 0o | 14 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
-| [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 0v / 2i / 0o | 14 |
+| [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 1v / 1i / 0o | 15 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 0v / 2i / 1o | 15 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 0v / 2i / 0o | 15 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 1v / 1i / 0o | 21 |
@@ -109,6 +110,18 @@ Sorted by: kind, then alphabetically.
 | [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 2v / 3i / 0o | 44 |
+| [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | 15 |
+| [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 3 | 1v / 0i / 0o | 20 |
+| [sb-1-house-introduction-2025-02-18.yml](legislative-action/sb-1-house-introduction-2025-02-18.yml) | legislative-action | SB 1 introduced in the House, 2025-02-18 | 2 | 1v / 0i / 0o | 13 |
+| [sb-1-house-passage-2025-03-19.yml](legislative-action/sb-1-house-passage-2025-03-19.yml) | legislative-action | SB 1 passed by the House, 2025-03-19 | 2 | 1v / 0i / 0o | 16 |
+| [sb-1-house-referral-2025-02-26.yml](legislative-action/sb-1-house-referral-2025-02-26.yml) | legislative-action | SB 1 referred to House Workforce and Higher Education, 2025-02-26 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-introduced-2025-01-22.yml](legislative-action/sb-1-introduced-2025-01-22.yml) | legislative-action | SB 1 introduced in the Senate, 2025-01-22 | 3 | 1v / 0i / 0o | 16 |
+| [sb-1-senate-committee-report-2025-02-12.yml](legislative-action/sb-1-senate-committee-report-2025-02-12.yml) | legislative-action | SB 1 reported by Senate Higher Education, 2025-02-12 | 3 | 1v / 0i / 0o | 19 |
+| [sb-1-senate-concurrence-2025-03-26.yml](legislative-action/sb-1-senate-concurrence-2025-03-26.yml) | legislative-action | SB 1 Senate concurrence in House amendments, 2025-03-26 | 3 | 1v / 1i / 0o | 19 |
+| [sb-1-senate-passage-2025-02-12.yml](legislative-action/sb-1-senate-passage-2025-02-12.yml) | legislative-action | SB 1 passed by the Senate, 2025-02-12 | 2 | 1v / 0i / 0o | 16 |
+| [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
+| [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 2 | 1v / 2i / 0o | 17 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 0v / 3i / 0o | 21 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 0v / 2i / 0o | 15 |

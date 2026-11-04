@@ -1,0 +1,16 @@
+class: legislative-action
+label: SB 1 introduced in the Senate, 2025-01-22
+description: |
+  Introduced in the Senate with Jerry C. Cirino as primary sponsor ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md); sponsor from the [SB 1
+  page](../../catalog/ohiohouse-136-sb1.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-01-22
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../legislator/jerry-cirino.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

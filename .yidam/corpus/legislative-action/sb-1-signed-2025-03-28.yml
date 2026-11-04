@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 1 signed by the Governor, 2025-03-28
+description: |
+  Signed by Governor DeWine two days after presentment ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md)). The Governor did not veto any part
+  of it; Art. II §16 line-item vetoes reach only appropriations [inference]. The action
+  carries no `taken-by` edge, because the executive is not a class in this corpus.
+properties:
+  action_type: signed
+  action_date: 2025-03-28
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,10 +1,9 @@
 ---
 name: "Ohio Senate member page — Sen. Terry Johnson"
-description: Draft.
+description: "Sen. Terry Johnson's Ohio Senate member page, with its newsfeed."
 type: document
 retrieved: 2026-11-04
 ttl_days: 90
-obtained: false
 location:
   - kind: url
     value: https://ohiosenate.gov/members/terry-johnson
@@ -16,4 +15,14 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+He represents Ohio Senate District 14. His own releases style him "Senator Terry Johnson (R-McDermott)", which marks him a Republican. The newsfeed's latest items are from September 2026.
+
+## What it does not establish
+
+His committee assignments or SB 34 positions, which were not looked for on this page.
+
+## Currency
+
+A live page, retrieved 2026-11-04.

@@ -1,10 +1,9 @@
 ---
 name: "Ohio Senate Education Committee page (136th GA)"
-description: Draft.
+description: "The Ohio Senate Education Committee's page, with its roster, read November 4, 2026."
 type: document
 retrieved: 2026-11-04
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://ohiosenate.gov/committees/education
@@ -16,4 +15,17 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+The roster, read from the page markup, where each role label follows its member:
+- **Officers:** Chair Andrew O. Brenner (District 19, R); Vice Chair Louis W. Blessing III (8, R); Ranking Member Catherine D. Ingram (9, D).
+- **Members:** Al Cutrona (33, R), Stephen A. Huffman (5, R), Kyle Koehler (10, R) and Kent Smith (21, D).
+- **Size:** 7 members, 5 Republican and 2 Democratic.
+
+## What it does not establish
+
+The bills before the committee, its hearings, or past rosters.
+
+## Currency
+
+A live page, retrieved 2026-11-04. Rosters change in January 2027.

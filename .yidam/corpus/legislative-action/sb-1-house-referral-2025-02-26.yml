@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 1 referred to House Workforce and Higher Education, 2025-02-26
+description: |
+  Referred to the House Workforce and Higher Education Committee ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md)).
+properties:
+  action_type: referred
+  action_date: 2025-02-26
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

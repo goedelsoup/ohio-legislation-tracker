@@ -1,0 +1,13 @@
+class: legislative-action
+label: SB 1 introduced in the House, 2025-02-18
+description: |
+  Introduced in the House after Senate passage ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-02-18
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: legislative-action
+label: SB 1 reported by House Workforce and Higher Education, 2025-03-19
+description: |
+  Reported by House Workforce and Higher Education on a 9–4 favorable-passage vote
+  ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md),
+  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The House amended the bill, which is
+  why it returned to the Senate for concurrence; what the amendments changed has not been
+  read [open].
+properties:
+  action_type: reported
+  action_date: 2025-03-19
+  yeas: 9
+  nays: 4
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

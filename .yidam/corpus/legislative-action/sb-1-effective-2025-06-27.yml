@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 1 takes effect, 2025-06-27
+description: |
+  Effective June 27, 2025, ninety days after filing ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md); also the 2025-06-27 enactment
+  histories of its sections, e.g. [RC
+  3345.0217](../../catalog/orc-3345-0217-2025-06-27.md)).
+properties:
+  action_type: effective
+  action_date: 2025-06-27
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

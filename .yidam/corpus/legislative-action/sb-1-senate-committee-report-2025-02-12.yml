@@ -1,0 +1,19 @@
+class: legislative-action
+label: SB 1 reported by Senate Higher Education, 2025-02-12
+description: |
+  Reported by Senate Higher Education on a 5–2 favorable-passage vote ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md),
+  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The As Reported By Senate Committee
+  version is not seeded.
+properties:
+  action_type: reported
+  action_date: 2025-02-12
+  yeas: 5
+  nays: 2
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-higher-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

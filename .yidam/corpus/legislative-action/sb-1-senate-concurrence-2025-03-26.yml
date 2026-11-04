@@ -1,0 +1,19 @@
+class: legislative-action
+label: SB 1 Senate concurrence in House amendments, 2025-03-26
+description: |
+  The Senate concurred in the House amendments, 20–11 ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md),
+  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The text it settled is [As
+  Enrolled](../bill-version/sb-1-as-enrolled.yml) [inference].
+properties:
+  action_type: concurred
+  action_date: 2025-03-26
+  yeas: 20
+  nays: 11
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

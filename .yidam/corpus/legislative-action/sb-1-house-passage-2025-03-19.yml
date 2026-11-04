@@ -1,0 +1,16 @@
+class: legislative-action
+label: SB 1 passed by the House, 2025-03-19
+description: |
+  Passed by the House, 59–34, the day it was reported ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md),
+  [votes](../../catalog/ohiohouse-136-sb1-votes.md)).
+properties:
+  action_type: passed
+  action_date: 2025-03-19
+  yeas: 59
+  nays: 34
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

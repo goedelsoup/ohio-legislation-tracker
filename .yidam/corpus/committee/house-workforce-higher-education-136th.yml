@@ -1,0 +1,14 @@
+class: committee
+label: House Workforce and Higher Education Committee (136th GA)
+description: |
+  The House standing committee that heard SB 1. SB 1 was referred to it on February 26,
+  2025, and it reported the bill 9–4 on March 19, 2025 ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md), [votes](../../catalog/ohiohouse-136-sb1-votes.md)). Its
+  chair and roster have not been read [open].
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

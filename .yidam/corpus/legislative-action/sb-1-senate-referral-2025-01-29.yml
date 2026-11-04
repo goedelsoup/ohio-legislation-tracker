@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 1 referred to Senate Higher Education, 2025-01-29
+description: |
+  Referred to the Senate Higher Education Committee ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md)).
+properties:
+  action_type: referred
+  action_date: 2025-01-29
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-higher-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

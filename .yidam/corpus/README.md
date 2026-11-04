@@ -32,6 +32,7 @@ Sorted by: kind, then alphabetically.
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 64 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 5v / 1i / 1o | 67 |
+| [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 3v / 2i / 1o | 59 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 38 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | 30 |
@@ -53,6 +54,8 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | 19 |
+| [sb-34-as-introduced.yml](bill-version/sb-34-as-introduced.yml) | bill-version | SB 34 (136th) — As Introduced | 2 | 1v / 0i / 0o | 15 |
+| [sb-34-as-passed-by-senate.yml](bill-version/sb-34-as-passed-by-senate.yml) | bill-version | SB 34 (136th) — As Passed by the Senate (Sub.) | 2 | 2v / 0i / 0o | 16 |
 | [sb-461-as-introduced.yml](bill-version/sb-461-as-introduced.yml) | bill-version | SB 461 (136th GA) As Introduced | 2 | 1v / 0i / 0o | 16 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 3 | 8v / 3i / 1o | 44 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 20v / 9i / 2o | 144 |
@@ -128,6 +131,8 @@ Sorted by: kind, then alphabetically.
 | [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | 15 |
 | [sb-104-house-passed-enacts-3319-90.yml](code-change/sb-104-house-passed-enacts-3319-90.yml) | code-change | SB 104 (135th) enacts RC 3319.90 | 3 | 1v / 0i / 0o | 15 |
 | [sb-104-house-passed-enacts-3345-90.yml](code-change/sb-104-house-passed-enacts-3345-90.yml) | code-change | SB 104 (135th) enacts RC 3345.90 | 3 | 1v / 0i / 0o | 15 |
+| [sb-34-introduced-enacts-3313-802.yml](code-change/sb-34-introduced-enacts-3313-802.yml) | code-change | SB 34 (136th) As Introduced enacts RC 3313.802 | 3 | 1v / 0i / 0o | 14 |
+| [sb-34-passed-senate-enacts-3313-802.yml](code-change/sb-34-passed-senate-enacts-3313-802.yml) | code-change | SB 34 (136th) As Passed by the Senate enacts RC 3313.802 | 3 | 1v / 0i / 0o | 15 |
 | [sb-461-introduced-amends-3345-382.yml](code-change/sb-461-introduced-amends-3345-382.yml) | code-change | SB 461 As Introduced amends RC 3345.382 (proposed) | 3 | 1v / 3i / 0o | 32 |
 | [rc-123-30.yml](code-section/rc-123-30.yml) | code-section | RC 123.30 — Flag display on state buildings and grounds | 2 | 5v / 1i / 1o | 31 |
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | 26 |
@@ -141,6 +146,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 4v / 2i / 0o | 35 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | 35 |
+| [rc-3313-802.yml](code-section/rc-3313-802.yml) | code-section | RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force) | 2 | 2v / 1i / 0o | 23 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | 25 |
 | [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | 26 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
@@ -259,6 +265,8 @@ Sorted by: kind, then alphabetically.
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
 | [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 3 | 3v / 1i / 0o | 39 |
 | [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 4 | 3v / 0i / 0o | 33 |
+| [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 2 | 1v / 0i / 0o | 15 |
+| [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 4 | 2v / 0i / 0o | 23 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 2 | 2v / 0i / 1o | 20 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 2 | 3v / 0i / 1o | 21 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 4 | 4v / 1i / 0o | 25 |
@@ -273,6 +281,7 @@ Sorted by: kind, then alphabetically.
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 19 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 2 | 3v / 0i / 0o | 19 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 3 | 6v / 0i / 0o | 29 |
+| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 2v / 0i / 0o | 16 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 5 | 7v / 1i / 0o | 44 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 7v / 5i / 1o | 43 |

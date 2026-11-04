@@ -158,7 +158,7 @@ Sorted by: type, then slug.
 | [orc-3345-45-2025-06-27.md](orc-3345-45-2025-06-27.md) | statute | RC 3345.45 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-451-2025-06-27.md](orc-3345-451-2025-06-27.md) | statute | RC 3345.451 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-452-2025-06-27.md](orc-3345-452-2025-06-27.md) | statute | RC 3345.452 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-453-2025-06-27.md](orc-3345-453-2025-06-27.md) | statute | RC 3345.453 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
+| [orc-3345-453-2025-06-27.md](orc-3345-453-2025-06-27.md) | statute | RC 3345.453 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-454-2025-06-27.md](orc-3345-454-2025-06-27.md) | statute | RC 3345.454 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-455-2025-06-27.md](orc-3345-455-2025-06-27.md) | statute | RC 3345.455 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 4 | 0 |
 | [orc-3345-456-2025-06-27.md](orc-3345-456-2025-06-27.md) | statute | RC 3345.456 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
@@ -187,6 +187,7 @@ Sorted by: type, then slug.
 | [orc-4117-15-2023-10-03.md](orc-4117-15-2023-10-03.md) | statute | RC 4117.15 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-4117-15-2025-06-27.md](orc-4117-15-2025-06-27.md) | statute | RC 4117.15 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [osba-2025-09-29-facts-flash.md](osba-2025-09-29-facts-flash.md) | document | OSBA Facts Flash, week of September 29, 2025: the Senate overrode HB 96 item 66, 21-11, and the item becomes effective in 90 days on December 30, 2025. | yes | 1 | 2 | 0 |
+| [osu-compliance-sb1-post-tenure-review.md](osu-compliance-sb1-post-tenure-review.md) | document | Ohio State Office of University Compliance and Integrity — how Ohio State implemented SB 1's annual review, post-tenure review and workload requirements. | yes | 1 | 1 | 0 |
 | [scoohio-2024-ohio-1936.md](scoohio-2024-ohio-1936.md) | document | Supreme Court of Ohio, May 22, 2024, No. 2024-0551: the Attorney General's emergency motion for a writ of prohibition or mandamus against Judge Holbrook's statewide HB 68 order denied, writ denied, with concurrences by DeWine and Brunner, JJ. | yes | 1 | 4 | 0 |
 | [scoohio-2025-ohio-1483.md](scoohio-2025-ohio-1483.md) | document | Supreme Court of Ohio case announcements of April 29, 2025 — includes the stay order in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
 | [scoohio-2025-ohio-2537.md](scoohio-2025-ohio-2537.md) | document | Supreme Court of Ohio case announcements of July 22, 2025 — includes acceptance of the appeal in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |

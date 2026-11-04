@@ -1,0 +1,43 @@
+class: impact
+label: Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review
+description: |
+  RC 3345.453 adds a disciplinary pathway for tenured faculty only. It is triggered by poor
+  annual ratings under 3345.452, or for cause, and it can end in termination regardless of
+  tenure ([verified] — [RC 3345.453](../../catalog/orc-3345-453-2025-06-27.md)).
+
+  **How Ohio State built it.** Ohio State's board approved two changes on August 20, 2025
+  ([verified] — [OSU compliance](../../catalog/osu-compliance-sb1-post-tenure-review.md)):
+  - a post-tenure review track inside its existing faculty disciplinary process
+    (Faculty Rule 3335-5-04.5), drafted with University Senate leadership;
+  - a revised annual review policy, effective August 25, 2025, that first applies to
+    2025–26 reviews.
+  The university's reading is that SB 1 requires no particular sanction and allows training
+  or reprimand ([verified] that Ohio State so reads it — same).
+
+  **Who bears it.** Tenured faculty gain a second route to removal that runs through
+  annual ratings, not only through misconduct proceedings [inference]. The ratings must use
+  standardized metrics, and at least 25% of a teaching assessment must rest on student
+  evaluations ([verified] — same). Because
+  of the 3345.452 annual cycle, the earliest two-in-three trigger under (C) can fall only
+  after the 2026–27 review [inference]. The (E) for-cause trigger is available
+  immediately [verified]. Under
+  [the bargaining limits](./sb-1-faculty-bargaining-narrowed.yml), unions cannot bargain
+  over the policy ([verified] — see that node).
+
+  Unknowns, each [open]:
+  - how many reviews have begun at any university;
+  - the other universities' policies, and the chancellor's acceptance of them;
+  - whether any tenured faculty member has been sanctioned or terminated under 3345.453.
+properties:
+  affected: tenured faculty at Ohio's state institutions of higher education
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/sb-1-enrolled-enacts-3345-453.yml
+    relationship: arises-from
+  - target: ../code-change/sb-1-enrolled-enacts-3345-452.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

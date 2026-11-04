@@ -20,6 +20,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | 2v / 1i / 0o | 45 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 36 |
+| [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 4v / 3i / 0o | 2v / 0i / 0o | 66 |
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 2v / 0i / 0o | 59 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
@@ -35,6 +36,7 @@ Sorted by: kind, then alphabetically.
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
+| [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
 | [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | — | 23 |
@@ -73,6 +75,7 @@ Sorted by: kind, then alphabetically.
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 21v / 11i / 3o | 6v / 0i / 0o | 180 |
 | [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 4v / 2i / 1o | 2v / 1i / 0o | 53 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
+| [hb-190-introduced-amends-3313-473.yml](code-change/hb-190-introduced-amends-3313-473.yml) | code-change | HB 190 As Introduced amends RC 3313.473 (proposed) | 3 | 2v / 1i / 0o | — | 24 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | — | 26 |
 | [hb-249-passed-house-amends-2907-39.yml](code-change/hb-249-passed-house-amends-2907-39.yml) | code-change | HB 249 As Passed by the House amends RC 2907.39 (proposed) | 3 | 0v / 1i / 1o | — | 32 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
@@ -159,7 +162,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
-| [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 4v / 2i / 0o | — | 35 |
+| [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 5v / 2i / 0o | — | 40 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | — | 35 |
 | [rc-3313-802.yml](code-section/rc-3313-802.yml) | code-section | RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force) | 2 | 2v / 1i / 0o | — | 23 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | — | 25 |
@@ -237,6 +240,9 @@ Sorted by: kind, then alphabetically.
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | — | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 1v / 1i / 0o | — | 26 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | — | 22 |
+| [hb-190-house-hearing-2025-04-29.yml](legislative-action/hb-190-house-hearing-2025-04-29.yml) | legislative-action | HB 190 first hearing in House Education, 2025-04-29 | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 19 |
+| [hb-190-house-referral-2025-03-26.yml](legislative-action/hb-190-house-referral-2025-03-26.yml) | legislative-action | HB 190 referred to House Education, 2025-03-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-190-introduced-2025-03-24.yml](legislative-action/hb-190-introduced-2025-03-24.yml) | legislative-action | HB 190 introduced in the House, 2025-03-24 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-249-house-passage-2026-03-25.yml](legislative-action/hb-249-house-passage-2026-03-25.yml) | legislative-action | HB 249 passed by the House, 2026-03-25 | 3 | 1v / 0i / 0o | — | 20 |
 | [hb-249-senate-referral-2026-04-15.yml](legislative-action/hb-249-senate-referral-2026-04-15.yml) | legislative-action | HB 249 referred to Senate Judiciary, 2026-04-15 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |

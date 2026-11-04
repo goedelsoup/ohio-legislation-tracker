@@ -1,0 +1,18 @@
+class: bill-version
+label: HB 96 (136th GA), As Enrolled
+description: |
+  The enrolled text of HB 96, which both chambers agreed to in conference on June 25, 2025
+  and which the Governor signed, with line-item vetoes, on June 30, 2025 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb96-status.md)). Its long title amends 3345.382 and
+  3345.591 ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)). Those are the
+  only two of the corpus's code sections it touches. Its effect on them is read from the
+  codes.ohio.gov version effective September 30, 2025, not from the enrolled PDF. The earlier
+  versions are not seeded.
+properties:
+  version_label: As Enrolled
+  version_date: 2025-06-25
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

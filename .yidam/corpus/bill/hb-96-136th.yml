@@ -1,0 +1,41 @@
+class: bill
+label: HB 96 (136th GA) — operating appropriations for FY 2026–27
+description: |
+  The 136th General Assembly's main operating budget. It makes operating appropriations for
+  the biennium beginning July 1, 2025 and amends hundreds of sections across the Revised
+  Code ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)). In this corpus it
+  matters for one reason: it is the next bill after SB 1 to amend two of SB 1's sections,
+  RC 3345.382 and 3345.591 (see [the enrolled version](../bill-version/hb-96-as-enrolled.yml)).
+  Its other provisions are not seeded.
+
+  The lifecycle, all from the House status page ([verified] —
+  [status](../../catalog/ohiohouse-136-hb96-status.md)):
+  - **House:** introduced 2/11/2025, referred to Finance 2/12, reported 4/8 and passed 4/9.
+  - **Senate:** introduced 4/17, referred to Finance 4/30, reported 6/10 and passed 6/11.
+  - **Conference:** the House refused to concur on 6/11 and the Senate asked for a conference
+    on 6/12. The managers were Reps. Stewart, Dovilla and Sweeney and Sens. Cirino, Chavez
+    and Hicks-Hudson. Both chambers agreed to the conference report on 6/25.
+  - **Governor:** sent 6/27 and signed 6/30/2025. The House received the line-item vetoes on
+    7/1.
+  - **Overrides:** the House passed items notwithstanding the Governor's objections on 7/21
+    and the Senate on 10/1/2025.
+
+  Operating appropriations took effect June 30, 2025, and most other provisions on
+  September 30, 2025. Which items were vetoed and which overridden is not seeded [open].
+properties:
+  number: HB 96
+  introduced: 2025-02-11
+  measure_type: bill
+  originating_chamber: house
+  short_title: Make state operating appropriations for FY 2026-27
+  stage: effective
+  stage_as_of: 2025-09-30
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/brian-stewart.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

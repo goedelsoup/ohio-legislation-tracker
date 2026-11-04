@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.029 — Syllabus requirements
+description: |
+  From 2026-2027, every undergraduate for-credit course must have a public syllabus with the instructor's name, qualifications, calendar and readings, kept online for at least two years ([verified] — [RC 3345.029 as of 2025-06-27](../../catalog/orc-3345-029-2025-06-27.md)).
+properties:
+  section_number: "3345.029"
+  chapter: "3345"
+  heading: "Syllabus requirements"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

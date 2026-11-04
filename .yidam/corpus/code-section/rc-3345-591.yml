@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.591 — Interactions with the People's Republic of China
+description: |
+  Bars gifts and donations from the PRC and its suspected agents, and imposes structural safeguards. HB 96 amended it effective 2025-09-30 ([verified] — [RC 3345.591 as of 2025-06-27](../../catalog/orc-3345-591-2025-06-27.md)).
+properties:
+  section_number: "3345.591"
+  chapter: "3345"
+  heading: "Interactions with the People's Republic of China"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

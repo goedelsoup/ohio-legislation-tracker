@@ -1,0 +1,18 @@
+class: code-section
+label: RC 3345.0218 — Intellectual diversity rights information and complaint process
+description: |
+  Routes complaints about interference with 3345.0217's intellectual diversity rights through the existing 3345.0215(C) process, and requires notice of those rights and reporting of violations ([verified] — [RC 3345.0218 as of 2025-06-27](../../catalog/orc-3345-0218-2025-06-27.md)).
+properties:
+  section_number: "3345.0218"
+  chapter: "3345"
+  heading: "Intellectual diversity rights information and complaint process"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-0217.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-0219.yml
+    relationship: cross-references
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

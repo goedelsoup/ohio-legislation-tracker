@@ -1,0 +1,18 @@
+class: code-section
+label: RC 3345.456 — Collective bargaining of retrenchment policies
+description: |
+  A narrow carve-back: where an existing agreement addresses retrenchment, bargaining over it continues only for faculty with 30 to 35 years of retirement service ([verified] — [RC 3345.456 as of 2025-06-27](../../catalog/orc-3345-456-2025-06-27.md)).
+properties:
+  section_number: "3345.456"
+  chapter: "3345"
+  heading: "Collective bargaining of retrenchment policies"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-454.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-455.yml
+    relationship: cross-references
+  - target: ../issue-area/labor-relations.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

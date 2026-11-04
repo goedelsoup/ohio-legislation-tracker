@@ -1,0 +1,15 @@
+class: code-change
+label: SB 1 As Enrolled amends RC 4117.15
+description: |
+  SB 1 amends RC 4117.15. The change is read as a diff between the dated baseline
+  ([verified] — [baseline](../../catalog/orc-4117-15-2023-10-03.md)) and the 2025-06-27 text
+  ([verified] — [RC 4117.15](../../catalog/orc-4117-15-2025-06-27.md)).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-4117-15.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

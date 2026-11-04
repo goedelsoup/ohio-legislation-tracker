@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3345.453 — Post-tenure review
+description: |
+  Post-tenure review is triggered by two "does not meet" ratings in three years under 3345.452 ([verified] — [RC 3345.453 as of 2025-06-27](../../catalog/orc-3345-453-2025-06-27.md)).
+properties:
+  section_number: "3345.453"
+  chapter: "3345"
+  heading: "Post-tenure review"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-452.yml
+    relationship: cross-references
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

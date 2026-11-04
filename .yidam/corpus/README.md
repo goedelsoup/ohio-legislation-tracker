@@ -22,9 +22,10 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 5v / 4i / 0o | 49 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 0v / 3i / 1o | 35 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 2v / 0i / 1o | 48 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 2 | 1v / 0i / 1o | 17 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 0v / 1i / 0o | 15 |
+| [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | 17 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 3v / 2i / 1o | 47 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 1v / 0i / 0o | 16 |
@@ -35,6 +36,25 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 1v / 1i / 0o | 17 |
 | [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 1v / 0i / 0o | 16 |
+| [sb-1-enrolled-amends-3345-45.yml](code-change/sb-1-enrolled-amends-3345-45.yml) | code-change | SB 1 As Enrolled amends RC 3345.45 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-4117-14.yml](code-change/sb-1-enrolled-amends-4117-14.yml) | code-change | SB 1 As Enrolled amends RC 4117.14 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-4117-15.yml](code-change/sb-1-enrolled-amends-4117-15.yml) | code-change | SB 1 As Enrolled amends RC 4117.15 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3333-045.yml](code-change/sb-1-enrolled-enacts-3333-045.yml) | code-change | SB 1 As Enrolled enacts RC 3333.045 | 3 | 1v / 1i / 0o | 17 |
+| [sb-1-enrolled-enacts-3345-0216.yml](code-change/sb-1-enrolled-enacts-3345-0216.yml) | code-change | SB 1 As Enrolled enacts RC 3345.0216 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-0217.yml](code-change/sb-1-enrolled-enacts-3345-0217.yml) | code-change | SB 1 As Enrolled enacts RC 3345.0217 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-0218.yml](code-change/sb-1-enrolled-enacts-3345-0218.yml) | code-change | SB 1 As Enrolled enacts RC 3345.0218 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-0219.yml](code-change/sb-1-enrolled-enacts-3345-0219.yml) | code-change | SB 1 As Enrolled enacts RC 3345.0219 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-029.yml](code-change/sb-1-enrolled-enacts-3345-029.yml) | code-change | SB 1 As Enrolled enacts RC 3345.029 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-382.yml](code-change/sb-1-enrolled-enacts-3345-382.yml) | code-change | SB 1 As Enrolled enacts RC 3345.382 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-451.yml](code-change/sb-1-enrolled-enacts-3345-451.yml) | code-change | SB 1 As Enrolled enacts RC 3345.451 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-452.yml](code-change/sb-1-enrolled-enacts-3345-452.yml) | code-change | SB 1 As Enrolled enacts RC 3345.452 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-453.yml](code-change/sb-1-enrolled-enacts-3345-453.yml) | code-change | SB 1 As Enrolled enacts RC 3345.453 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-454.yml](code-change/sb-1-enrolled-enacts-3345-454.yml) | code-change | SB 1 As Enrolled enacts RC 3345.454 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-455.yml](code-change/sb-1-enrolled-enacts-3345-455.yml) | code-change | SB 1 As Enrolled enacts RC 3345.455 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-456.yml](code-change/sb-1-enrolled-enacts-3345-456.yml) | code-change | SB 1 As Enrolled enacts RC 3345.456 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-591.yml](code-change/sb-1-enrolled-enacts-3345-591.yml) | code-change | SB 1 As Enrolled enacts RC 3345.591 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-80.yml](code-change/sb-1-enrolled-enacts-3345-80.yml) | code-change | SB 1 As Enrolled enacts RC 3345.80 | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | 15 |
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 2v / 0i / 0o | 22 |
 | [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 1v / 1i / 0o | 24 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 3 | 2v / 0i / 0o | 27 |
@@ -43,17 +63,37 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 1v / 1i / 0o | 28 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 2v / 0i / 0o | 24 |
+| [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
+| [rc-3345-0216.yml](code-section/rc-3345-0216.yml) | code-section | RC 3345.0216 — Statements of commitment | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-0217.yml](code-section/rc-3345-0217.yml) | code-section | RC 3345.0217 — Policy on diversity, equity, and inclusion and other concepts | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | 18 |
+| [rc-3345-0219.yml](code-section/rc-3345-0219.yml) | code-section | RC 3345.0219 — Policy and report guidelines | 11 | 1v / 0i / 0o | 32 |
+| [rc-3345-029.yml](code-section/rc-3345-029.yml) | code-section | RC 3345.029 — Syllabus requirements | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-382.yml](code-section/rc-3345-382.yml) | code-section | RC 3345.382 — American civic literacy course requirement | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-45.yml](code-section/rc-3345-45.yml) | code-section | RC 3345.45 — Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-451.yml](code-section/rc-3345-451.yml) | code-section | RC 3345.451 — Student and peer faculty evaluations | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-452.yml](code-section/rc-3345-452.yml) | code-section | RC 3345.452 — Faculty annual performance evaluations | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-453.yml](code-section/rc-3345-453.yml) | code-section | RC 3345.453 — Post-tenure review | 3 | 1v / 0i / 0o | 16 |
+| [rc-3345-454.yml](code-section/rc-3345-454.yml) | code-section | RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs | 3 | 1v / 0i / 0o | 16 |
+| [rc-3345-455.yml](code-section/rc-3345-455.yml) | code-section | RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure | 3 | 1v / 0i / 0o | 16 |
+| [rc-3345-456.yml](code-section/rc-3345-456.yml) | code-section | RC 3345.456 — Collective bargaining of retrenchment policies | 4 | 1v / 0i / 0o | 18 |
 | [rc-3345-562.yml](code-section/rc-3345-562.yml) | code-section | RC 3345.562 — Intercollegiate single-sex teams | 2 | 2v / 0i / 0o | 21 |
+| [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 16 |
+| [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | 14 |
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 1v / 2i / 0o | 19 |
+| [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
+| [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 0v / 1i / 0o | 14 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 0v / 2i / 0o | 14 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 0v / 2i / 1o | 15 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 0v / 2i / 0o | 15 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 1v / 1i / 0o | 21 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 1v / 1i / 2o | 21 |
-| [education.yml](issue-area/education.yml) | issue-area | Education | 3 | — | 14 |
+| [education.yml](issue-area/education.yml) | issue-area | Education | 18 | — | 44 |
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 0v / 1i / 0o | 25 |
+| [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | 22 |
 | [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 3 | 0v / 1i / 0o | 15 |
 | [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 1v / 1i / 1o | 18 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 1v / 3i / 0o | 43 |

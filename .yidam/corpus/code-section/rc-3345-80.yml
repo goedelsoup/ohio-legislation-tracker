@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3345.80 — Five-year institutional cost summaries
+description: |
+  Rolling five-year institutional cost summaries, prepared for each appropriations bill and reported to the General Assembly ([verified] — [RC 3345.80 as of 2025-06-27](../../catalog/orc-3345-80-2025-06-27.md)).
+properties:
+  section_number: "3345.80"
+  chapter: "3345"
+  heading: "Five-year institutional cost summaries"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-0219.yml
+    relationship: cross-references
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

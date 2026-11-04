@@ -1,0 +1,22 @@
+class: issue-area
+label: Labor Relations
+description: |
+  Public-sector collective bargaining and the right to strike under Chapter 4117, and the
+  subjects carved out of it. SB 1 moves into this area in two ways. It adds full-time
+  faculty of state institutions to the no-strike list
+  ([verified] — [RC 4117.14](../../catalog/orc-4117-14-2025-06-27.md)). It also removes
+  faculty workload, evaluation, tenure and retrenchment policies from bargaining
+  ([verified] — [RC 3345.455](../../catalog/orc-3345-455-2025-06-27.md)). It is split from
+  Education because the forum is SERB and the bargaining table, not the chancellor
+  [inference].
+links:
+  - target: ../code-section/rc-4117-14.yml
+    relationship: includes
+  - target: ../code-section/rc-4117-15.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-455.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-456.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

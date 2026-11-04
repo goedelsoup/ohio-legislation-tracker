@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.452 — Faculty annual performance evaluations
+description: |
+  An annual, metric-based evaluation of every full-time faculty member, with ratings including "does not meet performance expectations". It is the input to post-tenure review ([verified] — [RC 3345.452 as of 2025-06-27](../../catalog/orc-3345-452-2025-06-27.md)).
+properties:
+  section_number: "3345.452"
+  chapter: "3345"
+  heading: "Faculty annual performance evaluations"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

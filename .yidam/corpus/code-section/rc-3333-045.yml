@@ -1,0 +1,20 @@
+class: code-section
+label: RC 3333.045 — Board of trustees training
+description: |
+  Mandatory annual trustee education, delivered by the chancellor. Its required content includes "each board member's duty to the state of Ohio" and the institution's obligations under 3345.0217, .0218 and .88 ([verified] — [RC 3333.045 as of 2025-06-27](../../catalog/orc-3333-045-2025-06-27.md)).
+properties:
+  section_number: "3333.045"
+  chapter: "3333"
+  heading: "Board of trustees training"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-0217.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-0218.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-88.yml
+    relationship: cross-references
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

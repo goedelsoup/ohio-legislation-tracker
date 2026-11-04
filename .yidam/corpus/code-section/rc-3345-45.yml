@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.45 — Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding
+description: |
+  SB 1 widens the section from state universities to all state institutions of higher education and adds five-year policy updates, credit-hour workload minimums, and discipline "regardless of tenure status". It moves the bargaining exclusion out, to 3345.455 ([verified] — [RC 3345.45 as of 2025-06-27](../../catalog/orc-3345-45-2025-06-27.md)).
+properties:
+  section_number: "3345.45"
+  chapter: "3345"
+  heading: "Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

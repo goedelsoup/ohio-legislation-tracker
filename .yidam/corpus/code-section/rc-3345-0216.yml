@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.0216 — Statements of commitment
+description: |
+  Each state institution must adopt and post a statement of commitment to "free, open, and rigorous intellectual inquiry to seek the truth", to viewpoint neutrality toward speech and assembly, and to treating people as individuals held to equal standards ([verified] — [RC 3345.0216 as of 2025-06-27](../../catalog/orc-3345-0216-2025-06-27.md)).
+properties:
+  section_number: "3345.0216"
+  chapter: "3345"
+  heading: "Statements of commitment"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

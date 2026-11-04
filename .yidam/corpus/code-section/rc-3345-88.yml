@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies
+description: |
+  Requires equal treatment of individuals in every position, policy, program and activity. Per its heading, it also prohibits training on certain concepts and segregation policies ([verified] — [RC 3345.88 as of 2025-06-27](../../catalog/orc-3345-88-2025-06-27.md)).
+properties:
+  section_number: "3345.88"
+  chapter: "3345"
+  heading: "Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

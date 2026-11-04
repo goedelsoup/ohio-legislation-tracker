@@ -1,0 +1,16 @@
+class: code-section
+label: RC 4117.15 — Strike - injunction
+description: |
+  A conforming amendment. The injunction remedy now references 4117.14(D)(1) instead of listing categories, so it reaches faculty strikes ([verified] — [RC 4117.15 as of 2025-06-27](../../catalog/orc-4117-15-2025-06-27.md)).
+properties:
+  section_number: "4117.15"
+  chapter: "4117"
+  heading: "Strike - injunction"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-4117-14.yml
+    relationship: cross-references
+  - target: ../issue-area/labor-relations.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

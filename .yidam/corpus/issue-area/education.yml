@@ -2,13 +2,43 @@ class: issue-area
 label: Education
 description: |
   Primary, secondary and higher education. In this corpus it covers HB 68's interscholastic
-  sports section (RC 3313.5320) and SB 1's governance of public universities. SB 1's code
-  sections are not yet seeded [open]. A finer split into K-12 and higher-education areas is
+  sports section (RC 3313.5320) and SB 1's governance of public universities. SB 1's Chapter
+  3345 sections are seeded; its board-charter amendments are not [open]. A finer split into K-12 and higher-education areas is
   deferred until enough bills need it.
 links:
   - target: ../code-section/rc-3313-5320.yml
     relationship: includes
   - target: ../code-section/rc-3345-562.yml
+    relationship: includes
+  - target: ../code-section/rc-3333-045.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-0216.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-0217.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-0218.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-0219.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-029.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-382.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-45.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-451.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-452.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-453.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-454.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-591.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-80.yml
+    relationship: includes
+  - target: ../code-section/rc-3345-88.yml
     relationship: includes
   - target: ../issue-area.ont.yml
     relationship: instance-of

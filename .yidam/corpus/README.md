@@ -69,7 +69,7 @@ Sorted by: kind, then alphabetically.
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 8v / 3i / 1o | 3v / 0i / 0o | 52 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 20v / 9i / 2o | 6v / 0i / 0o | 165 |
-| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 4v / 2i / 2o | 2v / 1i / 0o | 52 |
+| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 4v / 3i / 2o | 2v / 1i / 0o | 56 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | — | 26 |
 | [hb-249-passed-house-amends-2907-39.yml](code-change/hb-249-passed-house-amends-2907-39.yml) | code-change | HB 249 As Passed by the House amends RC 2907.39 (proposed) | 3 | 0v / 1i / 1o | — | 32 |

@@ -1,10 +1,9 @@
 ---
 name: "Ohio House status, H.B. 796 (136th GA)"
-description: Draft.
+description: "Ohio House status page for HB 796: introduced 3/25/2026, referred to House Public Safety 5/13/2026, no later action."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb796/status
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio House status history for H.B. 796, read 2026-11-04:
+- 3/25/2026: Introduced.
+- 5/13/2026: Referred to the Public Safety committee.
+
+No later action is listed. The primary sponsor is Josh Williams (District 44, R).

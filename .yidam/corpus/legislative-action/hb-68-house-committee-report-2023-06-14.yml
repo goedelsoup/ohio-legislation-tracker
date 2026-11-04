@@ -1,11 +1,11 @@
 class: legislative-action
 label: HB 68 reported by House Public Health Policy, 2023-06-14
 description: |
-  Reported by House Public Health Policy on a 7–6 favorable-passage vote ([verified] —
-  [status](../../catalog/ohiohouse-135-hb68-status.md),
-  [votes](../../catalog/ohiohouse-135-hb68-votes.md)). The committee produced a version,
-  As Reported By House Committee, that is not seeded. Bringing in the Save Women's Sports
-  provisions at this step is [inference]; the Sub Bill Comparative Synopsis was not read.
+  Reported by House Public Health Policy on a 7–6 favorable-passage vote
+  ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md),
+  [votes](../../catalog/ohiohouse-135-hb68-votes.md)). The committee reported a substitute
+  bill that adds the Save Women's Sports Act sections, 3313.5319 and 3345.562
+  ([verified] — [text](../../catalog/lis-135-hb68-01-rh.md)).
 properties:
   action_type: reported
   action_date: 2023-06-14

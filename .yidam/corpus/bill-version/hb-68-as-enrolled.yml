@@ -4,14 +4,17 @@ description: |
   The enrolled text of Substitute HB 68: the version both chambers passed, the governor
   vetoed, and the General Assembly re-passed over that veto. Its law is in force from April
   24, 2024 ([verified] — [RC 3129.02](../../catalog/orc-3129-02.md),
-  [RC 3313.5320](../../catalog/orc-3313-5320.md)). The intermediate versions between it and
-  the introduced text are not yet seeded: as reported by House committee, as passed by the
-  House, and as reported in the Senate. A `supersedes` edge to the introduced version is
-  withheld until the chain is filled [open].
+  [RC 3313.5320](../../catalog/orc-3313-5320.md)). It is the Senate-passed text in act format,
+  with no substantive change ([verified] — [text](../../catalog/lis-135-hb68-05-en.md)). The
+  chain is now complete: introduced, then the House committee substitute, House passage,
+  the Senate committee amendments and Senate passage, then enrolled.
 properties:
   version_label: As Enrolled
+  version_date: 2023-12-13
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: version-of
+  - target: hb-68-as-passed-senate.yml
+    relationship: supersedes
   - target: ../bill-version.ont.yml
     relationship: instance-of

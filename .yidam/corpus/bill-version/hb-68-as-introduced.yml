@@ -1,13 +1,20 @@
 class: bill-version
 label: HB 68 (135th GA), As Introduced
 description: |
-  The introduced text of HB 68. It carried the minors' gender-transition-care prohibitions and
-  not the school-sports provisions, which arrived with the House committee substitute
-  [inference]. The LSC draft number and introduction date have not been read [open].
+  The introduced text of HB 68, introduced February 27, 2023. It enacts 3109.054 and 3129.01
+  to 3129.07, the SAFE Act alone, with no school-sports provisions. It also carries four
+  things that did not survive:
+  - a Medicaid exclusion (3129.07)
+  - annual mental-health reporting to the Department of Health (3129.06)
+  - a private cause of action running to age 38 (3129.05(B))
+  - a six-month delay of the whole Revised Code text
+  ([verified] — [text](../../catalog/lis-135-hb68-00-in.md)). The House committee's
+  substitute added the sports sections. No LSC draft number is printed.
   Because this version made no change to RC 3313.5320, no code-change from it points there.
   The corpus credits the sports section to the enrolled version only.
 properties:
   version_label: As Introduced
+  version_date: 2023-02-27
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: version-of

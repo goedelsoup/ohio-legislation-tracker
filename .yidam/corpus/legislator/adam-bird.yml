@@ -15,6 +15,15 @@ description: |
   "Bird" is a match by name; the journal lists no other member of that name [inference].
   An earlier draft left his party and district [open]. He voted against tabling his amendment,
   for it and for passage ([verified] — same).
+
+  Earlier in the 135th he sat on [House Public Health Policy](../committee/house-public-health-policy-135th.yml)
+  and voted yes on its 7–6 HB 68 report ([verified] —
+  [House Journal 6/14/2023](../../catalog/lis-135-journal-h-2023-06-14.md)). He also chaired
+  House Primary and Secondary Education until May 1, 2024. That day Speaker Stephens removed
+  him as chair and member, one of six Republican chairs removed ([verified] —
+  [WOUB](../../catalog/woub-2024-05-02-speaker-removes-chairs.md)). So he offered amendment 2621
+  eight weeks after losing his education chair [verified]. Any connection between the two
+  events is not established.
 properties:
   chamber: house
   district: 63
@@ -29,6 +38,8 @@ links:
   - target: ../committee/house-finance-136th.yml
     relationship: member-of
   - target: ../committee/house-higher-education-135th.yml
+    relationship: member-of
+  - target: ../committee/house-public-health-policy-135th.yml
     relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

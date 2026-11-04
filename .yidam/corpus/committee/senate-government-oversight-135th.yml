@@ -3,8 +3,16 @@ label: Senate Government Oversight Committee (135th GA)
 description: |
   The Senate standing committee that heard HB 68 after House passage. HB 68 was referred to
   it on September 13, 2023, and it reported the bill 4–1 on December 13, 2023, the day the
-  full Senate passed it ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). Its chair and roster
-  have not been read [open].
+  full Senate passed it ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)).
+
+  **Officers.** [Kristina Roegner](../legislator/kristina-roegner.yml) chaired it, Niraj
+  Antani was vice chair and Paula Hicks-Hudson was ranking member ([verified] — [testimony salutation, 12/6/2023](../../catalog/lis-135-hb68-testimony-kersey-2023-12-06.md)).
+
+  **The 4–1 report by name** ([verified] — [Senate Journal 12/13/2023](../../catalog/lis-135-journal-s-2023-12-13.md)):
+  YES Roegner, [Brenner](../legislator/andrew-brenner.yml), Lang and McColley; NO
+  Hicks-Hudson. Roegner submitted the report as chair. Vice Chair Antani does not appear on
+  either side, so five members were recorded [verified]. Whether he was absent or the
+  committee had other unrecorded members is [open].
 properties:
   chamber: senate
   committee_type: standing

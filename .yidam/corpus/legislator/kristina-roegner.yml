@@ -16,6 +16,11 @@ description: |
   roster). The swap took effect October 9, 2025, when Senate President McColley named
   [Timken](jane-timken.yml), until then vice chair, as chair ([verified] —
   [release](../../catalog/ohiosenate-2025-10-timken-chair-higher-ed.md)). Why is not stated [open].
+
+  In the 135th she chaired [Senate Government Oversight](../committee/senate-government-oversight-135th.yml),
+  which heard HB 68 ([verified] — [testimony salutation](../../catalog/lis-135-hb68-testimony-kersey-2023-12-06.md)).
+  She submitted its 4–1 report on December 13, 2023 and voted yes ([verified] —
+  [Senate Journal](../../catalog/lis-135-journal-s-2023-12-13.md)).
 properties:
   chamber: senate
   district: 27
@@ -24,6 +29,10 @@ links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
   - target: ../committee/senate-higher-education-136th.yml
+    relationship: member-of
+  - target: ../committee/senate-government-oversight-135th.yml
+    relationship: chairs
+  - target: ../committee/senate-government-oversight-135th.yml
     relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

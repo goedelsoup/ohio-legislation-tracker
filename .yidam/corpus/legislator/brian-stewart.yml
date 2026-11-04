@@ -27,5 +27,7 @@ links:
     relationship: chairs
   - target: ../committee/house-finance-136th.yml
     relationship: member-of
+  - target: ../committee/house-public-health-policy-135th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

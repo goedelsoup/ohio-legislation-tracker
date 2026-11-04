@@ -53,7 +53,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 3v / 0i / 0o | 22 |
 | [hb-693-introduced-amends-3109-054.yml](code-change/hb-693-introduced-amends-3109-054.yml) | code-change | HB 693 As Introduced amends RC 3109.054 (proposed) | 3 | 2v / 2i / 0o | 23 |
 | [hb-693-introduced-amends-3129-01.yml](code-change/hb-693-introduced-amends-3129-01.yml) | code-change | HB 693 As Introduced amends RC 3129.01 (proposed) | 3 | 2v / 2i / 0o | 30 |
-| [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 2v / 1i / 1o | 21 |
+| [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 5v / 1i / 1o | 30 |
 | [hb-698-introduced-amends-3345-454.yml](code-change/hb-698-introduced-amends-3345-454.yml) | code-change | HB 698 As Introduced amends RC 3345.454 (proposed) | 3 | 1v / 1i / 0o | 23 |
 | [hb-698-introduced-repeals-3345-456.yml](code-change/hb-698-introduced-repeals-3345-456.yml) | code-change | HB 698 As Introduced repeals RC 3345.456 (proposed) | 3 | 1v / 1i / 0o | 19 |
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |

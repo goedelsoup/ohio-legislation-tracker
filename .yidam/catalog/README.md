@@ -202,6 +202,7 @@ Sorted by: type, then slug.
 | [orc-3364-01-2006-07-01.md](orc-3364-01-2006-07-01.md) | statute | RC 3364.01 as HB 478 (126th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3364-01-2025-06-27.md](orc-3364-01-2025-06-27.md) | statute | RC 3364.01 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3375-47.md](orc-3375-47.md) | document | codes.ohio.gov lookup for RC 3375.47, Nov. 4, 2026 — no such section exists; the vetoed library provision was never codified. | yes | 1 | 4 | 0 |
+| [orc-3701-13.md](orc-3701-13.md) | document | RC 3701.13, Department of health — powers (effective Oct. 13, 2021, HB 244 of the 134th GA): general supervision of life and health; rulemaking for contagious disease and listed sanitary matters. | yes | 1 | 3 | 0 |
 | [orc-4117-14-2023-10-03.md](orc-4117-14-2023-10-03.md) | statute | RC 4117.14 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 2 | 0 |
 | [orc-4117-14-2025-06-27.md](orc-4117-14-2025-06-27.md) | statute | RC 4117.14 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 5 | 0 |
 | [orc-4117-15-2023-10-03.md](orc-4117-15-2023-10-03.md) | statute | RC 4117.15 as HB 33 (135th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |

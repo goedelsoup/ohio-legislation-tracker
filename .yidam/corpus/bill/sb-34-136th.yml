@@ -39,9 +39,34 @@ description: |
   **Outlook.** The passed text's compliance date, July 1, 2026, has already gone by while
   the bill sits in the House. Enacted as is, it would set a deadline already past, so a
   House version would likely change it [inference]. The 136th General Assembly ends
-  December 31, 2026, and a bill not enacted by then dies [inference]. No source read
-  addresses whether a Ten Commandments display would survive an Establishment Clause
-  challenge [open].
+  December 31, 2026, and a bill not enacted by then dies [inference].
+
+  **The Establishment Clause question.** Stone v. Graham (1980) struck down Kentucky's
+  classroom Ten Commandments law under the Lemon test ([verified] —
+  [SCOTUSblog](../../catalog/scotusblog-2026-08-texas-ten-commandments-cert.md)). Since SB 34
+  passed the Senate, the federal courts have moved:
+  - **Texas.** The full Fifth Circuit upheld Texas S.B. 10, a mandatory display in every
+    classroom, 9 to 8 on April 21, 2026. It held that after Kennedy v. Bremerton "there is
+    nothing left of Stone" and asked instead whether the law resembles a founding-era
+    establishment ([verified] —
+    [Nathan en banc](../../catalog/ca5-2026-04-21-nathan-en-banc.md)).
+  - **Louisiana.** The same court vacated the injunction against Louisiana H.B. 71 as unripe.
+    It said constitutionality turns on "the context of the display" and "how the text is
+    used" ([verified] —
+    [Roake en banc](../../catalog/ca5-2026-02-20-roake-v-brumley-en-banc.md)).
+  - **Supreme Court.** The Texas families petitioned for certiorari on August 17, 2026 (No.
+    26-257). The response is due November 10, 2026, and the Court has not acted ([verified] —
+    [docket](../../catalog/scotus-docket-26-257.md)). A Louisiana teacher has filed a
+    separate petition ([verified] —
+    [Louisiana Illuminator](../../catalog/lailluminator-2026-08-25-roake-scotus.md)).
+
+  None of this binds Ohio. Ohio sits in the Sixth Circuit, which has not ruled, and Stone
+  still binds every lower court until the Supreme Court says otherwise [inference]. SB 34 is
+  also a weaker target than Texas's law. It lets a board choose four of nine documents,
+  binds only boards that take donations, and prescribes no text. Under Roake's
+  context-of-the-display reasoning, that would make a facial challenge harder to ripen
+  [inference]. Whether the Court takes 26-257, and whether SB 34 as enacted would survive a
+  challenge, are both [open].
 properties:
   number: SB 34
   measure_type: bill

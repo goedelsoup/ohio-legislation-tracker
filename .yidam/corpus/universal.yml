@@ -1,7 +1,9 @@
 # Apparatus every class may carry. See GRAPH.md, "What an edge rests on".
 edge_claims:
+  # Every edge outside `structural` must carry a standing; see
+  # decisions/edge-claims-required-2026-11.yml.
+  required: true
   # Bookkeeping relationships: they file a node rather than assert something about the world.
-  # `required` is deliberately not set; see decisions/ontology-review-2026-11.yml.
   structural:
     - instance-of
     - concerns

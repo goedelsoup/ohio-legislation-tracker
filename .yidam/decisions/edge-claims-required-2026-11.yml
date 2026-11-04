@@ -1,0 +1,42 @@
+id: edge-claims-required-2026-11
+summary: Require a standing on every empirical edge, now that the backfill has tagged each one
+amends: ontology-review-2026-11
+context: |
+  ontology-review-2026-11 declared the structural edge vocabulary in universal.yml and left
+  `edge_claims.required` unset. About 230 empirical edges then carried no standing.
+  Requiring one at that point would have buried real findings under warnings that could be
+  cleared only by re-reading each edge's source. The record deferred `required: true` to a
+  backfill phase.
+
+  Phase edge-claim-backfill (2026-11-04) re-read each untagged empirical edge against a
+  cited source. It tagged each one, and every tag names a catalog entry. Edges whose source
+  did not bear them out were corrected rather than tagged:
+  - two floor passages that wrongly carried a member's taken-by edge;
+  - one sponsor's yea vote that had been typed taken-by;
+  - two cross-references edges to RC 3129.01, a definitional dependency rather than a
+    citation.
+  Most edges are verified. A few are inference where the source does not name the entity:
+  - the State Medical Board as "the applicable professional licensing board";
+  - ODH as the promulgator of chapter-3701 rules.
+  After the backfill no empirical edge lacks a standing.
+
+  The elector's instruction for the run ("Continue", 2026-11-04) took up the stated
+  follow-up: "Once that's done we can make tags required."
+decision: |
+  universal.yml sets `edge_claims.required: true`. The structural list is unchanged.
+
+  From here, `edge-untagged` warns on any edge whose relationship is not in `structural`
+  and that spells no standing.
+rationale: |
+  **The gate now costs nothing and catches drift.** With every empirical edge tagged, the
+  check starts silent. Any warning it raises is a new edge written without a standing,
+  which is exactly the defect the tags exist to prevent. Before the backfill, the same
+  warning would have meant 230 old edges and nothing new.
+
+  **It warns; it does not gate.** `edge-untagged` is a Warn in the prelude, so CI does not
+  fail on it. A warning in `graph-check` output is still read before every commit. That
+  is the right weight for an edge that is probably correct but has not said how it is
+  known.
+
+  **The structural list is not widened to make the gate quiet.** Every edge outside the
+  list was tagged from a source, not exempted by being declared bookkeeping.

@@ -199,7 +199,7 @@ Sorted by: kind, then alphabetically.
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 5 | 4v / 0i / 1o | 34 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 5v / 3i / 0o | 30 |
-| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 7v / 1i / 1o | 86 |
+| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 9v / 2i / 2o | 93 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 1v / 1i / 0o | 16 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 22 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 23 |

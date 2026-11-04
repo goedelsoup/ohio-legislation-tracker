@@ -1,0 +1,36 @@
+class: committee
+label: House Finance Committee (136th GA)
+description: |
+  The House standing committee that handled [HB 96](../bill/hb-96-136th.yml), the operating
+  budget: referred 2/12/2025 and reported 4/8/2025 ([verified] —
+  [HB 96 status](../../catalog/ohiohouse-136-hb96-status.md)). It holds
+  [HB 583](../bill/hb-583-136th.yml), the database-filtering bill,
+  [referred 11/12/2025](../legislative-action/hb-583-house-referral-2025-11-12.yml), with
+  one sponsor hearing and no vote ([verified] — [HB 583 status](../../catalog/ohiohouse-136-hb583-status.md)).
+
+  The roster as of November 4, 2026 ([verified] —
+  [committee page](../../catalog/ohiohouse-136-cmte-finance.md)):
+  - **Officers:** [Brian Stewart](../legislator/brian-stewart.yml) (District 12, R) chairs it,
+    Michael D. Dovilla (17, R) is vice chair and Bride Rose Sweeney (16, D) is ranking member.
+  - **Size:** 30 members, 20 Republican and 10 Democratic.
+
+  **HB 583 in this committee.** The sponsor [Kevin Ritter](../legislator/kevin-ritter.yml) is a
+  member. At the sponsor hearing two members pressed him ([verified] —
+  [OCJ/HCP](../../catalog/hcp-2026-03-hb583-online-resources.md)):
+  - **Sweeney,** the ranking member, questioned the obscenity definition and tied the bill
+    to HB 96's vetoed library provision.
+  - **Jamie Callender (R)** warned it could block health research.
+  A Republican member's doubts and the ranking member's opposition in the chair's own
+  committee are consistent with its stall, but no source gives a reason [inference].
+
+  Other seeded members: [Adam Bird](../legislator/adam-bird.yml),
+  [Jim Thomas](../legislator/jim-thomas.yml), [Josh Williams](../legislator/josh-williams.yml)
+  and [Tom Young](../legislator/tom-young.yml).
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

@@ -1,0 +1,22 @@
+class: legislator
+label: Sen. Theresa Gavarone
+description: |
+  Republican Ohio Senator from the 2nd District. She chairs the
+  [Senate Judiciary Committee](../committee/senate-judiciary-136th.yml) as of November 4,
+  2026 ([verified] — [roster](../../catalog/ohiosenate-136-cmte-judiciary.md)), which holds
+  [HB 249](../bill/hb-249-136th.yml). She cosponsored [SB 34](../bill/sb-34-136th.yml)
+  and voted for it ([verified] — [SB 34 status](../../catalog/ohiohouse-136-sb34-status.md),
+  [votes](../../catalog/ohiohouse-136-sb34-votes.md)).
+properties:
+  chamber: senate
+  district: 2
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/senate-judiciary-136th.yml
+    relationship: chairs
+  - target: ../committee/senate-judiciary-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

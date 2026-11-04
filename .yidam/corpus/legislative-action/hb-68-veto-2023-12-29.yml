@@ -13,8 +13,8 @@ description: |
   is not a class in this corpus (see the ontology decision).
 
   It was a full veto, not a line-item one, so it struck every change in the enrolled
-  version. It carries a `vetoes` edge to both code-changes even though the stated objection
-  reached only one of them.
+  version. It carries a `vetoes` edge to all nine of HB 68's code-changes even though the
+  stated objection reached only the medical-care provisions.
 properties:
   action_type: vetoed
   action_date: 2023-12-29
@@ -24,6 +24,20 @@ links:
   - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
     relationship: vetoes
   - target: ../code-change/hb-68-enrolled-enacts-3313-5320.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3109-054.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3129-01.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3129-03.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3129-04.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3129-05.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3129-06.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3345-562.yml
     relationship: vetoes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

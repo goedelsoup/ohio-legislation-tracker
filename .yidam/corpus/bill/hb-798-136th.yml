@@ -1,0 +1,59 @@
+class: bill
+label: HB 798 (136th GA) — Privacy Protection Act
+description: |
+  House Bill 798 of the 136th General Assembly was introduced March 31, 2026 by Rep.
+  [Josh Williams](../legislator/josh-williams.yml), its sole sponsor. It was referred to
+  [House Judiciary](../committee/house-judiciary-136th.yml) on
+  [May 13, 2026](../legislative-action/hb-798-house-referral-2026-05-13.yml). No later action is
+  listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb798-status.md)). It has no cosponsors, and LIS flags
+  its local impact as "No - Minimal cost" ([verified] —
+  [LIS record](../../catalog/lis-136-hb798-api-record.md)).
+
+  **It would carry RC [9.05](../code-section/rc-9-05.yml) into the statutes that use sex.**
+  Each piece points at 9.05's definitions ([verified] —
+  [introduced text](../../catalog/lis-136-hb798-00-in.md); see
+  [the version](../bill-version/hb-798-as-introduced.yml)):
+  - **Facilities.** It extends single-sex designation from schools and colleges (3319.90,
+    3345.90) to government buildings, prisons, juvenile detention and funded domestic-violence
+    shelters (new 9.071). It also reaches every public place and workplace except those of
+    nonprofit and religious entities (new 3755.01 to 3755.03). The school and college sections
+    gain private suits.
+  - **Birth certificates.** A birth certificate's sex could be amended only on an Ohio court's
+    order, on clear and convincing evidence that it was misrecorded when first filed (new
+    3705.22(G)). Death records get the same rule.
+  - **Driver's licenses.** "Sex" in the license chapters 4506 and 4507 would take 9.05's
+    meaning.
+
+  **Why it matters now.** Taken together, the license and birth-certificate provisions would
+  close the route the BMV opened in August 2026. The
+  [BMV now requires an amended birth certificate](../impact/license-sex-marker-requires-amended-birth-certificate.yml)
+  to change a license's sex, and HB 798 would bar amending a birth certificate's sex to reflect
+  a change. A license's sex marker would then follow sex as recorded at birth, with no
+  administrative or judicial way around it [inference]. As introduced, though, the bill has had
+  no hearing in the five and a half months since referral. It dies with the 136th General
+  Assembly on December 31, 2026 unless it passes [inference].
+
+  The Buckeye Flame also reports name and pronoun limits for school staff and a ban on changing
+  sex on marriage and divorce documents ([verified] that it says so —
+  [The Buckeye Flame](../../catalog/buckeyeflame-2026-03-31-hb-798.md)). Those provisions are
+  not read here [open].
+properties:
+  number: HB 798
+  measure_type: bill
+  originating_chamber: house
+  short_title: Privacy Protection Act
+  introduced: 2026-03-31
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb798-status
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

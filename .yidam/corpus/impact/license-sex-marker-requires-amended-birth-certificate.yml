@@ -34,10 +34,10 @@ description: |
   - How many people the form served each year.
   - Whether licenses already changed under the form stay as issued.
   - Whether ODH and the probate courts will go on issuing amended birth certificates under
-    9.05. HB 798, introduced March 31, 2026, would ban sex-marker changes on birth and death
-    certificates. The report on it is
-    [The Buckeye Flame](../../catalog/buckeyeflame-2026-03-31-hb-798.md), and the bill text is
-    not read here.
+    9.05. [HB 798](../bill/hb-798-136th.yml), in committee, would allow a birth certificate's
+    sex to be amended only to correct an error made at birth. It would also give "sex" in the
+    license chapters 9.05's meaning ([verified] —
+    [introduced text](../../catalog/lis-136-hb798-00-in.md)).
   - Whether the threatened court challenge is filed.
 properties:
   affected: transgender Ohioans seeking a driver's license, ID card or driving record that shows a changed sex

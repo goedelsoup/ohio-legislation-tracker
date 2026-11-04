@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 798 referred to House Judiciary, 2026-05-13
+description: |
+  Referred to the House Judiciary Committee six weeks after introduction ([verified] —
+  [status](../../catalog/ohiohouse-136-hb798-status.md)). It is the last action listed as of
+  2026-11-04. The sponsor, [Josh Williams](../legislator/josh-williams.yml), sits on the
+  committee ([verified] — [roster](../../catalog/ohiohouse-136-cmte-judiciary.md)).
+properties:
+  action_type: referred
+  action_date: 2026-05-13
+links:
+  - target: ../bill/hb-798-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb798-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

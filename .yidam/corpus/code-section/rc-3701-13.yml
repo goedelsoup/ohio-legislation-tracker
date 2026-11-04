@@ -1,17 +1,35 @@
 class: code-section
 label: RC 3701.13 — Department of Health powers
 description: |
-  The general grant of authority to the Ohio Department of Health, including supervision of
-  matters relating to the public's health and the power to make rules [inference]. Its text
-  has not been fetched. It is in the corpus because both ODH rules on gender-reassignment
-  surgery for minors cite it as authority and as the section they amplify ([verified] —
+  Department of health — powers. Effective October 13, 2021, as last amended by HB 244 of
+  the 134th General Assembly ([verified] — [RC 3701.13](../../catalog/orc-3701-13.md)). It
+  gives the Ohio Department of Health "supervision of all matters relating to the
+  preservation of the life and health of the people" ((B)(1)). Its rulemaking grants are
+  narrower:
+  - (C), "Subject to section 101.36", for "preventing the spread of contagious or
+    infectious diseases";
+  - (D), for fluoroscopes, the conveyance of human remains, and "such other sanitary
+    matters as are best controlled by a general rule" [verified].
+  It says nothing expressly about surgery or the medical treatment of minors [verified].
+
+  It is in the corpus because both ODH rules on gender-reassignment surgery for minors cite
+  it as authority and as the section they amplify ([verified] —
   [OAC 3701-59-06](../../catalog/oac-3701-59-06.md),
-  [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)). The rules therefore restrict surgery for
-  minors under general health authority, independent of HB 68. Were RC 3129.02 struck down,
-  the surgery restriction would plausibly survive in rule [inference].
+  [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)). Neither rule rests on 3701.13 alone.
+  3701-59-06 also cites RC 3722.06 and 3701-83-60 cites RC 3702.30 [verified], both
+  facility-licensing statutes [inference].
+
+  **What that means for the rules.** Were RC 3129.02 struck down, the surgery restriction
+  would survive in rule only if the facility-licensing and general-supervision grants
+  carry it. 3701.13's express rulemaking reaches contagious disease and "sanitary matters",
+  which a surgical-age rule fits poorly [inference]. Earlier the corpus said the rules would
+  "plausibly survive". That now reads as resting mainly on the licensing statutes, not on
+  3701.13 [inference]. Whether any court has tested the rules' authority is [open].
 properties:
   section_number: "3701.13"
   chapter: "3701"
+  heading: "Department of health - powers"
+  current_as_of: 2026-11-04
 links:
   - target: ../issue-area/health-care.yml
     relationship: concerns

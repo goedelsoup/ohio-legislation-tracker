@@ -3,8 +3,9 @@ label: Health Care
 description: |
   Medical care, its regulation, and who may provide or receive it. In this corpus that means
   two layers of law. One is the statutory prohibition on gender-transition services for
-  minors (RC 3129.02). The other is the Department of Health's general rulemaking authority
-  (RC 3701.13), under which it adopted a parallel surgery restriction. The two can diverge
+  minors (RC 3129.02). The other is the Department of Health's rules, which adopt a parallel
+  surgery restriction on the authority of RC 3701.13 and facility-licensing statutes
+  ([verified] — [RC 3701.13](../../catalog/orc-3701-13.md); see the rules). The two can diverge
   in litigation, so both are tracked [inference].
 links:
   - target: ../code-section/rc-3129-02.yml

@@ -8,6 +8,16 @@ description: |
   minors seeking such care and for their families. They must travel out of state or forgo it
   [inference]. The population size, and how many minors were already in treatment, are
   not established [open].
+
+  **No federal equal-protection remedy.** On June 18, 2025 the U.S. Supreme Court upheld
+  Tennessee's materially similar ban. It held that a ban on puberty blockers and hormones
+  for minors' gender transition classifies by age and medical use, not by sex or
+  transgender status, and it survives rational-basis review ([verified] —
+  [Skrmetti](../../catalog/scotus-605-us-495-us-v-skrmetti.md)). RC 3129.02(A)(2) draws the
+  same line, so a Fourteenth Amendment equal-protection claim against it would likely fail
+  [inference]. Skrmetti decided neither a parental-rights due-process claim nor any
+  state-constitutional claim. That leaves the burden contestable only under the Ohio
+  Constitution, as in [Moe v. Yost](../challenge/moe-v-yost.yml) [inference].
 properties:
   affected: transgender minors in Ohio seeking puberty blockers, cross-sex hormones, or gender reassignment surgery; their parents and physicians
   direction: burden

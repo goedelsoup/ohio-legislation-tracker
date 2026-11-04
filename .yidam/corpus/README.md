@@ -25,8 +25,10 @@ Sorted by: kind, then alphabetically.
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 12v / 1i / 0o | 92 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 5v / 5i / 2o | 89 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 7v / 4i / 1o | 72 |
+| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 3v / 0i / 1o | 49 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 54 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
+| [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 4v / 1i / 0o | 63 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | 30 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
@@ -43,6 +45,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-passed-senate.yml](bill-version/sb-1-as-passed-senate.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
+| [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | 19 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 16v / 6i / 2o | 121 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 36 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | 16 |
@@ -106,6 +109,8 @@ Sorted by: kind, then alphabetically.
 | [sb-1-enrolled-enacts-3345-591.yml](code-change/sb-1-enrolled-enacts-3345-591.yml) | code-change | SB 1 As Enrolled enacts RC 3345.591 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-enrolled-enacts-3345-80.yml](code-change/sb-1-enrolled-enacts-3345-80.yml) | code-change | SB 1 As Enrolled enacts RC 3345.80 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | 15 |
+| [sb-104-house-passed-enacts-3319-90.yml](code-change/sb-104-house-passed-enacts-3319-90.yml) | code-change | SB 104 (135th) enacts RC 3319.90 | 3 | 1v / 0i / 0o | 15 |
+| [sb-104-house-passed-enacts-3345-90.yml](code-change/sb-104-house-passed-enacts-3345-90.yml) | code-change | SB 104 (135th) enacts RC 3345.90 | 3 | 1v / 0i / 0o | 15 |
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 28 |
 | [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 2v / 1i / 0o | 30 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 3 | 3v / 0i / 0o | 30 |
@@ -115,7 +120,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 3v / 1i / 0o | 30 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | 35 |
-| [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 3v / 0i / 0o | 24 |
+| [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | 25 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3335-09.yml](code-section/rc-3335-09.yml) | code-section | RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction | 2 | 1v / 0i / 0o | 15 |
@@ -141,7 +146,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 2v / 0i / 0o | 18 |
 | [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | 14 |
-| [rc-3345-90.yml](code-section/rc-3345-90.yml) | code-section | RC 3345.90 — Single-sex facilities and accommodations (higher education) | 2 | 2v / 0i / 0o | 21 |
+| [rc-3345-90.yml](code-section/rc-3345-90.yml) | code-section | RC 3345.90 — Single-sex facilities and accommodations (higher education) | 2 | 3v / 0i / 0o | 22 |
 | [rc-3350-10.yml](code-section/rc-3350-10.yml) | code-section | RC 3350.10 — Northeast Ohio medical university | 2 | 1v / 0i / 0o | 15 |
 | [rc-3352-01.yml](code-section/rc-3352-01.yml) | code-section | RC 3352.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3356-01.yml](code-section/rc-3356-01.yml) | code-section | RC 3356.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
@@ -211,6 +216,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
+| [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 4 | 2v / 0i / 0o | 25 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 4 | 4v / 1i / 0o | 25 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 4 | 4v / 2i / 0o | 33 |

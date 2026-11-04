@@ -1,0 +1,15 @@
+class: bill-version
+label: SB 34 (136th) — As Introduced
+description: |
+  It enacts 3313.802. Every school board would display at least one of nine "historical
+  educational documents" in each classroom by July 1, 2026, with no limit on grade or
+  subject. Funding is by donation only ([verified] —
+  [As Introduced](../../catalog/lis-136-sb34-00-in.md)).
+properties:
+  version_label: As Introduced
+  version_date: 2025-01-28
+links:
+  - target: ../bill/sb-34-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

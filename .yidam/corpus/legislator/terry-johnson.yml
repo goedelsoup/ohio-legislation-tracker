@@ -1,0 +1,16 @@
+class: legislator
+label: Sen. Terry Johnson
+description: |
+  Ohio Senator for the 14th District, who testified as sponsor of
+  [SB 34](../bill/sb-34-136th.yml) on February 11, 2025 ([verified] —
+  [committee page](../../catalog/ohiohouse-136-sb34-committee.md)). He is SB 34's primary
+  sponsor ([verified] — [status](../../catalog/ohiohouse-136-sb34-status.md)). His party is
+  not marked on the pages read [open].
+properties:
+  chamber: senate
+  district: 14
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

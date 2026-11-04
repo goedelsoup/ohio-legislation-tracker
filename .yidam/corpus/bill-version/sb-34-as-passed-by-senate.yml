@@ -1,0 +1,16 @@
+class: bill-version
+label: SB 34 (136th) — As Passed by the Senate (Sub.)
+description: |
+  The substitute the Senate passed 23–10 on November 19, 2025. Its 3313.802 limits the
+  display duty to grades 4–12 history and social-studies classrooms. It requires at least
+  four of the nine "founding documents", and binds only districts that receive donated
+  funds or displays ([verified] — [As Passed](../../catalog/lis-136-sb34-02-ps.md)). This is
+  the current version ([verified] — [bill page](../../catalog/ohiohouse-136-sb34.md)).
+properties:
+  version_label: As Passed by the Senate
+  version_date: 2025-11-19
+links:
+  - target: ../bill/sb-34-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

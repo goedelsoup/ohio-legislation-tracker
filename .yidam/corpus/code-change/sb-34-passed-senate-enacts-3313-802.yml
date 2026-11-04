@@ -1,0 +1,15 @@
+class: code-change
+label: SB 34 (136th) As Passed by the Senate enacts RC 3313.802
+description: |
+  Enacts the display duty as the Senate narrowed it: grades 4–12 history and social-studies
+  classrooms, at least four documents, and only districts that receive donations
+  ([verified] — [As Passed](../../catalog/lis-136-sb34-02-ps.md)). Pending in the House.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-34-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-802.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

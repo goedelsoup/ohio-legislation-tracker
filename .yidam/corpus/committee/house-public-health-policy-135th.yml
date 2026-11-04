@@ -3,8 +3,26 @@ label: House Public Health Policy Committee (135th GA)
 description: |
   The House standing committee that heard HB 68. HB 68 was referred to it on February 28,
   2023, and it reported the bill 7–6 on June 14, 2023 ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). The
-  one-vote margin is the closest of HB 68's recorded votes. Its chair and roster have not
-  been read [open].
+  one-vote margin is the closest of HB 68's recorded votes.
+
+  **Officers.** When HB 68 was heard, Scott Lipps chaired the committee,
+  [Brian Stewart](../legislator/brian-stewart.yml) was vice chair and Beth Liston was ranking
+  member ([verified] — [testimony salutation, 5/24/2023](../../catalog/lis-135-hb68-testimony-plotnick-2023-05-24.md)).
+  On May 1, 2024, Speaker Stephens removed Lipps as chair and member. Lipps was one of six
+  Republican chairs removed after donating to primary challengers of Stephens's supporters
+  ([verified] — [WOUB](../../catalog/woub-2024-05-02-speaker-removes-chairs.md)).
+
+  **The 7–6 report by name** ([verified] — [House Journal 6/14/2023](../../catalog/lis-135-journal-h-2023-06-14.md)):
+  - **Yes (7):** Lipps, Stewart, [Bird](../legislator/adam-bird.yml), Demetriou, Holmes,
+    [King](../legislator/angela-king.yml) and Lorenz.
+  - **No (6):** Liston, Abdullahi, Baker, Grim, Skindell and Andrea White.
+
+  Andrea White is listed as a Republican (District 36) on the 136th House Finance roster
+  ([verified] — [roster](../../catalog/ohiohouse-136-cmte-finance.md)). That she was also a
+  Republican in the 135th is an [inference] from her holding the same seat. If so, the
+  report carried with a Republican voting no, and the margin was one vote. The journal also
+  records the Minority Leader swapping Rep. Skindell in for Rep. Somani effective June 13,
+  2023, the day before the vote [verified]. Why the swap was made is [open].
 properties:
   chamber: house
   committee_type: standing

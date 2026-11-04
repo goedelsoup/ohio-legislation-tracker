@@ -13,9 +13,22 @@ description: |
     objection.
 
   The House override was [July 21](hb-96-house-override-2025-07-21.yml). With both chambers
-  having acted, item 66's provisions became law [inference]; their effective date has not
-  been read [open]. Whether the tabled items were ever taken up again has not been checked
-  [open]. Until they are, item 8's veto stands.
+  having acted, item 66 became law. It took effect
+  [December 30, 2025](hb-96-item-66-effective-2025-12-30.yml) ([verified] —
+  [OSBA](../../catalog/osba-2025-09-29-facts-flash.md)).
+
+  The tabled items have not been taken up again. As of November 4, 2026 the House status
+  table lists no override after this one ([verified] —
+  [status](../../catalog/ohiohouse-136-hb96-status.md)). The Senate had billed this as the
+  "First of Several Potential Veto Overrides" ([verified] —
+  [Senate](../../catalog/ohiosenate-2025-10-01-veto-override-release.md)). Speaker Huffman
+  said he intended to call votes on the remaining property-tax items ([verified] —
+  [Statehouse News](../../catalog/statenews-2025-10-01-senate-overrides-levies.md)). Thirteen
+  months on, none has followed [verified].
+
+  An override is possible at any time before the 136th General Assembly ends on December
+  31, 2026 [inference]. Until one happens, item 8's veto stands, and with it the
+  Chancellor-only reading of the SB 1 compliance determination [inference].
 properties:
   action_type: override
   action_date: 2025-10-01

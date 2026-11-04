@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 190 of the 136th GA"
-description: Draft.
+description: "LIS committee-meeting list for HB 190: one House Education meeting, April 29, 2025, chaired by Sarah Fowler Arthur."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb190/meetings/
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 190 (136th GA), read 2026-11-04. It holds one meeting: House Education, 2025-04-29 at 14:30 in Room 121, chair Sarah Fowler Arthur, not canceled. No other meeting is listed.

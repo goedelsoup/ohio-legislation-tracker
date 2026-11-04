@@ -1,10 +1,9 @@
 ---
 name: "Ohio House, HB 190 (136th GA) status"
-description: Draft.
+description: "Ohio House status page for HB 190: introduced 3/24/2025, referred to House Education 3/26/2025, no later action. Sponsors Newman (HD80) and Williams (HD44)."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb190/status
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio House status history for H.B. 190, read 2026-11-04:
+- 3/24/2025: Introduced.
+- 3/26/2025: Referred to the Education committee.
+
+No later action is listed. The primary sponsors are Johnathan Newman (District 80, R) and Josh Williams (District 44, R); the cosponsors are Gary Click, Levi Dean, Jennifer Gross and Diane Mullins.

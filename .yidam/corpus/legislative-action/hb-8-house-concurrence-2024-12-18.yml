@@ -1,0 +1,34 @@
+class: legislative-action
+label: HB 8 House concurrence in Senate amendments, 2024-12-18
+description: |
+  The House concurred in the Senate amendments to Sub. HB 8, 57–31, on Rep. Oelslager's
+  motion for immediate consideration ([verified] —
+  [House Journal](../../catalog/lis-135-journal-h-2024-12-18.md)).
+  - **Yeas include:** [Bird](../legislator/adam-bird.yml),
+    [Click](../legislator/gary-click.yml), [Fowler Arthur](../legislator/sarah-fowler-arthur.yml),
+    [King](../legislator/angela-king.yml), [Powell](../legislator/jena-powell.yml),
+    [Stewart](../legislator/brian-stewart.yml), [Jim Thomas](../legislator/jim-thomas.yml),
+    [Josh Williams](../legislator/josh-williams.yml) and Speaker Stephens [verified].
+  - **Nays include:** [Darnell Brewer](../legislator/darnell-brewer.yml), and two Republicans
+    this corpus has identified elsewhere: [Gayle Manning](../legislator/gayle-manning.yml)
+    and Andrea White [verified].
+
+  Each has broken with her party on a related bill before. Manning voted against reporting
+  [HB 6](../bill/hb-6-135th.yml) in Higher Education, and White against reporting
+  [HB 68](../bill/hb-68-135th.yml) in Public Health Policy ([verified] — see their nodes and
+  [the committee](../committee/house-public-health-policy-135th.yml)). That points to a small,
+  recurring Republican dissent on these bills [inference]. The vote produced the text that
+  became [As Enrolled](../bill-version/hb-8-as-enrolled.yml) [inference].
+properties:
+  action_type: concurred
+  action_date: 2024-12-18
+  yeas: 57
+  nays: 31
+  journal_ref: House Journal, Dec. 18, 2024, p. 2436
+links:
+  - target: ../bill/hb-8-135th.yml
+    relationship: acts-on
+  - target: ../bill-version/hb-8-as-enrolled.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

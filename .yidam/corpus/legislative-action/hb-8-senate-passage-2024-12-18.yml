@@ -1,0 +1,24 @@
+class: legislative-action
+label: HB 8 passed by the Senate, 2024-12-18
+description: |
+  The Senate passed Sub. HB 8, 24–7 ([verified] —
+  [Senate Journal](../../catalog/lis-135-journal-s-2024-12-18.md)). The nays were Antonio,
+  Blessing, Craig, DeMora, Ingram, Smith and Sykes [verified]. Blessing is the one Republican
+  among them ([verified] — [Buckeye Flame](../../catalog/buckeyeflame-2024-12-18-hb8-clears-senate.md)).
+  The yeas include [Brenner](../legislator/andrew-brenner.yml),
+  [Cirino](../legislator/jerry-cirino.yml), [Roegner](../legislator/kristina-roegner.yml),
+  [Gavarone](../legislator/theresa-gavarone.yml) and
+  [Terry Johnson](../legislator/terry-johnson.yml) [verified]. The Senate had amended the
+  bill, so it returned to the House
+  ([concurrence](hb-8-house-concurrence-2024-12-18.yml)).
+properties:
+  action_type: passed
+  action_date: 2024-12-18
+  yeas: 24
+  nays: 7
+  journal_ref: Senate Journal, Dec. 18, 2024, p. 2163
+links:
+  - target: ../bill/hb-8-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -22,14 +22,14 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 3v / 0i / 1o | 54 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 4v / 0i / 0o | 58 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
 | [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-as-passed-senate.yml](bill-version/hb-68-as-passed-senate.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-as-reported-house-committee.yml](bill-version/hb-68-as-reported-house-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by House Public Health Policy | 3 | 1v / 0i / 0o | 19 |
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | 19 |
-| [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 0i / 0o | 22 |
+| [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 1i / 0o | 24 |
 | [sb-1-as-introduced.yml](bill-version/sb-1-as-introduced.yml) | bill-version | SB 1 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 14 |
 | [sb-1-as-passed-house.yml](bill-version/sb-1-as-passed-house.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-as-passed-senate.yml](bill-version/sb-1-as-passed-senate.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
@@ -45,7 +45,21 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 1v / 1i / 0o | 17 |
 | [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 1v / 0i / 0o | 16 |
+| [sb-1-enrolled-amends-3335-02.yml](code-change/sb-1-enrolled-amends-3335-02.yml) | code-change | SB 1 As Enrolled amends RC 3335.02 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3335-09.yml](code-change/sb-1-enrolled-amends-3335-09.yml) | code-change | SB 1 As Enrolled amends RC 3335.09 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3337-01.yml](code-change/sb-1-enrolled-amends-3337-01.yml) | code-change | SB 1 As Enrolled amends RC 3337.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3339-01.yml](code-change/sb-1-enrolled-amends-3339-01.yml) | code-change | SB 1 As Enrolled amends RC 3339.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3341-02.yml](code-change/sb-1-enrolled-amends-3341-02.yml) | code-change | SB 1 As Enrolled amends RC 3341.02 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3343-02.yml](code-change/sb-1-enrolled-amends-3343-02.yml) | code-change | SB 1 As Enrolled amends RC 3343.02 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3344-01.yml](code-change/sb-1-enrolled-amends-3344-01.yml) | code-change | SB 1 As Enrolled amends RC 3344.01 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-3345-45.yml](code-change/sb-1-enrolled-amends-3345-45.yml) | code-change | SB 1 As Enrolled amends RC 3345.45 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3350-10.yml](code-change/sb-1-enrolled-amends-3350-10.yml) | code-change | SB 1 As Enrolled amends RC 3350.10 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3352-01.yml](code-change/sb-1-enrolled-amends-3352-01.yml) | code-change | SB 1 As Enrolled amends RC 3352.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3356-01.yml](code-change/sb-1-enrolled-amends-3356-01.yml) | code-change | SB 1 As Enrolled amends RC 3356.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3359-01.yml](code-change/sb-1-enrolled-amends-3359-01.yml) | code-change | SB 1 As Enrolled amends RC 3359.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3361-01.yml](code-change/sb-1-enrolled-amends-3361-01.yml) | code-change | SB 1 As Enrolled amends RC 3361.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3362-01.yml](code-change/sb-1-enrolled-amends-3362-01.yml) | code-change | SB 1 As Enrolled amends RC 3362.01 | 3 | 2v / 0i / 0o | 15 |
+| [sb-1-enrolled-amends-3364-01.yml](code-change/sb-1-enrolled-amends-3364-01.yml) | code-change | SB 1 As Enrolled amends RC 3364.01 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-4117-14.yml](code-change/sb-1-enrolled-amends-4117-14.yml) | code-change | SB 1 As Enrolled amends RC 4117.14 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-4117-15.yml](code-change/sb-1-enrolled-amends-4117-15.yml) | code-change | SB 1 As Enrolled amends RC 4117.15 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-enacts-3333-045.yml](code-change/sb-1-enrolled-enacts-3333-045.yml) | code-change | SB 1 As Enrolled enacts RC 3333.045 | 3 | 1v / 1i / 0o | 17 |
@@ -73,6 +87,13 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 2v / 0i / 0o | 24 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
+| [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3335-09.yml](code-section/rc-3335-09.yml) | code-section | RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction | 2 | 1v / 0i / 0o | 15 |
+| [rc-3337-01.yml](code-section/rc-3337-01.yml) | code-section | RC 3337.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3339-01.yml](code-section/rc-3339-01.yml) | code-section | RC 3339.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3341-02.yml](code-section/rc-3341-02.yml) | code-section | RC 3341.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3343-02.yml](code-section/rc-3343-02.yml) | code-section | RC 3343.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3344-01.yml](code-section/rc-3344-01.yml) | code-section | RC 3344.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3345-0216.yml](code-section/rc-3345-0216.yml) | code-section | RC 3345.0216 — Statements of commitment | 2 | 1v / 0i / 0o | 14 |
 | [rc-3345-0217.yml](code-section/rc-3345-0217.yml) | code-section | RC 3345.0217 — Policy on diversity, equity, and inclusion and other concepts | 2 | 2v / 0i / 0o | 19 |
 | [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | 18 |
@@ -90,6 +111,13 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 1v / 0i / 0o | 14 |
 | [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | 14 |
+| [rc-3350-10.yml](code-section/rc-3350-10.yml) | code-section | RC 3350.10 — Northeast Ohio medical university | 2 | 1v / 0i / 0o | 15 |
+| [rc-3352-01.yml](code-section/rc-3352-01.yml) | code-section | RC 3352.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3356-01.yml](code-section/rc-3356-01.yml) | code-section | RC 3356.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3359-01.yml](code-section/rc-3359-01.yml) | code-section | RC 3359.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3361-01.yml](code-section/rc-3361-01.yml) | code-section | RC 3361.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3362-01.yml](code-section/rc-3362-01.yml) | code-section | RC 3362.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
+| [rc-3364-01.yml](code-section/rc-3364-01.yml) | code-section | RC 3364.01 — University of Toledo - board of trustees | 2 | 1v / 0i / 0o | 15 |
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 1v / 2i / 0o | 19 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
@@ -101,7 +129,7 @@ Sorted by: kind, then alphabetically.
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 0v / 2i / 0o | 15 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 1v / 1i / 0o | 21 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 1v / 1i / 2o | 21 |
-| [education.yml](issue-area/education.yml) | issue-area | Education | 18 | — | 44 |
+| [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | 72 |
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 0v / 1i / 0o | 25 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | 22 |

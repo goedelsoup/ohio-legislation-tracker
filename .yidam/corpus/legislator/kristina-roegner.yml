@@ -1,0 +1,27 @@
+class: legislator
+label: Sen. Kristina Roegner
+description: |
+  Republican member of the Ohio Senate from the 27th District, of Hudson ([verified] —
+  [roster](../../catalog/ohiosenate-136-cmte-higher-education.md);
+  [Ohio Capital Journal](../../catalog/ocj-2025-02-11-sb1-800-testimony.md)).
+
+  She chaired the [Senate Higher Education Committee](../committee/senate-higher-education-136th.yml)
+  while it heard SB 1. "Chair Roegner" called the first hearing on January 29, 2025 and signed
+  the minutes as chair ([verified] — [minutes](../../catalog/lis-136-cmte-s-higher-ed-2025-01-29-minutes.md)).
+  The press named her chair at the February 11 hearing ([verified] — Ohio Capital Journal).
+  She submitted the committee's February 12 report and voted yes ([verified] —
+  [journal](../../catalog/lis-136-journal-s-2025-02-12.md)).
+
+  By November 2026 she is the committee's vice chair, under Chair Jane Timken ([verified] —
+  roster). When and why the chair changed has not been read [open].
+properties:
+  chamber: senate
+  district: 27
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/senate-higher-education-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

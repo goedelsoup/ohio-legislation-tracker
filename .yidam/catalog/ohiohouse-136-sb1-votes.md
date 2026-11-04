@@ -2,7 +2,6 @@
 name: Ohio House — SB 1 (136th GA) votes tab
 description: The votes table for SB 1 of the 136th GA on ohiohouse.gov.
 type: document
-obtained: false
 retrieved: 2026-11-04
 ttl_days: 30
 location:
@@ -16,4 +15,9 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+Ohio House votes tab for SB 1 (136th GA), with a roll-call breakdown for each vote:
+- 2/12/2025, Senate committee: favorable passage 5–2
+- 2/12/2025, Senate: passed 21–11
+- 3/19/2025, House committee: favorable passage 9–4
+- 3/19/2025, House: passed 59–34
+- 3/26/2025, Senate: passed 20–11 (concurrence)

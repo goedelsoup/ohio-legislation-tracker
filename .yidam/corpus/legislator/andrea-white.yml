@@ -1,0 +1,36 @@
+class: legislator
+label: Rep. Andrea White
+description: |
+  Republican member of the Ohio House for the 36th District, from Kettering ([verified] —
+  [member page](../../catalog/ohiohouse-member-andrea-white.md)). She sat in the 135th and sits
+  in the 136th, on House Finance ([verified] —
+  [136th Finance roster](../../catalog/ohiohouse-136-cmte-finance.md)).
+
+  Her votes on the bills this corpus tracks split between committee and floor:
+  - **HB 68 in committee:** she voted no on the 7–6 report out of
+    [House Public Health Policy](../committee/house-public-health-policy-135th.yml) on June 14,
+    2023 ([verified] — [House Journal](../../catalog/lis-135-journal-h-2023-06-14.md)).
+  - **HB 68 on the floor:** she voted yes on House passage on 6/21/2023, on concurrence on
+    12/13/2023 and on the [override](../legislative-action/hb-68-house-override-2024-01-10.yml)
+    on 1/10/2024 ([verified] — [votes](../../catalog/ohiohouse-135-hb68-votes.md)).
+  - **HB 8:** she voted no on the House's
+    [concurrence](../legislative-action/hb-8-house-concurrence-2024-12-18.yml) on December 18,
+    2024 ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-12-18.md)).
+
+  So her committee no on HB 68 did not carry to the floor. Why she voted against the
+  committee report and then for the bill is [open]; no read source gives her reasons.
+properties:
+  chamber: house
+  district: 36
+  party: republican
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/house-public-health-policy-135th.yml
+    relationship: member-of
+  - target: ../committee/house-finance-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

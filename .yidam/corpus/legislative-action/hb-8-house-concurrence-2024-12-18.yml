@@ -11,13 +11,13 @@ description: |
     [Josh Williams](../legislator/josh-williams.yml) and Speaker Stephens [verified].
   - **Nays include:** [Darnell Brewer](../legislator/darnell-brewer.yml), and two Republicans
     this corpus has identified elsewhere: [Gayle Manning](../legislator/gayle-manning.yml)
-    and Andrea White [verified].
+    and [Andrea White](../legislator/andrea-white.yml) [verified].
 
-  Each has broken with her party on a related bill before. Manning voted against reporting
-  [HB 6](../bill/hb-6-135th.yml) in Higher Education, and White against reporting
-  [HB 68](../bill/hb-68-135th.yml) in Public Health Policy ([verified] — see their nodes and
-  [the committee](../committee/house-public-health-policy-135th.yml)). That points to a small,
-  recurring Republican dissent on these bills [inference]. The vote produced the text that
+  Each had voted against her party on a related bill in committee. Manning voted against
+  reporting [HB 6](../bill/hb-6-135th.yml) in Higher Education, and White against reporting
+  [HB 68](../bill/hb-68-135th.yml) in Public Health Policy ([verified] — see their nodes).
+  White nonetheless voted for HB 68 on the floor, so a committee no does not predict a floor
+  no. These two votes are not evidence of a consistent bloc [inference]. The vote produced the text that
   became [As Enrolled](../bill-version/hb-8-as-enrolled.yml) [inference].
 properties:
   action_type: concurred

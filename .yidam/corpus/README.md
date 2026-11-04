@@ -46,7 +46,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | 19 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 16v / 6i / 2o | 121 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 18v / 7i / 3o | 132 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 36 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | 16 |
 | [hb-327-introduced-repeals-3129-01.yml](code-change/hb-327-introduced-repeals-3129-01.yml) | code-change | HB 327 As Introduced repeals RC 3129.01 (proposed) | 3 | 2v / 0i / 0o | 16 |
@@ -230,7 +230,7 @@ Sorted by: kind, then alphabetically.
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 3 | 6v / 0i / 0o | 29 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 5 | 6v / 0i / 0o | 38 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
-| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 5v / 3i / 0o | 30 |
+| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 7v / 5i / 1o | 43 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 9v / 2i / 2o | 93 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 1v / 1i / 0o | 16 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 22 |

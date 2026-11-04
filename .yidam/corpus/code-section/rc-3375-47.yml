@@ -1,0 +1,36 @@
+class: code-section
+label: RC 3375.47 — Library placement of sexual-orientation and gender-identity material (vetoed; never codified)
+description: |
+  A section that [HB 96](../bill/hb-96-136th.yml) would have enacted, and that does not
+  exist. The enrolled text read in full: "A public library created under Chapter 3375. of the
+  Revised Code shall place material related to sexual orientation or gender identity or
+  expression in a portion of the public library that is not primarily open to the view of
+  persons under the age of eighteen" ([verified] —
+  [enrolled text, p. 1307](../../catalog/lis-136-hb96-07-en.md)).
+
+  Item 67 of the [line-item veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml)
+  struck the whole section ([verified] —
+  [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)). On November 4,
+  2026, codes.ohio.gov had no section 3375.47 ([verified] —
+  [lookup](../../catalog/orc-3375-47.md)). It is seeded because the override campaign
+  keeps it live: if both houses overrode item 67, the section would become law
+  [inference].
+
+  **What it would have done.** It sets no standard for "related to", names no enforcer and
+  provides no penalty; the section is that one sentence ([verified] —
+  [enrolled text, p. 1307](../../catalog/lis-136-hb96-07-en.md)). That
+  vagueness was the Governor's first stated reason
+  ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)). A
+  Cuyahoga Falls librarian read it as reaching any book that mentions gender
+  ([verified] that she said so —
+  [OCJ](../../catalog/ocj-2025-07-24-other-veto-overrides.md)).
+properties:
+  section_number: "3375.47"
+  chapter: "3375"
+  heading: "Library placement of sexual-orientation and gender-identity material (vetoed; not in force)"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

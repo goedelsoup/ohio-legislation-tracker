@@ -1,8 +1,8 @@
 ---
 name: LIS — SB 1 (136th GA) bill text, As Passed By House
-description: Draft.
+description: The As Passed by House text of SB 1 (136th GA), from the Legislative Information System API.
 type: document
-obtained: false
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: url
@@ -15,4 +15,9 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The House-passed text. Read on retrieval from the PDF via `pdftotext -layout`, and word-diffed against its neighbours in the chain. `pdftotext` loses strike-through and underline, so amendments to existing sections are read as text, not as marked changes. No LSC draft number is printed.
+
+## What it establishes, against As Reported by House Committee
+
+No change to the bill's text. The House cosponsor list grows, adding Barhorst through
+Workman.

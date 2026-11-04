@@ -1,8 +1,8 @@
 ---
 name: LIS — SB 1 (136th GA) bill text, As Reported By House Committee
-description: Draft.
+description: The As Reported by House Committee text of SB 1 (136th GA), from the Legislative Information System API.
 type: document
-obtained: false
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: url
@@ -15,4 +15,16 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The House Workforce and Higher Education Committee's text. Read on retrieval from the PDF via `pdftotext -layout`, and word-diffed against its neighbours in the chain. `pdftotext` loses strike-through and underline, so amendments to existing sections are read as text, not as marked changes. No LSC draft number is printed.
+
+## What it establishes, against As Passed by Senate
+
+- **3345.0217:** the DEI-training prohibition gains an exception. An institution may ask
+  the chancellor to exempt a course whose every aspect is required to comply with state or
+  federal law, meet professional licensure requirements, or obtain or retain accreditation.
+- **3345.0217(D)(2):** a new division says nothing in the section bars compliance with laws
+  on disability services, or permitting student organizations, "including fraternities and
+  sororities".
+- **3345.382:** a third exemption ground is added: at least three credit hours in American
+  history or American government.
+- **Sponsors:** Representatives Young and Williams are added as House sponsors.

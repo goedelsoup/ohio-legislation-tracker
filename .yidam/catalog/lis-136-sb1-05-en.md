@@ -1,8 +1,8 @@
 ---
 name: LIS — SB 1 (136th GA) bill text, As Enrolled
-description: Draft.
+description: The As Enrolled text of SB 1 (136th GA), from the Legislative Information System API.
 type: document
-obtained: false
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: url
@@ -15,4 +15,10 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The enrolled act, "(Substitute Senate Bill Number 1)", in act format. Read on retrieval from the PDF via `pdftotext -layout`, and word-diffed against its neighbours in the chain. `pdftotext` loses strike-through and underline, so amendments to existing sections are read as text, not as marked changes. No LSC draft number is printed.
+
+## What it establishes, against As Passed by House
+
+No substantive change was found. The word diff shows act formatting, hyphenation and
+spacing differences, and two dropped tokens ("2005", "34") inside existing-law passages.
+Those are most likely strike-through text rendered differently [inference].

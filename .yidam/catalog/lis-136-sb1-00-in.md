@@ -1,8 +1,8 @@
 ---
 name: LIS — SB 1 (136th GA) bill text, As Introduced
-description: Draft.
+description: The As Introduced text of SB 1 (136th GA), from the Legislative Information System API.
 type: document
-obtained: false
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: url
@@ -15,4 +15,10 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The introduced text of S.B. No. 1, "Senator Cirino" with 13 Senate cosponsors (Brenner
+through Wilkin). Read on retrieval from the PDF via `pdftotext -layout`, and word-diffed against its neighbours in the chain. `pdftotext` loses strike-through and underline, so amendments to existing sections are read as text, not as marked changes. No LSC draft number is printed.
+
+## What it establishes
+
+The long title amends 17 sections, enacts new 3333.045 and 15 Chapter 3345 sections, and
+repeals 3333.045. This list is unchanged in every later version.

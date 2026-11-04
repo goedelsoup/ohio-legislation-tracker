@@ -13,10 +13,24 @@ description: |
     [Dave Yost](dave-yost.yml) resigned ([verified] —
     [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)).
 
-  The date he took office has not been read from a source here, so `took_office` is absent
-  [open]. His term ends in January 2027 [inference]. Who succeeds him, after the November 3, 2026
-  election, has not been read [open].
-properties: {}
+  **Tenure.** He assumed office on January 14, 2019, as the 70th governor ([verified] —
+  [Wikipedia](../../catalog/wikipedia-mike-dewine.md)). That was the second Monday of January,
+  the day Article III §2 starts every gubernatorial term ([verified] —
+  [Ohio Const. art. III §2](../../catalog/ohio-const-art-3-sec-2.md)). The direct sources
+  refused the fetch. governor.ohio.gov, the Secretary of State's roster and the Ohio History
+  Connection are each recorded in the catalog as not obtained, so the date rests on a
+  secondary source and the constitutional rule agreeing.
+  - In January 2023 the General Assembly arranged "the inauguration of the governor-elect,
+    The Honorable Mike DeWine" ([verified] —
+    [House Journal, Jan. 3, 2023](../../catalog/lis-135-journal-h-2023-01-03.md)), for his
+    second term.
+  - Republican Gov. Mike DeWine "couldn't seek reelection because of term limits", and Amy
+    Acton won the November 3, 2026 election and takes office in January ([verified] —
+    [Signal Ohio](../../catalog/signalohio-2026-11-04-acton-wins.md)). Under Article III §2
+    his tenure ends on January 11, 2027, the second Monday [inference].
+properties:
+  party: republican
+  took_office: 2019-01-14
 links:
   - target: ../organization/governor-of-ohio.yml
     relationship: holds

@@ -309,8 +309,8 @@ Sorted by: kind, then alphabetically.
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 7v / 0i / 0o | 66 |
 | [andy-wilson.yml](official/andy-wilson.yml) | official | Andy Wilson, Attorney General of Ohio (from June 8, 2026) | 2 | 2v / 2i / 0o | 1v / 0i / 0o | 24 |
-| [dave-yost.yml](official/dave-yost.yml) | official | Dave Yost, Attorney General of Ohio (to June 2026) | 2 | 4v / 0i / 1o | 1v / 0i / 0o | 25 |
-| [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 26 |
+| [dave-yost.yml](official/dave-yost.yml) | official | Dave Yost, Attorney General of Ohio (to June 2026) | 2 | 7v / 0i / 1o | 1v / 0i / 0o | 33 |
+| [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 40 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [governor-of-ohio.yml](organization/governor-of-ohio.yml) | organization | Governor of Ohio (the office) | 1 | 1v / 0i / 0o | — | 17 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 1v / 0i / 0o | 56 |

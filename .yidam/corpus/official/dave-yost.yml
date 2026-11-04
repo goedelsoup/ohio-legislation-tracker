@@ -13,8 +13,16 @@ description: |
   began serving on June 8, 2026 ([verified] —
   [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). The day his
   resignation took effect is not stated there. Secondary reports say June 7. So
-  `left_office` is held at month precision, and `took_office` is absent [open].
+  `left_office` is held at month precision [open].
+
+  He was sworn in as Ohio's 51st attorney general on January 14, 2019 ([verified] —
+  [AG newsletter, Feb. 2019](../../catalog/ohioag-2019-02-introducing-yost.md)). That is the
+  second Monday of January, the start Article III §2 sets for the term ([verified] —
+  [Ohio Const. art. III §2](../../catalog/ohio-const-art-3-sec-2.md)). He succeeded
+  [Mike DeWine](mike-dewine.yml), whose own attorney-general term ended that day
+  ([verified] — [Wikipedia](../../catalog/wikipedia-mike-dewine.md)).
 properties:
+  took_office: 2019-01-14
   left_office: 2026-06
 links:
   - target: ../organization/ohio-attorney-general.yml

@@ -6,11 +6,13 @@ description: |
   The House received the statement on July 1, 2025 ([verified] —
   [House Journal, July 1](../../catalog/lis-136-journal-h-2025-07-01.md)).
 
-  **One seeded section was touched.** None of the 67 items strikes text in RC 3333.045,
+  **Two seeded sections were touched.** None of the 67 items strikes text in RC 3333.045,
   3345.029, 3345.0216, 3345.0217, 3345.382, 3345.451, 3345.453 or 3345.591, nor any HB 68
   section, nor RC 9.05 ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
-  Item 14 struck words from RC 123.30, so the action carries one `vetoes` edge, to
-  [that enactment](../code-change/hb-96-enrolled-enacts-123-30.yml).
+  Two items struck seeded enactments, and the action carries a `vetoes` edge to each:
+  - item 14 struck words from [RC 123.30](../code-change/hb-96-enrolled-enacts-123-30.yml);
+  - item 67 struck the whole of [RC 3375.47](../code-change/hb-96-enrolled-enacts-3375-47.yml),
+    the public-library provision.
 
   **Item 8 reaches SB 1 all the same.**
   - [SECTION 381.250(B)(1)(c)](../../catalog/lis-136-hb96-07-en.md), an uncodified
@@ -41,9 +43,8 @@ description: |
   permitted by federal law", from mental health services that "promote or affirm social
   gender transition" ([verified] — [enrolled text, pp. 2879–2880](../../catalog/lis-136-hb96-07-en.md)).
 
-  Other items include item 67, which struck the public-library restrictions in RC 3375.47,
-  and item 66, which struck school-district property-tax levy restrictions and was the only
-  item overridden. The action carries no `taken-by` edge, because the executive is not a
+  Item 66 is the other item of note. It struck school-district property-tax levy
+  restrictions and was the only item overridden. The action carries no `taken-by` edge, because the executive is not a
   class in this corpus.
 properties:
   action_type: line-item-vetoed
@@ -53,6 +54,8 @@ links:
   - target: ../bill/hb-96-136th.yml
     relationship: acts-on
   - target: ../code-change/hb-96-enrolled-enacts-123-30.yml
+    relationship: vetoes
+  - target: ../code-change/hb-96-enrolled-enacts-3375-47.yml
     relationship: vetoes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

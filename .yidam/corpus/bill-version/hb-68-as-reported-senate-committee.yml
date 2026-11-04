@@ -1,0 +1,19 @@
+class: bill-version
+label: Sub. HB 68 (135th GA), As Reported by Senate Government Oversight
+description: |
+  The Senate committee's text, reported 4–1 on December 13, 2023. It holds the Senate
+  amendments the House later concurred in ([verified] — [text](../../catalog/lis-135-hb68-03-rs.md)):
+  - 3129.02(B) lets minors already in treatment continue it, which the enacted law carries
+  - 3129.03 now needs one parent's consent, not each parent's
+  - 3109.054 is recast as a bar on denying or limiting custody
+  - the six-month delay of the Revised Code text is struck
+properties:
+  version_label: As Reported by the Senate Government Oversight Committee
+  version_date: 2023-12-13
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: version-of
+  - target: hb-68-as-passed-house.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

@@ -8,6 +8,13 @@ description: |
   - Common-law private actions are preserved.
   - The attorney general may sue to enforce 3129.02 and 3129.03.
 
+  The 3129.06 in (A)'s list is a holdover. In the introduced bill, 3129.06 was a reporting
+  duty on mental-health professionals. In the enacted chapter, it is the Medicaid coverage
+  exclusion, which no licensee acts under
+  ([verified] — [HB 68 code-change](../code-change/hb-68-enrolled-enacts-3129-05.yml)). Read
+  literally, (A) makes a violation of a payment rule into licensee misconduct, so its
+  reach there is unclear [inference].
+
   This is why the Attorney General and the State Medical Board are the defendants in Moe v.
   Yost [inference].
 properties:

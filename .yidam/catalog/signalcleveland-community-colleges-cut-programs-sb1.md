@@ -1,6 +1,6 @@
 ---
 name: Signal Cleveland, Ohio's largest community colleges cut programs under Senate Bill 1
-description: Signal Cleveland (Amy Morona), Sept. 30, 2025: Ohio's five largest community colleges on their SB 1 low-enrollment program reports.
+description: Signal Cleveland (Amy Morona), Sept. 30, 2025 — Ohio's five largest community colleges on their SB 1 low-enrollment program reports.
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650

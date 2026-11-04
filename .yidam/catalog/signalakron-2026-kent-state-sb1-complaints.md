@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://signalakron.org/sb1-potential-for-complaints-has-kent-state-professors-walking-on-eggshells-ohio/
+artifacts:
+  - sha256: 1386407e1243b00431e70ea09bc33d9c5dab84c41559c08e941f976edac9ef27
+    bytes: 415135
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 Draft. Not yet read.

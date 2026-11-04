@@ -1,0 +1,30 @@
+class: code-section
+label: RC 3313.473 — Parental involvement policy
+description: |
+  Effective April 9, 2025, from HB 8 of the 135th General Assembly ([verified] —
+  [RC 3313.473](../../catalog/orc-3313-473.md)). Every school district must adopt a policy
+  with these parts:
+  - Parents may review sexuality content in advance and opt their child out.
+  - Parents are notified of changes in their child's health or well-being services.
+  - Staff may not encourage a student to keep such matters from a parent.
+  - Parents must authorize health care services in advance.
+  - Parents may file written concerns, with appeals from principal to superintendent to
+    board.
+  Sexuality content is barred in kindergarten through grade 3 [verified].
+
+  It reaches gender identity in two ways [verified]:
+  - "Sexuality content" includes "gender ideology".
+  - A student's well-being expressly includes "any request by a student to identify as a
+    gender that does not align with the student's biological sex".
+  Under (B)(2), then, a social transition at school must be reported to the parent
+  [inference]. It is the school-side complement to HB 68's medical and custody provisions.
+properties:
+  section_number: "3313.473"
+  chapter: "3313"
+  heading: Parental involvement policy
+  current_as_of: 2025-04-09
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

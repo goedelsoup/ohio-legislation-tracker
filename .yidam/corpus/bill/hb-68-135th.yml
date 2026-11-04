@@ -55,6 +55,12 @@ description: |
   [HB 693 status](../../catalog/ohiohouse-136-hb693-status.md)). The match is by name
   alone, since the HB 68 list gives no districts [inference]. HB 693's Levi Dean is not HB
   68's Bill Dean.
+
+  The opposite direction has one bill. [HB 327](hb-327-136th.yml), the P.R.I.D.E. Act, would
+  repeal all nine of HB 68's seeded sections, from 3109.054 through Chapter 3129 to both
+  sports sections. It has had no hearing since its June 2025 referral ([verified] —
+  [introduced text](../../catalog/lis-136-hb327-00-in.md);
+  [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)).
 properties:
   number: HB 68
   introduced: 2023-02-27

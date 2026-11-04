@@ -1,0 +1,26 @@
+class: organization
+label: Ohio Bureau of Motor Vehicles
+description: |
+  The state agency that issues driver's licenses, identification cards and driving records.
+  Its communications run through the Ohio Department of Public Safety ([verified] —
+  [The Buckeye Flame](../../catalog/buckeyeflame-2026-08-19-bmv-sex-marker.md)).
+
+  In August 2026 it stopped accepting its Declaration of Gender Change form (Form 2369), and it
+  now requires an amended birth certificate issued by the Ohio Department of Health to change a
+  sex marker. Its spokesperson wrote that the form "is not compatible with Ohio Revised Code
+  Sec. 9.05" ([verified] — same source;
+  [Spectrum News 1](../../catalog/spectrum-2026-09-09-bmv-gender-marker.md)). See
+  [the impact](../impact/license-sex-marker-requires-amended-birth-certificate.yml).
+
+  RC [9.05](../code-section/rc-9-05.yml) names no enforcer, so the BMV is not charged with
+  administering it. It applies the section to its own records, which is the sense of the
+  `administers` edge here, and that is [inference].
+properties:
+  org_type: state-agency
+links:
+  - target: ../code-section/rc-9-05.yml
+    relationship: administers
+    claim_tag: inference
+    source: buckeyeflame-2026-08-19-bmv-sex-marker
+  - target: ../organization.ont.yml
+    relationship: instance-of

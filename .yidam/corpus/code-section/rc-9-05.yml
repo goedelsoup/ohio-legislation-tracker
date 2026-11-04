@@ -18,8 +18,16 @@ description: |
   general [inference]. Its "sex" definition matches word for word the "biological sex"
   definition in [HB 249](../bill/hb-249-136th.yml)'s 2907.39 ([verified] —
   [HB 249 As Passed by the House](../../catalog/lis-136-hb249-02-ph.md)). The section
-  carries no penalty and names no enforcer [verified]. How it bears on birth-certificate
-  amendments or agency records is [open].
+  carries no penalty and names no enforcer [verified]. 
+  **First administrative use.** In August 2026 the
+  [BMV](../organization/ohio-bureau-of-motor-vehicles.yml) stopped accepting its Declaration of
+  Gender Change form. It now requires an ODH-amended birth certificate to change a license's sex
+  marker, and it says the form "is not compatible with" this section ([verified] —
+  [The Buckeye Flame](../../catalog/buckeyeflame-2026-08-19-bmv-sex-marker.md); see
+  [the impact](../impact/license-sex-marker-requires-amended-birth-certificate.yml)). So an
+  agency has read the section's declaration of policy as governing its own records, though the
+  section directs no agency to act [inference]. How it bears on birth-certificate amendments
+  themselves is [open].
 properties:
   section_number: "9.05"
   chapter: "9"

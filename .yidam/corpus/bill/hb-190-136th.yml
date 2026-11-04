@@ -1,0 +1,66 @@
+class: bill
+label: HB 190 (136th GA) — Given Name Act
+description: |
+  House Bill 190 of the 136th General Assembly was introduced
+  [March 24, 2025](../legislative-action/hb-190-introduced-2025-03-24.yml) by Reps.
+  [Johnathan Newman](../legislator/johnathan-newman.yml) and
+  [Josh Williams](../legislator/josh-williams.yml). It was referred to
+  [House Education](../committee/house-education-136th.yml) on
+  [March 26](../legislative-action/hb-190-house-referral-2025-03-26.yml) and had one hearing,
+  on [April 29, 2025](../legislative-action/hb-190-house-hearing-2025-04-29.yml). No later
+  action is listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb190-status.md),
+  [meetings](../../catalog/lis-136-hb190-meetings.md)). Its cosponsors include
+  [Gary Click](../legislator/gary-click.yml) ([verified] —
+  [LIS record](../../catalog/lis-136-hb190-api-record.md)).
+
+  **What it would do.** A new RC 3313.475 would bar public-school employees and contractors
+  from addressing a minor student by a name other than the birth-certificate name, or by a
+  pronoun inconsistent with biological sex, without a parent's written permission. It would
+  also make staff report a student's request for such an accommodation to an administrator,
+  who reports it to the parent. Violations would cost a school 10% of its monthly foundation
+  aid until it complies, and parents could sue for an injunction ([verified] —
+  [introduced text](../../catalog/lis-136-hb190-00-in.md); see
+  [the version](../bill-version/hb-190-as-introduced.yml)).
+
+  **How it sits on HB 8.** HB 8 already counts a student's request to identify as another
+  gender as a well-being matter that the school must tell the parent about
+  ([RC 3313.473](../code-section/rc-3313-473.yml)). HB 190's reporting duty in (C) restates
+  that duty for this one kind of request. What is new is the default rule for speech: the
+  birth name and sex-consistent pronouns unless a parent consents in writing, with money
+  penalties behind it [inference]. The bill
+  [amends 3313.473](../code-change/hb-190-introduced-amends-3313-473.yml) only to fold the new
+  section into the district policy HB 8 requires.
+
+  **One section number, four bills.** HB 190, the K-12 DEI bills HB 155 and SB 113, and
+  [HB 798](hb-798-136th.yml) each propose to enact a new section numbered 3313.475
+  ([verified] — [HB 155](../../catalog/lis-136-hb155-api-record.md),
+  [SB 113](../../catalog/lis-136-sb113-api-record.md),
+  [HB 798's version](../bill-version/hb-798-as-introduced.yml)). If more than one passed, the
+  later would have to be renumbered [inference]. None has left committee.
+
+  In the nineteen months since its only hearing, HB 190 has not moved. It dies with the 136th
+  General Assembly on December 31, 2026 unless it passes [inference].
+properties:
+  number: HB 190
+  measure_type: bill
+  originating_chamber: house
+  short_title: Enact the Given Name Act
+  introduced: 2025-03-24
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/johnathan-newman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb190-status
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb190-status
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

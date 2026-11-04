@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 190 referred to House Education, 2025-03-26
+description: |
+  Referred to the House Education Committee two days after introduction ([verified] —
+  [status](../../catalog/ohiohouse-136-hb190-status.md)). It is the last action on the status
+  page as of 2026-11-04.
+properties:
+  action_type: referred
+  action_date: 2025-03-26
+links:
+  - target: ../bill/hb-190-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb190-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

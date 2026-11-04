@@ -1,0 +1,18 @@
+---
+name: "LIS API legislation record, S.B. 113 of the 136th GA"
+description: "The LIS JSON record for SB 113: one version (As Introduced), sponsor Brenner, enacting RC 3313.475 to prohibit DEI in public schools."
+type: dataset
+retrieved: 2026-11-04
+ttl_days: 3650
+location:
+  - kind: url
+    value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/
+artifacts:
+  - sha256: fbc88de975c85e7c1033fc99148f07debd72149207303b24d12e803f175cc794
+    bytes: 2246
+    media_type: application/json
+    retrieved: 2026-11-04
+    from: 0
+---
+
+The LIS API record for S.B. 113 (136th GA), read 2026-11-04. It has one version, As Introduced. The sponsor is Andrew O. Brenner (SD19); the cosponsors include Jerry C. Cirino, Sandra O'Brien, Tim Schaffer and Shane Wilkin. The long title amends 3314.03, 3326.11 and 3328.24 and enacts 3313.475 "to prohibit diversity, equity, and inclusion in public schools". The local_impact_statement is "No - Minimal cost".

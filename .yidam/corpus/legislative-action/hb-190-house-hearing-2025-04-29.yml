@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 190 first hearing in House Education, 2025-04-29
+description: |
+  The only committee meeting LIS lists for the bill: House Education, chaired by
+  [Sarah Fowler Arthur](../legislator/sarah-fowler-arthur.yml), at 2:30 p.m. in Room 121
+  ([verified] — [meetings](../../catalog/lis-136-hb190-meetings.md)). As the first and only
+  hearing it was probably sponsor testimony [inference]. No witness list was read.
+properties:
+  action_type: hearing
+  action_date: 2025-04-29
+links:
+  - target: ../bill/hb-190-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb190-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

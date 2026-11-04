@@ -1,10 +1,9 @@
 ---
 name: "Ohio House — SB 461 (136th GA) status"
-description: Draft.
+description: "Ohio legislature status table for SB 461 (136th GA)."
 type: document
 retrieved: 2026-11-04
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/sb461/status
@@ -16,4 +15,15 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+- **Actions:** introduced in the Senate on 6/22/2026 and referred to Senate Higher Education on 9/30/2026. No later action is listed.
+- **Primary sponsor:** Jerry C. Cirino.
+
+## What it does not establish
+
+- Hearings, if any were held without a listed action.
+
+## Currency
+
+As of 2026-11-04.

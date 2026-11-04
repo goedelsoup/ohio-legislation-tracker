@@ -1,19 +1,30 @@
 class: legislative-action
 label: HB 68 vetoed by Governor DeWine, 2023-12-29
 description: |
-  Governor Mike DeWine vetoed Sub. HB 68 by a veto message dated December 29, 2023
-  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶1, n.1). The
-  veto message itself could not be retrieved: the governor.ohio.gov page now returns 404,
-  and the Wayback Machine has no capture of it. The House recorded "Veto receipt" on
-  January 3, 2024 ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md)); 12/29 is the message's date, 1/3 its receipt. That it was a full veto is [inference].
-  His stated objection was to the
-  minors' health-care prohibition: decisions about such care belonged to parents and
-  physicians, not the state. It was not to the sports provisions [inference]. He then sought
-  administrative rules on gender-reassignment surgery for minors, which became OAC 3701-59-06
-  and 3701-83-60 [inference]. The action carries no `taken-by` edge, because the executive
-  is not a class in this corpus (see the ontology decision).
+  Governor Mike DeWine disapproved Sub. HB 68 in its entirety under Art. II §16 by a
+  "Statement of the Reasons for the Veto", dated December 29, 2023. The House Journal of
+  January 10, 2024 prints it in full ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-01-10.md)). The date agrees
+  with [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) n.1. The governor.ohio.gov
+  copy now returns 404. The House recorded "Veto receipt" on January 3, 2024 ([verified] —
+  [status](../../catalog/ohiohouse-135-hb68-status.md)): 12/29 is the message's date and 1/3
+  its receipt.
 
-  It was a full veto, not a line-item one, so it struck every change in the enrolled
+  What the message says ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-01-10.md)):
+  - **Objection:** the bill would have the State overrule both the parents and "the medical
+    judgement of the treating physician" on a child's care.
+  - **What it agrees with:** it agrees that no gender surgery should be performed on anyone
+    under 18.
+  - **Directions to agencies:** draft rules through the full JCARR process that ban that
+    surgery, require data reporting on minors and adults with reports to the General
+    Assembly every six months, and guard against "pop-up clinics or fly-by-night
+    operations".
+  - **What it omits:** it does not mention the sports or custody provisions.
+
+  The surgery rules became OAC 3701-59-06 and 3701-83-60 [inference]. The action carries no
+  `taken-by` edge, because the executive is not a class in this corpus (see the ontology
+  decision).
+
+  Because it was a full veto, not a line-item one, it struck every change in the enrolled
   version. It carries a `vetoes` edge to all nine of HB 68's code-changes even though the
   stated objection reached only the medical-care provisions.
 properties:

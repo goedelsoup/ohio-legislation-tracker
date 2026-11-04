@@ -1,0 +1,14 @@
+class: legislative-action
+label: HB 6 referred to House Higher Education, 2023-02-16
+description: |
+  Referred to the House Higher Education Committee ([verified] — [status](../../catalog/ohiohouse-135-hb6-status.md)).
+properties:
+  action_type: referred
+  action_date: 2023-02-16
+links:
+  - target: ../bill/hb-6-135th.yml
+    relationship: acts-on
+  - target: ../committee/house-higher-education-135th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

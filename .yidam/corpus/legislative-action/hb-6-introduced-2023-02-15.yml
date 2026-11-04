@@ -1,0 +1,14 @@
+class: legislative-action
+label: HB 6 introduced in the House, 2023-02-15
+description: |
+  Introduced in the House with Jena Powell as sole primary sponsor ([verified] — [status](../../catalog/ohiohouse-135-hb6-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2023-02-15
+links:
+  - target: ../bill/hb-6-135th.yml
+    relationship: acts-on
+  - target: ../legislator/jena-powell.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

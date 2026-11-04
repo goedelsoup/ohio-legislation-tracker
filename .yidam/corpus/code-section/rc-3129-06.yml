@@ -1,0 +1,20 @@
+class: code-section
+label: RC 3129.06 — Medicaid coverage
+description: |
+  Effective April 24, 2024 ([verified] — [RC 3129.06](../../catalog/orc-3129-06.md)). The
+  Medicaid program does not cover gender transition services for minors. The exclusion does
+  not reach the 3129.04 exceptions, mental-health services, or services that are not gender
+  transition services [verified]. It is the one section of the chapter that acts through
+  payment, not licensure [inference].
+properties:
+  section_number: "3129.06"
+  chapter: "3129"
+  heading: Medicaid coverage
+  current_as_of: 2024-04-24
+links:
+  - target: ../code-section/rc-3129-04.yml
+    relationship: cross-references
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

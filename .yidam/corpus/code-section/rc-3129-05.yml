@@ -1,0 +1,28 @@
+class: code-section
+label: RC 3129.05 — Enforcement
+description: |
+  Chapter 3129's enforcement section, effective April 24, 2024
+  ([verified] — [RC 3129.05](../../catalog/orc-3129-05.md)):
+  - A violation of 3129.02, 3129.03 or 3129.06 "shall be considered unprofessional
+    conduct", disciplined by the licensing board.
+  - Common-law private actions are preserved.
+  - The attorney general may sue to enforce 3129.02 and 3129.03.
+
+  This is why the Attorney General and the State Medical Board are the defendants in Moe v.
+  Yost [inference].
+properties:
+  section_number: "3129.05"
+  chapter: "3129"
+  heading: Enforcement
+  current_as_of: 2024-04-24
+links:
+  - target: ../code-section/rc-3129-02.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3129-03.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3129-06.yml
+    relationship: cross-references
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -12,7 +12,7 @@ description: |
   the minor must have been a continuous Ohio resident and already under that treatment
   before the effective date, and the physician must have documented that stopping would
   harm the minor [verified]. Its text cites no other section [verified]. The definitions it
-  relies on sit in 3129.01, which is not yet seeded.
+  relies on sit in 3129.01, its exceptions in 3129.04 and its enforcement in 3129.05.
 properties:
   section_number: "3129.02"
   chapter: "3129"
@@ -21,5 +21,7 @@ properties:
 links:
   - target: ../issue-area/health-care.yml
     relationship: concerns
+  - target: ../code-section/rc-3129-01.yml
+    relationship: cross-references
   - target: ../code-section.ont.yml
     relationship: instance-of

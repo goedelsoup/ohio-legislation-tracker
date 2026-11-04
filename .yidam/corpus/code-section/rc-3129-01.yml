@@ -1,0 +1,24 @@
+class: code-section
+label: RC 3129.01 — Definitions
+description: |
+  The definitions that give Chapter 3129 its reach, effective April 24, 2024
+  ([verified] — [RC 3129.01](../../catalog/orc-3129-01.md)). It defines:
+  - a minor individual: under eighteen
+  - gender transition services: medical or surgical services, including puberty-blocking
+    drugs, cross-sex hormones, and genital and non-genital surgery, provided to assist
+    gender transition
+  - cross-sex hormones and puberty-blocking drugs
+  - mental health professionals, by their licensing chapters
+
+  Every prohibition in 3129.02, .03 and .06 and the custody rule in 3109.054 turns on these
+  terms [inference].
+properties:
+  section_number: "3129.01"
+  chapter: "3129"
+  heading: Definitions
+  current_as_of: 2024-04-24
+links:
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

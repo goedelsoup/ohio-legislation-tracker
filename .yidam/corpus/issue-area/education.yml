@@ -8,5 +8,7 @@ description: |
 links:
   - target: ../code-section/rc-3313-5320.yml
     relationship: includes
+  - target: ../code-section/rc-3345-562.yml
+    relationship: includes
   - target: ../issue-area.ont.yml
     relationship: instance-of

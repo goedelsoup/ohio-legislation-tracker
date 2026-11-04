@@ -1,0 +1,21 @@
+class: code-section
+label: RC 3345.562 — Intercollegiate single-sex teams
+description: |
+  The college counterpart of the school-sports section 3313.5320, effective April 24, 2024
+  ([verified] — [RC 3345.562](../../catalog/orc-3345-562.md)). State universities, and
+  private nonprofit colleges in the NCAA, NAIA or NJCAA, must designate teams female, male
+  or co-ed, and may not knowingly allow males on female teams. Accreditors, athletic
+  associations and governments may not act against an institution for keeping female-only
+  teams. Harmed participants and institutions get a private cause of action with a two-year
+  limitation [verified]. Its text cites only the definitions it borrows: 1713.02 and
+  3345.011, neither seeded.
+properties:
+  section_number: "3345.562"
+  chapter: "3345"
+  heading: Intercollegiate single-sex teams
+  current_as_of: 2024-04-24
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

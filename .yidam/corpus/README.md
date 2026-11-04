@@ -100,7 +100,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 3v / 0i / 0o | — | 22 |
 | [hb-693-introduced-amends-3109-054.yml](code-change/hb-693-introduced-amends-3109-054.yml) | code-change | HB 693 As Introduced amends RC 3109.054 (proposed) | 3 | 2v / 2i / 0o | — | 23 |
 | [hb-693-introduced-amends-3129-01.yml](code-change/hb-693-introduced-amends-3129-01.yml) | code-change | HB 693 As Introduced amends RC 3129.01 (proposed) | 3 | 2v / 2i / 0o | — | 30 |
-| [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 5v / 1i / 1o | — | 30 |
+| [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 7v / 1i / 1o | — | 34 |
 | [hb-698-introduced-amends-3345-454.yml](code-change/hb-698-introduced-amends-3345-454.yml) | code-change | HB 698 As Introduced amends RC 3345.454 (proposed) | 3 | 1v / 1i / 0o | — | 23 |
 | [hb-698-introduced-repeals-3345-456.yml](code-change/hb-698-introduced-repeals-3345-456.yml) | code-change | HB 698 As Introduced repeals RC 3345.456 (proposed) | 3 | 1v / 1i / 0o | — | 19 |
 | [hb-798-introduced-amends-3319-90.yml](code-change/hb-798-introduced-amends-3319-90.yml) | code-change | HB 798 As Introduced amends RC 3319.90 (proposed) | 3 | 1v / 3i / 0o | — | 31 |
@@ -324,7 +324,7 @@ Sorted by: kind, then alphabetically.
 | [miami-university.yml](organization/miami-university.yml) | organization | Miami University | 1 | 1v / 2i / 0o | — | 17 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 1v / 0i / 0o | 56 |
 | [ohio-bureau-of-motor-vehicles.yml](organization/ohio-bureau-of-motor-vehicles.yml) | organization | Ohio Bureau of Motor Vehicles | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
-| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 14v / 7i / 3o | 10v / 0i / 0o | 145 |
+| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 17v / 8i / 2o | 10v / 0i / 0o | 157 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 26 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 0v / 2i / 0o | 27 |

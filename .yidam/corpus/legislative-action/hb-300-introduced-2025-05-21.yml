@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 300 introduced in the House, 2025-05-21
+description: |
+  Introduced by Reps. Brownlee and Lett ([verified] — [status](../../catalog/ohiohouse-136-hb300-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-05-21
+links:
+  - target: ../bill/hb-300-136th.yml
+    relationship: acts-on
+  - target: ../legislator/karen-brownlee.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb300-status
+  - target: ../bill-version/hb-300-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

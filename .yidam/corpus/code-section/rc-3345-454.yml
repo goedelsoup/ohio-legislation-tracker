@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs
+description: |
+  Tenure and retrenchment policies, plus mandatory elimination of undergraduate programs averaging fewer than five degrees a year over three years, absent a chancellor's waiver ([verified] — [RC 3345.454 as of 2025-06-27](../../catalog/orc-3345-454-2025-06-27.md)).
+properties:
+  section_number: "3345.454"
+  chapter: "3345"
+  heading: "Policies on tenure and retrenchment and elimination of undergraduate degree programs"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-45.yml
+    relationship: cross-references
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

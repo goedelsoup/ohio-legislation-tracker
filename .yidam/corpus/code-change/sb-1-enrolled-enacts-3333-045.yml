@@ -1,0 +1,17 @@
+class: code-change
+label: SB 1 As Enrolled enacts RC 3333.045
+description: |
+  SB 1's long title both repeals and enacts 3333.045. The old section, a voluntary
+  trustee-training model ([baseline](../../catalog/orc-3333-045-2023-10-03.md)), is replaced by mandatory annual
+  training under the same number ([verified] — [RC 3333.045](../../catalog/orc-3333-045-2025-06-27.md)). It is recorded as `enact`
+  because the text is new. The repeal is the same act's removal of the old text, not a
+  separate change to a separate section [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3333-045.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,32 @@
+class: code-section
+label: RC 3345.0219 — Policy and report guidelines
+description: |
+  The chancellor's reporting hub: institutions submit the policies and reports SB 1 requires in the chancellor's form, and the chancellor posts each one publicly ([verified] — [RC 3345.0219 as of 2025-06-27](../../catalog/orc-3345-0219-2025-06-27.md)).
+properties:
+  section_number: "3345.0219"
+  chapter: "3345"
+  heading: "Policy and report guidelines"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-029.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-0217.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-0218.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-452.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-453.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-454.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-591.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-80.yml
+    relationship: cross-references
+  - target: ../code-section/rc-3345-88.yml
+    relationship: cross-references
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

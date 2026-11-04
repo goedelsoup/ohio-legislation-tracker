@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.382 — American civic literacy course requirement
+description: |
+  Each state institution must develop a course of at least three credit hours in American civic literacy, with required readings from the Constitution to The Wealth of Nations and a cumulative final exam. HB 96 (136th GA) amended it effective 2025-09-30; this node describes the SB 1 text ([verified] — [RC 3345.382 as of 2025-06-27](../../catalog/orc-3345-382-2025-06-27.md)).
+properties:
+  section_number: "3345.382"
+  chapter: "3345"
+  heading: "American civic literacy course requirement"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

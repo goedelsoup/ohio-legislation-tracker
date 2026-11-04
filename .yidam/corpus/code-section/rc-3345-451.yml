@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3345.451 — Student and peer faculty evaluations
+description: |
+  Standard student-evaluation questions set by the chancellor, including whether the faculty member creates a classroom "free of political, racial, gender, and religious bias" ([verified] — [RC 3345.451 as of 2025-06-27](../../catalog/orc-3345-451-2025-06-27.md)).
+properties:
+  section_number: "3345.451"
+  chapter: "3345"
+  heading: "Student and peer faculty evaluations"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

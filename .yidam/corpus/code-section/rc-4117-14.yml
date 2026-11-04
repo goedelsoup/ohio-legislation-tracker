@@ -1,0 +1,14 @@
+class: code-section
+label: RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures
+description: |
+  SB 1 adds "(n) Full-time faculty members of any state institution of higher education" to the public employees who may not strike, restructuring (D)(1) into a lettered list ([verified] — [RC 4117.14 as of 2025-06-27](../../catalog/orc-4117-14-2025-06-27.md)).
+properties:
+  section_number: "4117.14"
+  chapter: "4117"
+  heading: "Settlement of dispute between exclusive representative and public employer - procedures"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/labor-relations.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

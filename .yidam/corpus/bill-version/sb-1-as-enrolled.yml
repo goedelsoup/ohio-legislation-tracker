@@ -1,0 +1,17 @@
+class: bill-version
+label: SB 1 (136th GA), As Enrolled
+description: |
+  The enrolled text of SB 1, the version the Senate concurred in on March 26, 2025 and the
+  Governor signed on March 28, 2025 ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md)). Its long title amends 17 sections,
+  enacts 3333.045 anew and 15 sections in Chapter 3345, and repeals the old 3333.045
+  ([verified] — [SB 1 page](../../catalog/ohiohouse-136-sb1.md)). The eleven
+  university board-charter amendments (3335.02 through 3364.01) are not yet seeded [open].
+  The five earlier versions are listed but not seeded.
+properties:
+  version_label: As Enrolled
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

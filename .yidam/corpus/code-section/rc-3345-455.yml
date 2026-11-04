@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure
+description: |
+  Removes the workload, evaluation, post-tenure and retrenchment policies of 3345.45 to .454 from collective bargaining, and makes them prevail over conflicting agreements ([verified] — [RC 3345.455 as of 2025-06-27](../../catalog/orc-3345-455-2025-06-27.md)).
+properties:
+  section_number: "3345.455"
+  chapter: "3345"
+  heading: "Collective bargaining of workloads, faculty evaluations, and tenure"
+  current_as_of: 2025-06-27
+links:
+  - target: ../code-section/rc-3345-45.yml
+    relationship: cross-references
+  - target: ../issue-area/labor-relations.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

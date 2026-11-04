@@ -2,8 +2,10 @@ class: legislative-action
 label: HB 68 reported by Senate Government Oversight, 2023-12-13
 description: |
   Senate Government Oversight reported HB 68 on a 4–1 favorable-passage vote, and the Senate
-  passed it the same day ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). The journal page has not been read
-  [open].
+  passed it the same day ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). The journal records
+  that the committee "reports back a substitute bill and recommends its passage". The four
+  yeas were Roegner, Brenner, Lang and McColley; the nay was Hicks-Hudson ([verified] —
+  [Senate Journal](../../catalog/lis-135-journal-s-2023-12-13.md)).
 properties:
   action_type: reported
   action_date: 2023-12-13

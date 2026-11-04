@@ -4,7 +4,12 @@ description: |
   The House passed HB 68 "notwithstanding objections of the Governor", 65–28 ([verified] —
   [status](../../catalog/ohiohouse-135-hb68-status.md),
   [votes](../../catalog/ohiohouse-135-hb68-votes.md)). 65 of 99 clears the three-fifths
-  requirement of Art. II §16 [inference].
+  requirement of Art. II §16 [inference]. The journal shows the order of business that day
+  ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-01-10.md)):
+  - The Speaker handed down the veto message.
+  - The motion to dispense with its reading carried 66–28.
+  - Representative Miranda's motion to adjourn failed 29–65.
+  - The House then voted 65–28 to pass the bill notwithstanding the Governor's objections.
 properties:
   action_type: override
   action_date: 2024-01-10

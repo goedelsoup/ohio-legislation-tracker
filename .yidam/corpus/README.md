@@ -136,17 +136,17 @@ Sorted by: kind, then alphabetically.
 | [hb-68-effective-2024-04-24.yml](legislative-action/hb-68-effective-2024-04-24.yml) | legislative-action | HB 68 takes effect, 2024-04-24 | 2 | 1v / 0i / 0o | 14 |
 | [hb-68-house-committee-report-2023-06-14.yml](legislative-action/hb-68-house-committee-report-2023-06-14.yml) | legislative-action | HB 68 reported by House Public Health Policy, 2023-06-14 | 4 | 2v / 0i / 0o | 22 |
 | [hb-68-house-concurrence-2023-12-13.yml](legislative-action/hb-68-house-concurrence-2023-12-13.yml) | legislative-action | HB 68 House concurrence in Senate amendments, 2023-12-13 | 3 | 1v / 1i / 0o | 19 |
-| [hb-68-house-override-2024-01-10.yml](legislative-action/hb-68-house-override-2024-01-10.yml) | legislative-action | HB 68 veto overridden by the House, 2024-01-10 | 2 | 1v / 1i / 0o | 17 |
+| [hb-68-house-override-2024-01-10.yml](legislative-action/hb-68-house-override-2024-01-10.yml) | legislative-action | HB 68 veto overridden by the House, 2024-01-10 | 2 | 2v / 1i / 0o | 22 |
 | [hb-68-house-passage-2023-06-21.yml](legislative-action/hb-68-house-passage-2023-06-21.yml) | legislative-action | HB 68 passed by the House, 2023-06-21 | 3 | 1v / 0i / 0o | 18 |
 | [hb-68-house-referral-2023-02-28.yml](legislative-action/hb-68-house-referral-2023-02-28.yml) | legislative-action | HB 68 referred to House Public Health Policy, 2023-02-28 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-introduced-2023-02-27.yml](legislative-action/hb-68-introduced-2023-02-27.yml) | legislative-action | HB 68 introduced in the House, 2023-02-27 | 4 | 1v / 0i / 0o | 18 |
-| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 4 | 1v / 0i / 1o | 20 |
+| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 4 | 2v / 0i / 0o | 22 |
 | [hb-68-senate-introduction-2023-09-12.yml](legislative-action/hb-68-senate-introduction-2023-09-12.yml) | legislative-action | HB 68 introduced in the Senate, 2023-09-12 | 2 | 1v / 0i / 0o | 13 |
-| [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 2v / 0i / 0o | 18 |
-| [hb-68-senate-passage-2023-12-13.yml](legislative-action/hb-68-senate-passage-2023-12-13.yml) | legislative-action | HB 68 passed by the Senate, 2023-12-13 | 3 | 1v / 0i / 0o | 19 |
+| [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 3v / 0i / 0o | 20 |
+| [hb-68-senate-passage-2023-12-13.yml](legislative-action/hb-68-senate-passage-2023-12-13.yml) | legislative-action | HB 68 passed by the Senate, 2023-12-13 | 3 | 3v / 0i / 0o | 28 |
 | [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
-| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 2v / 3i / 0o | 44 |
+| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 3v / 1i / 0o | 55 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | 15 |
 | [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 4 | 2v / 0i / 0o | 24 |
 | [sb-1-house-introduction-2025-02-18.yml](legislative-action/sb-1-house-introduction-2025-02-18.yml) | legislative-action | SB 1 introduced in the House, 2025-02-18 | 2 | 1v / 0i / 0o | 13 |

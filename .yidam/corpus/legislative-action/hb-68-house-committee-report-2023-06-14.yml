@@ -16,6 +16,8 @@ links:
     relationship: acts-on
   - target: ../committee/house-public-health-policy-135th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68-status
   - target: ../bill-version/hb-68-as-reported-house-committee.yml
     relationship: produced
   - target: ../legislator/andrea-white.yml
@@ -24,7 +26,7 @@ links:
     source: lis-135-journal-h-2023-06-14
   - target: ../legislator/adam-bird.yml
     relationship: yea-by
-    claim_tag: inference
-    source: lis-135-journal-h-2023-06-14
+    claim_tag: verified
+    source: ohiohouse-135-hb68-votes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

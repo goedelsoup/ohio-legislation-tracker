@@ -45,13 +45,21 @@ links:
     relationship: introduced-in
   - target: ../legislator/jena-powell.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb6
   - target: ../legislator/gary-click.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb6
   - target: ../legislator/brian-stewart.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb6
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../bill/hb-68-135th.yml
     relationship: incorporated-into
+    claim_tag: verified
+    source: lis-135-hb6-01-rh
   - target: ../bill.ont.yml
     relationship: instance-of

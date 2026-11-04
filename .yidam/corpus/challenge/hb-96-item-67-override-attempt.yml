@@ -38,8 +38,12 @@ properties:
 links:
   - target: ../bill/hb-96-136th.yml
     relationship: contests
+    claim_tag: verified
+    source: nbc4-2026-01-lgbtq-library-override-push
   - target: ../code-change/hb-96-enrolled-enacts-3375-47.yml
     relationship: contests
+    claim_tag: verified
+    source: nbc4-2026-01-lgbtq-library-override-push
   - target: ../legislator/gary-click.yml
     relationship: brought-by
     claim_tag: verified

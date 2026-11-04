@@ -24,7 +24,5 @@ properties:
 links:
   - target: ../issue-area/health-care.yml
     relationship: concerns
-  - target: ../code-section/rc-3129-01.yml
-    relationship: cross-references
   - target: ../code-section.ont.yml
     relationship: instance-of

@@ -77,16 +77,28 @@ links:
     relationship: introduced-in
   - target: ../legislator/gary-click.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68
   - target: ../legislator/jena-powell.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68
   - target: ../legislator/josh-williams.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68
   - target: ../legislator/tom-young.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68
   - target: ../legislator/brian-stewart.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68
   - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68
   - target: ../issue-area/health-care.yml
     relationship: concerns
   - target: ../issue-area/education.yml

@@ -38,8 +38,12 @@ properties:
 links:
   - target: ../code-change/sb-104-house-passed-enacts-3319-90.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-3319-90
   - target: ../code-change/sb-104-house-passed-enacts-3345-90.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-3345-90
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../impact.ont.yml

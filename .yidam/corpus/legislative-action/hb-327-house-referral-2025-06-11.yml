@@ -12,5 +12,7 @@ links:
     relationship: acts-on
   - target: ../committee/house-children-human-services-136th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb327-status
   - target: ../legislative-action.ont.yml
     relationship: instance-of

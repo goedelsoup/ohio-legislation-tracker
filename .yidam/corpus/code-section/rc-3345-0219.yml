@@ -10,22 +10,40 @@ properties:
 links:
   - target: ../code-section/rc-3345-029.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-0217.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-0218.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-452.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-453.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-454.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-591.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-80.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-88.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../code-section.ont.yml

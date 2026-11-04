@@ -54,14 +54,24 @@ links:
     relationship: introduced-in
   - target: ../legislator/gary-click.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb8
   - target: ../legislator/josh-williams.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb8
   - target: ../legislator/brian-stewart.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb8
   - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb8
   - target: ../legislator/kristina-roegner.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-hb8
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../issue-area/family-law.yml

@@ -11,5 +11,7 @@ links:
     relationship: acts-on
   - target: ../committee/senate-higher-education-136th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-sb1-status
   - target: ../legislative-action.ont.yml
     relationship: instance-of

@@ -11,5 +11,7 @@ links:
     relationship: acts-on
   - target: ../committee/senate-government-oversight-135th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68-status
   - target: ../legislative-action.ont.yml
     relationship: instance-of

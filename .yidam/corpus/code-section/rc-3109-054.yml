@@ -22,6 +22,8 @@ properties:
 links:
   - target: ../code-section/rc-3129-01.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3109-054
   - target: ../issue-area/family-law.yml
     relationship: concerns
   - target: ../code-section.ont.yml

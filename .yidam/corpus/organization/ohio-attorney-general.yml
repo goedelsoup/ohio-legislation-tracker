@@ -50,5 +50,7 @@ properties:
 links:
   - target: ../code-section/rc-3129-05.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3129-05
   - target: ../organization.ont.yml
     relationship: instance-of

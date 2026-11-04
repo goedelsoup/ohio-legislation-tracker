@@ -13,7 +13,11 @@ properties:
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
+    claim_tag: verified
+    source: lis-136-journal-h-2025-01-06
   - target: ../committee/house-children-human-services-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-children-human-services
   - target: ../legislator.ont.yml
     relationship: instance-of

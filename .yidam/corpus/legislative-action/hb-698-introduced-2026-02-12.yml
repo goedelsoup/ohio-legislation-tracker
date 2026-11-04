@@ -10,6 +10,8 @@ links:
     relationship: acts-on
   - target: ../legislator/tom-young.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb698-status
   - target: ../bill-version/hb-698-as-introduced.yml
     relationship: produced
   - target: ../legislative-action.ont.yml

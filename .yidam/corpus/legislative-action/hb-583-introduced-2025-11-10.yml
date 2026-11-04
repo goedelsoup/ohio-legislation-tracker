@@ -11,8 +11,12 @@ links:
     relationship: acts-on
   - target: ../legislator/kevin-ritter.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb583-status
   - target: ../legislator/johnathan-newman.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb583-status
   - target: ../bill-version/hb-583-as-introduced.yml
     relationship: produced
   - target: ../legislative-action.ont.yml

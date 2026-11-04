@@ -98,23 +98,43 @@ properties:
 links:
   - target: ../code-section/rc-3333-045.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3333-045-2025-06-27
   - target: ../code-section/rc-3345-0217.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-0217-2025-06-27
   - target: ../code-section/rc-3345-0219.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-0219-2025-06-27
   - target: ../code-section/rc-3345-029.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-029-2025-06-27
   - target: ../code-section/rc-3345-382.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-382-2025-09-30
   - target: ../code-section/rc-3345-45.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-45-2025-06-27
   - target: ../code-section/rc-3345-451.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-451-2025-06-27
   - target: ../code-section/rc-3345-454.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-454-2025-06-27
   - target: ../code-section/rc-3345-591.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-591-2025-09-30
   - target: ../code-section/rc-3345-80.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-3345-80-2025-06-27
   - target: ../organization.ont.yml
     relationship: instance-of

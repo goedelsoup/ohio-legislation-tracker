@@ -51,10 +51,16 @@ properties:
 links:
   - target: ../code-change/sb-1-enrolled-amends-4117-14.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-4117-14-2025-06-27
   - target: ../code-change/sb-1-enrolled-enacts-3345-455.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-3345-455-2025-06-27
   - target: ../code-change/sb-1-enrolled-enacts-3345-456.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-3345-456-2025-06-27
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../impact.ont.yml

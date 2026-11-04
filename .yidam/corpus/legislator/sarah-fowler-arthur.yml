@@ -8,8 +8,10 @@ description: |
   hearing ([verified] — [SB 34 committee page](../../catalog/ohiohouse-136-sb34-committee.md)).
   In the 135th General Assembly she voted against tabling SB 104's bathroom amendment, for
   the amendment and for the bill ([verified] —
-  [House Journal](../../catalog/lis-135-journal-h-2024-06-26.md)). That this is the same
-  "Fowler Arthur" is a match by name [inference].
+  [House Journal](../../catalog/lis-135-journal-h-2024-06-26.md)). The journal gives only
+  "Fowler Arthur"; the vote page names her as "Sarah Fowler Arthur" on SB 104's House passage
+  ([verified] — [SB 104 votes](../../catalog/ohiohouse-135-sb104-votes.md)). An earlier draft
+  held the match as an inference.
 
   She was re-elected on November 3, 2026, beating Democrat Louis Murphy 28,521 to 20,227 in
   unofficial returns, a narrower margin than their 2024 race, 38,184 to 20,986 ([verified] —
@@ -21,11 +23,21 @@ properties:
   district: 99
   party: republican
 links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
+    claim_tag: verified
+    source: lis-135-journal-h-2023-01-03
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
+    claim_tag: verified
+    source: lis-136-journal-h-2025-01-06
   - target: ../committee/house-education-136th.yml
     relationship: chairs
+    claim_tag: verified
+    source: ohiohouse-136-cmte-education
   - target: ../committee/house-education-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-education
   - target: ../legislator.ont.yml
     relationship: instance-of

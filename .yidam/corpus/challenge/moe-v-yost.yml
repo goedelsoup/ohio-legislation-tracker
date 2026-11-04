@@ -139,8 +139,12 @@ properties:
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: contests
+    claim_tag: verified
+    source: moe-v-yost-2025-ohio-914
   - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
     relationship: contests
+    claim_tag: verified
+    source: moe-v-yost-2025-ohio-914
   - target: ../organization/supreme-court-of-ohio.yml
     relationship: heard-in
     claim_tag: verified

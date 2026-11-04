@@ -24,6 +24,8 @@ properties:
 links:
   - target: ../code-section/rc-3345-452.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-453-2025-06-27
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../code-section.ont.yml

@@ -15,6 +15,8 @@ links:
     relationship: acts-on
   - target: ../committee/house-higher-education-135th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-135-hb6-status
   - target: ../legislator/gayle-manning.yml
     relationship: nay-by
     claim_tag: verified

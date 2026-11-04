@@ -2,7 +2,7 @@ class: bill
 label: SB 104 (135th GA) — College Credit Plus; Protect All Students Act
 description: |
   Introduced as a College Credit Plus bill by Sens. [Cirino](../legislator/jerry-cirino.yml)
-  and Brenner. It became the vehicle for Ohio's school and college bathroom law, RC
+  and [Brenner](../legislator/andrew-brenner.yml). It became the vehicle for Ohio's school and college bathroom law, RC
   [3319.90](../code-section/rc-3319-90.yml) and [3345.90](../code-section/rc-3345-90.yml)
   ([verified] — [bill page](../../catalog/ohiohouse-135-sb104.md)).
 
@@ -52,14 +52,28 @@ links:
     relationship: introduced-in
   - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/josh-williams.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/gary-click.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/jena-powell.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/brian-stewart.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../bill.ont.yml

@@ -35,22 +35,40 @@ links:
     relationship: acts-on
   - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3313-5320.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3109-054.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3129-01.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3129-03.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3129-04.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3129-05.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3129-06.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../code-change/hb-68-enrolled-enacts-3345-562.yml
     relationship: vetoes
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../official/mike-dewine.yml
     relationship: taken-by
     claim_tag: verified

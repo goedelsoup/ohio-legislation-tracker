@@ -38,6 +38,8 @@ properties:
 links:
   - target: ../code-change/hb-8-enrolled-enacts-3313-473.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-3313-473
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../issue-area/family-law.yml

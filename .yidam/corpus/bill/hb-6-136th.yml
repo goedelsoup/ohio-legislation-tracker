@@ -32,6 +32,8 @@ links:
     relationship: introduced-in
   - target: ../legislator/tom-young.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb6
   - target: ../bill/sb-1-136th.yml
     relationship: companion-of
     claim_tag: inference

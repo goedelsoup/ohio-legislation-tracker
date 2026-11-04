@@ -17,7 +17,11 @@ properties:
 links:
   - target: ../code-section/rc-3129-05.yml
     relationship: administers
+    claim_tag: inference
+    source: orc-3129-05
   - target: ../code-section/rc-3129-02.yml
     relationship: administers
+    claim_tag: inference
+    source: orc-3129-05
   - target: ../organization.ont.yml
     relationship: instance-of

@@ -45,12 +45,20 @@ links:
     relationship: introduced-in
   - target: ../legislator/kevin-ritter.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb583
   - target: ../legislator/johnathan-newman.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb583
   - target: ../legislator/angela-king.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb583
   - target: ../legislator/josh-williams.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb583
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../issue-area/civil-rights.yml

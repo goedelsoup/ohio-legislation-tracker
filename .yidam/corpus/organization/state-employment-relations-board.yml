@@ -16,7 +16,11 @@ properties:
 links:
   - target: ../code-section/rc-4117-14.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-4117-14-2025-06-27
   - target: ../code-section/rc-4117-15.yml
     relationship: administers
+    claim_tag: verified
+    source: orc-4117-15-2025-06-27
   - target: ../organization.ont.yml
     relationship: instance-of

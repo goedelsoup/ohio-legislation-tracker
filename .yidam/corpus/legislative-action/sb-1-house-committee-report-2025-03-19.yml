@@ -24,6 +24,8 @@ links:
     relationship: acts-on
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-sb1-status
   - target: ../bill-version/sb-1-as-reported-house-committee.yml
     relationship: produced
   - target: ../legislator/gayle-manning.yml

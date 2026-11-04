@@ -22,5 +22,7 @@ links:
     relationship: acts-on
   - target: ../committee/senate-education-135th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-135-hb8-status
   - target: ../legislative-action.ont.yml
     relationship: instance-of

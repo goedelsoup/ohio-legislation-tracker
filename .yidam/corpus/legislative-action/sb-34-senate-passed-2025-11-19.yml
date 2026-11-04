@@ -19,5 +19,17 @@ links:
     relationship: taken-by
   - target: ../bill-version/sb-34-as-passed-by-senate.yml
     relationship: produced
+  - target: ../legislator/jerry-cirino.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-sb34-votes
+  - target: ../legislator/kristina-roegner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-sb34-votes
+  - target: ../legislator/jane-timken.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-sb34-votes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

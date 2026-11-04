@@ -15,5 +15,9 @@ links:
     relationship: acts-on
   - target: ../bill-version/hb-68-as-enrolled.yml
     relationship: produced
+  - target: ../legislator/andrea-white.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-hb68-votes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

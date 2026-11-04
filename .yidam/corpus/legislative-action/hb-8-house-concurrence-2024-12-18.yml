@@ -30,5 +30,49 @@ links:
     relationship: acts-on
   - target: ../bill-version/hb-8-as-enrolled.yml
     relationship: produced
+  - target: ../legislator/gary-click.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/angela-king.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/jena-powell.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/brian-stewart.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/jim-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/josh-williams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: inference
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: yea-by
+    claim_tag: inference
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/darnell-brewer.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/gayle-manning.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
+  - target: ../legislator/andrea-white.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-12-18
   - target: ../legislative-action.ont.yml
     relationship: instance-of

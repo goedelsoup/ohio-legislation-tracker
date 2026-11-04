@@ -15,5 +15,9 @@ links:
     relationship: acts-on
   - target: ../committee/house-higher-education-135th.yml
     relationship: taken-by
+  - target: ../legislator/gayle-manning.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-135-journal-h-2023-05-10
   - target: ../legislative-action.ont.yml
     relationship: instance-of

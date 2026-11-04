@@ -29,5 +29,41 @@ links:
     relationship: taken-by
   - target: ../bill-version/sb-104-as-passed-by-house.yml
     relationship: produced
+  - target: ../legislator/gary-click.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/jena-powell.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/brian-stewart.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/josh-williams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/jim-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/tom-young.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/darnell-brewer.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: inference
+    source: lis-135-journal-h-2024-06-26
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: yea-by
+    claim_tag: inference
+    source: lis-135-journal-h-2024-06-26
   - target: ../legislative-action.ont.yml
     relationship: instance-of

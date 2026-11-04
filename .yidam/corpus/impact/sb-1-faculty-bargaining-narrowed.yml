@@ -1,0 +1,48 @@
+class: impact
+label: Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms
+description: |
+  SB 1 changed faculty collective bargaining in two places.
+  - **The strike:** it adds full-time faculty of state institutions to the employees barred
+    from striking in RC 4117.14(D)(1)(n) ([verified] —
+    [RC 4117.14](../../catalog/orc-4117-14-2025-06-27.md)).
+  - **The subjects:** it makes the workload, evaluation and tenure standards of 3345.45 to
+    3345.454 "not appropriate subjects" of bargaining for agreements entered into after
+    June 27, 2025 ([verified] — [RC 3345.455](../../catalog/orc-3345-455-2025-06-27.md)).
+    Retrenchment bargaining survives only for faculty with 30 to 35 years of service
+    ([verified] — [RC 3345.456](../../catalog/orc-3345-456-2025-06-27.md)).
+
+  **The first case.** Ohio University's faculty union, about 795 eligible faculty certified
+  by [SERB](../organization/state-employment-relations-board.yml) in May 2025, is bargaining a first contract under these rules. Members say they
+  cannot bargain:
+  - tenure or post-tenure review;
+  - clauses relocating tenured faculty when departments close, like the one Wright State's
+    union won earlier.
+  ([verified] that they say so — [The Post](../../catalog/thepost-2026-04-uaou-sb1.md).)
+  That matches 3345.455 and 3345.456 [inference].
+
+  As of July 2026 the university had not answered the union's wage proposals. Its appeal of
+  the certification had sat untouched since October 2025. With SB 1 the union cannot strike
+  to force the matter ([verified] —
+  [WOUB](../../catalog/woub-2026-07-20-ou-union-appeal.md)).
+
+  The burden is a loss of bargaining power for faculty in collective-bargaining units. It
+  falls hardest on new units with no prior contract to carry forward [inference]. How many
+  faculty statewide are in such units is not established here. Whether OU's contract has
+  settled is [open]. [HB 698](../bill/hb-698-136th.yml) would repeal 3345.456 and recast its
+  30-to-35-year carve-back as a term of trustees' policy, prevailing over bargaining
+  agreements ([see the proposed repeal](../code-change/hb-698-introduced-repeals-3345-456.yml)).
+properties:
+  affected: full-time faculty in collective-bargaining units at Ohio's state institutions of higher education
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/sb-1-enrolled-amends-4117-14.yml
+    relationship: arises-from
+  - target: ../code-change/sb-1-enrolled-enacts-3345-455.yml
+    relationship: arises-from
+  - target: ../code-change/sb-1-enrolled-enacts-3345-456.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

@@ -1,10 +1,9 @@
 ---
 name: "Ohio House legislation status — SB 34 (136th GA)"
-description: Draft.
+description: "The status table for SB 34 of the 136th GA."
 type: document
 retrieved: 2026-11-04
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://www.ohiohouse.gov/legislation/136/sb34/status
@@ -16,4 +15,17 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+- **Senate:** introduced 1/28/2025, referred to Education 1/29/2025, reported 11/18/2025 and passed 11/19/2025.
+- **House:** introduced 11/25/2025 and referred to Education 2/4/2026. No later action.
+- **Sponsor:** Terry Johnson is the primary sponsor.
+- **Cosponsors:** Senators Brenner, Cirino, Cutrona, Gavarone, Huffman, Koehler, Lang, O'Brien, Reynolds, Roegner, Romanchuk, Schaffer and Steve Wilson.
+
+## What it does not establish
+
+Hearings, votes or why the bill has not moved in the House.
+
+## Currency
+
+A live page, retrieved 2026-11-04.

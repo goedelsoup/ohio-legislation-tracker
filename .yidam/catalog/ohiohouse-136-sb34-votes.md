@@ -1,10 +1,9 @@
 ---
 name: "Ohio House legislation votes — SB 34 (136th GA)"
-description: Draft.
+description: "The recorded votes on SB 34 of the 136th GA."
 type: document
 retrieved: 2026-11-04
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://www.ohiohouse.gov/legislation/136/sb34/votes
@@ -16,4 +15,15 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+- **Senate Education, 11/18/2025:** favorable 4–2. Yeas: Blessing, Brenner, Huffman, Koehler. Nays: Ingram, Kent Smith.
+- **Senate, 11/19/2025:** passed 23–10. The nays were Antonio, Blackshear, Craig, DeMora, Hicks-Hudson, Ingram, Liston, Nathan Manning, Kent Smith and Weinstein.
+
+## What it does not establish
+
+Members' parties. The page does not mark them.
+
+## Currency
+
+A live page, retrieved 2026-11-04. No House votes have been taken.

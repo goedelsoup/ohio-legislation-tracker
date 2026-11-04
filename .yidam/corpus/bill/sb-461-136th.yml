@@ -1,0 +1,38 @@
+class: bill
+label: SB 461 (136th GA) — Strengthening Ohio Civics Act
+description: |
+  Cirino's follow-on to SB 1's civics requirement. It amends seven sections, among them
+  RC 3345.382, the American civic literacy course [SB 1](sb-1-136th.yml) enacted, and the
+  five statutes creating the academic civics centers ([verified] —
+  [bill page](../../catalog/ohiohouse-136-sb461.md)). Introduced June 22, 2026, it was
+  referred to Senate Higher Education on September 30. No further action is listed
+  ([verified] — [status](../../catalog/ohiohouse-136-sb461-status.md)).
+
+  From 2027-28 it would do three things (see
+  [the amendment](../code-change/sb-461-introduced-amends-3345-382.yml)):
+  - hand control of the course to an Ohio civics board made of the five center directors;
+  - make each center the exclusive provider at its own university;
+  - route the course's tuition and state share of instruction to the center.
+  Cirino says the aim is to stop content being "manipulated" and to keep the low-enrollment
+  centers viable; the Ohio Conference AAUP says it makes universities fund the centers first
+  ([verified] — [WOSU](../../catalog/wosu-2026-07-08-sb461-civics-centers.md)).
+
+  It has had no recorded hearing. It needs Senate and House passage and DeWine's
+  signature in the lame-duck session, or it dies on December 31, 2026 [inference].
+properties:
+  number: SB 461
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Strengthening Ohio Civics Act
+  introduced: 2026-06-22
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

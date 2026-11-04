@@ -1,0 +1,32 @@
+class: code-change
+label: SB 461 As Introduced amends RC 3345.382 (proposed)
+description: |
+  Proposed, not enacted. SB 1's text survives intact: the course, its seven required
+  readings, the cumulative final, the chancellor's approval of each plan, and the degree
+  condition from spring 2030. But each now sits "subject to" a new division (F)
+  ([verified] — [introduced text](../../catalog/lis-136-sb461-00-in.md)). Beginning with the
+  2027-28 academic year, (F) does four things:
+  - gives the Ohio civics board "sole and exclusive authority over all aspects" of the
+    course, from syllabi and class size to faculty;
+  - makes the academic civics center the exclusive provider at its university, with the
+    course's tuition and state share of instruction;
+  - requires a board-approved course elsewhere;
+  - gives the board control of College Credit Plus civics.
+
+  **The effect** is to move SB 1's course from each university's own faculty, under the
+  chancellor's plan approval, to the five center directors acting as a board
+  [inference]. The chancellor's approval in (B) stays in the text but is overridden by
+  (F)'s exclusive grant, so the
+  [chancellor's](../organization/ohio-chancellor-of-higher-education.yml) role would become
+  formal [inference]. Under SB 461 the board needs "no additional appointment or
+  confirmation by any authority". That puts the course beyond the reach of a governor's
+  appointee, which matters once Acton names the chancellor [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-461-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-382.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

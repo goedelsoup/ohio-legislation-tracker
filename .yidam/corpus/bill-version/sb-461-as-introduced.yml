@@ -1,0 +1,16 @@
+class: bill-version
+label: SB 461 (136th GA) As Introduced
+description: |
+  The only version of SB 461, dated June 22, 2026 ([verified] —
+  [introduced text](../../catalog/lis-136-sb461-00-in.md)). It amends 3335.39, 3339.06,
+  3344.07, 3345.382, 3345.58, 3352.16 and 3364.07. Only the 3345.382 amendment, to a
+  section SB 1 enacted, is seeded here as a
+  [code change](../code-change/sb-461-introduced-amends-3345-382.yml).
+properties:
+  version_label: As Introduced
+  version_date: 2026-06-22
+links:
+  - target: ../bill/sb-461-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

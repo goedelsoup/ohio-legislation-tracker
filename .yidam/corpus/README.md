@@ -192,7 +192,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 4 | 4v / 1i / 0o | 25 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 3 | 3v / 2i / 0o | 27 |
-| [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 4v / 0i / 0o | 22 |
+| [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 5v / 1i / 0o | 27 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 31 |
 | [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 4 | 1v / 0i / 0o | 22 |
 | [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 5 | 4v / 1i / 0o | 37 |

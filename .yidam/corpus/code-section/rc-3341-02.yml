@@ -1,0 +1,15 @@
+class: code-section
+label: RC 3341.02 — Appointment of trustees - term
+description: |
+  The board-of-trustees provision for Bowling Green State University and Kent State University. SB 1 (136th GA) amended it effective June 27,
+  2025 ([verified] — [RC 3341.02 as of 2025-06-27](../../catalog/orc-3341-02-2025-06-27.md)).
+properties:
+  section_number: "3341.02"
+  chapter: "3341"
+  heading: "Appointment of trustees - term"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

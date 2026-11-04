@@ -6,7 +6,9 @@ description: |
   [status](../../catalog/ohiohouse-136-sb1-status.md)). Its long title amends 17 sections,
   enacts 3333.045 anew and 15 sections in Chapter 3345, and repeals the old 3333.045
   ([verified] — [SB 1 page](../../catalog/ohiohouse-136-sb1.md)). The fourteen
-  university board-charter amendments (3335.02 through 3364.01) are not yet seeded [open].
+  university board-charter amendments (3335.02 through 3364.01) are seeded as code-changes;
+  together with 3345.45, 4117.14 and 4117.15 they make up the 17 amended sections
+  [inference].
   It is the House-passed text in act format, with no substantive change found
   ([verified] — [text](../../catalog/lis-136-sb1-05-en.md)). It supersedes
   [As Passed by the House](sb-1-as-passed-house.yml), completing the six-version chain.

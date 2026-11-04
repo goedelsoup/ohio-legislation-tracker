@@ -33,8 +33,12 @@ description: |
   The footprint is in [the enrolled version](../bill-version/sb-1-as-enrolled.yml):
   - 16 sections enacted, with 3333.045 repealed and re-enacted
   - 3345.45, 4117.14 and 4117.15 amended
-  - fourteen university board-charter sections amended (3335.02 through 3364.01), not yet
-    seeded [open]
+  - fourteen university board-charter sections amended (3335.02 through 3364.01). Thirteen
+    universities' trustees appointed from July 1, 2025 serve six-year terms instead of nine,
+    and the four-year reappointment bar is repealed. Ohio State's student trustees lose the
+    option of a vote, and NEOMED's statutory mission is struck ([verified] —
+    [RC 3335.02](../../catalog/orc-3335-02-2025-06-27.md),
+    [RC 3350.10](../../catalog/orc-3350-10-2025-06-27.md))
 properties:
   number: SB 1
   introduced: 2025-01-22

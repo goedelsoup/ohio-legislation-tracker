@@ -1,0 +1,15 @@
+class: code-change
+label: SB 1 As Enrolled amends RC 3335.09
+description: |
+  SB 1 amends RC 3335.09, the trustee provision for the Ohio State University. Read as a diff between the dated
+  baseline ([verified] — [baseline](../../catalog/orc-3335-09-2015-09-29.md)) and the 2025-06-27 text
+  ([verified] — [RC 3335.09](../../catalog/orc-3335-09-2025-06-27.md)), SB 1 deletes the opening "Except as provided under division (C) of section 3335.02" from the rule that no trustee, or relative of a trustee, may hold a paid university position. It is the conforming change to the repeal of 3335.02(C): with student trustees' voting option gone, so is their exemption.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3335-09.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-change
+label: SB 1 As Enrolled amends RC 3350.10
+description: |
+  SB 1 amends RC 3350.10, the trustee provision for Northeast Ohio Medical University. Read as a diff between the dated
+  baseline ([verified] — [baseline](../../catalog/orc-3350-10-2011-04-29.md)) and the 2025-06-27 text
+  ([verified] — [RC 3350.10](../../catalog/orc-3350-10-2025-06-27.md)), SB 1 replaces the nine-year term with a six-year term for trustees appointed on or after July 1, 2025, keeping nine years for those appointed before; and repeals the bar on reappointing a trustee who served a full nine-year term (or more than six years of one) until four years had passed. It also strikes the university's statutory mission from division (A), that its "principal goal" is to collaborate with Akron, Cleveland State, Kent State and Youngstown State "to graduate physicians oriented to the practice of medicine at the community level, especially family physicians", together with the clinical-teaching means that followed. In its place division (A) now says only that the university is governed by eleven governor-appointed trustees under (A)(2).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3350-10.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

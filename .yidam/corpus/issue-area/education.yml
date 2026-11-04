@@ -3,9 +3,37 @@ label: Education
 description: |
   Primary, secondary and higher education. In this corpus it covers HB 68's interscholastic
   sports section (RC 3313.5320) and SB 1's governance of public universities. SB 1's Chapter
-  3345 sections are seeded; its board-charter amendments are not [open]. A finer split into K-12 and higher-education areas is
+  3345 sections and its fourteen board-charter sections (3335.02 through 3364.01) are seeded. A finer split into K-12 and higher-education areas is
   deferred until enough bills need it.
 links:
+  - target: ../code-section/rc-3335-02.yml
+    relationship: includes
+  - target: ../code-section/rc-3335-09.yml
+    relationship: includes
+  - target: ../code-section/rc-3337-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3339-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3341-02.yml
+    relationship: includes
+  - target: ../code-section/rc-3343-02.yml
+    relationship: includes
+  - target: ../code-section/rc-3344-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3350-10.yml
+    relationship: includes
+  - target: ../code-section/rc-3352-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3356-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3359-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3361-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3362-01.yml
+    relationship: includes
+  - target: ../code-section/rc-3364-01.yml
+    relationship: includes
   - target: ../code-section/rc-3313-5320.yml
     relationship: includes
   - target: ../code-section/rc-3345-562.yml

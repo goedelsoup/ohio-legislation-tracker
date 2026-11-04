@@ -1,0 +1,15 @@
+class: code-change
+label: SB 1 As Enrolled amends RC 3339.01
+description: |
+  SB 1 amends RC 3339.01, the trustee provision for Miami University. Read as a diff between the dated
+  baseline ([verified] — [baseline](../../catalog/orc-3339-01-2005-03-31.md)) and the 2025-06-27 text
+  ([verified] — [RC 3339.01](../../catalog/orc-3339-01-2025-06-27.md)), SB 1 replaces the nine-year term with a six-year term for trustees appointed on or after July 1, 2025, keeping nine years for those appointed before; and repeals the bar on reappointing a trustee who served a full nine-year term (or more than six years of one) until four years had passed; new terms run March 1 to the last day of February.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3339-01.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

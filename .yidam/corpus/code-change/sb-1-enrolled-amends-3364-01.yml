@@ -1,0 +1,15 @@
+class: code-change
+label: SB 1 As Enrolled amends RC 3364.01
+description: |
+  SB 1 amends RC 3364.01, the trustee provision for the University of Toledo. Read as a diff between the dated
+  baseline ([verified] — [baseline](../../catalog/orc-3364-01-2006-07-01.md)) and the 2025-06-27 text
+  ([verified] — [RC 3364.01](../../catalog/orc-3364-01-2025-06-27.md)), SB 1 replaces the nine-year term with a six-year term for trustees appointed on or after July 1, 2025, keeping nine years for those appointed before; and repeals the bar on reappointing a trustee who served a full nine-year term (or more than six years of one) until four years had passed. It repeals all of former division (B)(5), which extended the four-year bar to members of the initial combined board and to trustees who had served full terms on the boards of the former University of Toledo and the former Medical University of Ohio at Toledo..
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-1-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3364-01.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: RC 3361.01 — Appointment of trustees - term
+description: |
+  The board-of-trustees provision for the University of Cincinnati. SB 1 (136th GA) amended it effective June 27,
+  2025 ([verified] — [RC 3361.01 as of 2025-06-27](../../catalog/orc-3361-01-2025-06-27.md)).
+properties:
+  section_number: "3361.01"
+  chapter: "3361"
+  heading: "Appointment of trustees - term"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

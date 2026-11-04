@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-passed-senate.yml](bill-version/sb-1-as-passed-senate.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 15v / 6i / 2o | 117 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 16v / 6i / 2o | 121 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 36 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | 16 |
 | [hb-327-introduced-repeals-3129-01.yml](code-change/hb-327-introduced-repeals-3129-01.yml) | code-change | HB 327 As Introduced repeals RC 3129.01 (proposed) | 3 | 2v / 0i / 0o | 16 |
@@ -155,7 +155,7 @@ Sorted by: kind, then alphabetically.
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | 40 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 26 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 2v / 0i / 0o | 18 |
-| [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 1v / 1i / 0o | 21 |
+| [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | 31 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 37 |
 | [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | 72 |
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | 13 |

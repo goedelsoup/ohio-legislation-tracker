@@ -1,5 +1,6 @@
 ---
 name: wayback-https-www-legislature-ohio-gov-legislation-135-hb68
+description: Wayback capture of legislature.ohio.gov's HB 68 (135th GA) status page, 2026-02-09 — a JavaScript shell holding no status data.
 type: document
 obtained: false
 ttl_days: 3650
@@ -19,37 +20,38 @@ artifacts:
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The Ohio Legislature's status page for HB 68 of the 135th General Assembly, as one Wayback
+crawler saw it on 2026-02-09 10:04:12 UTC.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole captured HTML: 5,436 bytes gzipped, sha256 8efc908f…. It was decompressed and its
+visible text extracted.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+Nothing about the bill. The text holds only the site navigation and the footer.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+Any status, action, vote, sponsor or committee fact. The page renders its status table in
+the browser from a script, and the crawler stored the shell without that data.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Not looked for: other captures of this address, and captures of whatever JSON endpoint the
+page script calls. A capture of that endpoint, if one exists, would be the useful target.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+A partial load in effect: the shell is complete, but the status content was never in it.
+No claim in the corpus cites this entry.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+The original publisher's terms. The page footer states that the online versions of
+legislation are not official.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+A snapshot never changes.

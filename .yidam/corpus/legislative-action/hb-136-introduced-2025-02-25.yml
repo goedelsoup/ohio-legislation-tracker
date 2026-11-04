@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 136 introduced in the House, 2025-02-25
+description: |
+  Introduced by Reps. Rader and Lett with 31 cosponsors ([verified] — [status](../../catalog/ohiohouse-136-hb136-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-02-25
+links:
+  - target: ../bill/hb-136-136th.yml
+    relationship: acts-on
+  - target: ../legislator/tristan-rader.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb136-status
+  - target: ../bill-version/hb-136-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

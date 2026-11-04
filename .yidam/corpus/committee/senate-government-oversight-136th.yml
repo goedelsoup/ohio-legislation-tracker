@@ -1,0 +1,18 @@
+class: committee
+label: Senate Government Oversight and Reform Committee (136th GA)
+description: |
+  The Senate standing committee to which [SB 70](../bill/sb-70-136th.yml), the Ohio Fairness
+  Act, was [referred on February 12, 2025](../legislative-action/sb-70-senate-referral-2025-02-12.yml)
+  ([verified] — [status](../../catalog/ohiosenate-136-sb70-status.md)). It has held no
+  meeting on the bill ([verified] — [meetings](../../catalog/lis-136-sb70-meetings.md)). It is
+  the 136th-GA counterpart of
+  [the 135th's Government Oversight committee](senate-government-oversight-135th.yml)
+  [inference]. The roster and chair were not read.
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

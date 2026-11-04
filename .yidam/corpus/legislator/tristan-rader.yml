@@ -1,0 +1,20 @@
+class: legislator
+label: Rep. Tristan Rader
+description: |
+  Democratic member of the Ohio House from the 13th District in the 136th General Assembly,
+  and a primary sponsor, with Crystal Lett, of [HB 136](../bill/hb-136-136th.yml), the House
+  Ohio Fairness Act ([verified] — [status](../../catalog/ohiohouse-136-hb136-status.md),
+  [LIS record](../../catalog/lis-136-hb136-api-record.md)). He also cosponsored
+  [HB 300](../bill/hb-300-136th.yml), the conversion-therapy ban ([verified] —
+  [status](../../catalog/ohiohouse-136-hb300-status.md)).
+properties:
+  chamber: house
+  district: 13
+  party: democratic
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+    claim_tag: verified
+    source: lis-136-hb136-api-record
+  - target: ../legislator.ont.yml
+    relationship: instance-of

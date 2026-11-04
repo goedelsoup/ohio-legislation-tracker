@@ -1,0 +1,17 @@
+class: bill-version
+label: HB 136 (136th GA), As Introduced
+description: |
+  The introduced text of HB 136, introduced February 25, 2025 ([verified] —
+  [text](../../catalog/lis-136-hb136-00-in.md)). It amends 4112.01, adding division (C), so
+  that sex-discrimination provisions throughout the Revised Code include sexual orientation and
+  gender identity or expression. It amends 4112.05 to add mediation. Its uncodified Section 3
+  preserves existing religious exemptions. Neither section is seeded, so it has no
+  code-change node.
+properties:
+  version_label: As Introduced
+  version_date: 2025-02-25
+links:
+  - target: ../bill/hb-136-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

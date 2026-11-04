@@ -1,0 +1,16 @@
+class: legislative-action
+label: SB 70 referred to Senate Government Oversight and Reform, 2025-02-12
+description: |
+  Referred to the Senate Government Oversight and Reform Committee, the last action listed as of 2026-11-04 ([verified] — [status](../../catalog/ohiosenate-136-sb70-status.md); no meeting in [LIS](../../catalog/lis-136-sb70-meetings.md)).
+properties:
+  action_type: referred
+  action_date: 2025-02-12
+links:
+  - target: ../bill/sb-70-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-government-oversight-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiosenate-136-sb70-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

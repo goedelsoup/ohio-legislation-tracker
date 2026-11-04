@@ -25,6 +25,12 @@ Sorted by: type, then slug.
 | [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 2 | 0 |
 | [lis-135-hb68-04-ps.md](lis-135-hb68-04-ps.md) | document | The As Passed by the Senate text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-135-hb68-05-en.md](lis-135-hb68-05-en.md) | document | The As Enrolled text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
+| [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |
+| [lis-135-journal-s-2023-01-03.md](lis-135-journal-s-2023-01-03.md) | document | The Senate Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
+| [lis-135-journal-s-2024-12-30.md](lis-135-journal-s-2024-12-30.md) | document | The Senate Journal for December 30, 2024, the 135th General Assembly's last Senate day. | yes | 1 | 1 | 0 |
+| [lis-136-journal-h-2025-01-06.md](lis-136-journal-h-2025-01-06.md) | document | The House Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
+| [lis-136-journal-s-2025-01-06.md](lis-136-journal-s-2025-01-06.md) | document | The Senate Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-00-in.md](lis-136-sb1-00-in.md) | document | The As Introduced text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-01-rs.md](lis-136-sb1-01-rs.md) | document | The As Reported by Senate Committee text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-02-ps.md](lis-136-sb1-02-ps.md) | document | The As Passed by Senate text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
@@ -35,10 +41,10 @@ Sorted by: type, then slug.
 | [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | — | 3 | 0 |
 | [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH health-care-facility quality standard barring gender reassignment surgery for minors. | yes | — | 3 | 0 |
 | [ohioag-2025-10-20-hb68-merit-brief.md](ohioag-2025-10-20-hb68-merit-brief.md) | document | Merit brief of the State appellants in Moe v. Yost, Supreme Court of Ohio No. 2025-0472, filed October 20, 2025. | yes | 1 | 2 | 0 |
-| [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 18 | 0 |
+| [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 19 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
-| [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 16 | 0 |
+| [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 17 | 0 |
 | [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 8 | 0 |
 | [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
 | [orc-3109-054.md](orc-3109-054.md) | statute | Parental decisions regarding child's gender identity and gender transition — the HB 68 custody provision (135th GA). | yes | 1 | 3 | 0 |

@@ -1,13 +1,24 @@
 class: general-assembly
 label: 135th Ohio General Assembly
 description: |
-  The 2023–2024 biennium of the Ohio General Assembly. It convened on January 2, 2023
-  [inference]. It enacted HB 68 over Governor DeWine's veto, with the House overriding on
-  January 10, 2024 and the Senate on January 24, 2024 [inference]. The date it adjourned sine
-  die is not yet recorded here [open].
+  The 2023–2024 biennium of the Ohio General Assembly. It convened on Tuesday, January 3,
+  2023, the constitutionally designated day. The House elected Jason Stephens Speaker over
+  Derek Merrin, 54–43, and the Senate elected Matt Huffman President, 30–0
+  ([verified] — [House Journal](../../catalog/lis-135-journal-h-2023-01-03.md),
+  [Senate Journal](../../catalog/lis-135-journal-s-2023-01-03.md)). An earlier draft of this
+  node put the convening on January 2, which was wrong.
+
+  It enacted HB 68 over Governor DeWine's veto. The House overrode on January 10, 2024 and the
+  Senate on January 24, 2024 ([verified] —
+  [status](../../catalog/ohiohouse-135-hb68-status.md)).
+
+  Both chambers adjourned sine die on Monday, December 30, 2024. That was the House's 207th
+  legislative day ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-12-30.md),
+  [Senate Journal](../../catalog/lis-135-journal-s-2024-12-30.md)).
 properties:
   number: 135
-  convened: 2023-01-02
+  convened: 2023-01-03
+  adjourned: 2024-12-30
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: enacted

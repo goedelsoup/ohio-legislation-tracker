@@ -8,6 +8,10 @@ obtained: false
 location:
   - kind: url
     value: https://governor.ohio.gov/media/news-and-media/011419
+  - kind: url
+    value: https://governor.ohio.gov/media/news-and-media/011419a
+  - kind: url
+    value: https://governor.ohio.gov/administration/governor
 ---
 
 Draft. Not yet read.

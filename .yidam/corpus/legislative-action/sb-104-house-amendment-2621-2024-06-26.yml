@@ -1,0 +1,39 @@
+class: legislative-action
+label: SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26
+description: |
+  On third consideration in the House, Rep. [Adam Bird](../legislator/adam-bird.yml) moved
+  amendment 2621 to Sub. SB 104, the College Credit Plus bill. It enacted RC
+  [3319.90](../code-section/rc-3319-90.yml) and [3345.90](../code-section/rc-3345-90.yml),
+  amended 3314.03 and 3326.11, and named those changes "the Protect All Students Act". Its
+  title language is "single-sex bathroom access in primary and secondary schools and
+  institutions of higher education" ([verified] —
+  [House Journal, June 26, 2024](../../catalog/lis-135-journal-h-2024-06-26.md), pp. 1820–1833).
+
+  The floor sequence, all from the journal ([verified] — same):
+  1. Rep. Seitz moved to suspend Rule 71(b) and offer a different amendment, 2639-1. The
+     motion failed 47–45. The journal does not say what 2639-1 contained.
+  2. Bird moved amendment 2621.
+  3. Rep. Isaacsohn moved to table it. That failed 34–55.
+  4. The amendment was adopted 59–32.
+  5. Rep. Sweeney's motion to adjourn failed 30–61.
+  6. The bill [passed 60–31](sb-104-house-passed-2024-06-26.yml).
+
+  Callender voted to table, against the amendment and against the bill. Roemer voted to table but for the amendment and the bill
+  ([verified] for the votes — same). Seitz's amendment never reached a vote, so Bird's
+  was the only amendment to SB 104 that the House voted on that day [inference].
+
+  Earlier drafts held only that the rules entered "by House floor amendment", with the
+  mover unknown. The journal names him.
+properties:
+  action_type: amended
+  action_date: 2024-06-26
+  yeas: 59
+  nays: 32
+  journal_ref: House Journal, 135th GA, June 26, 2024, pp. 1820–1833
+links:
+  - target: ../bill/sb-104-135th.yml
+    relationship: acts-on
+  - target: ../legislator/adam-bird.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/sb1
+artifacts:
+  - sha256: 33236efe8be3a8b0cd499425a5c3ddb39a61042d1f25a40ee724d82715d460ec
+    bytes: 38333
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 The Ohio House of Representatives' legislation page for SB 1 (136th GA), "Enact Advance Ohio

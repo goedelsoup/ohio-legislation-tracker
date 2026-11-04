@@ -208,7 +208,7 @@ Sorted by: kind, then alphabetically.
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 6v / 2i / 1o | 46 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | 31 |
 | [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 41 |
-| [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 5v / 2i / 1o | 48 |
+| [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 7v / 3i / 1o | 61 |
 | [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 4v / 2i / 1o | 42 |
 | [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 6v / 2i / 1o | 43 |
 | [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 7v / 3i / 2o | 46 |

@@ -4,14 +4,19 @@ description: |
   Sen. [Kristina Roegner](../legislator/kristina-roegner.yml) ran for Ohio Treasurer rather than for
   her Senate seat. Former Rep. Jay Edwards "edged out" her in the Republican primary, and she
   conceded that night ([verified] —
-  [Ohio Capital Journal](../../catalog/ocj-2026-05-05-treasurer-primary.md)). The source read
-  gives no vote totals [open]. A statewide office sits in no General Assembly, so there is no
+  [Ohio Capital Journal](../../catalog/ocj-2026-05-05-treasurer-primary.md)). The official
+  canvass gives Edwards 412,114 votes and Roegner 364,556, 53.06% to 46.94%, with no other
+  candidate ([verified] —
+  [Secretary of State canvass](../../catalog/ohiosos-2026-05-primary-republican-official.md)).
+  "Edged out" was a margin of 47,558 votes. A statewide office sits in no General Assembly, so there is no
   for-term-in edge.
 properties:
   election_date: 2026-05-05
   contest: primary
   office: statewide
   result: lost
+  votes: 364556
+  vote_share: 46.9
 links:
   - target: ../legislator/kristina-roegner.yml
     relationship: run-by

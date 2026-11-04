@@ -6,10 +6,17 @@ description: |
   First Act, with [Gary Click](gary-click.yml) ([verified] —
   [status](../../catalog/ohiohouse-136-hb693-status.md)).
 
+  He sits on two committees this corpus tracks ([verified]):
+  - House Judiciary, where HB 693 is pending
+    ([roster](../../catalog/ohiohouse-136-cmte-judiciary.md)).
+  - Workforce and Higher Education
+    ([roster](../../catalog/ohiohouse-136-cmte-workforce-higher-education.md)).
+
   The House journal records a "Williams" voting yes when Workforce and Higher Education
   reported SB 1 in March 2025 ([verified] —
-  [committee](../committee/house-workforce-higher-education-136th.yml)). Whether that is
-  this member has not been checked against the roster [open].
+  [committee](../committee/house-workforce-higher-education-136th.yml)). He is the only
+  Williams on the current roster, and the roster matches the thirteen who voted then, so
+  the vote was almost certainly his [inference].
 properties:
   chamber: house
   district: 44
@@ -17,5 +24,9 @@ properties:
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: member-of
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

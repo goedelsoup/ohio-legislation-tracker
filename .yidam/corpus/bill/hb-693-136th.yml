@@ -51,9 +51,21 @@ description: |
   [text](../../catalog/lis-136-hb1013-00-in.md), [status](../../catalog/ohiohouse-136-hb1013-status.md)).
   If both advanced, their 3109.04 amendments would have to be reconciled [inference].
 
-  Nine months in committee without a report suggests the bill is stalled. The hearing record
-  has not been read [open]. The 136th General Assembly ends December 31, 2026, and a bill
-  not passed by then dies [inference].
+  House Judiciary, chaired by [Jim Thomas](../legislator/jim-thomas.yml), has held two
+  hearings on the bill ([verified] —
+  [hearings](../../catalog/ohiohouse-136-hb693-committee.md)):
+  - [March 11, 2026](../legislative-action/hb-693-house-hearing-2026-03-11.yml): sponsor
+    testimony.
+  - [March 25, 2026](../legislative-action/hb-693-house-hearing-2026-03-25.yml): eighteen
+    proponents.
+
+  No opponent hearing and no vote has followed in the seven months since. Co-sponsor Josh
+  Williams sits on the committee ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-judiciary.md)). Ohio House committees
+  conventionally hear proponents, then opponents, before a vote [inference]. A bill that stopped after
+  proponent testimony has not been brought forward by the chair, which suggests it is
+  stalled [inference]. Why is [open]. The 136th General Assembly ends December 31, 2026, and
+  a bill not passed by then dies [inference].
 properties:
   number: HB 693
   measure_type: bill

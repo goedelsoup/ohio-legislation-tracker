@@ -38,10 +38,21 @@ description: |
   substitute would have to resolve [inference].
 
   The sponsor chairs the committee the bill was referred to ([verified] —
-  [roster](../../catalog/ohiohouse-136-cmte-workforce-higher-education.md)). Nine months
-  without a report suggests the bill is stalled, but the hearing record has not been read
-  [open]. The 136th General Assembly ends December 31, 2026, and a bill not passed by then
-  dies [inference].
+  [roster](../../catalog/ohiohouse-136-cmte-workforce-higher-education.md)). The committee
+  has held three hearings ([verified] —
+  [hearings](../../catalog/ohiohouse-136-hb698-committee.md)):
+  - [February 24, 2026](../legislative-action/hb-698-house-hearing-2026-02-24.yml): Young's
+    sponsor testimony.
+  - [May 12, 2026](../legislative-action/hb-698-house-hearing-2026-05-12.yml): 171
+    opponents, including faculty unions and the Ohio Conference AAUP. No witness testified
+    for the bill.
+  - [May 19, 2026](../legislative-action/hb-698-house-hearing-2026-05-19.yml): a single
+    interested party.
+
+  There has been no vote in the five and a half months since. With the sponsor in the chair,
+  the delay is not for want of a hearing slot; it is a choice not to move the bill
+  [inference]. Why is [open]. The 136th General Assembly ends December 31, 2026, and a bill
+  not passed by then dies [inference].
 properties:
   number: HB 698
   measure_type: bill

@@ -4,8 +4,17 @@ description: |
   An Ohio Department of Health rule, effective May 3, 2024, setting quality standards for
   licensed health-care facilities on gender reassignment surgery for minors. Its authority is
   RC 3701.13 and 3702.30 ([verified] — [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)).
-  That it mirrors 3701-59-06's prohibition for non-hospital facilities is read from its
-  heading. Its operative text has not been read [inference].
+  An emergency version took effect January 5, 2024.
+
+  Its text is that of [3701-59-06](oac-3701-59-06.yml), applied to six kinds of non-hospital
+  facility: ambulatory surgical facilities, freestanding dialysis, inpatient-rehabilitation,
+  birthing and radiation-therapy centers, and freestanding or mobile imaging centers
+  ([verified] — [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)). An earlier draft of this
+  node held that parallel only as an inference from the heading. The operative text has now
+  been read and confirms it.
+
+  It has not been amended since May 3, 2024, and its next review is due May 3, 2029
+  [verified].
 properties:
   rule_number: 3701-83-60
   agency: Ohio Department of Health

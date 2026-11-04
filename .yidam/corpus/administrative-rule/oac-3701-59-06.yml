@@ -8,6 +8,22 @@ description: |
   January 5, 2024 ([verified] — [OAC 3701-59-06](../../catalog/oac-3701-59-06.md)). Its
   authority is RC 3701.13 and 3722.06, not HB 68 [verified]. The emergency version followed
   Governor DeWine's Executive Order 2024-01D, issued days after his HB 68 veto [inference].
+
+  **Against HB 68.**
+  - Its four definitions are word for word those of
+    [RC 3129.01](../code-section/rc-3129-01.yml) ([verified] —
+    [OAC 3701-59-06](../../catalog/oac-3701-59-06.md),
+    [RC 3129.01](../../catalog/orc-3129-01.md)).
+  - The statute binds physicians. RC 3129.02(A)(3) bans aiding or abetting but exempts "any
+    speech protected by federal or state law" ([verified] —
+    [RC 3129.02](../../catalog/orc-3129-02.md)).
+  - The rule binds hospitals. Its "referral" ban reaches "providing any resources or
+    information on where or how to receive such care", with no speech carve-out [verified].
+  - On its face, then, the rule reaches information that the statute expressly leaves alone
+    [inference]. No challenge to that reach is recorded here.
+
+  It has not been amended since May 3, 2024, and its next review is due May 3, 2029
+  ([verified] — [OAC 3701-59-06](../../catalog/oac-3701-59-06.md)).
 properties:
   rule_number: 3701-59-06
   agency: Ohio Department of Health

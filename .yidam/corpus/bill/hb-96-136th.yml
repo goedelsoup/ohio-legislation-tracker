@@ -21,7 +21,18 @@ description: |
     and the Senate on 10/1/2025.
 
   Operating appropriations took effect June 30, 2025, and most other provisions on
-  September 30, 2025. Which items were vetoed and which overridden is not seeded [open].
+  September 30, 2025.
+
+  **The vetoes.** The Governor objected to 67 items
+  ([the veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml)). Only item 66,
+  school-district property-tax levy restrictions, was overridden: by the House 61–28 on
+  [7/21](../legislative-action/hb-96-house-override-2025-07-21.yml) and by the Senate 21–11
+  on [10/1](../legislative-action/hb-96-senate-override-2025-10-01.yml). The Senate tabled the
+  rest [verified].
+  - No item struck text in a seeded section [verified].
+  - Item 8 struck the legislative committees from a $75 million FY2027 SSI set-aside. That
+    money is withheld from any state university not in full compliance with SB 1 [verified].
+    See the veto node for what survives.
 properties:
   number: HB 96
   introduced: 2025-02-11
@@ -29,7 +40,7 @@ properties:
   originating_chamber: house
   short_title: Make state operating appropriations for FY 2026-27
   stage: effective
-  stage_as_of: 2025-09-30
+  stage_as_of: 2025-10-01
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

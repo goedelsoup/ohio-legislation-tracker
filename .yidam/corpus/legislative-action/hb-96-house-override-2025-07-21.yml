@@ -1,0 +1,22 @@
+class: legislative-action
+label: HB 96 item 66 overridden by the House, 2025-07-21
+description: |
+  On July 21, 2025 the House put the question "Shall the item pass notwithstanding the
+  objections of the Governor?" on item 66 of the
+  [HB 96 line-item vetoes](hb-96-line-item-veto-2025-06-30.yml), "School District Property
+  Tax Levy Restrictions" ([verified] — [House Journal](../../catalog/lis-136-journal-h-2025-07-21.md)):
+  - The item passed 61–28. 61 of 99 clears the three-fifths requirement of Art. II §16
+    [inference].
+  - On Representative Manning's motion, items 1–65 and 67 were "left pending", without
+    objection. Item 8, the SB 1-compliance condition on SSI, was among them.
+properties:
+  action_type: override
+  action_date: 2025-07-21
+  yeas: 61
+  nays: 28
+  journal_ref: House Journal 2025-07-21, p. 1098
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

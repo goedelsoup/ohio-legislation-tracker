@@ -22,8 +22,8 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
-| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 2v / 0i / 0o | 41 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 4v / 0i / 0o | 58 |
+| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 52 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 6v / 0i / 0o | 67 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
 | [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
@@ -127,9 +127,9 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 3v / 0i / 0o | 22 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
-| [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 2v / 0i / 1o | 19 |
+| [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 2v / 1i / 1o | 25 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
-| [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 3v / 1i / 0o | 19 |
+| [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 3v / 2i / 0o | 25 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 26 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 2v / 0i / 0o | 18 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 1v / 1i / 0o | 21 |
@@ -155,6 +155,9 @@ Sorted by: kind, then alphabetically.
 | [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 3v / 1i / 0o | 55 |
+| [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | 22 |
+| [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 2 | 5v / 1i / 0o | 44 |
+| [hb-96-senate-override-2025-10-01.yml](legislative-action/hb-96-senate-override-2025-10-01.yml) | legislative-action | HB 96 item 66 overridden by the Senate, 2025-10-01 | 2 | 1v / 2i / 1o | 29 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | 15 |
 | [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 4 | 3v / 0i / 0o | 30 |
 | [sb-1-house-introduction-2025-02-18.yml](legislative-action/sb-1-house-introduction-2025-02-18.yml) | legislative-action | SB 1 introduced in the House, 2025-02-18 | 2 | 1v / 0i / 0o | 13 |
@@ -173,7 +176,7 @@ Sorted by: kind, then alphabetically.
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 3 | 2v / 3i / 0o | 23 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 3v / 0i / 0o | 20 |
-| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 2v / 0i / 0o | 54 |
+| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 4v / 1i / 1o | 67 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 1v / 1i / 0o | 16 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 22 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 23 |

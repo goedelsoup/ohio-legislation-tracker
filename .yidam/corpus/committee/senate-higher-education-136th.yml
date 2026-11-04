@@ -9,6 +9,12 @@ description: |
 
   Senator Roegner submitted the report [verified], and is likely the chair [inference]. These
   seven are the members who voted; the full roster has not been read [open].
+
+  HB 96 as passed would have had the Senate "standing committee … that consider[s] higher
+  education legislation" determine each state university's SB 1 compliance by March 31, 2026,
+  as a condition of $75 million in FY2027 SSI. That is presumably this committee [inference].
+  The Governor's item 8 veto struck the role and was not overridden ([verified] —
+  [veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml)).
 properties:
   chamber: senate
   committee_type: standing

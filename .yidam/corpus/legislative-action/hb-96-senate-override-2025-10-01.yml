@@ -1,0 +1,29 @@
+class: legislative-action
+label: HB 96 item 66 overridden by the Senate, 2025-10-01
+description: |
+  On October 1, 2025 the Senate received the House's message on the
+  [HB 96 line-item vetoes](hb-96-line-item-veto-2025-06-30.yml). The message reported that
+  item 66 had passed and that items 1–65 and 67 "remain pending before the House"
+  ([verified] — [Senate Journal](../../catalog/lis-136-journal-s-2025-10-01.md)). The
+  Senate then:
+  - **passed item 66** notwithstanding the Governor's objection, 21–11. 21 of 33 clears
+    three-fifths [inference].
+  - **tabled the rest:** after the question was put on the remaining items, "Senator Reineke
+    moved remaining items be laid upon the table", and the motion was agreed to without
+    objection.
+
+  The House override was [July 21](hb-96-house-override-2025-07-21.yml). With both chambers
+  having acted, item 66's provisions became law [inference]; their effective date has not
+  been read [open]. Whether the tabled items were ever taken up again has not been checked
+  [open]. Until they are, item 8's veto stands.
+properties:
+  action_type: override
+  action_date: 2025-10-01
+  yeas: 21
+  nays: 11
+  journal_ref: Senate Journal 2025-10-01, pp. 1112–1113
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

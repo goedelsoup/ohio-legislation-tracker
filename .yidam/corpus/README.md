@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
+| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 2v / 0i / 0o | 41 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 4v / 0i / 0o | 58 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
@@ -29,6 +30,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-as-passed-senate.yml](bill-version/hb-68-as-passed-senate.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-as-reported-house-committee.yml](bill-version/hb-68-as-reported-house-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by House Public Health Policy | 3 | 1v / 0i / 0o | 19 |
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | 19 |
+| [hb-96-as-enrolled.yml](bill-version/hb-96-as-enrolled.yml) | bill-version | HB 96 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | 18 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 1i / 0o | 24 |
 | [sb-1-as-introduced.yml](bill-version/sb-1-as-introduced.yml) | bill-version | SB 1 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 14 |
 | [sb-1-as-passed-house.yml](bill-version/sb-1-as-passed-house.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
@@ -45,6 +47,8 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 1v / 1i / 0o | 17 |
 | [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 1v / 0i / 0o | 16 |
+| [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |
+| [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | 19 |
 | [sb-1-enrolled-amends-3335-02.yml](code-change/sb-1-enrolled-amends-3335-02.yml) | code-change | SB 1 As Enrolled amends RC 3335.02 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-3335-09.yml](code-change/sb-1-enrolled-amends-3335-09.yml) | code-change | SB 1 As Enrolled amends RC 3335.09 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-3337-01.yml](code-change/sb-1-enrolled-amends-3337-01.yml) | code-change | SB 1 As Enrolled amends RC 3337.01 | 3 | 2v / 0i / 0o | 15 |
@@ -99,7 +103,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | 18 |
 | [rc-3345-0219.yml](code-section/rc-3345-0219.yml) | code-section | RC 3345.0219 — Policy and report guidelines | 11 | 1v / 0i / 0o | 32 |
 | [rc-3345-029.yml](code-section/rc-3345-029.yml) | code-section | RC 3345.029 — Syllabus requirements | 2 | 1v / 0i / 0o | 14 |
-| [rc-3345-382.yml](code-section/rc-3345-382.yml) | code-section | RC 3345.382 — American civic literacy course requirement | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-382.yml](code-section/rc-3345-382.yml) | code-section | RC 3345.382 — American civic literacy course requirement | 2 | 2v / 0i / 0o | 18 |
 | [rc-3345-45.yml](code-section/rc-3345-45.yml) | code-section | RC 3345.45 — Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding | 2 | 1v / 0i / 0o | 14 |
 | [rc-3345-451.yml](code-section/rc-3345-451.yml) | code-section | RC 3345.451 — Student and peer faculty evaluations | 2 | 1v / 0i / 0o | 14 |
 | [rc-3345-452.yml](code-section/rc-3345-452.yml) | code-section | RC 3345.452 — Faculty annual performance evaluations | 2 | 1v / 0i / 0o | 14 |
@@ -108,7 +112,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-455.yml](code-section/rc-3345-455.yml) | code-section | RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-456.yml](code-section/rc-3345-456.yml) | code-section | RC 3345.456 — Collective bargaining of retrenchment policies | 4 | 1v / 0i / 0o | 18 |
 | [rc-3345-562.yml](code-section/rc-3345-562.yml) | code-section | RC 3345.562 — Intercollegiate single-sex teams | 2 | 2v / 0i / 0o | 21 |
-| [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 2v / 0i / 0o | 18 |
 | [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | 14 |
 | [rc-3350-10.yml](code-section/rc-3350-10.yml) | code-section | RC 3350.10 — Northeast Ohio medical university | 2 | 1v / 0i / 0o | 15 |
@@ -159,6 +163,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
+| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 2 | 2v / 1i / 0o | 17 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 2 | 1v / 2i / 0o | 17 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 0v / 3i / 0o | 21 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |

@@ -47,6 +47,8 @@ Sorted by: type, then slug.
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 19 | 0 |
 | [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
+| [ohiohouse-136-hb96-status.md](ohiohouse-136-hb96-status.md) | document | The Ohio House's status page for HB 96 (136th GA) — dated actions from introduction through the Senate's veto overrides. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-hb96.md](ohiohouse-136-hb96.md) | document | The Ohio House's page for HB 96 of the 136th General Assembly, the FY 2026–27 operating budget. | yes | 1 | 3 | 0 |
 | [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 17 | 0 |
 | [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 8 | 0 |
 | [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
@@ -79,7 +81,8 @@ Sorted by: type, then slug.
 | [orc-3345-0218-2025-06-27.md](orc-3345-0218-2025-06-27.md) | statute | RC 3345.0218 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-0219-2025-06-27.md](orc-3345-0219-2025-06-27.md) | statute | RC 3345.0219 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-029-2025-06-27.md](orc-3345-029-2025-06-27.md) | statute | RC 3345.029 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
-| [orc-3345-382-2025-06-27.md](orc-3345-382-2025-06-27.md) | statute | RC 3345.382 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-382-2025-06-27.md](orc-3345-382-2025-06-27.md) | statute | RC 3345.382 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 4 | 0 |
+| [orc-3345-382-2025-09-30.md](orc-3345-382-2025-09-30.md) | statute | RC 3345.382 as HB 96 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-45-2017-09-29.md](orc-3345-45-2017-09-29.md) | statute | RC 3345.45 as HB 49 (132nd GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3345-45-2025-06-27.md](orc-3345-45-2025-06-27.md) | statute | RC 3345.45 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-451-2025-06-27.md](orc-3345-451-2025-06-27.md) | statute | RC 3345.451 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
@@ -89,7 +92,8 @@ Sorted by: type, then slug.
 | [orc-3345-455-2025-06-27.md](orc-3345-455-2025-06-27.md) | statute | RC 3345.455 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-456-2025-06-27.md](orc-3345-456-2025-06-27.md) | statute | RC 3345.456 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-562.md](orc-3345-562.md) | statute | Intercollegiate single-sex teams — the college-sports provision enacted by HB 68 (135th GA). | yes | 1 | 2 | 0 |
-| [orc-3345-591-2025-06-27.md](orc-3345-591-2025-06-27.md) | statute | RC 3345.591 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
+| [orc-3345-591-2025-06-27.md](orc-3345-591-2025-06-27.md) | statute | RC 3345.591 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 4 | 0 |
+| [orc-3345-591-2025-09-30.md](orc-3345-591-2025-09-30.md) | statute | RC 3345.591 as HB 96 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-80-2025-06-27.md](orc-3345-80-2025-06-27.md) | statute | RC 3345.80 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-88-2025-06-27.md](orc-3345-88-2025-06-27.md) | statute | RC 3345.88 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3350-10-2011-04-29.md](orc-3350-10-2011-04-29.md) | statute | RC 3350.10 as HB 139 (129th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |

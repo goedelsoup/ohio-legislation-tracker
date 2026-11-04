@@ -1,10 +1,9 @@
 ---
 name: "LIS API record, H.B. 262 (136th GA)"
-description: Draft.
+description: "The LIS JSON record for HB 262: one version (As Introduced), sponsors Lear and Williams, 26 Republican cosponsors."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb262/
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API record for H.B. 262 (136th GA), read 2026-11-04. It has one version, As Introduced. The primary sponsors are Beth Lear (HD61, R) and Josh Williams (HD44, R), with 26 cosponsors. The long title enacts 5.2541 "to designate the weeks between Mother's Day and Father's Day as 'Natural Family Month.'"

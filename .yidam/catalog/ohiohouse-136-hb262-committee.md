@@ -1,10 +1,9 @@
 ---
 name: "Ohio House committee activity, H.B. 262 (136th GA)"
-description: Draft.
+description: "Ohio House committee page for HB 262: four hearings in Community Revitalization. Sponsors testified at the first; 14 opponents including Equality Ohio at the second; 6 proponents including CCV and Mission America at the third; no witnesses at the fourth. No vote is listed."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb262/committee
@@ -16,4 +15,10 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio House committee-activity page for H.B. 262, read 2026-11-04. It lists four hearings in Community Revitalization:
+- **1st, June 3, 2025.** Sponsor testimony from Josh Williams and Beth Lear.
+- **2nd, June 10, 2025.** Fourteen opponents. They include Dwayne Steward (Equality Ohio), Hunger Network Ohio, Planned Parenthood Advocates of Ohio, Men Having Babies, Church for All People, LOVEboldly, Abortion Forward, Just Choice, a family appearing together, and five individuals.
+- **3rd, September 30, 2025.** Six proponents, including Linda Harvey (Mission America), Ryan Folz (Center for Christian Virtue) and two church representatives.
+- **4th, October 14, 2025.** No witnesses are listed.
+
+No committee vote or report is listed.

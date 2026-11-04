@@ -1,10 +1,9 @@
 ---
 name: "Ohio House status, H.B. 262 (136th GA)"
-description: Draft.
+description: "Ohio House status page for HB 262: introduced 5/13/2025, referred to Community Revitalization 5/14/2025; 26 Republican cosponsors; no later action."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb262/status
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio House status history for H.B. 262, read 2026-11-04:
+- 5/13/2025: Introduced.
+- 5/14/2025: Referred to the Community Revitalization committee.
+
+No later action is listed. The primary sponsors are Beth Lear (District 61, R) and Josh Williams (District 44, R). The 26 cosponsors include Gary Click, Sarah Fowler Arthur, Angela N. King, Johnathan Newman and David Thomas.

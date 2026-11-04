@@ -16,6 +16,7 @@ Sorted by: type, then slug.
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [13abc-2024-01-11-ohsaa-trans-policy.md](13abc-2024-01-11-ohsaa-trans-policy.md) | document | OHSAA: seven approved transgender students playing in 2023-24; HB 68 would directly impact its policy in place since 2015. | yes | 1 | 1 | 0 |
 | [acluohio-moe-v-yost-case-page.md](acluohio-moe-v-yost-case-page.md) | document | ACLU of Ohio case page for Moe v. Yost, with a running procedural narrative (latest update shown Dec 11, 2025). | yes | 1 | 1 | 0 |
 | [acluohio-moe-v-yost-stay-release.md](acluohio-moe-v-yost-stay-release.md) | document | ACLU of Ohio press release of April 29, 2025 on the Supreme Court of Ohio's stay in Moe v. Yost. | yes | 1 | 1 | 0 |
 | [buckeyeflame-2026-03-30-moe-v-yost-argument.md](buckeyeflame-2026-03-30-moe-v-yost-argument.md) | document | The Buckeye Flame's report (H.L. Comeriato, March 30, 2026) that the Supreme Court of Ohio heard argument in Moe v. Yost on March 24, 2026. | yes | 1 | 1 | 0 |
@@ -55,6 +56,7 @@ Sorted by: type, then slug.
 | [lis-136-sb1-04-ph.md](lis-136-sb1-04-ph.md) | document | The As Passed by House text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-05-en.md](lis-136-sb1-05-en.md) | document | The As Enrolled text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 11 | 0 |
+| [nbc4i-hb68-ohsaa-policy.md](nbc4i-hb68-ohsaa-policy.md) | document | NBC4, Jan. 2024: OHSAA policy allowed fewer than 10 trans athletes in 2023-24, out of about 400,000 participants a year. | yes | 1 | 1 | 0 |
 | [oac-3337-18-09-ohiou-workload.md](oac-3337-18-09-ohiou-workload.md) | document | Ohio University's SB 1 workload rule (eff. 2026-03-16): 30-credit-hour baseline, outside collective bargaining, discipline for noncompliance. | yes | 1 | 1 | 0 |
 | [oac-3359-20-03-2-utoledo-workload.md](oac-3359-20-03-2-utoledo-workload.md) | document | University of Toledo's SB 1 workload rule (eff. 2026-01-15), enacted under RC 3345.45 to comply with the Chancellor-approved 2025 Standards for Instructional Workloads. | yes | 1 | 1 | 0 |
 | [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | 1 | 3 | 0 |
@@ -154,6 +156,7 @@ Sorted by: type, then slug.
 | [scoohio-2025-ohio-1483.md](scoohio-2025-ohio-1483.md) | document | Supreme Court of Ohio case announcements of April 29, 2025 — includes the stay order in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
 | [scoohio-2025-ohio-2537.md](scoohio-2025-ohio-2537.md) | document | Supreme Court of Ohio case announcements of July 22, 2025 — includes acceptance of the appeal in Moe v. Yost (2025-0472). | yes | 1 | 1 | 0 |
 | [scotus-609-us-958-west-virginia-v-bpj.md](scotus-609-us-958-west-virginia-v-bpj.md) | document | U.S. Supreme Court, June 30, 2026, 6–3 (Kavanaugh, J.) — Title IX and the Equal Protection Clause permit States to limit women's and girls' sports to biological females; decided with Little v. Hecox (No. 24-38, a college athlete); both judgments reversed. | yes | 1 | 4 | 0 |
+| [spectrum-2024-05-09-willoughby-ohsaa.md](spectrum-2024-05-09-willoughby-ohsaa.md) | document | Spectrum News, May 2024: OHSAA said it approved 21 transgender girls for girls' sports over nine years (2015-2024). | yes | 1 | 1 | 0 |
 | [statecourtreport-moe-v-yost-tracker.md](statecourtreport-moe-v-yost-tracker.md) | document | The Brennan Center's State Court Report case-tracker entry for Moe v. Yost (No. 2025-0472). Read 2026-11-04, it lists the case as Pending. | yes | 1 | 1 | 0 |
 | [statenews-2025-10-01-senate-overrides-levies.md](statenews-2025-10-01-senate-overrides-levies.md) | document | Statehouse News Bureau, October 1, 2025: the Senate overrode HB 96 item 66, 21-11; Speaker Huffman intended to call votes on the other property-tax vetoes; the item becomes law in about 90 days. | yes | 1 | 2 | 0 |
 | [wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md](wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md) | document | Wayback capture of legislature.ohio.gov's HB 68 (135th GA) status page, 2026-02-09 — a JavaScript shell holding no status data. | yes | 1 | 1 | 0 |

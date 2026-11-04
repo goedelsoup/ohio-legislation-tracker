@@ -20,10 +20,11 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | 2v / 1i / 0o | 45 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 36 |
-| [hb-155-136th.yml](bill/hb-155-136th.yml) | bill | HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 2v / 1i / 0o | 2v / 0i / 0o | 42 |
-| [hb-172-136th.yml](bill/hb-172-136th.yml) | bill | HB 172 (136th GA) — prohibit mental health services to minors without parental consent | 6 | 5v / 4i / 0o | 2v / 0i / 0o | 68 |
+| [hb-155-136th.yml](bill/hb-155-136th.yml) | bill | HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 6 | 2v / 1i / 0o | 3v / 0i / 0o | 46 |
+| [hb-172-136th.yml](bill/hb-172-136th.yml) | bill | HB 172 (136th GA) — prohibit mental health services to minors without parental consent | 6 | 5v / 4i / 0o | 2v / 0i / 0o | 69 |
 | [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 4v / 3i / 0o | 2v / 0i / 0o | 66 |
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 2v / 0i / 0o | 59 |
+| [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 58 |
 | [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 2v / 1i / 0o | 67 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
@@ -32,10 +33,10 @@ Sorted by: kind, then alphabetically.
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | 6v / 0i / 0o | 107 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 9v / 7i / 3o | 2v / 0i / 0o | 114 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 1v / 0i / 0o | 81 |
-| [hb-796-136th.yml](bill/hb-796-136th.yml) | bill | HB 796 (136th GA) — house inmates and prisoners by biological sex | 5 | 4v / 2i / 2o | 1v / 0i / 0o | 54 |
+| [hb-796-136th.yml](bill/hb-796-136th.yml) | bill | HB 796 (136th GA) — house inmates and prisoners by biological sex | 5 | 4v / 2i / 2o | 1v / 0i / 0o | 55 |
 | [hb-798-136th.yml](bill/hb-798-136th.yml) | bill | HB 798 (136th GA) — Privacy Protection Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 59 |
 | [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 5v / 0i / 0o | 80 |
-| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 5v / 2i / 1o | 1v / 0i / 0o | 53 |
+| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 5v / 2i / 1o | 1v / 0i / 0o | 54 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
@@ -47,6 +48,7 @@ Sorted by: kind, then alphabetically.
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
 | [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
+| [hb-262-as-introduced.yml](bill-version/hb-262-as-introduced.yml) | bill-version | HB 262 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
 | [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | — | 23 |
@@ -77,6 +79,7 @@ Sorted by: kind, then alphabetically.
 | [andrea-white-2026-hd36-general.yml](candidacy/andrea-white-2026-hd36-general.yml) | candidacy | Andrea White, 36th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [andrew-brenner-2026-hd61-primary.yml](candidacy/andrew-brenner-2026-hd61-primary.yml) | candidacy | Andrew Brenner, 61st House District Republican primary, 2026 | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [angela-king-2026-hd84-general.yml](candidacy/angela-king-2026-hd84-general.yml) | candidacy | Angela King, 84th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [beth-lear-2026-sd19-primary.yml](candidacy/beth-lear-2026-sd19-primary.yml) | candidacy | Beth Lear, 19th Senate District Republican primary, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [gary-click-2026-hd88-general.yml](candidacy/gary-click-2026-hd88-general.yml) | candidacy | Gary Click, 88th House District general election, 2026 | 3 | 2v / 1i / 0o | 2v / 0i / 0o | 31 |
 | [gary-click-2026-hd88-primary.yml](candidacy/gary-click-2026-hd88-primary.yml) | candidacy | Gary Click, 88th House District Republican primary, 2026 | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 27 |
 | [gayle-manning-2026-sd13-general.yml](candidacy/gayle-manning-2026-sd13-general.yml) | candidacy | Gayle Manning, 13th Senate District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 27 |
@@ -226,6 +229,7 @@ Sorted by: kind, then alphabetically.
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 3v / 1i / 1o | — | 40 |
 | [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 22 |
+| [house-community-revitalization-136th.yml](committee/house-community-revitalization-136th.yml) | committee | House Community Revitalization Committee (136th GA) | 2 | 1v / 0i / 0o | — | 15 |
 | [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 2v / 0i / 0o | — | 31 |
 | [house-finance-136th.yml](committee/house-finance-136th.yml) | committee | House Finance Committee (136th GA) | 2 | 3v / 1i / 0o | — | 36 |
 | [house-health-136th.yml](committee/house-health-136th.yml) | committee | House Health Committee (136th GA) | 2 | 1v / 0i / 0o | — | 15 |
@@ -275,6 +279,12 @@ Sorted by: kind, then alphabetically.
 | [hb-190-introduced-2025-03-24.yml](legislative-action/hb-190-introduced-2025-03-24.yml) | legislative-action | HB 190 introduced in the House, 2025-03-24 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-249-house-passage-2026-03-25.yml](legislative-action/hb-249-house-passage-2026-03-25.yml) | legislative-action | HB 249 passed by the House, 2026-03-25 | 3 | 1v / 0i / 0o | — | 20 |
 | [hb-249-senate-referral-2026-04-15.yml](legislative-action/hb-249-senate-referral-2026-04-15.yml) | legislative-action | HB 249 referred to Senate Judiciary, 2026-04-15 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
+| [hb-262-house-hearing-2025-06-03.yml](legislative-action/hb-262-house-hearing-2025-06-03.yml) | legislative-action | HB 262 first hearing, House Community Revitalization, 2025-06-03 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-262-house-hearing-2025-06-10.yml](legislative-action/hb-262-house-hearing-2025-06-10.yml) | legislative-action | HB 262 second hearing, House Community Revitalization, 2025-06-10 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-262-house-hearing-2025-09-30.yml](legislative-action/hb-262-house-hearing-2025-09-30.yml) | legislative-action | HB 262 third hearing, House Community Revitalization, 2025-09-30 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-262-house-hearing-2025-10-14.yml](legislative-action/hb-262-house-hearing-2025-10-14.yml) | legislative-action | HB 262 fourth hearing, House Community Revitalization, 2025-10-14 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-262-house-referral-2025-05-14.yml](legislative-action/hb-262-house-referral-2025-05-14.yml) | legislative-action | HB 262 referred to House Community Revitalization, 2025-05-14 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-262-introduced-2025-05-13.yml](legislative-action/hb-262-introduced-2025-05-13.yml) | legislative-action | HB 262 introduced in the House, 2025-05-13 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-300-house-referral-2025-05-28.yml](legislative-action/hb-300-house-referral-2025-05-28.yml) | legislative-action | HB 300 referred to House Health, 2025-05-28 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-300-introduced-2025-05-21.yml](legislative-action/hb-300-introduced-2025-05-21.yml) | legislative-action | HB 300 introduced in the House, 2025-05-21 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
@@ -352,11 +362,12 @@ Sorted by: kind, then alphabetically.
 | [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | 4v / 0i / 0o | 48 |
 | [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 7 | 5v / 1i / 1o | 6v / 0i / 0o | 62 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 34 |
+| [beth-lear.yml](legislator/beth-lear.yml) | legislator | Rep. Beth Lear | 2 | 3v / 1i / 0o | 1v / 0i / 0o | 28 |
 | [beth-liston.yml](legislator/beth-liston.yml) | legislator | Sen. Beth Liston | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 6v / 0i / 0o | 45 |
 | [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
-| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 8v / 4i / 0o | 4v / 0i / 0o | 63 |
+| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 9v / 4i / 0o | 4v / 0i / 0o | 70 |
 | [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | 5v / 0i / 0o | 60 |
 | [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 39 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 6v / 1i / 0o | 1v / 0i / 0o | 33 |

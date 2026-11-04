@@ -1,0 +1,15 @@
+class: committee
+label: House Community Revitalization Committee (136th GA)
+description: |
+  The House standing committee that holds [HB 262](../bill/hb-262-136th.yml), the Natural
+  Family Month bill. [Gary Click](../legislator/gary-click.yml), a cosponsor of the bill,
+  chaired all four of its 2025 hearings ([verified] —
+  [meetings](../../catalog/lis-136-hb262-meetings.md)). The roster was not read.
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

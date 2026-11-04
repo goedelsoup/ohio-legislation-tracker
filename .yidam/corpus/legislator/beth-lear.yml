@@ -1,0 +1,28 @@
+class: legislator
+label: Rep. Beth Lear
+description: |
+  Republican member of the Ohio House from the 61st District in the 136th General Assembly
+  ([verified] — [LIS record](../../catalog/lis-136-hb262-api-record.md)). She is a primary
+  sponsor of [HB 262](../bill/hb-262-136th.yml), Natural Family Month, with Josh Williams, and
+  of [HB 155](../bill/hb-155-136th.yml), the House K-12 DEI ban. She gave sponsor testimony
+  on HB 262 on June 3, 2025 ([verified] —
+  [committee page](../../catalog/ohiohouse-136-hb262-committee.md)).
+
+  She ran for the 19th Senate District in May 2026 and
+  [lost the Republican primary](../candidacy/beth-lear-2026-sd19-primary.yml) to Ryan Rivers,
+  17,042 to 18,344 ([verified] —
+  [canvass](../../catalog/ohiosos-2026-05-primary-republican-official.md)). Her 61st House
+  District seat was open that year; Shawn Stevens won its Republican primary over
+  [Andrew Brenner](andrew-brenner.yml) (same canvass). So she leaves the legislature in
+  January 2027 [inference].
+properties:
+  chamber: house
+  district: 61
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+    claim_tag: verified
+    source: lis-136-hb262-api-record
+  - target: ../legislator.ont.yml
+    relationship: instance-of

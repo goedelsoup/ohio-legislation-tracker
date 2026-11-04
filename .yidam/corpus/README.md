@@ -21,11 +21,11 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 1v / 1i / 0o | 21 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
-| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 3v / 3i / 0o | 39 |
+| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 5v / 4i / 0o | 50 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 0v / 3i / 1o | 35 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 2 | 1v / 0i / 1o | 17 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 0v / 1i / 0o | 15 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 0v / 3i / 1o | 31 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 3v / 2i / 1o | 47 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 1v / 1i / 0o | 17 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 2v / 0i / 0o | 25 |
@@ -41,7 +41,7 @@ Sorted by: kind, then alphabetically.
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 3 | 0v / 1i / 0o | 15 |
 | [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 3 | 0v / 1i / 0o | 15 |
 | [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 1v / 1i / 1o | 18 |
-| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 4 | 0v / 3i / 0o | 25 |
+| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 4 | 1v / 3i / 0o | 29 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 2 | 0v / 2i / 0o | 16 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 0v / 3i / 0o | 21 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 0v / 2i / 0o | 15 |

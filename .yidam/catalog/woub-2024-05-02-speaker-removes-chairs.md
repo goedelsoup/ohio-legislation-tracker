@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://woub.org/2024/05/02/ohio-house-speaker-removes-republican-committee-chairs/
+artifacts:
+  - sha256: d7f41ed1660271fe38d07bc1edac117459dff0b1a0abeddcc26bbf2c4d384e6f
+    bytes: 69522
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 Draft. Not yet read.

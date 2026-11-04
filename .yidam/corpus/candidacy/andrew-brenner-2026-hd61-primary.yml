@@ -2,8 +2,10 @@ class: candidacy
 label: Andrew Brenner, 61st House District Republican primary, 2026
 description: |
   Term-limited in the Senate, Sen. [Andrew Brenner](../legislator/andrew-brenner.yml) ran for the open
-  61st House District. He lost the Republican primary to Shawn Stevens, 5,994 to 7,977 (42.9% to
-  57.1%), in unofficial returns ([verified] —
+  61st House District. He lost the Republican primary to Shawn Stevens, 6,027 to 8,004 (42.95% to
+  57.05%), in the official canvass ([verified] —
+  [Secretary of State canvass](../../catalog/ohiosos-2026-05-primary-republican-official.md)).
+  Unofficial returns had 5,994 to 7,977 ([verified] —
   [Delaware Gazette](../../catalog/delgazette-2026-05-06-stevens-wins-61st.md)).
 properties:
   election_date: 2026-05-05
@@ -11,16 +13,16 @@ properties:
   office: state-house
   district: 61
   result: lost
-  votes: 5994
-  vote_share: 42.9
+  votes: 6027
+  vote_share: 42.95
 links:
   - target: ../legislator/andrew-brenner.yml
     relationship: run-by
     claim_tag: verified
-    source: delgazette-2026-05-06-stevens-wins-61st
+    source: ohiosos-2026-05-primary-republican-official
   - target: ../general-assembly/137th-general-assembly.yml
     relationship: for-term-in
     claim_tag: verified
-    source: delgazette-2026-05-06-stevens-wins-61st
+    source: ohiosos-2026-05-primary-republican-official
   - target: ../candidacy.ont.yml
     relationship: instance-of

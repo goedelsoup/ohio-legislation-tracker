@@ -1,0 +1,15 @@
+class: bill-version
+label: Sub. HB 68 (135th GA), As Passed by the House
+description: |
+  The House-passed text, passed 64–28 on June 21, 2023. It is word-for-word the committee's
+  text except for eight added cosponsors ([verified] — [text](../../catalog/lis-135-hb68-02-ph.md)).
+properties:
+  version_label: As Passed by the House
+  version_date: 2023-06-21
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: version-of
+  - target: hb-68-as-reported-house-committee.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

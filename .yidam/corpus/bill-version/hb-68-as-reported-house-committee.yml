@@ -1,0 +1,19 @@
+class: bill-version
+label: Sub. HB 68 (135th GA), As Reported by House Public Health Policy
+description: |
+  The House committee's substitute bill, reported 7–6 on June 14, 2023. Here HB 68 became two
+  acts. It adds RC 3313.5319 and 3345.562 under the "Save Women's Sports Act" title, beside
+  the SAFE Act. It also cuts the introduced text's Medicaid section (3129.07, renumbered
+  3129.06), its mental-health reporting duty, its private cause of action and its
+  political-subdivision clause ([verified] — [text](../../catalog/lis-135-hb68-01-rh.md)). It keeps a six-month delay of
+  the Revised Code text.
+properties:
+  version_label: As Reported by the House Public Health Policy Committee
+  version_date: 2023-06-14
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: version-of
+  - target: hb-68-as-introduced.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

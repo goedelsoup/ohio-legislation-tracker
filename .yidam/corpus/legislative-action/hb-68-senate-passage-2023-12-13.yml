@@ -13,5 +13,7 @@ properties:
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: acts-on
+  - target: ../bill-version/hb-68-as-passed-senate.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

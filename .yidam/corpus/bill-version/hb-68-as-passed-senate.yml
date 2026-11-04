@@ -1,0 +1,15 @@
+class: bill-version
+label: Sub. HB 68 (135th GA), As Passed by the Senate
+description: |
+  The Senate-passed text, passed 24–8 on December 13, 2023. It is word-for-word the Senate
+  committee's text with the Senate sponsors line added ([verified] — [text](../../catalog/lis-135-hb68-04-ps.md)).
+properties:
+  version_label: As Passed by the Senate
+  version_date: 2023-12-13
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: version-of
+  - target: hb-68-as-reported-senate-committee.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

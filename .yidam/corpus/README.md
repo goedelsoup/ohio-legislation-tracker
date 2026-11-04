@@ -273,9 +273,9 @@ Sorted by: kind, then alphabetically.
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 19 |
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 20 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 4 | 2v / 0i / 0o | 23 |
-| [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 6v / 1i / 1o | 45 |
+| [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 6v / 1i / 0o | 44 |
 | [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 5 | 3v / 1i / 0o | 29 |
-| [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 3 | 3v / 0i / 1o | 23 |
+| [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 3 | 4v / 1i / 0o | 26 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 33 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 5v / 2i / 0o | 41 |
@@ -290,7 +290,7 @@ Sorted by: kind, then alphabetically.
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 23 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 5 | 8v / 0i / 0o | 38 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 4 | 3v / 1i / 0o | 25 |
-| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 3v / 0i / 1o | 19 |
+| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 3v / 0i / 0o | 18 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 4 | 2v / 0i / 0o | 22 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 52 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |

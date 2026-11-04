@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 52 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 47 |
+| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 59 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
 | [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 4 | 3v / 4i / 0o | 38 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 12v / 1i / 0o | 92 |
@@ -34,6 +35,7 @@ Sorted by: kind, then alphabetically.
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 38 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | 30 |
+| [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | 23 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
 | [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
@@ -67,6 +69,8 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-repeals-3319-90.yml](code-change/hb-327-introduced-repeals-3319-90.yml) | code-change | HB 327 As Introduced repeals RC 3319.90 (proposed) | 3 | 2v / 0i / 0o | 17 |
 | [hb-327-introduced-repeals-3345-562.yml](code-change/hb-327-introduced-repeals-3345-562.yml) | code-change | HB 327 As Introduced repeals RC 3345.562 (proposed) | 3 | 2v / 0i / 0o | 16 |
 | [hb-327-introduced-repeals-3345-90.yml](code-change/hb-327-introduced-repeals-3345-90.yml) | code-change | HB 327 As Introduced repeals RC 3345.90 (proposed) | 3 | 2v / 0i / 0o | 17 |
+| [hb-583-introduced-enacts-3329-11.yml](code-change/hb-583-introduced-enacts-3329-11.yml) | code-change | HB 583 (136th) As Introduced enacts RC 3329.11 | 3 | 2v / 0i / 0o | 15 |
+| [hb-583-introduced-enacts-3375-03.yml](code-change/hb-583-introduced-enacts-3375-03.yml) | code-change | HB 583 (136th) As Introduced enacts RC 3375.03 | 3 | 2v / 0i / 0o | 15 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |
@@ -135,6 +139,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 3v / 1i / 0o | 30 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | 35 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | 25 |
+| [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | 26 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3335-09.yml](code-section/rc-3335-09.yml) | code-section | RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction | 2 | 1v / 0i / 0o | 15 |
@@ -168,6 +173,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3361-01.yml](code-section/rc-3361-01.yml) | code-section | RC 3361.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3362-01.yml](code-section/rc-3362-01.yml) | code-section | RC 3362.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3364-01.yml](code-section/rc-3364-01.yml) | code-section | RC 3364.01 — University of Toledo - board of trustees | 2 | 1v / 0i / 0o | 15 |
+| [rc-3375-03.yml](code-section/rc-3375-03.yml) | code-section | RC 3375.03 — Online library database providers to public libraries (proposed by HB 583) | 2 | 3v / 0i / 1o | 27 |
 | [rc-3375-47.yml](code-section/rc-3375-47.yml) | code-section | RC 3375.47 — Library placement of sexual-orientation and gender-identity material (vetoed; never codified) | 2 | 6v / 1i / 0o | 36 |
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 1v / 2i / 0o | 19 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
@@ -199,6 +205,8 @@ Sorted by: kind, then alphabetically.
 | [hb-249-house-passage-2026-03-25.yml](legislative-action/hb-249-house-passage-2026-03-25.yml) | legislative-action | HB 249 passed by the House, 2026-03-25 | 3 | 1v / 0i / 0o | 20 |
 | [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 16 |
 | [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 19 |
+| [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 2 | 1v / 0i / 0o | 14 |
+| [hb-583-introduced-2025-11-10.yml](legislative-action/hb-583-introduced-2025-11-10.yml) | legislative-action | HB 583 introduced in the House, 2025-11-10 | 5 | 1v / 0i / 0o | 19 |
 | [hb-6-house-committee-report-2023-05-10.yml](legislative-action/hb-6-house-committee-report-2023-05-10.yml) | legislative-action | HB 6 reported by House Higher Education, 2023-05-10 | 3 | 2v / 0i / 0o | 19 |
 | [hb-6-house-referral-2023-02-16.yml](legislative-action/hb-6-house-referral-2023-02-16.yml) | legislative-action | HB 6 referred to House Higher Education, 2023-02-16 | 3 | 1v / 0i / 0o | 14 |
 | [hb-6-introduced-2023-02-15.yml](legislative-action/hb-6-introduced-2023-02-15.yml) | legislative-action | HB 6 introduced in the House, 2023-02-15 | 3 | 1v / 0i / 0o | 14 |
@@ -242,7 +250,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
 | [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 4 | 2v / 0i / 0o | 25 |
-| [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 2 | 2v / 0i / 1o | 19 |
+| [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 2 | 3v / 0i / 1o | 21 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 4 | 4v / 1i / 0o | 25 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 4 | 5v / 2i / 0o | 39 |
@@ -250,8 +258,10 @@ Sorted by: kind, then alphabetically.
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 5v / 1i / 0o | 27 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 31 |
 | [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 4 | 2v / 1i / 0o | 28 |
-| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 5 | 6v / 2i / 0o | 47 |
+| [johnathan-newman.yml](legislator/johnathan-newman.yml) | legislator | Rep. Johnathan Newman | 2 | 3v / 1i / 0o | 20 |
+| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 5 | 7v / 2i / 0o | 50 |
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 19 |
+| [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 2 | 3v / 0i / 0o | 19 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 3 | 6v / 0i / 0o | 29 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 5 | 7v / 1i / 0o | 44 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |

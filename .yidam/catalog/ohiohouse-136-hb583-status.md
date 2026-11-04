@@ -1,0 +1,30 @@
+---
+name: "Ohio House — HB 583 (136th GA) status"
+description: "Ohio House status page for HB 583 (136th GA) \u2014 introduced 11/10/2025, referred to Finance 11/12/2025, nothing since."
+type: document
+retrieved: 2026-11-04
+ttl_days: 30
+location:
+  - kind: url
+    value: https://www.ohiohouse.gov/legislation/136/hb583/status
+artifacts:
+  - sha256: 24c0959bf16a8de882ab25ced199f5e4dd1654c10d3f53bf5c89ed1608915381
+    bytes: 27548
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
+---
+
+## What it establishes
+
+- **Introduced:** 11/10/2025 in the House.
+- **Referred:** to Finance on 11/12/2025.
+- **Nothing after that** as of 2026-11-04.
+
+## What it does not establish
+
+- Hearings, which are not status actions. A sponsor hearing in Finance is reported in [Ohio Capital Journal](hcp-2026-03-hb583-online-resources.md).
+
+## Currency
+
+A live page, read 2026-11-04.

@@ -1,0 +1,59 @@
+class: bill
+label: HB 583 (136th GA) — online library database filtering
+description: |
+  It requires providers of digital or online library databases to public schools, public
+  libraries and state agencies to block material that is obscene, harmful to juveniles, or
+  that depicts child sexual exploitation or promotes illegal drugs, tobacco, alcohol or
+  gambling ([verified] — [As Introduced](../../catalog/lis-136-hb583-01-in.md)). It does so
+  through three parallel regimes:
+  - schools, in RC 3329.11–3329.13 ([the 3329.11 change](../code-change/hb-583-introduced-enacts-3329-11.yml));
+  - public libraries, in RC 3375.03–3375.032 ([the 3375.03 change](../code-change/hb-583-introduced-enacts-3375-03.yml));
+  - state agencies, in RC 4113.35–4113.37.
+  A vendor that fails to cure within 30 days faces breach, then a 10% price cut, then
+  termination with a full refund. The institution reports to the attorney general
+  [verified]. In practice it targets INFOhio and the Ohio Web Library, the vendors behind
+  most school and library databases ([verified] that the sponsors' testimony was so
+  reported — [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)).
+
+  **Why it is tracked here.** It borrows its standards from RC 2907.01 and changes none of
+  them [verified]. But it comes from the same campaign as the vetoed library provision,
+  [RC 3375.47](../code-section/rc-3375-47.yml). A Democratic member linked the two in
+  committee, and the sponsor's own example was gender expression, not sexual content
+  ([verified] — same). Its cosponsors include [Angela King](../legislator/angela-king.yml)
+  and [Josh Williams](../legislator/josh-williams.yml), the sponsors of HB 249
+  ([verified] — [bill page](../../catalog/ohiohouse-136-hb583.md)). How "harmful to
+  juveniles" would be applied to LGBTQ content by vendors under a three-strike regime is
+  [open].
+
+  The lifecycle ([verified] — [status](../../catalog/ohiohouse-136-hb583-status.md)):
+  [introduced](../legislative-action/hb-583-introduced-2025-11-10.yml) 11/10/2025 and
+  [referred](../legislative-action/hb-583-house-referral-2025-11-12.yml) to House Finance
+  11/12/2025. A sponsor hearing followed in about March 2026 ([verified] that it was so
+  reported — [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)). Nothing since.
+  It has had one hearing in a year and would die with the General Assembly on December 31,
+  2026 [inference].
+properties:
+  number: HB 583
+  measure_type: bill
+  originating_chamber: house
+  short_title: Regards provision of online library databases by certain entities
+  introduced: 2025-11-10
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/kevin-ritter.yml
+    relationship: sponsored-by
+  - target: ../legislator/johnathan-newman.yml
+    relationship: sponsored-by
+  - target: ../legislator/angela-king.yml
+    relationship: sponsored-by
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

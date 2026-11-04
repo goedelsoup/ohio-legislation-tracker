@@ -1,0 +1,15 @@
+class: code-change
+label: HB 583 (136th) As Introduced enacts RC 3375.03
+description: |
+  Proposed enactment of [RC 3375.03](../code-section/rc-3375-03.yml) ([verified] —
+  [As Introduced](../../catalog/lis-136-hb583-01-in.md)). The bill is in House Finance
+  ([verified] — [status](../../catalog/ohiohouse-136-hb583-status.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-583-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3375-03.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

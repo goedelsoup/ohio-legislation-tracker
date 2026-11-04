@@ -1,0 +1,14 @@
+class: legislative-action
+label: HB 583 referred to House Finance, 2025-11-12
+description: |
+  Referred to the House Finance Committee ([verified] —
+  [status](../../catalog/ohiohouse-136-hb583-status.md)). It is the last action listed as of
+  2026-11-04. The committee is not seeded, so the action has no `taken-by` edge.
+properties:
+  action_type: referred
+  action_date: 2025-11-12
+links:
+  - target: ../bill/hb-583-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

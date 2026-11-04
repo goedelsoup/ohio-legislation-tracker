@@ -37,7 +37,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-passed-senate.yml](bill-version/sb-1-as-passed-senate.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 12v / 5i / 1o | 91 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 13v / 5i / 2o | 94 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |
@@ -175,7 +175,7 @@ Sorted by: kind, then alphabetically.
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 1v / 0i / 1o | 17 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 3 | 2v / 3i / 0o | 23 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
-| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 3v / 0i / 0o | 20 |
+| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 4v / 2i / 0o | 26 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 4v / 1i / 1o | 67 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 1v / 1i / 0o | 16 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 22 |

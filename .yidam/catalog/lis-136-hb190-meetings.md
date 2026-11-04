@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb190/meetings/
+artifacts:
+  - sha256: 419fa56d3e4ecd66e92dc1cedef0eb60040345db4dc988889904bdb3facc513e
+    bytes: 514
+    media_type: application/json
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 Draft. Not yet read.

@@ -59,5 +59,7 @@ links:
     relationship: concerns
   - target: ../bill/hb-68-135th.yml
     relationship: incorporated-into
+    claim_tag: verified
+    source: lis-135-hb6-01-rh
   - target: ../bill.ont.yml
     relationship: instance-of

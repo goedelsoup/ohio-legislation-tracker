@@ -35,6 +35,8 @@ properties:
 links:
   - target: ../code-change/sb-1-enrolled-enacts-3345-0217.yml
     relationship: arises-from
+    claim_tag: verified
+    source: orc-3345-0217-2025-06-27
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../impact.ont.yml

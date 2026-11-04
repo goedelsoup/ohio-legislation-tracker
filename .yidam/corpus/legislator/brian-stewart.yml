@@ -31,6 +31,8 @@ links:
     source: ohiohouse-136-cmte-judiciary
   - target: ../committee/house-finance-136th.yml
     relationship: chairs
+    claim_tag: verified
+    source: ohiohouse-136-cmte-finance
   - target: ../committee/house-finance-136th.yml
     relationship: member-of
     claim_tag: verified

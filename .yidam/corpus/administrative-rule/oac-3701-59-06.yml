@@ -31,9 +31,15 @@ properties:
 links:
   - target: ../code-section/rc-3701-13.yml
     relationship: implements
+    claim_tag: verified
+    source: oac-3701-59-06
   - target: ../code-section/rc-3722-06.yml
     relationship: implements
+    claim_tag: verified
+    source: oac-3701-59-06
   - target: ../organization/ohio-department-of-health.yml
     relationship: promulgated-by
+    claim_tag: inference
+    source: oac-3701-59-06
   - target: ../administrative-rule.ont.yml
     relationship: instance-of

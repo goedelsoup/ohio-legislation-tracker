@@ -44,8 +44,12 @@ links:
     source: lis-136-journal-h-2025-01-06
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: chairs
+    claim_tag: verified
+    source: ohiohouse-136-cmte-workforce-higher-education
   - target: ../committee/house-higher-education-135th.yml
     relationship: chairs
+    claim_tag: verified
+    source: ohiohouse-2023-01-young-higher-ed-chair
   - target: ../committee/house-higher-education-135th.yml
     relationship: member-of
     claim_tag: verified

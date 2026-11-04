@@ -22,9 +22,15 @@ properties:
 links:
   - target: ../code-section/rc-3701-13.yml
     relationship: implements
+    claim_tag: verified
+    source: oac-3701-83-60
   - target: ../code-section/rc-3702-30.yml
     relationship: implements
+    claim_tag: verified
+    source: oac-3701-83-60
   - target: ../organization/ohio-department-of-health.yml
     relationship: promulgated-by
+    claim_tag: inference
+    source: oac-3701-83-60
   - target: ../administrative-rule.ont.yml
     relationship: instance-of

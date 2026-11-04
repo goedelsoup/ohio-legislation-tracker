@@ -25,6 +25,8 @@ links:
     source: ohiosenate-136-cmte-judiciary
   - target: ../committee/senate-higher-education-136th.yml
     relationship: chairs
+    claim_tag: verified
+    source: ohiosenate-2025-10-timken-chair-higher-ed
   - target: ../committee/senate-higher-education-136th.yml
     relationship: member-of
     claim_tag: verified

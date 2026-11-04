@@ -28,5 +28,7 @@ properties:
 links:
   - target: ../bill/sb-1-136th.yml
     relationship: enacted
+    claim_tag: verified
+    source: ohiohouse-136-sb1-status
   - target: ../general-assembly.ont.yml
     relationship: instance-of

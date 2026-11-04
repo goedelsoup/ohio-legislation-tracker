@@ -41,6 +41,8 @@ links:
     source: lis-136-journal-s-2025-01-06
   - target: ../committee/senate-education-136th.yml
     relationship: chairs
+    claim_tag: verified
+    source: ohiosenate-136-cmte-education
   - target: ../committee/senate-education-136th.yml
     relationship: member-of
     claim_tag: verified

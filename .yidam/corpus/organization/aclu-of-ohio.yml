@@ -2,7 +2,10 @@ class: organization
 label: ACLU of Ohio
 description: |
   The Ohio affiliate of the American Civil Liberties Union, an advocacy organization. It
-  testified as an opponent of HB 68 in the 135th General Assembly [inference]. The ACLU of
+  testified as an opponent of HB 68 in the 135th General Assembly. Micah Mitchell testified
+  for it before House Public Health Policy on May 24 and June 14, 2023, and before Senate
+  Government Oversight on December 6, 2023 ([verified] —
+  [committee tab](../../catalog/ohiohouse-135-hb68-committee.md)). The ACLU of
   Ohio Foundation is counsel for the plaintiff families in Moe v. Yost, the state-court
   challenge to HB 68's health-care provisions, with the ACLU Foundation and Goodwin Procter
   ([verified] — [10th Dist. caption](../../catalog/moe-v-yost-2025-ohio-914.md)). Whether it registered lobbying activity on HB 68 with
@@ -12,5 +15,7 @@ properties:
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: testified-on
+    claim_tag: verified
+    source: ohiohouse-135-hb68-committee
   - target: ../organization.ont.yml
     relationship: instance-of

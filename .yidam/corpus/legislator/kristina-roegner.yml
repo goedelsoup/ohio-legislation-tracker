@@ -57,6 +57,8 @@ links:
     source: ohiosenate-136-cmte-higher-education
   - target: ../committee/senate-government-oversight-135th.yml
     relationship: chairs
+    claim_tag: verified
+    source: lis-135-hb68-testimony-kersey-2023-12-06
   - target: ../committee/senate-government-oversight-135th.yml
     relationship: member-of
     claim_tag: verified

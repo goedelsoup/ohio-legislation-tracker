@@ -13,6 +13,7 @@ properties:
     required: true
     values: [enact, amend, repeal, renumber, amend-and-renumber]
     description: The kind of edit, as the bill's enacting clause states it.
+edge_policy: exhaustive
 edges:
   - relationship: made-by
     target: bill-version

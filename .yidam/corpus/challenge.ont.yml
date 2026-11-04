@@ -30,6 +30,7 @@ properties:
     type: string
     values: [pending, upheld, struck-down, partially-struck, certified-for-ballot, failed, withdrawn]
     description: How it stands or ended.
+edge_policy: exhaustive
 edges:
   - relationship: contests
     target: bill

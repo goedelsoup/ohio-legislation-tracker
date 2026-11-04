@@ -19,6 +19,7 @@ properties:
   - name: adjourned
     type: date
     description: The date the assembly adjourned sine die; absent while it sits.
+edge_policy: exhaustive
 edges:
   - relationship: enacted
     target: bill

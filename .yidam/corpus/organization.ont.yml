@@ -12,6 +12,7 @@ properties:
     type: string
     values: [advocacy, trade-association, labor, business, state-agency, court, local-government, nonprofit, political-committee, other]
     description: What kind of organization this is.
+edge_policy: exhaustive
 edges:
   - relationship: testified-on
     target: bill

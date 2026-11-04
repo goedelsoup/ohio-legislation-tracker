@@ -38,6 +38,7 @@ properties:
     type: number
     unit: percent
     description: The candidate's share of the vote as reported.
+edge_policy: exhaustive
 edges:
   - relationship: run-by
     target: legislator

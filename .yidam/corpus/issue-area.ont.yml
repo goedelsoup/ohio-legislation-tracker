@@ -7,6 +7,7 @@ foundational_type:
 description: |
   A policy domain — education funding, property tax, elections, and so on — used to group
   bills and impacts that bear on the same part of public life.
+edge_policy: exhaustive
 edges:
   - relationship: includes
     target: code-section

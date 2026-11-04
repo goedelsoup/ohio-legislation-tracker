@@ -21,6 +21,7 @@ properties:
     type: string
     retrievable: true
     description: The Legislative Service Commission draft identifier, where one is printed.
+edge_policy: exhaustive
 edges:
   - relationship: version-of
     target: bill

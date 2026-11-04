@@ -1,0 +1,31 @@
+id: edge-policy-exhaustive-2026-11
+summary: Close every class's edge vocabulary, so an undeclared relationship fails the gate
+amends: ontology
+context: |
+  `yidam doctor` warned that no class declared `edge_policy:`. That left `unlicensed-edge` able
+  to warn and never to gate. All 15 classes with edges declare them, and by 2026-11-04 the
+  corpus held 729 instance edges other than instance-of. `yidam lint` found no
+  undeclared relationship among them.
+
+  A trial set `edge_policy: exhaustive` on all 15 classes, and lint still reported no
+  errors. A probe then added an `affects` edge to an impact. Lint failed with
+  `unlicensed-edge [ERROR]` and named the class's closed vocabulary. The probe was reverted.
+decision: |
+  Each of the 15 class files in .yidam/corpus/ declares `edge_policy: exhaustive`.
+rationale: |
+  **Exhaustive, not characteristic.** `characteristic` would say that a verb outside a
+  class's `edges:` is a deliberate coinage. Nothing in this corpus was coined that way.
+  Every relationship it uses came from a decision record:
+  - ontology.yml, for the original vocabulary;
+  - ontology-review-2026-11, for vote, challenge-party, official and candidacy edges.
+  A new relationship here is an ontology change, and it should go through a decision as
+  those did, not arrive inside a revise commit.
+
+  **Why gate now.** Two review passes added most of the vocabulary. The next growth is
+  likely to come from phases recording new facts rather than from deliberate ontology work.
+  Then the risk is a near-synonym, such as `affects` beside `concerns` or `voted-for`
+  beside `yea-by`, which would split one query in two. The absent policy only warns.
+  Warnings in a 235-finding lint are easy to miss.
+
+  **Cost.** Adding a relationship now takes two edits: the class's `edges:` and a
+  decision. That is the same discipline the vocabulary already followed.

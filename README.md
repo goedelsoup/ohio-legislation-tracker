@@ -44,7 +44,7 @@ Fields: corpus node count, open questions, catalog entries, claim counts, genesi
         a built index are both facts about one machine. Ask `yidam phases`,
         `yidam index-status`, or `yidam status --format json`, for those.
 -->
-**281 nodes** · 32 open · 238 sources · claims 728v / 177i / 38o · genesis 2026-11-04
+**281 nodes** · 32 open · 240 sources · claims 732v / 178i / 38o · genesis 2026-11-04
 <!-- /REGEN -->
 
 ## Artifacts
@@ -57,7 +57,7 @@ Committed files only — never the local cache and never the network, so the blo
 the same in every clone. `yidam vault status` answers what is on *this* machine, and is
 read-only; the hyphenated command is this generator and rewrites this file.
 -->
-_No vault configured, and 237 artifacts recorded — the bytes live only in whichever caches happen to hold them. `yidam vault list` shows the shape._
+_No vault configured, and 239 artifacts recorded — the bytes live only in whichever caches happen to hold them. `yidam vault list` shows the shape._
 <!-- /REGEN -->
 
 ## Working here

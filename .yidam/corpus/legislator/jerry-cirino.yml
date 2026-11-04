@@ -13,11 +13,16 @@ description: |
   [roster](../../catalog/ohiosenate-136-cmte-higher-education.md)). The earlier premise,
   that the chair submits the report by practice, is not supported: Roegner is vice chair. He voted to concur in the House amendments
   ([verified] — [journal](../../catalog/lis-136-journal-s-2025-03-26.md)).
+
+  In the 135th General Assembly he was one of HB 68's cosponsors, listed among the
+  Senators ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md); [HB 68](../bill/hb-68-135th.yml)).
 properties:
   chamber: senate
   district: 18
   party: republican
 links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
   - target: ../committee/senate-higher-education-136th.yml

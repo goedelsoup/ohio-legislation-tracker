@@ -1,0 +1,15 @@
+class: bill-version
+label: HB 68 (135th GA), As Introduced
+description: |
+  The introduced text of HB 68. It carried the minors' gender-transition-care prohibitions and
+  not the school-sports provisions, which arrived with the House committee substitute
+  [inference]. The LSC draft number and introduction date have not been read [open].
+  Because this version made no change to RC 3313.5320, no code-change from it points there.
+  The corpus credits the sports section to the enrolled version only.
+properties:
+  version_label: As Introduced
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

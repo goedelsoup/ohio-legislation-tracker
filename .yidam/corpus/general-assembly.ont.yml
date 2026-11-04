@@ -1,0 +1,26 @@
+class: general-assembly
+label: General Assembly
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  One biennial Ohio General Assembly — the two-year legislative term that every bill, member
+  seat, and committee belongs to, and outside of which a bill cannot carry over.
+properties:
+  - name: number
+    type: number
+    required: true
+    retrievable: true
+    description: The ordinal of the assembly (136 for the 136th General Assembly).
+  - name: convened
+    type: date
+    description: The date the assembly convened.
+  - name: adjourned
+    type: date
+    description: The date the assembly adjourned sine die; absent while it sits.
+edges:
+  - relationship: enacted
+    target: bill
+    direction: out
+    description: A measure this assembly enacted into law, by the governor's signature, without it, or over a veto.

@@ -1,0 +1,31 @@
+class: bill-version
+label: Bill Version
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  One text of a bill as it stood at a point in its lifecycle — as introduced, a substitute,
+  as reported, as passed by a chamber, or as enrolled — and the text against which code
+  changes are read.
+properties:
+  - name: version_label
+    type: string
+    required: true
+    retrievable: true
+    description: The legislature's label for this text (As Introduced, Sub. H.B. 96, As Enrolled).
+  - name: version_date
+    type: date
+    description: The date this text was adopted or published.
+  - name: lsc_draft
+    type: string
+    retrievable: true
+    description: The Legislative Service Commission draft identifier, where one is printed.
+edges:
+  - relationship: version-of
+    target: bill
+    direction: out
+    description: The bill this is a text of.
+  - relationship: supersedes
+    target: bill-version
+    description: The earlier text of the same bill this one replaced.

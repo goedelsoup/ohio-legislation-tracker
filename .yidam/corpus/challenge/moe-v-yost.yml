@@ -1,0 +1,28 @@
+class: challenge
+label: Moe v. Yost — state-constitutional challenge to HB 68's care ban
+description: |
+  The case was filed March 26, 2024 in the Franklin County Court of Common Pleas. The
+  plaintiffs are two families of transgender minors, represented by the ACLU of Ohio and
+  others. They challenge HB 68's health-care provisions under the Ohio Constitution's Health
+  Care Freedom Amendment and its due-course-of-law and equal-protection guarantees, not
+  under the federal constitution [inference]. The case so far [inference]:
+  - **August 2024:** the trial court upheld the law.
+  - **March 18, 2025:** the Tenth District Court of Appeals reversed (2025-Ohio-914). It held
+    the ban on puberty blockers and hormones unconstitutional, and remanded.
+  - **April 2025:** the Supreme Court of Ohio accepted the state's appeal (case 2025-0472)
+    and stayed the appellate ruling, so the ban remains in force.
+  - **Around March 2026:** oral argument was heard.
+
+  Whether the Supreme Court has ruled since mid-2026 is [open]. The sports section is not
+  contested here. Even a final loss for the state would leave the surgery restriction in
+  ODH rule, which rests on separate authority [inference].
+properties:
+  challenge_type: litigation
+  filed: 2024-03-26
+  forum: Supreme Court of Ohio (case 2025-0472), on appeal from the Tenth District and Franklin County Common Pleas
+  outcome: pending
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: contests
+  - target: ../challenge.ont.yml
+    relationship: instance-of

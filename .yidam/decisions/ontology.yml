@@ -1,0 +1,98 @@
+id: ontology
+summary: Ohio legislation lifecycle and code-impact tracker — 13 classes, UFO alignment
+corpus_depth: 26              # 2 per class × 13 classes; user accepted the computed default
+governance: single-elector
+electors: [goedelsoup]
+context: |
+  The repository is a continuous tracker of Ohio legislation through its whole lifecycle —
+  introduction, committee, floor, the other chamber, the governor, and on past enactment into
+  administrative rules and post-enactment challenges — with a contextual understanding of each
+  bill's impact against the existing Ohio Revised Code.
+
+  Asked what central question it serves, the user answered "all of the above" to three offered
+  framings: what is moving and where it is in the process; who is driving a bill (sponsors,
+  committees, lobbyists, money); and what a bill would actually change, in the Revised Code and
+  for people and places. Asked for the irreducible concepts, the user accepted the recommended
+  set (bill, legislator, committee, legislative action, Revised Code section, General Assembly,
+  issue area), which the sketch extended to cover the lifecycle and impact framings.
+
+  Alignment options were explained with nodes from the sketch. BFO: legislator and code-section
+  as continuants, legislative-action and challenge as occurrents. UFO: legislator as a Kind
+  playing the Role of sponsor on one bill and chair on another; organization playing proponent
+  or opponent per bill; code-change as a Relator mediating bill-version and code-section and
+  carrying the terms of that connection (enact/amend/repeal, the practical effect).
+decision: |
+  Classes (13):
+    general-assembly    — one biennial Ohio General Assembly
+    bill                — one bill or resolution, with its current lifecycle stage
+    bill-version        — one text version of a bill (introduced, substitute, as passed, enrolled)
+    legislator          — one member of the House or Senate
+    committee           — a standing, select, or conference committee within one General Assembly
+    legislative-action  — one lifecycle event (introduction, referral, hearing, amendment, vote,
+                          passage, concurrence, signature, veto, override, effective date)
+    organization        — an interest group, lobbying employer, agency, or donor
+    code-section        — one Ohio Revised Code section as it currently stands
+    code-change         — one edit a bill-version makes to one code-section (enact/amend/repeal)
+    impact              — a claimed effect of a code-change on a population, place, or fiscal line
+    issue-area          — a policy domain
+    administrative-rule — an Ohio Administrative Code rule implementing an enacted code-section
+    challenge           — a post-enactment contest: referendum, initiative, litigation, veto fight
+
+  Edges:
+    bill →introduced-in→ general-assembly
+    bill →sponsored-by→ legislator
+    bill →concerns→ issue-area
+    bill-version →version-of→ bill
+    bill-version →supersedes→ bill-version
+    legislative-action →acts-on→ bill
+    legislative-action →taken-by→ committee | legislator
+    legislative-action →produced→ bill-version
+    legislator →serves-in→ general-assembly
+    legislator →member-of→ committee
+    committee →constituted-in→ general-assembly
+    code-change →made-by→ bill-version
+    code-change →modifies→ code-section
+    code-section →cross-references→ code-section
+    impact →arises-from→ code-change
+    impact →concerns→ issue-area
+    organization →testified-on→ bill
+    organization →contributed-to→ legislator
+    administrative-rule →implements→ code-section
+    challenge →contests→ bill
+    general-assembly →enacted→ bill            (added at seeding; see rationale)
+    code-section →concerns→ issue-area         (added at seeding)
+    issue-area →includes→ code-section         (added at seeding)
+    organization →administers→ code-section    (added at seeding)
+
+  Foundational ontology: ufo.
+
+  Governance: single-elector. The user named only themself (goedelsoup), with agents acting on
+  their behalf. The baseline is main; inquiry runs on phase/<name> branches.
+rationale: |
+  Code-change is the load-bearing class. Impact against existing code is the user's distinctive
+  question, and it attaches to a specific text version, not to a bill in the abstract — a bill
+  whose substitute strips half its introduced amendments must not be credited with them. Making
+  code-change a node joining bill-version to code-section keeps impact analysis tied to the
+  version that actually moved.
+
+  Considered and discarded for now:
+    - A per-member vote-cast node. A roll call is a legislative-action carrying the tally; add
+      vote-cast if member-level voting analysis becomes a question.
+    - An official class for the governor and executive actors. Signature and veto are actions on
+      the bill; add the class only if executive actors need edges of their own.
+    - Testimony as a node. It is an organization→testified-on→bill edge carrying the position
+      (proponent / opponent / interested party).
+    - Contributions as nodes. contributed-to is an edge; the sibling corpus
+      ohio-campaign-finance-2025-2026 is the natural place for contribution detail, reachable
+      later as a tonpa dependency rather than duplicated here.
+
+  UFO was chosen because this is an institutional domain where the same persons and
+  organizations play different roles bill to bill, and because the corpus's central join
+  (code-change) is already a Relator in shape.
+
+  Four edges were added while seeding, before genesis. The sketch gave general-assembly,
+  issue-area, and code-section no outgoing edge a seeded node could honestly carry (the
+  fetched texts of RC 3129.02 and 3313.5320 cite no other section, so cross-references had
+  nothing to point at), and gave a state agency no edge to the law it runs. Each added edge is
+  a relation the domain already asserts: an assembly's enactment record, a section's place
+  in a policy domain, and an agency's statutory charge.

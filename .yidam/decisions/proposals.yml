@@ -1,0 +1,54 @@
+id: proposals
+summary: All 8 implied edges, 7 connectors, and 4 calculators approved; statistics, similarity, graph-metrics domains and the archive pack vendored
+context: |
+  Presented after the 13 class definitions were written, as a report against them.
+
+  Implied edges:
+    bill →companion-of→ bill
+    bill →incorporated-into→ bill
+    code-change →conflicts-with→ code-change
+    legislator →chairs→ committee
+    administrative-rule →promulgated-by→ organization
+    organization →lobbied-on→ bill
+    challenge →contests→ code-change
+    legislative-action →vetoes→ code-change
+
+  Connectors:
+    ohio-legislature      legislature.ohio.gov status, versions, actions, sponsors, committees, testimony
+    ohio-revised-code     codes.ohio.gov current section text and history (pinned via the archive pack)
+    lsc-analysis          LSC bill analyses, fiscal notes, comparative documents
+    ohio-admin-code       codes.ohio.gov OAC and Register of Ohio rule filings
+    jlec-lobbying         Ohio JLEC lobbyist registrations and activity reports
+    ohio-campaign-finance the sibling corpus ohio-campaign-finance-2025-2026, as a tonpa dependency
+    ohio-challenges       Supreme Court / appeals dockets and Secretary of State petition filings
+
+  Calculators:
+    lifecycle-timing      stage durations per bill, with cross-bill base rates   (statistics)
+    section-collision     code sections touched by more than one live version    (—)
+    change-magnitude      normalized edit distance of a section's rewrite        (similarity)
+    influence-centrality  degree centrality over sponsorship/testimony/lobbying/money edges (graph-metrics)
+
+  Explicitly not proposed: LegiScan or similar aggregators as a source of record.
+decision: |
+  The user approved every item as presented ("Approve all"). Nothing was modified or discarded.
+prelude_domains: [statistics, similarity, graph-metrics]
+prelude_sources: ["archive@^0.2"]
+rationale: |
+  Implied edges: companion-of and incorporated-into exist because in Ohio a bill that "dies"
+  often became law inside another vehicle (most often the operating budget); conflicts-with
+  makes RC 1.52 harmonization questions first-class; chairs makes hearing gatekeeping
+  queryable; promulgated-by replaces a free-text agency with an organization node;
+  lobbied-on captures JLEC-reported activity distinct from testimony; contests and vetoes
+  onto code-change let challenges and line-item vetoes target provisions, not whole bills.
+
+  Domains: lifecycle-timing calls statistics (mean, variance, z_score) to place a bill's stage
+  durations against other bills — a base rate rather than a bare sequence. change-magnitude
+  calls similarity (edit_distance). influence-centrality calls graph-metrics
+  (degree_centrality). section-collision is a grouping over edges and needs no domain.
+
+  Pack: archive replaces a bespoke snapshot mechanism for ohio-revised-code — Revised Code
+  pages show the current text only, so each read is pinned to a Wayback capture to keep the
+  code-change baseline reproducible.
+
+  Aggregators are excluded as sources of record because their figures can support
+  [inference] and never [verified].

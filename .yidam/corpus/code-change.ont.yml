@@ -1,0 +1,24 @@
+class: code-change
+label: Code Change
+foundational_type:
+  ontology: ufo
+  type: relator
+  iri: https://purl.org/nemo/gufo#Relator
+description: |
+  One edit one bill version makes to one Revised Code section — enacting, amending, or
+  repealing it — carrying what the edit does to existing law in practice.
+properties:
+  - name: change_type
+    type: string
+    required: true
+    values: [enact, amend, repeal, renumber, amend-and-renumber]
+    description: The kind of edit, as the bill's enacting clause states it.
+edges:
+  - relationship: made-by
+    target: bill-version
+    direction: out
+    description: The bill text that makes this edit.
+  - relationship: modifies
+    target: code-section
+    direction: out
+    description: The section edited.

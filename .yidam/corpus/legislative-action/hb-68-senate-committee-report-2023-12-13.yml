@@ -1,0 +1,15 @@
+class: legislative-action
+label: HB 68 reported by Senate Government Oversight, 2023-12-13
+description: |
+  Senate Government Oversight reported HB 68 to the floor, and the Senate passed it the
+  same day [inference]. The committee vote tally and journal page have not been read [open].
+properties:
+  action_type: reported
+  action_date: 2023-12-13
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: acts-on
+  - target: ../committee/senate-government-oversight-135th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

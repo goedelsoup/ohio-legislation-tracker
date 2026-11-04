@@ -1,0 +1,24 @@
+class: code-section
+label: RC 3313.5320 — Interscholastic single-sex teams
+description: |
+  HB 68's school-sports section, in force from April 24, 2024. It was enacted as 3313.5319 and
+  renumbered under RC 103.131 ([verified] — [RC 3313.5320](../../catalog/orc-3313-5320.md)).
+  It does the following [verified]:
+  - Schools must designate interscholastic teams by sex.
+  - Schools must not knowingly let males take part on teams designated for females.
+  - Public bodies and athletic associations are barred from acting against a school for
+    keeping single-sex teams.
+  - A participant harmed by a violation may sue within two years, for damages including
+    psychological harm, plus fees.
+
+  The renumbering means a search by the enacted number misses it.
+properties:
+  section_number: "3313.5320"
+  chapter: "3313"
+  heading: Interscholastic single-sex teams
+  current_as_of: 2024-04-24
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

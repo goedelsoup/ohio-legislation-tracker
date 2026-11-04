@@ -1,0 +1,21 @@
+class: impact
+label: Transgender girls excluded from girls' interscholastic teams
+description: |
+  RC 3313.5320 bars schools from knowingly letting students it treats as male compete on
+  teams designated for females. It also gives any participant who claims a lost opportunity
+  a private right of action ([verified] — [RC 3313.5320](../../catalog/orc-3313-5320.md)).
+  For transgender girls the direction is a burden. Proponents framed the section as a
+  benefit to other female athletes [inference]. Whether that benefit is realised anywhere
+  measurable is [open]. So is the count of affected students, which OHSAA's prior
+  transgender-eligibility process may show [open].
+properties:
+  affected: transgender girls in Ohio schools participating in interscholastic athletics
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-68-enrolled-enacts-3313-5320.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

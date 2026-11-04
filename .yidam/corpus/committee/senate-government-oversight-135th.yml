@@ -1,0 +1,14 @@
+class: committee
+label: Senate Government Oversight Committee (135th GA)
+description: |
+  The Senate standing committee that heard HB 68 after House passage. It reported the bill
+  on December 13, 2023, the day the full Senate passed it [inference]. Its chair and roster
+  have not been read [open].
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

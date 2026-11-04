@@ -1,0 +1,23 @@
+class: committee
+label: Committee
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  A standing, select, joint, or conference committee constituted within one General Assembly,
+  where a referred bill is heard, amended, and reported or left to die.
+properties:
+  - name: chamber
+    type: string
+    values: [house, senate, joint]
+    description: Which chamber constitutes the committee.
+  - name: committee_type
+    type: string
+    values: [standing, subcommittee, select, joint, conference]
+    description: The kind of committee.
+edges:
+  - relationship: constituted-in
+    target: general-assembly
+    direction: out
+    description: The assembly the committee exists in.

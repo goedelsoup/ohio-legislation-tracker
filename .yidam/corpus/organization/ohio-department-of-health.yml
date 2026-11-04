@@ -1,0 +1,16 @@
+class: organization
+label: Ohio Department of Health
+description: |
+  The state health agency. RC 3701.13 gives it general supervision over the public's health,
+  and that is its authority to make rules [inference]. It promulgated OAC 3701-59-06 and
+  3701-83-60, which bar gender-reassignment surgery for minors in hospitals and health-care
+  facilities. Both cite RC 3701.13 as authority ([verified] —
+  [OAC 3701-59-06](../../catalog/oac-3701-59-06.md),
+  [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)).
+properties:
+  org_type: state-agency
+links:
+  - target: ../code-section/rc-3701-13.yml
+    relationship: administers
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: administrative-rule
+label: OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors
+description: |
+  An Ohio Department of Health rule. It makes it impermissible for a hospital to provide
+  gender reassignment surgery to a minor, or to refer one for it directly or indirectly.
+  Exceptions cover disorders of sex development and the treatment of harm from prior
+  transition services. The rule took effect May 3, 2024, after an emergency version effective
+  January 5, 2024 ([verified] — [OAC 3701-59-06](../../catalog/oac-3701-59-06.md)). Its
+  authority is RC 3701.13 and 3722.06, not HB 68 [verified]. The emergency version followed
+  Governor DeWine's Executive Order 2024-01D, issued days after his HB 68 veto [inference].
+properties:
+  rule_number: 3701-59-06
+  agency: Ohio Department of Health
+  rule_status: effective
+links:
+  - target: ../code-section/rc-3701-13.yml
+    relationship: implements
+  - target: ../administrative-rule.ont.yml
+    relationship: instance-of

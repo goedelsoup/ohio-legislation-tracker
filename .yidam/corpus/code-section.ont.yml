@@ -1,0 +1,34 @@
+class: code-section
+label: Revised Code Section
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  One section of the Ohio Revised Code as currently in force — the unit of existing law a
+  bill amends, enacts, or repeals.
+properties:
+  - name: section_number
+    type: string
+    required: true
+    retrievable: true
+    description: The section number as the Code writes it (3317.02).
+  - name: chapter
+    type: string
+    retrievable: true
+    description: The chapter the section sits in (3317).
+  - name: heading
+    type: string
+    retrievable: true
+    description: The section's catchline as published.
+  - name: current_as_of
+    type: date
+    description: The effective date of the text this node describes.
+edges:
+  - relationship: cross-references
+    target: code-section
+    description: Another section this one cites in its text.
+  - relationship: concerns
+    target: issue-area
+    direction: out
+    description: A policy domain the section's subject falls within.

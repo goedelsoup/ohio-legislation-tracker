@@ -1,0 +1,12 @@
+id: kuten
+summary: Adopt the inquiry kuten, revision 2, vendored at genesis
+kuten: inquiry
+revision: 2
+decision: |
+  The corpus adopts the `inquiry` profile. Its gloss: "the corpus grows through sustained
+  inquiry — questions opened, and settled". The work of this tracker is aimed at opening
+  questions about Ohio bills — where they are, who drives them, what they change in the
+  Revised Code and for whom — and settling them as the record allows.
+rationale: |
+  The profile was stated with its gloss verbatim and the user confirmed it without amendment.
+  It was the only profile the template shipped, so no other profile was declined.

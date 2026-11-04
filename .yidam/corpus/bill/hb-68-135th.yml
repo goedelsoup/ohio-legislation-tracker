@@ -1,0 +1,39 @@
+class: bill
+label: HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams
+description: |
+  House Bill 68 of the 135th General Assembly, primarily sponsored by Rep. Gary Click
+  [inference]. As enacted it does two things. It bars physicians from providing gender
+  transition services to minors
+  ([verified] — [RC 3129.02](../../catalog/orc-3129-02.md)). It also requires
+  interscholastic teams to be designated by sex
+  ([verified] — [RC 3313.5320](../../catalog/orc-3313-5320.md)). Both sections took effect
+  April 24, 2024 [verified].
+
+  As introduced it carried only the health-care provisions. The school-sports provisions came
+  from HB 6 (the "Save Women's Sports Act") and were added by substitute in House committee in
+  June 2023 [inference]. The sequence from there [inference]:
+  - The Senate passed it on December 13, 2023.
+  - Governor DeWine vetoed it on December 29, 2023.
+  - The House overrode the veto 65–28 on January 10, 2024.
+  - The Senate overrode it 24–8 on January 24, 2024.
+
+  Its stage is recorded as `veto-overridden`, not `effective`. The stage that matters for
+  its health-care provisions is the litigation over them; see Moe v. Yost.
+properties:
+  number: HB 68
+  measure_type: bill
+  originating_chamber: house
+  short_title: Saving Ohio Adolescents from Experimentation (SAFE) Act / Save Women's Sports Act
+  stage: veto-overridden
+  stage_as_of: 2024-04-24
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

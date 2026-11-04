@@ -1,0 +1,17 @@
+class: code-change
+label: Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319)
+description: |
+  The enrolled version of HB 68 enacts the interscholastic single-sex-teams section. The bill
+  numbered it 3313.5319, and it was later recodified as 3313.5320 under RC 103.131 ([verified] —
+  [RC 3313.5320](../../catalog/orc-3313-5320.md)). The change type is `enact`, not
+  `renumber`. The renumbering was codification after enactment, not something the bill did
+  [inference]. The introduced version made no such change [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-68-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-5320.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

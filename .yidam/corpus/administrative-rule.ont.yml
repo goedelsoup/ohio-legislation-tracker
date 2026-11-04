@@ -1,0 +1,28 @@
+class: administrative-rule
+label: Administrative Rule
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  One Ohio Administrative Code rule an agency adopts to carry out a Revised Code section — the
+  place where an enacted bill's effect is often finally specified.
+properties:
+  - name: rule_number
+    type: string
+    required: true
+    retrievable: true
+    description: The OAC rule number (3301-35-01).
+  - name: agency
+    type: string
+    retrievable: true
+    description: The agency that promulgates the rule.
+  - name: rule_status
+    type: string
+    values: [proposed, effective, amended, rescinded]
+    description: Where the rule stands in rulemaking.
+edges:
+  - relationship: implements
+    target: code-section
+    direction: out
+    description: The Revised Code section that authorizes or is carried out by the rule.

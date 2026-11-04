@@ -1,0 +1,30 @@
+class: challenge
+label: Challenge
+foundational_type:
+  ontology: ufo
+  type: event
+  iri: https://purl.org/nemo/gufo#Event
+description: |
+  A contest of a bill or enacted law after passage — a referendum petition, a counter
+  initiative, litigation, or a veto-override fight — that can delay or undo its effect.
+properties:
+  - name: challenge_type
+    type: string
+    required: true
+    values: [referendum, initiative, litigation, veto-override-attempt]
+    description: What kind of challenge this is.
+  - name: filed
+    type: date
+    description: The date the challenge was filed or initiated.
+  - name: forum
+    type: string
+    description: Where it is decided (a court by name, the ballot, the General Assembly).
+  - name: outcome
+    type: string
+    values: [pending, upheld, struck-down, partially-struck, certified-for-ballot, failed, withdrawn]
+    description: How it stands or ended.
+edges:
+  - relationship: contests
+    target: bill
+    direction: out
+    description: The bill or enacted law challenged.

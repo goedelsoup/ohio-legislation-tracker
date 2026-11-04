@@ -1,0 +1,28 @@
+class: bill
+label: HB 6 (135th GA) — Save Women's Sports Act
+description: |
+  House Bill 6 of the 135th General Assembly. It required sex-designated interscholastic
+  teams and barred transgender girls from girls' teams [inference]. Its sponsors were Reps.
+  Jena Powell and Gary Click [inference]; Powell is not yet seeded, which is why only Click
+  is linked.
+
+  HB 6 itself did not pass. Its substance was folded into HB 68 by substitute in House
+  committee in June 2023, which is how the sports provisions became law in RC 3313.5320
+  [inference]. The stage `failed` records that the bill died with the 135th General
+  Assembly [inference]. A tracker reading `failed` alone would miss that its policy was
+  enacted.
+properties:
+  number: HB 6
+  measure_type: bill
+  originating_chamber: house
+  short_title: Save Women's Sports Act
+  stage: failed
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

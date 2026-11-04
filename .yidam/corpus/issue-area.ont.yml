@@ -1,0 +1,14 @@
+class: issue-area
+label: Issue Area
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  A policy domain — education funding, property tax, elections, and so on — used to group
+  bills and impacts that bear on the same part of public life.
+edges:
+  - relationship: includes
+    target: code-section
+    direction: out
+    description: A Revised Code section whose subject falls within this policy domain.

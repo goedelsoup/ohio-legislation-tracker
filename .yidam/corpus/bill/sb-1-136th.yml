@@ -1,0 +1,35 @@
+class: bill
+label: SB 1 (136th GA) — Advance Ohio Higher Education Act
+description: |
+  Senate Bill 1 of the 136th General Assembly, sponsored by Sen. Jerry Cirino [inference].
+  It overhauls governance of Ohio's public universities and colleges [inference]:
+  - it restricts diversity, equity and inclusion offices and training
+  - it limits institutional positions on "controversial" topics
+  - it adds post-tenure review
+  - it requires a civics course
+  - it bars faculty strikes
+
+  The sequence [inference]:
+  - The Senate passed it in February 2025.
+  - The House passed it on March 26, 2025.
+  - Governor DeWine signed it on March 28, 2025.
+  - It took effect June 27, 2025.
+
+  Which Revised Code sections it enacted and amended has not been read; that is the gap
+  blocking its code-change nodes [open].
+properties:
+  number: SB 1
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Advance Ohio Higher Education Act
+  stage: effective
+  stage_as_of: 2025-06-27
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

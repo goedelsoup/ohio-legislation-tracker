@@ -1,0 +1,15 @@
+class: general-assembly
+label: 135th Ohio General Assembly
+description: |
+  The 2023–2024 biennium of the Ohio General Assembly. It convened on January 2, 2023
+  [inference]. It enacted HB 68 over Governor DeWine's veto, with the House overriding on
+  January 10, 2024 and the Senate on January 24, 2024 [inference]. The date it adjourned sine
+  die is not yet recorded here [open].
+properties:
+  number: 135
+  convened: 2023-01-02
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: enacted
+  - target: ../general-assembly.ont.yml
+    relationship: instance-of

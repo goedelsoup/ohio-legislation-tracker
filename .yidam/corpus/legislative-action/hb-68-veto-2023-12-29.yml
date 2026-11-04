@@ -1,0 +1,17 @@
+class: legislative-action
+label: HB 68 vetoed by Governor DeWine, 2023-12-29
+description: |
+  Governor Mike DeWine vetoed HB 68 in full [inference]. His stated objection was to the
+  minors' health-care prohibition: decisions about such care belonged to parents and
+  physicians, not the state. It was not to the sports provisions [inference]. He then sought
+  administrative rules on gender-reassignment surgery for minors, which became OAC 3701-59-06
+  and 3701-83-60 [inference]. The action carries no `taken-by` edge, because the executive
+  is not a class in this corpus (see the ontology decision).
+properties:
+  action_type: vetoed
+  action_date: 2023-12-29
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

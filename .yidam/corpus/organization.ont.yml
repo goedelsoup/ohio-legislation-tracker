@@ -1,0 +1,27 @@
+class: organization
+label: Organization
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  An interest group, trade or labor association, business, government agency, local
+  government, or political committee that takes positions on bills or funds members.
+properties:
+  - name: org_type
+    type: string
+    values: [advocacy, trade-association, labor, business, state-agency, local-government, nonprofit, political-committee, other]
+    description: What kind of organization this is.
+edges:
+  - relationship: testified-on
+    target: bill
+    direction: out
+    description: Testimony on a bill; the position taken (proponent, opponent, interested party) is said in prose.
+  - relationship: contributed-to
+    target: legislator
+    direction: out
+    description: A campaign contribution to a member, directly or through an affiliated committee.
+  - relationship: administers
+    target: code-section
+    direction: out
+    description: A section a state agency is charged with administering or enforcing.

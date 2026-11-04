@@ -1,0 +1,47 @@
+class: legislative-action
+label: Legislative Action
+foundational_type:
+  ontology: ufo
+  type: event
+  iri: https://purl.org/nemo/gufo#Event
+description: |
+  One dated step in a bill's lifecycle — introduction, referral, hearing, amendment, vote,
+  passage, concurrence, signature, veto, override, or taking effect — as the legislative
+  record states it.
+properties:
+  - name: action_type
+    type: string
+    required: true
+    values: [introduced, referred, hearing, amended, substituted, reported, floor-vote, passed, concurred, conference-report, sent-to-governor, signed, vetoed, line-item-vetoed, override, filed-with-secretary-of-state, effective]
+    description: What kind of step this was.
+  - name: action_date
+    type: date
+    required: true
+    description: The date the step was taken.
+  - name: yeas
+    type: number
+    description: Affirmative votes, where the step was a recorded vote.
+  - name: nays
+    type: number
+    description: Negative votes, where the step was a recorded vote.
+  - name: journal_ref
+    type: string
+    retrievable: true
+    description: The House or Senate Journal page or record locator.
+edges:
+  - relationship: acts-on
+    target: bill
+    direction: out
+    description: The bill the step was taken on.
+  - relationship: taken-by
+    target: committee
+    direction: out
+    description: The committee that took the step.
+  - relationship: taken-by
+    target: legislator
+    direction: out
+    description: The member who took the step (introduced, moved, or offered it).
+  - relationship: produced
+    target: bill-version
+    direction: out
+    description: The new text this step created, for amendments, substitutes, and passage.

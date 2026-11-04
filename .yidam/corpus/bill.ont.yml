@@ -1,0 +1,51 @@
+class: bill
+label: Bill
+foundational_type:
+  ontology: ufo
+  type: kind
+  iri: https://purl.org/nemo/gufo#Kind
+description: |
+  One measure introduced in one General Assembly — a bill or a joint, concurrent, or simple
+  resolution — identified by its chamber prefix and number, and the unit whose lifecycle the
+  corpus tracks.
+properties:
+  - name: number
+    type: string
+    required: true
+    retrievable: true
+    description: The measure's designation as the legislature writes it (HB 96, SB 1, HJR 2).
+  - name: measure_type
+    type: string
+    values: [bill, joint-resolution, concurrent-resolution, resolution]
+    description: What kind of measure this is.
+  - name: originating_chamber
+    type: string
+    values: [house, senate]
+    description: The chamber it was introduced in.
+  - name: short_title
+    type: string
+    retrievable: true
+    description: The measure's short title or popular name.
+  - name: introduced
+    type: date
+    description: Date of introduction.
+  - name: stage
+    type: string
+    values: [introduced, in-committee, reported, passed-originating-chamber, in-second-chamber, passed-both-chambers, in-conference, sent-to-governor, enacted, vetoed, veto-overridden, failed, effective]
+    description: Where the measure stands in its lifecycle as of stage_as_of.
+  - name: stage_as_of
+    type: date
+    description: The date the stage was last read from the legislature's record.
+edges:
+  - relationship: introduced-in
+    target: general-assembly
+    direction: out
+    description: The General Assembly the measure was introduced in.
+  - relationship: sponsored-by
+    target: legislator
+    direction: out
+    description: A primary sponsor or cosponsor; which one is said in the bill's prose.
+  - relationship: concerns
+    target: issue-area
+    direction: out
+    description: A policy domain the measure addresses.

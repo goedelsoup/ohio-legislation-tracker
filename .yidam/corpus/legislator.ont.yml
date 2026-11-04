@@ -1,0 +1,30 @@
+class: legislator
+label: Legislator
+foundational_type:
+  ontology: ufo
+  type: role
+  iri: https://purl.org/nemo/gufo#Role
+description: |
+  A person in the role of a member of the Ohio House or Senate — a role, because the same
+  person may leave it, return to it, or move between chambers.
+properties:
+  - name: chamber
+    type: string
+    values: [house, senate]
+    description: The chamber the member currently sits in.
+  - name: district
+    type: number
+    description: The district number represented.
+  - name: party
+    type: string
+    values: [republican, democratic, independent, other]
+    description: Party affiliation as listed by the chamber.
+edges:
+  - relationship: serves-in
+    target: general-assembly
+    direction: out
+    description: An assembly in which this person held the seat.
+  - relationship: member-of
+    target: committee
+    direction: out
+    description: A committee assignment; chair, vice-chair, or ranking role is said in prose.

@@ -1,0 +1,21 @@
+class: impact
+label: Ohio minors lose access to new gender-transition medical treatment
+description: |
+  RC 3129.02 cuts off new gender-transition treatment for Ohio minors in Ohio: puberty
+  blockers, cross-sex hormones and surgery. Minors already in treatment before April 24,
+  2024 may continue if their physician documents harm from stopping ([verified] —
+  [RC 3129.02](../../catalog/orc-3129-02.md)). The direction is a burden for transgender
+  minors seeking such care and for their families. They must travel out of state or forgo it
+  [inference]. The population size, and how many minors were already in treatment, are
+  not established [open].
+properties:
+  affected: transgender minors in Ohio seeking puberty blockers, cross-sex hormones, or gender reassignment surgery; their parents and physicians
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
+    relationship: arises-from
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

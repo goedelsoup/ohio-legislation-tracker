@@ -1,0 +1,30 @@
+class: impact
+label: Impact
+foundational_type:
+  ontology: ufo
+  type: situation
+  iri: https://purl.org/nemo/gufo#Situation
+description: |
+  A state of affairs a code change would bring about for a population, a place, or a fiscal
+  line — the claimed consequence of an edit to existing law.
+properties:
+  - name: affected
+    type: string
+    retrievable: true
+    description: Who or what is affected (a population, a jurisdiction, a fund or budget line).
+  - name: direction
+    type: string
+    values: [benefit, burden, mixed, neutral, unknown]
+    description: Which way the effect runs for the affected party.
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the impact as a whole.
+edges:
+  - relationship: arises-from
+    target: code-change
+    direction: out
+    description: The code change that would produce this effect.
+  - relationship: concerns
+    target: issue-area
+    direction: out
+    description: The policy domain the effect falls in.

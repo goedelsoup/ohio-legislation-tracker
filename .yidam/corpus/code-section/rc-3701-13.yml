@@ -1,0 +1,19 @@
+class: code-section
+label: RC 3701.13 — Department of Health powers
+description: |
+  The general grant of authority to the Ohio Department of Health, including supervision of
+  matters relating to the public's health and the power to make rules [inference]. Its text
+  has not been fetched. It is in the corpus because both ODH rules on gender-reassignment
+  surgery for minors cite it as authority and as the section they amplify ([verified] —
+  [OAC 3701-59-06](../../catalog/oac-3701-59-06.md),
+  [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)). The rules therefore restrict surgery for
+  minors under general health authority, independent of HB 68. Were RC 3129.02 struck down,
+  the surgery restriction would plausibly survive in rule [inference].
+properties:
+  section_number: "3701.13"
+  chapter: "3701"
+links:
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

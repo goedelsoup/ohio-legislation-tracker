@@ -1,0 +1,17 @@
+class: administrative-rule
+label: OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors
+description: |
+  An Ohio Department of Health rule, effective May 3, 2024, setting quality standards for
+  licensed health-care facilities on gender reassignment surgery for minors. Its authority is
+  RC 3701.13 and 3702.30 ([verified] — [OAC 3701-83-60](../../catalog/oac-3701-83-60.md)).
+  That it mirrors 3701-59-06's prohibition for non-hospital facilities is read from its
+  heading. Its operative text has not been read [inference].
+properties:
+  rule_number: 3701-83-60
+  agency: Ohio Department of Health
+  rule_status: effective
+links:
+  - target: ../code-section/rc-3701-13.yml
+    relationship: implements
+  - target: ../administrative-rule.ont.yml
+    relationship: instance-of

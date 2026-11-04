@@ -1,0 +1,15 @@
+class: organization
+label: ACLU of Ohio
+description: |
+  The Ohio affiliate of the American Civil Liberties Union, an advocacy organization. It
+  testified as an opponent of HB 68 in the 135th General Assembly [inference]. It is
+  co-counsel for the plaintiff families in Moe v. Yost, the state-court challenge to HB 68's
+  health-care provisions [inference]. Whether it registered lobbying activity on HB 68 with
+  JLEC has not been checked [open].
+properties:
+  org_type: advocacy
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: testified-on
+  - target: ../organization.ont.yml
+    relationship: instance-of

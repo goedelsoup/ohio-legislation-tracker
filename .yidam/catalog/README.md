@@ -33,10 +33,10 @@ Sorted by: type, then slug.
 | [lis-135-journal-s-2024-01-24.md](lis-135-journal-s-2024-01-24.md) | document | The Senate Journal for January 24, 2024 — the Senate's HB 68 override. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2024-12-30.md](lis-135-journal-s-2024-12-30.md) | document | The Senate Journal for December 30, 2024, the 135th General Assembly's last Senate day. | yes | 1 | 1 | 0 |
 | [lis-136-journal-h-2025-01-06.md](lis-136-journal-h-2025-01-06.md) | document | The House Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
-| [lis-136-journal-h-2025-03-19.md](lis-136-journal-h-2025-03-19.md) | — | — | yes | — | 3 | 0 |
+| [lis-136-journal-h-2025-03-19.md](lis-136-journal-h-2025-03-19.md) | document | The House Journal for March 19, 2025 — SB 1's committee roll (9–4), six tabled floor amendments, and passage 59–34. | yes | 1 | 3 | 0 |
 | [lis-136-journal-s-2025-01-06.md](lis-136-journal-s-2025-01-06.md) | document | The Senate Journal for the first day of the 136th General Assembly, January 6, 2025. | yes | 1 | 1 | 0 |
-| [lis-136-journal-s-2025-02-12.md](lis-136-journal-s-2025-02-12.md) | — | — | yes | — | 4 | 0 |
-| [lis-136-journal-s-2025-03-26.md](lis-136-journal-s-2025-03-26.md) | — | — | yes | — | 2 | 0 |
+| [lis-136-journal-s-2025-02-12.md](lis-136-journal-s-2025-02-12.md) | document | The Senate Journal for February 12, 2025 — SB 1's committee report, six tabled floor amendments, and passage 21–11. | yes | 1 | 4 | 0 |
+| [lis-136-journal-s-2025-03-26.md](lis-136-journal-s-2025-03-26.md) | document | The Senate Journal for March 26, 2025 — concurrence in the House amendments 20–11, with both rolls, and the presiding officers' signatures. | yes | 1 | 2 | 0 |
 | [lis-136-sb1-00-in.md](lis-136-sb1-00-in.md) | document | The As Introduced text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-01-rs.md](lis-136-sb1-01-rs.md) | document | The As Reported by Senate Committee text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-02-ps.md](lis-136-sb1-02-ps.md) | document | The As Passed by Senate text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |

@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb327/committee
+artifacts:
+  - sha256: 501218145e8318db3fe73c5e4824c4999325f55ec35c87c28126be6aeeff162a
+    bytes: 27698
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 Draft. Not yet read.

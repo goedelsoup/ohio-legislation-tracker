@@ -1,0 +1,28 @@
+class: code-section
+label: RC 3722.06 — Hospital licensing rules
+description: |
+  Enacted by HB 110 of the 134th General Assembly, effective September 30, 2021 ([verified]
+  — [RC 3722.06](../../catalog/orc-3722-06.md)). The director of health "shall adopt rules
+  establishing health, safety, welfare, and quality standards for hospitals licensed under
+  this chapter, including standards for ... (3) Health care services". Under (D) the
+  director may adopt "any other rules as necessary to implement this chapter". Rules may not
+  "conflict with requirements under federal laws or regulations" [verified].
+
+  It is one of the two authorities for
+  [OAC 3701-59-06](../administrative-rule/oac-3701-59-06.yml), the hospital rule on
+  gender-reassignment surgery for minors ([verified] —
+  [OAC 3701-59-06](../../catalog/oac-3701-59-06.md)). Of its two cited authorities, this
+  "health care services" standards grant is the more specific fit, more so than
+  [RC 3701.13](rc-3701-13.yml)'s contagion and sanitary-matters rulemaking [inference].
+  Whether an age-based bar on a category of surgery is a "quality standard" has not been
+  tested in any source read here [open].
+properties:
+  section_number: "3722.06"
+  chapter: "3722"
+  heading: "Rules"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -18,8 +18,8 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Lines |
 |---|---|---|---|---|---|
-| [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 5v / 2i / 0o | 37 |
-| [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
+| [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | 39 |
+| [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | 30 |
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 52 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 47 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 59 |
@@ -178,7 +178,9 @@ Sorted by: kind, then alphabetically.
 | [rc-3364-01.yml](code-section/rc-3364-01.yml) | code-section | RC 3364.01 — University of Toledo - board of trustees | 2 | 1v / 0i / 0o | 15 |
 | [rc-3375-03.yml](code-section/rc-3375-03.yml) | code-section | RC 3375.03 — Online library database providers to public libraries (proposed by HB 583) | 2 | 3v / 0i / 1o | 27 |
 | [rc-3375-47.yml](code-section/rc-3375-47.yml) | code-section | RC 3375.47 — Library placement of sexual-orientation and gender-identity material (vetoed; never codified) | 2 | 6v / 1i / 0o | 36 |
-| [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 5v / 3i / 1o | 37 |
+| [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 6v / 3i / 1o | 39 |
+| [rc-3702-30.yml](code-section/rc-3702-30.yml) | code-section | RC 3702.30 — Licensing of health care facilities | 2 | 2v / 1i / 1o | 26 |
+| [rc-3722-06.yml](code-section/rc-3722-06.yml) | code-section | RC 3722.06 — Hospital licensing rules | 2 | 3v / 1i / 0o | 28 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 2v / 1i / 1o | 32 |

@@ -1,0 +1,18 @@
+class: issue-area
+label: Civil Rights and State Recognition
+description: |
+  How the state defines and recognizes persons, and what it displays as its own. In this
+  corpus it covers two HB 96 sections:
+  - RC 9.05, which defines sex for the whole Revised Code and declares a two-sexes policy
+    ([verified] — [RC 9.05](../../catalog/orc-9-05.md));
+  - RC 123.30, which limits flags on state buildings ([verified] —
+    [RC 123.30](../../catalog/orc-123-30.md)).
+  It is split from education and health care because these sections bind the state as a
+  whole, not one institution or profession [inference].
+links:
+  - target: ../code-section/rc-9-05.yml
+    relationship: includes
+  - target: ../code-section/rc-123-30.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

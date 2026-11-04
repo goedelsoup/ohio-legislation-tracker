@@ -1,0 +1,32 @@
+class: code-section
+label: RC 9.05 — Sex recognition policy
+description: |
+  Enacted by [HB 96](../bill/hb-96-136th.yml) and effective September 30, 2025; this is its
+  only version ([verified] — [RC 9.05](../../catalog/orc-9-05.md)). Division (A) defines
+  eight terms "as used in the Revised Code":
+  - boy, girl, man and woman;
+  - male and female, by the reproductive cell of one's sex "at conception";
+  - "gender identity", as a subjective sense that "cannot be recognized as a replacement for
+    sex";
+  - "sex", by the chromosomes, hormones, gonads and genitalia present at birth.
+  Division (B) declares it state policy "to recognize two sexes, male and female", which
+  "are not changeable" [verified].
+
+  **Reach.** Because (A) applies "as used in the Revised Code", it supplies the meaning of
+  "sex" in any section that does not define it otherwise. Sections enacted earlier with
+  their own definitions keep them, under the usual rule that the specific controls the
+  general [inference]. Its "sex" definition matches word for word the "biological sex"
+  definition in [HB 249](../bill/hb-249-136th.yml)'s 2907.39 ([verified] —
+  [HB 249 As Passed by the House](../../catalog/lis-136-hb249-02-ph.md)). The section
+  carries no penalty and names no enforcer [verified]. How it bears on birth-certificate
+  amendments or agency records is [open].
+properties:
+  section_number: "9.05"
+  chapter: "9"
+  heading: "Sex recognition policy"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

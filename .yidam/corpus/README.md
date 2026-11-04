@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 12v / 1i / 0o | 92 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 7v / 6i / 2o | 102 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 79 |
-| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 66 |
+| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 70 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 64 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 5v / 1i / 0o | 66 |
@@ -197,6 +197,7 @@ Sorted by: kind, then alphabetically.
 | [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | 31 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 6v / 1i / 1o | 33 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | 41 |
+| [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 3v / 1i / 1o | 23 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 3v / 0i / 0o | 28 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 4v / 0i / 1o | 23 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | 40 |
@@ -251,6 +252,9 @@ Sorted by: kind, then alphabetically.
 | [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 14 |
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 16 |
 | [hb-8-effective-2025-04-09.yml](legislative-action/hb-8-effective-2025-04-09.yml) | legislative-action | HB 8 takes effect, 2025-04-09 | 2 | 1v / 0i / 0o | 15 |
+| [hb-8-house-concurrence-2024-12-18.yml](legislative-action/hb-8-house-concurrence-2024-12-18.yml) | legislative-action | HB 8 House concurrence in Senate amendments, 2024-12-18 | 3 | 4v / 2i / 0o | 34 |
+| [hb-8-senate-committee-report-2024-12-18.yml](legislative-action/hb-8-senate-committee-report-2024-12-18.yml) | legislative-action | HB 8 reported by Senate Education, 2024-12-18 | 3 | 3v / 0i / 0o | 26 |
+| [hb-8-senate-passage-2024-12-18.yml](legislative-action/hb-8-senate-passage-2024-12-18.yml) | legislative-action | HB 8 passed by the Senate, 2024-12-18 | 2 | 4v / 0i / 0o | 24 |
 | [hb-8-signed-2025-01-08.yml](legislative-action/hb-8-signed-2025-01-08.yml) | legislative-action | HB 8 signed by Governor DeWine, 2025-01-08 | 2 | 2v / 1i / 0o | 18 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | 22 |
 | [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 4v / 1i / 0o | 34 |
@@ -274,7 +278,7 @@ Sorted by: kind, then alphabetically.
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 20 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 4 | 2v / 0i / 0o | 23 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 6v / 1i / 0o | 44 |
-| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 5 | 3v / 1i / 0o | 29 |
+| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 6 | 3v / 1i / 0o | 31 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 3 | 4v / 1i / 0o | 26 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 33 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |

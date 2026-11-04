@@ -1,0 +1,23 @@
+class: committee
+label: Senate Education Committee (135th GA)
+description: |
+  The Senate standing committee that held [HB 8](../bill/hb-8-135th.yml), the Parents' Bill
+  of Rights, from its September 2023 referral to its December 2024 report. It heard the bill
+  seven times ([verified] — [committee page](../../catalog/ohiohouse-135-hb8-committee.md)).
+  On December 18, 2024 it reported a substitute 5–2
+  ([report](../legislative-action/hb-8-senate-committee-report-2024-12-18.yml)).
+
+  [Andrew Brenner](../legislator/andrew-brenner.yml) submitted its reports that day,
+  including on HB 206 ([verified] —
+  [Senate Journal](../../catalog/lis-135-journal-s-2024-12-18.md)). The Senate chair
+  conventionally submits a committee's report, so he chaired it [inference]; he chairs the
+  136th's committee too. The members voting were Brenner, O'Brien, Blessing, Stephen
+  Huffman, Reynolds, Ingram and Sykes [verified]. Whether that is the full roster is [open].
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-change
+label: SB 104 (135th) enacts RC 3345.90
+description: |
+  Enacted by House floor amendment and carried into law by the Senate's concurrence. It took
+  effect February 25, 2025 ([verified] —
+  [As Passed by House](../../catalog/lis-135-sb104-04-ph.md); [RC 3345.90](../../catalog/orc-3345-90.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-104-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-90.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

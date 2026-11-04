@@ -1,0 +1,49 @@
+class: bill
+label: HB 8 (135th GA) — Parents' Bill of Rights
+description: |
+  Sponsored by Reps. D. J. Swearingen and Sara Carruthers. It enacts RC
+  [3313.473](../code-section/rc-3313-473.yml), the school parental-involvement and notification
+  policy, and 3313.6030, on released-time religious instruction ([verified] —
+  [bill page](../../catalog/ohiohouse-135-hb8.md)). Cosponsors include
+  [Click](../legislator/gary-click.yml), [Josh Williams](../legislator/josh-williams.yml),
+  [Stewart](../legislator/brian-stewart.yml), [Cirino](../legislator/jerry-cirino.yml) and
+  [Roegner](../legislator/kristina-roegner.yml) [verified]. Neither primary sponsor is seeded.
+
+  **Lifecycle** ([verified] — [status](../../catalog/ohiohouse-135-hb8-status.md),
+  [votes](../../catalog/ohiohouse-135-hb8-votes.md)):
+  - **House:** introduced 2/15/2023; committee 10–5 on 6/14/2023; passed 65–29 on
+    6/21/2023.
+  - **Senate:** referred to Education 9/13/2023; passed 24–7 on 12/18/2024.
+  - **Concurrence:** the House concurred in the Senate amendments 57–31 the same day.
+  - **Governor:** signed 1/8/2025, effective 4/9/2025.
+  The Senate held HB 8 for about fifteen months, from referral to its December 2024
+  lame-duck passage. The dates are from the status table; why it waited is [open].
+
+  **Repeal.** [HB 327](hb-327-136th.yml) in the 136th GA would repeal 3313.473.
+properties:
+  number: HB 8
+  measure_type: bill
+  originating_chamber: house
+  short_title: Enact the Parents' Bill of Rights
+  introduced: 2023-02-15
+  stage: effective
+  stage_as_of: 2025-04-09
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+  - target: ../legislator/brian-stewart.yml
+    relationship: sponsored-by
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+  - target: ../legislator/kristina-roegner.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../issue-area/family-law.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

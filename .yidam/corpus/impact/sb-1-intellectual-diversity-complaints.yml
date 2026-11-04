@@ -1,0 +1,54 @@
+class: impact
+label: Faculty and staff at Ohio's public universities can be reported under SB 1's intellectual-diversity complaint process
+description: |
+  RC [3345.0218](../code-section/rc-3345-0218.yml) routes complaints that someone has
+  interfered with the intellectual-diversity rights in
+  [3345.0217](../code-section/rc-3345-0217.yml) through each institution's existing
+  3345.0215(C) process. It also requires notice of those rights and the reporting of
+  violations ([verified] —
+  [RC 3345.0218](../../catalog/orc-3345-0218-2025-06-27.md)).
+
+  **The first record: Kent State.** Public records show seven SB 1 complaints at Kent State
+  as of March 9, 2026 ([verified] —
+  [Signal Akron](../../catalog/signalakron-2026-kent-state-sb1-complaints.md)):
+  - Two fell outside SB 1 altogether.
+  - Three were closed. One against the president, over a rainbow tie, came from an identity
+    not in Kent's system and used an altered photograph. One against an art professor,
+    over class discussion after Charlie Kirk's murder, found no violation. One against
+    university housing, over a Palestinian flag, found no SB 1 violation.
+  - Two were still live. A part-time theatre instructor had a closed hearing on April 23
+    over lecture remarks on pro-life people and Catholic belief. A Geauga campus history
+    professor was under investigation over a grade.
+  None of the seven has been reported as ending in a finding of violation [verified]. Kent
+  State's compliance page lists answering such complaints as an administrator duty
+  ([verified] — [Kent State](../../catalog/kent-senate-bill-1-compliance.md)).
+
+  **The burden falls before any finding.** In a spring 2026 class survey of 38 Kent State
+  faculty, 10 had worried about being reported and 14 had changed how they teach. Some had
+  dropped political examples or critical theory (same Signal Akron source). The survey is
+  small and self-selected, so it shows that the effect exists, not how large it is
+  [inference]. The process lets anyone file, and a complaint costs its subject an
+  investigation whatever the outcome. So the chilling effect does not depend on how many
+  complaints succeed [inference].
+
+  The right being protected belongs to students and others whose views the statute says
+  must not be suppressed. For them the process is a benefit. This node records the
+  direction for the party named in `affected` [inference].
+
+  Unknowns, each [open]:
+  - how many complaints have been filed at other institutions, and with what outcomes;
+  - what the theatre hearing and the Geauga investigation decided;
+  - whether the chancellor's required reporting of violations aggregates these statewide.
+properties:
+  affected: faculty, staff and units at Ohio's public universities who are subject to SB 1 intellectual-diversity complaints
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/sb-1-enrolled-enacts-3345-0218.yml
+    relationship: arises-from
+    claim_tag: verified
+    source: orc-3345-0218-2025-06-27
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

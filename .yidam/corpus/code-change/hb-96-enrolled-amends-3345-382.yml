@@ -1,0 +1,25 @@
+class: code-change
+label: HB 96 As Enrolled amends RC 3345.382
+description: |
+  HB 96 amends the American civic literacy requirement that SB 1 enacted. It is read as a
+  diff between SB 1's text ([verified] — [2025-06-27](../../catalog/orc-3345-382-2025-06-27.md))
+  and the 2025-09-30 text ([verified] — [2025-09-30](../../catalog/orc-3345-382-2025-09-30.md)).
+  It makes two changes, both to the third exemption ground, division (D)(3), which the House
+  added to SB 1:
+  - **Content and sunset:** the three credit hours of American history or government now
+    count only if the course "includes the study of the documents described in divisions
+    (B)(1) to (7)". (D)(3) no longer applies after the 2030–2031 academic year.
+  - **Board resolution:** each board of trustees must adopt a resolution specifying the
+    conditions under which the president or a designee may grant a (D)(3) exemption.
+
+  Together these narrow the House's exemption and then end it. From 2031–32 only the
+  College Credit Plus and AP routes remain [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-96-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-382.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

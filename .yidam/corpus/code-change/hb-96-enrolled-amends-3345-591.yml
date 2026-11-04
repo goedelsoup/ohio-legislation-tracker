@@ -1,0 +1,19 @@
+class: code-change
+label: HB 96 As Enrolled amends RC 3345.591
+description: |
+  HB 96's only change to SB 1's China-partnership section is a cross-reference. The Auditor
+  of State's audit of the safeguards in (E) now runs "in the course of a normal audit
+  conducted under section 117.11", replacing 117.46. The word diff between the 2025-06-27
+  and 2025-09-30 texts finds nothing else ([verified] —
+  [2025-06-27](../../catalog/orc-3345-591-2025-06-27.md),
+  [2025-09-30](../../catalog/orc-3345-591-2025-09-30.md)). It is a conforming change, not a
+  policy one [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-96-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-591.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

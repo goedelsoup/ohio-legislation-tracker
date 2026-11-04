@@ -1,0 +1,17 @@
+class: legislator
+label: Rep. Brian Stewart
+description: |
+  Republican member of the Ohio House from the 12th District, and primary sponsor of HB 96,
+  the 136th GA's operating budget ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)).
+  He was one of the House's three conference managers on it ([verified] —
+  [status](../../catalog/ohiohouse-136-hb96-status.md)). He chaired House Finance
+  [inference], which is not seeded.
+properties:
+  chamber: house
+  district: 12
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

@@ -1,0 +1,41 @@
+id: due-clocks-2026-11
+summary: Declare the question, phase and superseded clocks, and decline the index clock
+context: |
+  `yidam due` reported four clocks with no interval: index, questions, phases and
+  superseded. A clock with no interval never comes due, so 38 open questions could stand
+  forever without the corpus ever saying a look was owed. The catalog clock was already
+  running, because every catalog entry declares its own `ttl_days`.
+
+  On 2026-11-04 the repository had 873 commits and ran at about 12 corpus-touching commits
+  per phase. A trial with `questions_after` set to 100, 200 and 400 found 3, 0 and 0
+  questions due. The oldest, Moe v. Yost's Supreme Court status, had stood 138 commits.
+
+  The elector asked for up to 35 more phases ("Proceed — continue for up to 35 phases") on
+  2026-11-04. That run is the first one in which a due clock can direct the work.
+decision: |
+  [due] in .yidam/config.toml:
+    questions_after  = 100   corpus-touching commits, about eight phases
+    phases_after     = 14    days
+    superseded_after = 14    days
+  [due.declined]
+    index = "due-clocks-2026-11"
+rationale: |
+  **Questions at 100 commits.** That is about eight phases. It makes a question due if it
+  has stood through roughly a working session's run without anyone returning to it. At 200,
+  nothing comes due, even though the oldest question concerns a live appeal whose answer
+  may already exist. At 100, exactly that question surfaces. A question that is due is
+  owed a look, not an answer. Some, such as why a member voted as they did, may never be
+  answerable from a public source. Re-tagging such a question as unanswerable, with the
+  reason given, discharges it as well as an answer would.
+
+  **Phases at 14 days.** Phases here open and settle within a session. A phase still open
+  after two weeks has been abandoned, not merely run long.
+
+  **Superseded at 14 days.** No source here holds a second version yet. When one does,
+  usually a bill-status page or a results page re-fetched, the nodes citing it are making
+  claims about a moving fact. Two weeks matches the phase clock.
+
+  **Index declined.** This repository declares no vault, and the index workflow refuses to
+  run without one. Retrieval here goes through `yidam query`, `neighbors` and `pack` over
+  the typed graph, which need no embedding index. A clock for an index nobody intends to
+  build would only be noise. Revisit if a vault is declared.

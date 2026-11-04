@@ -1,0 +1,15 @@
+class: bill-version
+label: Sub. SB 1 (136th GA), As Passed by the Senate
+description: |
+  The Senate-passed text, passed 21–11 on February 12, 2025. It is word-for-word the
+  committee's text with two added cosponsors ([verified] — [text](../../catalog/lis-136-sb1-02-ps.md)).
+properties:
+  version_label: As Passed by Senate
+  version_date: 2025-02-12
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: version-of
+  - target: sb-1-as-reported-senate-committee.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

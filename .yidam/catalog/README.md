@@ -25,6 +25,12 @@ Sorted by: type, then slug.
 | [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 2 | 0 |
 | [lis-135-hb68-04-ps.md](lis-135-hb68-04-ps.md) | document | The As Passed by the Senate text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-135-hb68-05-en.md](lis-135-hb68-05-en.md) | document | The As Enrolled text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-136-sb1-00-in.md](lis-136-sb1-00-in.md) | document | The As Introduced text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-136-sb1-01-rs.md](lis-136-sb1-01-rs.md) | document | The As Reported by Senate Committee text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-136-sb1-02-ps.md](lis-136-sb1-02-ps.md) | document | The As Passed by Senate text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-136-sb1-03-rh.md](lis-136-sb1-03-rh.md) | document | The As Reported by House Committee text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 3 | 0 |
+| [lis-136-sb1-04-ph.md](lis-136-sb1-04-ph.md) | document | The As Passed by House text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-136-sb1-05-en.md](lis-136-sb1-05-en.md) | document | The As Enrolled text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 5 | 0 |
 | [oac-3701-59-06.md](oac-3701-59-06.md) | statute | ODH hospital quality standard barring gender reassignment surgery and referrals for minors. | yes | — | 3 | 0 |
 | [oac-3701-83-60.md](oac-3701-83-60.md) | statute | ODH health-care-facility quality standard barring gender reassignment surgery for minors. | yes | — | 3 | 0 |

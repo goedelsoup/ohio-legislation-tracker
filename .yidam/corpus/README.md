@@ -22,14 +22,19 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 2v / 0i / 1o | 49 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 3v / 0i / 1o | 54 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
 | [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-as-passed-senate.yml](bill-version/hb-68-as-passed-senate.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-as-reported-house-committee.yml](bill-version/hb-68-as-reported-house-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by House Public Health Policy | 3 | 1v / 0i / 0o | 19 |
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | 19 |
-| [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | 17 |
+| [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 0i / 0o | 22 |
+| [sb-1-as-introduced.yml](bill-version/sb-1-as-introduced.yml) | bill-version | SB 1 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 14 |
+| [sb-1-as-passed-house.yml](bill-version/sb-1-as-passed-house.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-as-passed-senate.yml](bill-version/sb-1-as-passed-senate.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
+| [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
+| [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 9v / 3i / 1o | 71 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 1v / 0i / 0o | 16 |
@@ -69,7 +74,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 2v / 0i / 0o | 24 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
 | [rc-3345-0216.yml](code-section/rc-3345-0216.yml) | code-section | RC 3345.0216 — Statements of commitment | 2 | 1v / 0i / 0o | 14 |
-| [rc-3345-0217.yml](code-section/rc-3345-0217.yml) | code-section | RC 3345.0217 — Policy on diversity, equity, and inclusion and other concepts | 2 | 1v / 0i / 0o | 14 |
+| [rc-3345-0217.yml](code-section/rc-3345-0217.yml) | code-section | RC 3345.0217 — Policy on diversity, equity, and inclusion and other concepts | 2 | 2v / 0i / 0o | 19 |
 | [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | 18 |
 | [rc-3345-0219.yml](code-section/rc-3345-0219.yml) | code-section | RC 3345.0219 — Policy and report guidelines | 11 | 1v / 0i / 0o | 32 |
 | [rc-3345-029.yml](code-section/rc-3345-029.yml) | code-section | RC 3345.029 — Syllabus requirements | 2 | 1v / 0i / 0o | 14 |
@@ -115,14 +120,14 @@ Sorted by: kind, then alphabetically.
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 2v / 3i / 0o | 44 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | 15 |
-| [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 3 | 1v / 0i / 0o | 20 |
+| [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 4 | 2v / 0i / 0o | 24 |
 | [sb-1-house-introduction-2025-02-18.yml](legislative-action/sb-1-house-introduction-2025-02-18.yml) | legislative-action | SB 1 introduced in the House, 2025-02-18 | 2 | 1v / 0i / 0o | 13 |
-| [sb-1-house-passage-2025-03-19.yml](legislative-action/sb-1-house-passage-2025-03-19.yml) | legislative-action | SB 1 passed by the House, 2025-03-19 | 2 | 1v / 0i / 0o | 16 |
+| [sb-1-house-passage-2025-03-19.yml](legislative-action/sb-1-house-passage-2025-03-19.yml) | legislative-action | SB 1 passed by the House, 2025-03-19 | 3 | 1v / 0i / 0o | 18 |
 | [sb-1-house-referral-2025-02-26.yml](legislative-action/sb-1-house-referral-2025-02-26.yml) | legislative-action | SB 1 referred to House Workforce and Higher Education, 2025-02-26 | 3 | 1v / 0i / 0o | 15 |
-| [sb-1-introduced-2025-01-22.yml](legislative-action/sb-1-introduced-2025-01-22.yml) | legislative-action | SB 1 introduced in the Senate, 2025-01-22 | 3 | 1v / 0i / 0o | 16 |
-| [sb-1-senate-committee-report-2025-02-12.yml](legislative-action/sb-1-senate-committee-report-2025-02-12.yml) | legislative-action | SB 1 reported by Senate Higher Education, 2025-02-12 | 3 | 1v / 0i / 0o | 19 |
+| [sb-1-introduced-2025-01-22.yml](legislative-action/sb-1-introduced-2025-01-22.yml) | legislative-action | SB 1 introduced in the Senate, 2025-01-22 | 4 | 1v / 0i / 0o | 18 |
+| [sb-1-senate-committee-report-2025-02-12.yml](legislative-action/sb-1-senate-committee-report-2025-02-12.yml) | legislative-action | SB 1 reported by Senate Higher Education, 2025-02-12 | 4 | 1v / 0i / 0o | 21 |
 | [sb-1-senate-concurrence-2025-03-26.yml](legislative-action/sb-1-senate-concurrence-2025-03-26.yml) | legislative-action | SB 1 Senate concurrence in House amendments, 2025-03-26 | 3 | 1v / 1i / 0o | 19 |
-| [sb-1-senate-passage-2025-02-12.yml](legislative-action/sb-1-senate-passage-2025-02-12.yml) | legislative-action | SB 1 passed by the Senate, 2025-02-12 | 2 | 1v / 0i / 0o | 16 |
+| [sb-1-senate-passage-2025-02-12.yml](legislative-action/sb-1-senate-passage-2025-02-12.yml) | legislative-action | SB 1 passed by the Senate, 2025-02-12 | 3 | 1v / 0i / 0o | 18 |
 | [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |

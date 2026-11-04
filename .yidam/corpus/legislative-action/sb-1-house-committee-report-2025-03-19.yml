@@ -3,9 +3,11 @@ label: SB 1 reported by House Workforce and Higher Education, 2025-03-19
 description: |
   Reported by House Workforce and Higher Education on a 9–4 favorable-passage vote
   ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md),
-  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The House amended the bill, which is
-  why it returned to the Senate for concurrence; what the amendments changed has not been
-  read [open].
+  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The House amendments, which sent the bill back for Senate
+  concurrence, are in [the committee's text](../bill-version/sb-1-as-reported-house-committee.yml):
+  an accreditation, licensure and legal-compliance exception to the DEI-training ban, a
+  savings clause for disability services and student organizations, and a third civics
+  exemption ([verified] — [text](../../catalog/lis-136-sb1-03-rh.md)).
 properties:
   action_type: reported
   action_date: 2025-03-19
@@ -16,5 +18,7 @@ links:
     relationship: acts-on
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: taken-by
+  - target: ../bill-version/sb-1-as-reported-house-committee.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

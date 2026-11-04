@@ -15,5 +15,7 @@ links:
     relationship: acts-on
   - target: ../committee/senate-higher-education-136th.yml
     relationship: taken-by
+  - target: ../bill-version/sb-1-as-reported-senate-committee.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

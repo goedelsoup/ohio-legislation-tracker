@@ -1,0 +1,14 @@
+class: bill-version
+label: SB 1 (136th GA), As Introduced
+description: |
+  The introduced text of SB 1, sponsored by Senator Cirino with 13 Senate cosponsors. Its
+  section list is already the enrolled one: 17 amended, 16 enacted, and 3333.045 repealed
+  ([verified] — [text](../../catalog/lis-136-sb1-00-in.md)).
+properties:
+  version_label: As Introduced
+  version_date: 2025-01-22
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

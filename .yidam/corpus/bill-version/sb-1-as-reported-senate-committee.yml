@@ -1,0 +1,23 @@
+class: bill-version
+label: Sub. SB 1 (136th GA), As Reported by Senate Higher Education
+description: |
+  The Senate committee's substitute, reported 5–2 on February 12, 2025
+  ([verified] — [text](../../catalog/lis-136-sb1-01-rs.md)). Among its changes:
+  - syllabus posting starts in 2026-2027
+  - the equality commitment in 3345.0216 names race, ethnicity, religion, sex, sexual
+    orientation, gender identity and gender expression
+  - faculty must "allow students to express" intellectual diversity, where before they had
+    to be "committed to expressing" it
+  - the civics course gains an exemption for qualifying College Credit Plus or equivalent
+    coursework
+  - cost-summary testimony happens only at a committee chair's request
+properties:
+  version_label: As Reported by Senate Committee
+  version_date: 2025-02-12
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: version-of
+  - target: sb-1-as-introduced.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

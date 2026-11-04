@@ -1,0 +1,15 @@
+class: bill-version
+label: Sub. SB 1 (136th GA), As Passed by the House
+description: |
+  The House-passed text, passed 59–34 on March 19, 2025. It is word-for-word the House
+  committee's text with House cosponsors added ([verified] — [text](../../catalog/lis-136-sb1-04-ph.md)).
+properties:
+  version_label: As Passed by House
+  version_date: 2025-03-19
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: version-of
+  - target: sb-1-as-reported-house-committee.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

@@ -1,0 +1,9 @@
+format_version: 1
+phase: minor-mental-health-consent
+type: Investigation
+input:
+  commit: 5724f6c3e45e7d9b220aaf07cf08d26469ea3c18
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 55196eb600e11525e017fcb65eb223756b19e103316c1109b49e011a335e334c
+  kuten: inquiry
+  kuten_revision: 2

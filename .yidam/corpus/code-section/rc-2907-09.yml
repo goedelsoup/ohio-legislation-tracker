@@ -1,0 +1,26 @@
+class: code-section
+label: RC 2907.09 — Public indecency
+description: |
+  Division (A)(1) bars recklessly exposing "the person's private parts" where the conduct is
+  likely to be viewed by and to affront others outside one's household. It is effective
+  March 20, 2019 ([verified] — [RC 2907.09](../../catalog/orc-2907-09.md)).
+  The penalties escalate with priors and with a minor's presence.
+
+  **Pending.** [HB 249](../bill/hb-249-136th.yml) would replace "private parts" with "private
+  area, as defined in section 2907.01", with a breastfeeding exception
+  ([verified] — [As Passed by the House](../../catalog/lis-136-hb249-02-ph.md)). Under
+  2907.01(R), "private area" covers the genitals, pubic area, buttocks and the female breast
+  below the top of the areola, "where nude or covered by an undergarment" ([verified] —
+  [RC 2907.01](../../catalog/orc-2907-01.md)). So the offense would reach exposure of
+  areas covered only by underwear [inference]. See
+  [the change](../code-change/hb-249-passed-house-amends-2907-09.yml).
+properties:
+  section_number: "2907.09"
+  chapter: "2907"
+  heading: "Public indecency"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

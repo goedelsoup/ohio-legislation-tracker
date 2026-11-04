@@ -1,0 +1,32 @@
+class: code-change
+label: HB 249 As Passed by the House amends RC 2907.39 (proposed)
+description: |
+  Proposed, not enacted ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb249-02-ph.md)). The changes:
+  - **(A)(4) definition:** an "adult cabaret performance" is one outside an adult cabaret,
+    where minors may be present, that is "harmful to juveniles or obscene", featuring
+    topless, go-go or exotic dancers, strippers, performers who "exhibit a gender identity
+    that is different from the performer's or entertainer's biological sex", or similar
+    prurient performers. "Biological sex" is defined by the chromosomes, hormones, gonads
+    and genitalia present at birth.
+  - **(B)(2) offense:** engaging in one outside an adult cabaret recklessly, "with knowledge
+    of its character or content".
+  - **(G)(2) penalties:** a first-degree misdemeanor before a juvenile; a fifth-degree
+    felony if obscene; a fourth-degree felony if obscene before a child under 13.
+  - **(F) carve-outs:** bona fide non-obscene artistic performances, and private homes
+    with no minors.
+
+  **The reach.** The "harmful to juveniles or obscene" element limits the offense to
+  conduct already near existing obscenity law. What is new is the setting, any place minors
+  may be present, and naming cross-gender presentation as one marker of such a performance
+  [inference]. Whether a drag show that is neither obscene nor harmful to juveniles is
+  covered is a question of how courts read that element, and is [open].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-249-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-2907-39.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

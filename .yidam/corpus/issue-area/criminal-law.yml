@@ -1,0 +1,16 @@
+class: issue-area
+label: Criminal Law
+description: |
+  Offenses and penalties in Title 29. In this corpus it covers the sex-offense sections in
+  Chapter 2907 that [HB 249](../bill/hb-249-136th.yml) would amend: public indecency
+  (2907.09) and adult entertainment and juveniles (2907.39) ([verified] —
+  [HB 249 As Passed by the House](../../catalog/lis-136-hb249-02-ph.md)). It is split from
+  education and health care because its forum is criminal prosecution, not a school, a board
+  or a licence [inference].
+links:
+  - target: ../code-section/rc-2907-09.yml
+    relationship: includes
+  - target: ../code-section/rc-2907-39.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

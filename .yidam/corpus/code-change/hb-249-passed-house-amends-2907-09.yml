@@ -1,0 +1,26 @@
+class: code-change
+label: HB 249 As Passed by the House amends RC 2907.09 (proposed)
+description: |
+  Proposed, not enacted. (A)(1) would change from exposing "private parts" to exposing
+  "private area, as defined in section 2907.01", unless the person is a woman breastfeeding
+  ([verified] — [As Passed by the House](../../catalog/lis-136-hb249-02-ph.md); current
+  text in [RC 2907.09](../../catalog/orc-2907-09.md)).
+
+  "Private area" includes the buttocks and the female breast below the top of the areola,
+  nude or covered by an undergarment ([verified] — [RC 2907.01](../../catalog/orc-2907-01.md)).
+  So undressing to underwear before others outside one's household, where they would be
+  affronted, could become public indecency [inference]. The offense still requires
+  recklessness and that the conduct be likely to be viewed by and affront others
+  [verified]. Williams and the Center for Christian Virtue said the change aims at cases
+  like the Xenia YMCA acquittal of a transgender person changing in a communal locker room
+  ([verified] — [Buckeye Flame](../../catalog/buckeyeflame-2026-03-25-drag-ban-passes-house.md)).
+  The text itself does not mention gender identity [verified].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-249-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-2907-09.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -12,5 +12,7 @@ properties:
 links:
   - target: ../bill/sb-1-136th.yml
     relationship: acts-on
+  - target: ../bill-version/sb-1-as-passed-house.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

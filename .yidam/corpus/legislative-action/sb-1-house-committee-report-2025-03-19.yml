@@ -16,5 +16,7 @@ links:
     relationship: acts-on
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: taken-by
+  - target: ../bill-version/sb-1-as-reported-house-committee.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

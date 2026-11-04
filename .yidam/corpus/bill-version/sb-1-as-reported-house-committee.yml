@@ -1,0 +1,21 @@
+class: bill-version
+label: Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education
+description: |
+  The House committee's text, reported 9–4 on March 19, 2025. It holds the House
+  amendments the Senate concurred in ([verified] — [text](../../catalog/lis-136-sb1-03-rh.md)):
+  - an accreditation, licensure and legal-compliance exception to the DEI-training ban,
+    granted by the chancellor on request
+  - a savings clause in 3345.0217 for disability services and student organizations,
+    "including fraternities and sororities"
+  - a third civics-course exemption, for three credit hours of American history or
+    government
+properties:
+  version_label: As Reported by House Committee
+  version_date: 2025-03-19
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: version-of
+  - target: sb-1-as-passed-senate.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

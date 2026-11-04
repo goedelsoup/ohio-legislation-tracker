@@ -294,7 +294,7 @@ Sorted by: kind, then alphabetically.
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 4 | 2v / 0i / 0o | 22 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 52 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
-| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 7v / 5i / 1o | 43 |
+| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 54 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 13v / 6i / 3o | 120 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | 19 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 22 |

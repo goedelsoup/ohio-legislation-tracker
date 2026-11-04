@@ -1,0 +1,15 @@
+class: legislative-action
+label: HB 693 first hearing in House Judiciary, 2026-03-11
+description: |
+  Sponsor testimony from Gary Click and Josh Williams, both as proponents ([verified] —
+  [hearings](../../catalog/ohiohouse-136-hb693-committee.md)).
+properties:
+  action_type: hearing
+  action_date: 2026-03-11
+links:
+  - target: ../bill/hb-693-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

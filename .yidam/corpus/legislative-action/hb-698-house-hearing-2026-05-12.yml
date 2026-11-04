@@ -1,0 +1,17 @@
+class: legislative-action
+label: HB 698 second hearing in House Workforce and Higher Education, 2026-05-12
+description: |
+  171 witnesses, every one an opponent. They include the Ohio Conference AAUP, the Ohio
+  Federation of Teachers and faculty unions, and individuals listing Cuyahoga Community
+  College, Ohio State, Ohio University and the University of Cincinnati ([verified] —
+  [hearings](../../catalog/ohiohouse-136-hb698-committee.md)).
+properties:
+  action_type: hearing
+  action_date: 2026-05-12
+links:
+  - target: ../bill/hb-698-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

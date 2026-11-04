@@ -37,7 +37,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-passed-senate.yml](bill-version/sb-1-as-passed-senate.yml) | bill-version | Sub. SB 1 (136th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 10v / 3i / 1o | 81 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 12v / 5i / 1o | 91 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |
@@ -89,7 +89,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 2v / 2i / 0o | 35 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
-| [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 2v / 0i / 0o | 24 |
+| [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 4v / 2i / 0o | 32 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3335-09.yml](code-section/rc-3335-09.yml) | code-section | RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction | 2 | 1v / 0i / 0o | 15 |
@@ -111,7 +111,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-454.yml](code-section/rc-3345-454.yml) | code-section | RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-455.yml](code-section/rc-3345-455.yml) | code-section | RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-456.yml](code-section/rc-3345-456.yml) | code-section | RC 3345.456 — Collective bargaining of retrenchment policies | 4 | 1v / 0i / 0o | 18 |
-| [rc-3345-562.yml](code-section/rc-3345-562.yml) | code-section | RC 3345.562 — Intercollegiate single-sex teams | 2 | 2v / 0i / 0o | 21 |
+| [rc-3345-562.yml](code-section/rc-3345-562.yml) | code-section | RC 3345.562 — Intercollegiate single-sex teams | 2 | 3v / 1i / 0o | 27 |
 | [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 2v / 0i / 0o | 18 |
 | [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 16 |
 | [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | 14 |
@@ -133,7 +133,7 @@ Sorted by: kind, then alphabetically.
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 26 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 2v / 0i / 0o | 18 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 1v / 1i / 0o | 21 |
-| [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 1v / 1i / 2o | 21 |
+| [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 2v / 2i / 2o | 26 |
 | [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | 72 |
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 0v / 1i / 0o | 25 |

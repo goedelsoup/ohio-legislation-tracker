@@ -1,22 +1,38 @@
 class: challenge
 label: Moe v. Yost — state-constitutional challenge to HB 68's care ban
 description: |
-  The case was filed March 26, 2024 in the Franklin County Court of Common Pleas. The
-  plaintiffs are two families of transgender minors, represented by the ACLU of Ohio and
-  others. They challenge HB 68's health-care provisions under the Ohio Constitution's Health
-  Care Freedom Amendment and its due-course-of-law and equal-protection guarantees, not
-  under the federal constitution [inference]. The case so far [inference]:
-  - **August 2024:** the trial court upheld the law.
-  - **March 18, 2025:** the Tenth District Court of Appeals reversed (2025-Ohio-914). It held
-    the ban on puberty blockers and hormones unconstitutional, and remanded.
+  Two transgender adolescents, Madeline Moe and Grace Goe, sued through their parents on
+  March 26, 2024 in the Franklin County Court of Common Pleas (No. 24CV-2481). The
+  defendants are Attorney General Yost, the State Medical Board of Ohio and the State of
+  Ohio. Counsel are the ACLU of Ohio Foundation, the ACLU Foundation and Goodwin Procter.
+  The claims rest on the Ohio Constitution only: the single-subject rule, the Health Care
+  Freedom Amendment, equal protection and due course of law
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶2, ¶34).
+
+  Only RC 3129.02(A)(2) is at issue, the ban on puberty blockers and cross-sex hormones
+  prescribed for gender transition. The surgery ban (A)(1) and the mental-health provisions
+  of 3129.03 are not challenged. No harm is claimed from the sports or custody provisions
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) n.4, ¶122).
+
+  The case so far ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md)
+  ¶35–38, ¶125):
+  - **April 16, 2024:** a TRO against enforcement of all of HB 68.
+  - **August 6, 2024:** after a five-day trial beginning July 15, judgment for the state.
+    The TRO was vacated.
+  - **March 18, 2025:** the Tenth District reversed (No. 24AP-483). It declared HB 68
+    "unconstitutional on its face" and remanded for a permanent injunction against the
+    prescription ban. Mentel, P.J. concurred. Dorrian, J. concurred in judgment only and
+    would have limited relief to the parent-appellants.
+
+  Later events [inference]:
   - **April 2025:** the Supreme Court of Ohio accepted the state's appeal (case 2025-0472)
     and stayed the appellate ruling, so the ban remains in force.
   - **Around March 2026:** oral argument was heard.
 
   Whether the Supreme Court has ruled since mid-2026 is [open]. The suit contests the
-  enactment of RC 3129.02 specifically, so it carries a `contests` edge to that code-change
-  and none to the sports section's. Even a final loss for the state would leave the surgery restriction in
-  ODH rule, which rests on separate authority [inference].
+  enactment of RC 3129.02 specifically, so it carries a `contests` edge to that
+  code-change and none to the sports section's. Even a final loss for the state would leave
+  the surgery ban, which is not challenged, and the ODH surgery rule in force [inference].
 properties:
   challenge_type: litigation
   filed: 2024-03-26

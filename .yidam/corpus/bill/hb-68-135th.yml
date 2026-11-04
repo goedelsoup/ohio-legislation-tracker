@@ -11,11 +11,22 @@ description: |
 
   As introduced it carried only the health-care provisions. The school-sports provisions came
   from HB 6 (the "Save Women's Sports Act") and were added by substitute in House committee in
-  June 2023 [inference]. The sequence from there [inference]:
-  - The Senate passed it on December 13, 2023.
-  - Governor DeWine vetoed it on December 29, 2023.
-  - The House overrode the veto 65–28 on January 10, 2024.
-  - The Senate overrode it 24–8 on January 24, 2024.
+  June 2023 [inference]. The Senate passed it on December 13, 2023 [inference]. Governor
+  DeWine vetoed it on December 29, 2023, and the General Assembly enacted it over the veto
+  in January 2024
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶1, ¶4, n.1).
+  The override dates and tallies are [inference]: the House voted 65–28 on January 10, 2024,
+  and the Senate 24–8 on January 24, 2024. No retrievable primary record of the votes has
+  been found. The legislature's status page renders by script, and its Wayback capture is
+  empty ([capture](../../catalog/wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md)).
+
+  The enacted bill reaches beyond the two sections seeded here. It also enacts:
+  - RC 3109.054, a custody provision
+  - the rest of Chapter 3129
+  - RC 3345.562, a college-sports counterpart
+
+  The school-sports section was enacted as 3313.5319 and renumbered 3313.5320
+  ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶4, n.5).
 
   Its stage is recorded as `veto-overridden`, not `effective`. The stage that matters for
   its health-care provisions is the litigation over them; see Moe v. Yost.

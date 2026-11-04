@@ -1,0 +1,21 @@
+class: code-change
+label: HB 96 (136th) enacts RC 123.30
+description: |
+  Enacted with a partial veto, effective September 30, 2025. As passed, (A)(4) authorized
+  "A flag containing the official logo of a state agency, so long as the flag has been
+  approved by the governor or the governor's designee" ([verified] —
+  [enrolled text, p. 228](../../catalog/lis-136-hb96-07-en.md)). Item 14 of the
+  [line-item veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml) struck
+  "containing the official logo of a state agency" ([verified] —
+  [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)). The item was not
+  overridden, and the codified text reads "A flag, so long as the flag has been approved by
+  the governor" ([verified] — [RC 123.30](../../catalog/orc-123-30.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-96-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-123-30.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

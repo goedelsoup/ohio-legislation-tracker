@@ -1,0 +1,19 @@
+class: code-change
+label: HB 96 (136th) enacts RC 9.05
+description: |
+  Enacted as passed, with no line-item veto, effective September 30, 2025 ([verified] —
+  [enrolled text, pp. 14–15](../../catalog/lis-136-hb96-07-en.md);
+  [RC 9.05](../../catalog/orc-9-05.md);
+  [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)). Equality Ohio
+  had asked for a veto, saying 274 Revised Code passages mention "sex" and would need
+  review ([verified] that this was said —
+  [WOSU](../../catalog/wosu-2025-06-27-lgbtq-leaders-budget-provisions.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-96-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-9-05.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

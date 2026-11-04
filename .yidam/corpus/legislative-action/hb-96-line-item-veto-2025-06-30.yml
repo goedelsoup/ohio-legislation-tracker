@@ -6,11 +6,11 @@ description: |
   The House received the statement on July 1, 2025 ([verified] —
   [House Journal, July 1](../../catalog/lis-136-journal-h-2025-07-01.md)).
 
-  **No seeded section was touched.** None of the 67 items strikes text in RC 3333.045,
+  **One seeded section was touched.** None of the 67 items strikes text in RC 3333.045,
   3345.029, 3345.0216, 3345.0217, 3345.382, 3345.451, 3345.453 or 3345.591, nor any HB 68
-  section ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
-  So the action carries no `vetoes` edge: this corpus has no code-change for the provisions
-  it struck.
+  section, nor RC 9.05 ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  Item 14 struck words from RC 123.30, so the action carries one `vetoes` edge, to
+  [that enactment](../code-change/hb-96-enrolled-enacts-123-30.yml).
 
   **Item 8 reaches SB 1 all the same.**
   - [SECTION 381.250(B)(1)(c)](../../catalog/lis-136-hb96-07-en.md), an uncodified
@@ -29,6 +29,18 @@ description: |
     reduce payments to any university "determined noncompliant". It names no one to make
     the determination, which leaves it to the Chancellor and ODHE [inference].
 
+  **Two LGBTQ-related items were partial, not whole** ([verified] — same):
+  - **Item 14** struck only "containing the official logo of a state agency" from the flag
+    limit. That left the governor free to approve any flag
+    ([RC 123.30](../code-section/rc-123-30.yml)).
+  - **Item 22** struck only "or affirm" from the bar on Youth Homelessness funds (ODH line
+    440672). Shelters that "promote" social gender transition are still ineligible. The
+    reason given was that a shelter may need to use a youth's pronoun to bring the child in.
+  Reports that DeWine "vetoed" the flag and shelter provisions overstate both [inference].
+  Uncodified SECTION 333.13 was not vetoed. It bars Medicaid funds, "to the extent
+  permitted by federal law", from mental health services that "promote or affirm social
+  gender transition" ([verified] — [enrolled text, pp. 2879–2880](../../catalog/lis-136-hb96-07-en.md)).
+
   Other items include item 67, which struck the public-library restrictions in RC 3375.47,
   and item 66, which struck school-district property-tax levy restrictions and was the only
   item overridden. The action carries no `taken-by` edge, because the executive is not a
@@ -40,5 +52,7 @@ properties:
 links:
   - target: ../bill/hb-96-136th.yml
     relationship: acts-on
+  - target: ../code-change/hb-96-enrolled-enacts-123-30.yml
+    relationship: vetoes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

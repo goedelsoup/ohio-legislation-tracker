@@ -1,0 +1,31 @@
+class: code-section
+label: RC 123.30 — Flag display on state buildings and grounds
+description: |
+  Enacted by [HB 96](../bill/hb-96-136th.yml) and effective September 30, 2025 ([verified] —
+  [RC 123.30](../../catalog/orc-123-30.md)). No state agency, nor any entity managing its
+  grounds or buildings, may display any flag but an "authorized flag". The Statehouse is
+  exempt. Authorized flags are the Ohio flag, the U.S. flag, the POW/MIA flag, and "a flag,
+  so long as the flag has been approved by the governor or the governor's designee"
+  [verified].
+
+  **The veto made (A)(4) open-ended.** As passed, (A)(4) allowed only a flag "containing
+  the official logo of a state agency" approved by the governor. DeWine's item 14 struck
+  those words, so that he could approve city, county and military flags ([verified] —
+  [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)). The surviving
+  text lets the governor approve any flag. A ban reported as aimed at Pride flags
+  ([verified] that it was so reported —
+  [WOSU](../../catalog/wosu-2025-06-27-lgbtq-leaders-budget-provisions.md)) is therefore
+  a matter of gubernatorial approval [inference]. From January 2027 that approval belongs
+  to Governor Acton ([verified] that she was elected —
+  [Signal Ohio](../../catalog/signalohio-2026-11-04-acton-wins.md)). Whether she will
+  approve other flags is [open].
+properties:
+  section_number: "123.30"
+  chapter: "123"
+  heading: "Flag display on state buildings and grounds"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

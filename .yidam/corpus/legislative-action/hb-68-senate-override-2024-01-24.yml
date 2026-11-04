@@ -1,11 +1,11 @@
 class: legislative-action
 label: HB 68 veto overridden by the Senate, 2024-01-24
 description: |
-  The Senate voted 24–8 to override the governor's veto of HB 68, two weeks after the House
-  overrode it 65–28 [inference]. With both chambers' three-fifths votes, the bill became law.
+  The Senate passed HB 68 "notwithstanding objections of the Governor", 24–8, two weeks
+  after the [House override](hb-68-house-override-2024-01-10.yml) of 65–28
+  ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)). With both chambers' three-fifths votes, the bill became law.
   It took effect ninety days after filing, on April 24, 2024 [verified] — the effective date
-  on [RC 3129.02](../../catalog/orc-3129-02.md). The House override is not seeded as its own
-  action yet [open].
+  on [RC 3129.02](../../catalog/orc-3129-02.md).
 properties:
   action_type: override
   action_date: 2024-01-24

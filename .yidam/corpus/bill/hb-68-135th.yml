@@ -1,8 +1,8 @@
 class: bill
 label: HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams
 description: |
-  House Bill 68 of the 135th General Assembly, primarily sponsored by Rep. Gary Click
-  [inference]. As enacted it does two things. It bars physicians from providing gender
+  House Bill 68 of the 135th General Assembly. Rep. Gary Click is the primary sponsor, with
+  47 House and 10 Senate cosponsors ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md)). As enacted it does two things. It bars physicians from providing gender
   transition services to minors
   ([verified] — [RC 3129.02](../../catalog/orc-3129-02.md)). It also requires
   interscholastic teams to be designated by sex
@@ -11,14 +11,23 @@ description: |
 
   As introduced it carried only the health-care provisions. The school-sports provisions came
   from HB 6 (the "Save Women's Sports Act") and were added by substitute in House committee in
-  June 2023 [inference]. The Senate passed it on December 13, 2023 [inference]. Governor
+  June 2023 [inference]. Governor
   DeWine vetoed it on December 29, 2023, and the General Assembly enacted it over the veto
   in January 2024
   ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶1, ¶4, n.1).
-  The override dates and tallies are [inference]: the House voted 65–28 on January 10, 2024,
-  and the Senate 24–8 on January 24, 2024. No retrievable primary record of the votes has
-  been found. The legislature's status page renders by script, and its Wayback capture is
-  empty ([capture](../../catalog/wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md)).
+  The full record is from the Ohio House's server-rendered pages
+  ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md), [votes](../../catalog/ohiohouse-135-hb68-votes.md)):
+  - Introduced 2/27/2023 and referred to Public Health Policy 2/28.
+  - Reported 7–6 on 6/14/2023 and passed the House 64–28 on 6/21.
+  - Introduced in the Senate 9/12 and referred to Government Oversight 9/13.
+  - Reported 4–1 and passed the Senate 24–8 on 12/13/2023.
+  - The House concurred 62–27 the same day.
+  - Sent to the Governor 12/18; veto received by the House 1/3/2024.
+  - Overridden by the House 65–28 on 1/10/2024 and the Senate 24–8 on 1/24/2024.
+  - Effective 4/24/2024.
+
+  The legislature's own status page renders by script, and its Wayback capture is empty
+  ([capture](../../catalog/wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md)).
 
   As enacted it adds nine sections to the Revised Code:
   - Chapter 3129 in full (.01–.06)
@@ -31,6 +40,7 @@ description: |
   its health-care provisions is the litigation over them; see Moe v. Yost.
 properties:
   number: HB 68
+  introduced: 2023-02-27
   measure_type: bill
   originating_chamber: house
   short_title: Saving Ohio Adolescents from Experimentation (SAFE) Act / Save Women's Sports Act

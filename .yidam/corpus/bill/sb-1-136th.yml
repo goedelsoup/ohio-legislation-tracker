@@ -32,6 +32,7 @@ description: |
     seeded [open]
 properties:
   number: SB 1
+  introduced: 2025-01-22
   measure_type: bill
   originating_chamber: senate
   short_title: Advance Ohio Higher Education Act

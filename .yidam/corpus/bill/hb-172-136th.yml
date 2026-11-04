@@ -1,0 +1,68 @@
+class: bill
+label: HB 172 (136th GA) — prohibit mental health services to minors without parental consent
+description: |
+  House Bill 172 of the 136th General Assembly was introduced
+  [March 12, 2025](../legislative-action/hb-172-introduced-2025-03-12.yml) by Rep.
+  [Johnathan Newman](../legislator/johnathan-newman.yml), with fifteen Republican cosponsors
+  including [Gary Click](../legislator/gary-click.yml),
+  [Sarah Fowler Arthur](../legislator/sarah-fowler-arthur.yml),
+  [Kevin Ritter](../legislator/kevin-ritter.yml) and
+  [Josh Williams](../legislator/josh-williams.yml) ([verified] —
+  [status](../../catalog/ohiohouse-136-hb172-status.md)). It was referred to
+  [House Health](../committee/house-health-136th.yml) on
+  [March 19, 2025](../legislative-action/hb-172-house-referral-2025-03-19.yml) and heard
+  three times: [May 21](../legislative-action/hb-172-house-hearing-2025-05-21.yml),
+  [October 22](../legislative-action/hb-172-house-hearing-2025-10-22.yml) and
+  [November 19, 2025](../legislative-action/hb-172-house-hearing-2025-11-19.yml)
+  ([verified] — [meetings](../../catalog/lis-136-hb172-meetings.md)). No later action is
+  listed as of November 4, 2026.
+
+  **What it would do.** It repeals [RC 5122.04](../code-section/rc-5122-04.yml), which since
+  1989 has let a minor 14 or older get up to six outpatient counseling sessions without a
+  parent's knowledge. Every other change only removes a cross-reference to it ([verified] —
+  [introduced text](../../catalog/lis-136-hb172-00-in.md); see
+  [the version](../bill-version/hb-172-as-introduced.yml)). With 5122.04 gone, a minor's
+  outpatient mental health care would need a parent's consent under the general rule
+  [inference].
+
+  **How it sits on HB 68 and HB 8.**
+  - For gender-related conditions, HB 68 already overrode 5122.04: RC
+    [3129.03](../code-section/rc-3129-03.yml) requires parental consent "notwithstanding"
+    it. HB 172 [strikes that phrase](../code-change/hb-172-introduced-amends-3129-03.yml)
+    because nothing would remain to override, and so extends to all outpatient counseling
+    the consent rule HB 68 set for one kind [inference].
+  - HB 8's parental-notice section excuses a school from disclosures that conflict with
+    5122.04. HB 172 [strikes that excuse](../code-change/hb-172-introduced-amends-3313-473.yml)
+    too [verified]. The two changes together close the one statutory route by which a
+    student could see a counselor confidentially, including about gender identity
+    [inference].
+
+  [SB 274](sb-274-136th.yml) is its Senate twin, with the same long title ([verified] —
+  [SB 274 record](../../catalog/lis-136-sb274-api-record.md)). Neither has left committee in
+  the 136th General Assembly, and both die on December 31, 2026 unless they pass
+  [inference].
+properties:
+  number: HB 172
+  measure_type: bill
+  originating_chamber: house
+  short_title: Prohibit mental health service to minors without parental consent
+  introduced: 2025-03-12
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/johnathan-newman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb172-status
+  - target: sb-274-136th.yml
+    relationship: companion-of
+    claim_tag: verified
+    source: lis-136-sb274-api-record
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../issue-area/family-law.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

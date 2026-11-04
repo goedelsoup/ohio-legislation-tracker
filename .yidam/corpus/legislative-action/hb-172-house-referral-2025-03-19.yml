@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 172 referred to House Health, 2025-03-19
+description: |
+  Referred to the House Health Committee a week after introduction ([verified] —
+  [status](../../catalog/ohiohouse-136-hb172-status.md)). It is the last action on the status
+  page as of 2026-11-04.
+properties:
+  action_type: referred
+  action_date: 2025-03-19
+links:
+  - target: ../bill/hb-172-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb172-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

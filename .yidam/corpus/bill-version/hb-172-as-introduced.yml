@@ -1,0 +1,21 @@
+class: bill-version
+label: HB 172 (136th GA), As Introduced
+description: |
+  The introduced text of HB 172, introduced March 12, 2025 ([verified] —
+  [text](../../catalog/lis-136-hb172-00-in.md);
+  [status](../../catalog/ohiohouse-136-hb172-status.md)).
+  - **Repeals:** 5122.04 (Section 3).
+  - **Amends:** 2151.461, 3129.03, 3313.473, 3798.07 and 3798.12. Each amendment only removes
+    a reference to 5122.04.
+
+  Code-change nodes are kept for the three seeded sections it touches: 5122.04, 3129.03 and
+  3313.473. The text extraction runs struck and inserted words together, so which words are
+  struck is read from context [inference].
+properties:
+  version_label: As Introduced
+  version_date: 2025-03-12
+links:
+  - target: ../bill/hb-172-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

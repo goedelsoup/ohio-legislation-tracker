@@ -1,0 +1,33 @@
+class: code-section
+label: RC 5122.04 — Outpatient mental health services for minors without parental consent
+description: |
+  Effective July 1, 1989 ([verified] — [RC 5122.04](../../catalog/orc-5122-04.md)). A minor 14
+  or older may ask a mental health professional for outpatient services, excluding
+  medication, without a parent's or guardian's consent or knowledge.
+  - The parent is not told without the minor's consent, unless the professional finds a
+    compelling need based on a substantial probability of harm and tells the minor first.
+  - Services stop after six sessions or thirty days, whichever comes first, unless the minor
+    agrees to involve the parent.
+  - The parent is not liable for the cost.
+
+  **Two later statutes are written around it** [verified]:
+  - HB 68's [RC 3129.03](rc-3129-03.yml) applies "notwithstanding section 5122.04". For a
+    gender-related condition, parental consent is required even within the six sessions.
+  - HB 8's [RC 3313.473](rc-3313-473.yml)(F)(1)(c) requires no disclosure that would conflict
+    with 5122.04 ([verified] — [RC 3313.473](../../catalog/orc-3313-473.md)). Counseling a
+    student obtains under 5122.04 is thus outside the school's duty to notify the parent
+    [inference].
+
+  [HB 172](../bill/hb-172-136th.yml) and its Senate twin [SB 274](../bill/sb-274-136th.yml)
+  would [repeal it](../code-change/hb-172-introduced-repeals-5122-04.yml). Both are in
+  committee.
+properties:
+  section_number: "5122.04"
+  chapter: "5122"
+  heading: Outpatient services for minors without knowledge or consent of parent or guardian
+  current_as_of: 1989-07-01
+links:
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

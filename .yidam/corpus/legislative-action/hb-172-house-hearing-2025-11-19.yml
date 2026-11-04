@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 172 third hearing in House Health, 2025-11-19
+description: |
+  The last meeting LIS lists for the bill ([verified] —
+  [meetings](../../catalog/lis-136-hb172-meetings.md)). Which testimony it took is [open].
+  The committee has not voted to report the bill in the year since.
+properties:
+  action_type: hearing
+  action_date: 2025-11-19
+links:
+  - target: ../bill/hb-172-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb172-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

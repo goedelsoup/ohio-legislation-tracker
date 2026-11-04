@@ -1,0 +1,17 @@
+class: legislative-action
+label: HB 172 first hearing in House Health, 2025-05-21
+description: |
+  The first of three House Health meetings LIS lists for the bill, chaired by Jean Schmidt
+  ([verified] — [meetings](../../catalog/lis-136-hb172-meetings.md)). No witness list was read.
+properties:
+  action_type: hearing
+  action_date: 2025-05-21
+links:
+  - target: ../bill/hb-172-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb172-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

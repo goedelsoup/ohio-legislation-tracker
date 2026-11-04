@@ -1,0 +1,23 @@
+class: code-change
+label: HB 172 As Introduced amends RC 3313.473 (proposed)
+description: |
+  Proposed, not enacted. Division (F)(1)(c) of HB 8's parental-involvement section now
+  excuses a district from any disclosure that conflicts with RC 2317.02, 4732.19 or 5122.04
+  ([verified] — [RC 3313.473](../../catalog/orc-3313-473.md)). HB 172 strikes 5122.04 from
+  that list ([verified] — [introduced text](../../catalog/lis-136-hb172-00-in.md)). It also
+  replaces the (B) adoption deadline, "the first day of July following the effective date",
+  with "April 9, 2025". Which date is new is read from the run-together text [inference].
+
+  The excuse matters for gender identity. Counseling a student gets under 5122.04 is today
+  outside the school's duty to tell the parent of a request to identify as another gender
+  [inference]. With the reference struck, and 5122.04 repealed, no such exception would
+  remain [inference]. See [the HB 8 disclosure impact](../impact/hb-8-gender-identity-disclosure.yml).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-172-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-473.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: code-change
+label: HB 172 As Introduced amends RC 3129.03 (proposed)
+description: |
+  Proposed, not enacted. Strikes the opening "Notwithstanding section 5122.04 of the Revised
+  Code," from HB 68's consent rule, leaving "No mental health professional shall diagnose or
+  treat a minor individual who presents for the diagnosis or treatment of a gender-related
+  condition without first obtaining the consent" of a parent, custodian or guardian
+  ([verified] — [introduced text](../../catalog/lis-136-hb172-00-in.md)). It is a conforming
+  change to the repeal of [5122.04](../code-section/rc-5122-04.yml) [inference]. The rule
+  itself is unchanged. Once 5122.04 is gone, though, it stops being an exception and becomes
+  one instance of a general rule [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-172-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3129-03.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

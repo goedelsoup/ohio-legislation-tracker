@@ -1,0 +1,48 @@
+class: bill
+label: SB 274 (136th GA) — prohibit minor mental health services without parental consent
+description: |
+  Senate Bill 274 of the 136th General Assembly was introduced
+  [September 30, 2025](../legislative-action/sb-274-introduced-2025-09-30.yml) by Sens.
+  [Jerry Cirino](../legislator/jerry-cirino.yml) and
+  [Andrew Brenner](../legislator/andrew-brenner.yml), with no cosponsors. It was referred to
+  [Senate Health](../committee/senate-health-136th.yml) on
+  [October 1](../legislative-action/sb-274-senate-referral-2025-10-01.yml) and heard once, on
+  [June 3, 2026](../legislative-action/sb-274-senate-hearing-2026-06-03.yml). No later action
+  is listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiosenate-136-sb274-status.md),
+  [meetings](../../catalog/lis-136-sb274-meetings.md)).
+
+  Its long title is word for word that of [HB 172](hb-172-136th.yml): it amends the same five
+  sections and repeals [RC 5122.04](../code-section/rc-5122-04.yml) ([verified] —
+  [LIS record](../../catalog/lis-136-sb274-api-record.md)). Its text was not read, so that
+  the bodies match is [inference]. The analysis is carried on HB 172.
+
+  Cirino also sponsored [SB 1](sb-1-136th.yml), and Brenner sponsored the K-12 DEI bill SB 113
+  ([verified] — [SB 113 record](../../catalog/lis-136-sb113-api-record.md)).
+properties:
+  number: SB 274
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Prohibit minor mental health services without parental consent
+  introduced: 2025-09-30
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiosenate-136-sb274-status
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiosenate-136-sb274-status
+  - target: hb-172-136th.yml
+    relationship: companion-of
+    claim_tag: verified
+    source: lis-136-sb274-api-record
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

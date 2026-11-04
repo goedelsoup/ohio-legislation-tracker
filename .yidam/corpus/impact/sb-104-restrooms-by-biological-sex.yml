@@ -1,0 +1,45 @@
+class: impact
+label: Transgender students barred from restrooms matching their gender identity under SB 104
+description: |
+  RC 3319.90 and 3345.90 require multi-occupancy restrooms, locker rooms and changing rooms
+  at schools and colleges to be designated for one biological sex, and bar cross-sex use
+  ([verified] — [RC 3319.90](../../catalog/orc-3319-90.md);
+  [RC 3345.90](../../catalog/orc-3345-90.md)).
+  - **When:** the rules took effect February 25, 2025.
+  - **Where:** K-12 public schools and public and private colleges and universities.
+  - **Overnight stays:** at K-12 schools, students may not share accommodations across sex.
+  Sources: [verified] — [OCJ](../../catalog/ocj-2025-02-24-bathroom-ban-takes-effect.md).
+
+  **Who bears it.** Transgender students who used, or would use, facilities matching their
+  gender identity now must use facilities by birth sex or a single-occupancy alternative
+  [inference]. Before the law took effect, eight Columbus City Schools students spoke
+  against it ([verified] — same). The burden is also institutional: an attorney said the
+  law puts liability on schools without saying how to comply ([verified] — same). Schools
+  made concrete changes; BGSU, for one, adjusted signage ([verified] — same).
+
+  **Enforcement and challenge.** The Attorney General told the Department of Education and
+  Workforce that schools must designate single-sex bathrooms by biological sex ([verified] —
+  same). The [ACLU of Ohio](../organization/aclu-of-ohio.yml) had not sued as of the
+  effective date but was monitoring ([verified] — same). No challenge to SB 104 has been
+  found in this corpus's sources since then. Whether one exists is [open].
+
+  Proponents frame the law as protecting privacy in single-sex spaces [inference]. For
+  transgender students, the direction is a burden [inference].
+
+  Unknowns, each [open]:
+  - how many students are affected;
+  - discipline cases under schools' policies;
+  - whether the change in Attorney General in January 2027 alters enforcement guidance.
+properties:
+  affected: transgender students at Ohio K-12 schools and colleges, and the schools that must designate and police facilities
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/sb-104-house-passed-enacts-3319-90.yml
+    relationship: arises-from
+  - target: ../code-change/sb-104-house-passed-enacts-3345-90.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

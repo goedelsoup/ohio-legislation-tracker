@@ -32,7 +32,7 @@ Sorted by: kind, then alphabetically.
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 64 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 5v / 1i / 1o | 67 |
-| [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 3v / 2i / 1o | 60 |
+| [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 3v / 2i / 1o | 61 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 38 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | 30 |
@@ -197,6 +197,7 @@ Sorted by: kind, then alphabetically.
 | [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | 31 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | 41 |
+| [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 3v / 0i / 0o | 28 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | 40 |
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 2v / 1i / 0o | 27 |
@@ -270,8 +271,10 @@ Sorted by: kind, then alphabetically.
 | [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 3 | 3v / 1i / 0o | 39 |
 | [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 4 | 3v / 0i / 0o | 33 |
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 19 |
+| [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 20 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 4 | 2v / 0i / 0o | 23 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 5 | 3v / 1i / 1o | 32 |
+| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 4 | 3v / 1i / 0o | 27 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 2 | 3v / 0i / 1o | 21 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 6 | 5v / 0i / 0o | 31 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |
@@ -286,7 +289,7 @@ Sorted by: kind, then alphabetically.
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 23 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 3 | 6v / 0i / 0o | 29 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 4 | 3v / 1i / 0o | 25 |
-| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 2v / 0i / 0o | 16 |
+| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 3v / 0i / 1o | 19 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 4 | 2v / 0i / 0o | 22 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 6 | 7v / 1i / 0o | 46 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |

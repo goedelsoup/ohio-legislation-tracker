@@ -1,0 +1,20 @@
+class: legislative-action
+label: SB 34 reported by Senate Education, 2025-11-18
+description: |
+  At its sixth hearing, Senate Education voted SB 34 favorable for passage 4–2. The yeas
+  were Blessing, Brenner, Huffman and Koehler; the nays Ingram and Kent Smith ([verified] —
+  [votes](../../catalog/ohiohouse-136-sb34-votes.md),
+  [committee page](../../catalog/ohiohouse-136-sb34-committee.md)). The Senate passed it
+  [the next day](sb-34-senate-passed-2025-11-19.yml).
+properties:
+  action_type: reported
+  action_date: 2025-11-18
+  yeas: 4
+  nays: 2
+links:
+  - target: ../bill/sb-34-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

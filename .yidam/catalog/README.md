@@ -38,7 +38,7 @@ Sorted by: type, then slug.
 | [lis-135-hb8-05-en.md](lis-135-hb8-05-en.md) | document | Sub. HB 8 (135th GA), As Enrolled — enacts RC 3313.473 (parental-involvement policy, incl. notice of a student's request to identify as another gender) and 3313.6030 (released time). | yes | 1 | 4 | 0 |
 | [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-h-2024-01-10.md](lis-135-journal-h-2024-01-10.md) | document | The House Journal for January 10, 2024 — prints Governor DeWine's HB 68 veto message and records the House override. | yes | 1 | 2 | 0 |
-| [lis-135-journal-h-2024-06-26.md](lis-135-journal-h-2024-06-26.md) | document | The Ohio House's official journal for Wednesday, June 26, 2024 (pp. ~1790–1835), recording the floor amendment that put the Protect All Students Act into SB 104. | yes | 1 | 5 | 0 |
+| [lis-135-journal-h-2024-06-26.md](lis-135-journal-h-2024-06-26.md) | document | The Ohio House's official journal for Wednesday, June 26, 2024 (pp. ~1790–1835), recording the floor amendment that put the Protect All Students Act into SB 104. | yes | 1 | 6 | 0 |
 | [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-01-03.md](lis-135-journal-s-2023-01-03.md) | document | The Senate Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 2 | 0 |
@@ -134,17 +134,19 @@ Sorted by: type, then slug.
 | [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 17 | 0 |
 | [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 1 | 0 |
 | [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
-| [ohiohouse-136-sb34-committee.md](ohiohouse-136-sb34-committee.md) | document | The committee-activity page for SB 34 of the 136th GA. | yes | 1 | 5 | 0 |
-| [ohiohouse-136-sb34-status.md](ohiohouse-136-sb34-status.md) | document | The status table for SB 34 of the 136th GA. | yes | 1 | 4 | 0 |
-| [ohiohouse-136-sb34-votes.md](ohiohouse-136-sb34-votes.md) | document | The recorded votes on SB 34 of the 136th GA. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-sb34-committee.md](ohiohouse-136-sb34-committee.md) | document | The committee-activity page for SB 34 of the 136th GA. | yes | 1 | 7 | 0 |
+| [ohiohouse-136-sb34-status.md](ohiohouse-136-sb34-status.md) | document | The status table for SB 34 of the 136th GA. | yes | 1 | 5 | 0 |
+| [ohiohouse-136-sb34-votes.md](ohiohouse-136-sb34-votes.md) | document | The recorded votes on SB 34 of the 136th GA. | yes | 1 | 6 | 0 |
 | [ohiohouse-136-sb34.md](ohiohouse-136-sb34.md) | document | The Ohio House's legislation page for SB 34 of the 136th GA, the Historical Educational Displays Act. | yes | 1 | 2 | 0 |
 | [ohiohouse-136-sb461-status.md](ohiohouse-136-sb461-status.md) | document | Ohio legislature status table for SB 461 (136th GA). | yes | 1 | 1 | 0 |
 | [ohiohouse-136-sb461.md](ohiohouse-136-sb461.md) | document | Ohio legislature bill page for SB 461 (136th GA), "Enact the Strengthening Ohio Civics Act". | yes | 1 | 1 | 0 |
 | [ohiohouse-2025-young-appointed-chair.md](ohiohouse-2025-young-appointed-chair.md) | document | Jan. 17, 2025 release: Speaker Huffman appointed Tom Young chair of House Workforce and Higher Education for the 136th GA. | yes | 1 | 2 | 0 |
+| [ohiosenate-136-cmte-education.md](ohiosenate-136-cmte-education.md) | document | The Ohio Senate Education Committee's page, with its roster, read November 4, 2026. | yes | 1 | 2 | 0 |
 | [ohiosenate-136-cmte-higher-education.md](ohiosenate-136-cmte-higher-education.md) | document | The Ohio Senate's Higher Education Committee page, read 2026-11-04: Chair Jane M. Timken, Vice Chair Kristina D. Roegner, Ranking Member Catherine D. Ingram, and four other members. | yes | 1 | 3 | 0 |
 | [ohiosenate-136-cmte-judiciary.md](ohiosenate-136-cmte-judiciary.md) | document | The Ohio Senate Judiciary Committee's page, with its roster, read November 4, 2026. | yes | 1 | 3 | 0 |
 | [ohiosenate-2025-10-01-veto-override-release.md](ohiosenate-2025-10-01-veto-override-release.md) | document | Ohio Senate release dated October 2, 2025: the Senate completed the first veto override of the 136th GA, ending substitute emergency and replacement levies, and called it the first of several potential overrides. | yes | 1 | 1 | 0 |
 | [ohiosenate-2025-10-timken-chair-higher-ed.md](ohiosenate-2025-10-timken-chair-higher-ed.md) | document | Oct. 10, 2025 release: as of Oct. 9, 2025, McColley appointed Timken, previously vice chair, chair of Senate Higher Education; Roegner is vice chair. | yes | 1 | 3 | 0 |
+| [ohiosenate-member-terry-johnson.md](ohiosenate-member-terry-johnson.md) | document | Sen. Terry Johnson's Ohio Senate member page, with its newsfeed. | yes | 1 | 1 | 0 |
 | [orc-123-30.md](orc-123-30.md) | document | Ohio Revised Code 123.30, Flag display on state buildings and grounds, enacted by HB 96 (136th GA) and effective September 30, 2025. | yes | 1 | 3 | 0 |
 | [orc-2907-01.md](orc-2907-01.md) | document | Ohio Revised Code 2907.01, Sex offenses definitions (effective March 21, 2025; SB 109 of the 135th GA). | yes | 1 | 3 | 0 |
 | [orc-2907-09.md](orc-2907-09.md) | document | Ohio Revised Code 2907.09, Public indecency, current text (effective March 20, 2019; HB 92 of the 132nd GA). | yes | 1 | 2 | 0 |

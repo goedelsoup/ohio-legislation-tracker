@@ -1,0 +1,28 @@
+class: committee
+label: Senate Education Committee (136th GA)
+description: |
+  The Senate standing committee that heard [SB 34](../bill/sb-34-136th.yml), the
+  founding-documents display bill. It held six hearings from February to November 2025 and
+  [reported it 4–2](../legislative-action/sb-34-senate-education-reported-2025-11-18.yml) on
+  November 18, 2025 ([verified] — [SB 34 committee page](../../catalog/ohiohouse-136-sb34-committee.md),
+  [votes](../../catalog/ohiohouse-136-sb34-votes.md)).
+
+  The roster as of November 4, 2026 ([verified] —
+  [committee page](../../catalog/ohiosenate-136-cmte-education.md)):
+  - **Officers:** [Andrew Brenner](../legislator/andrew-brenner.yml) (District 19, R) chairs
+    it, Louis W. Blessing III (8, R) is vice chair and Catherine D. Ingram (9, D) is ranking
+    member.
+  - **Members:** Al Cutrona (33, R), Stephen A. Huffman (5, R), Kyle Koehler (10, R) and
+    Kent Smith (21, D).
+  - **Size:** 7 members, 5 Republican and 2 Democratic.
+  The SB 34 report vote split the same way: the four Republicans voting were yeas, and both
+  Democrats nays. Cutrona is not recorded as voting ([verified] for the votes —
+  [votes](../../catalog/ohiohouse-136-sb34-votes.md); party from the roster).
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

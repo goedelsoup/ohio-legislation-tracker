@@ -1,9 +1,14 @@
 class: committee
 label: House Workforce and Higher Education Committee (136th GA)
 description: |
-  The House standing committee that heard SB 1. SB 1 was referred to it on February 26,
-  2025, and it reported the bill 9–4 on March 19, 2025 ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md), [votes](../../catalog/ohiohouse-136-sb1-votes.md)). Its
-  chair and roster have not been read [open].
+  The House standing committee that heard SB 1. SB 1 was referred to it on February 26, 2025
+  ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md)). It reported the bill as a substitute on March 19, 2025, 9–4
+  ([verified] — [journal](../../catalog/lis-136-journal-h-2025-03-19.md)):
+  - YES: Young, Ritter, Dovilla, John, Manning, Richardson, Santucci, Williams, Workman.
+  - NO: Piccolantonio, Abdullahi, J. Miller, Tims.
+
+  Representative Young is listed first on the roll and moved the bill's title amendments, but
+  the journal does not name the chair [open].
 properties:
   chamber: house
   committee_type: standing

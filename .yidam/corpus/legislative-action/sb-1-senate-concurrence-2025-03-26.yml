@@ -1,10 +1,16 @@
 class: legislative-action
 label: SB 1 Senate concurrence in House amendments, 2025-03-26
 description: |
-  The Senate concurred in the House amendments, 20–11 ([verified] —
-  [status](../../catalog/ohiohouse-136-sb1-status.md),
-  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The text it settled is [As
-  Enrolled](../bill-version/sb-1-as-enrolled.yml) [inference].
+  The Senate concurred in the House amendments, 20–11 ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md), [journal](../../catalog/lis-136-journal-s-2025-03-26.md)).
+
+  - YES: Chavez, Cirino, Cutrona, Gavarone, Huffman, Johnson, Koehler, Landis, Manchester,
+    Manning, O'Brien, Reineke, Reynolds, Roegner, Romanchuk, Schaffer, Timken, Wilkin,
+    Wilson, McColley.
+  - NO: Antonio, Blackshear, Blessing, Craig, DeMora, Hicks-Hudson, Ingram, Liston, Patton,
+    Smith, Weinstein.
+
+  The Speaker and then the President signed the bill the same day ([verified] — [journal](../../catalog/lis-136-journal-s-2025-03-26.md)).
+  The text it settled is [As Enrolled](../bill-version/sb-1-as-enrolled.yml) [inference].
 properties:
   action_type: concurred
   action_date: 2025-03-26

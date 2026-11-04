@@ -1,9 +1,26 @@
 class: legislative-action
 label: SB 1 passed by the House, 2025-03-19
 description: |
-  Passed by the House, 59–34, the day it was reported ([verified] —
-  [status](../../catalog/ohiohouse-136-sb1-status.md),
-  [votes](../../catalog/ohiohouse-136-sb1-votes.md)).
+  Passed by the House 59–34 on third consideration, the day it was reported ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md), [journal](../../catalog/lis-136-journal-h-2025-03-19.md)).
+
+  Six floor amendments were moved, and every one was tabled on Representative John's motion
+  ([verified] — [journal](../../catalog/lis-136-journal-h-2025-03-19.md)):
+  - **E. White, 0292 (57–36):** strike the collective-bargaining amendments to 4117.14 and
+    4117.15, and 3345.455 and 3345.456.
+  - **Tims, 0295 (61–30):** the Senate's tabled Weinstein substitution again ("disciplinary
+    expert consensus"), and deleting the definition of "controversial belief or policy".
+  - **Brennan, 0305 (61–31):** strike 3345.0216 and 3345.80.
+  - **J. Miller, 0303 (61–32):** strike 3345.456, and add grant and discipline-policy
+    exceptions to the DEI-training ban.
+  - **Abdullahi, 0297 (62–31):** delete a DEI-requirements passage, lines 649–658 of the
+    substitute.
+  - **Grim, 0306 (59–33):** keep OSU's six-year terms but restore the four-year reappointment
+    bar and the student-trustee voting option. Both are struck in
+    [the enacted 3335.02](../code-change/sb-1-enrolled-amends-3335-02.yml).
+
+  Representative Young's title amendment then added thirty House cosponsors, including
+  [Stewart](../legislator/brian-stewart.yml) [verified].
 properties:
   action_type: passed
   action_date: 2025-03-19

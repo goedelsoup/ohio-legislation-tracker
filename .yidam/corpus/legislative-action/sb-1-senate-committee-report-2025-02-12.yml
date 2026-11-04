@@ -1,10 +1,15 @@
 class: legislative-action
 label: SB 1 reported by Senate Higher Education, 2025-02-12
 description: |
-  Reported by Senate Higher Education on a 5–2 favorable-passage vote ([verified] —
-  [status](../../catalog/ohiohouse-136-sb1-status.md),
-  [votes](../../catalog/ohiohouse-136-sb1-votes.md)). The As Reported By Senate Committee
-  version is not seeded.
+  Reported by Senate Higher Education as a substitute bill, recommended for passage, 5–2
+  ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md), [journal](../../catalog/lis-136-journal-s-2025-02-12.md)).
+
+  - YES: Roegner, Cirino, Koehler, Reineke, Timken.
+  - NO: Ingram, Weinstein ([verified] — [journal](../../catalog/lis-136-journal-s-2025-02-12.md)).
+
+  Senator Roegner submitted the report [verified]. By the chamber's practice the chair
+  submits a committee's report, so Roegner, not Cirino, is likely the chair [inference]. The
+  As Reported By Senate Committee version is not seeded.
 properties:
   action_type: reported
   action_date: 2025-02-12

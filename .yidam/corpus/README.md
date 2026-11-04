@@ -38,15 +38,15 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 10v / 3i / 1o | 81 |
-| [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 1v / 0i / 0o | 16 |
-| [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 1v / 0i / 0o | 16 |
+| [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | 17 |
+| [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |
-| [hb-68-enrolled-enacts-3129-03.yml](code-change/hb-68-enrolled-enacts-3129-03.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.03 | 3 | 1v / 0i / 0o | 16 |
-| [hb-68-enrolled-enacts-3129-04.yml](code-change/hb-68-enrolled-enacts-3129-04.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.04 | 3 | 1v / 0i / 0o | 16 |
-| [hb-68-enrolled-enacts-3129-05.yml](code-change/hb-68-enrolled-enacts-3129-05.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.05 | 3 | 1v / 0i / 0o | 16 |
-| [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 1v / 0i / 0o | 16 |
+| [hb-68-enrolled-enacts-3129-03.yml](code-change/hb-68-enrolled-enacts-3129-03.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.03 | 3 | 2v / 1i / 0o | 17 |
+| [hb-68-enrolled-enacts-3129-04.yml](code-change/hb-68-enrolled-enacts-3129-04.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.04 | 3 | 2v / 0i / 0o | 17 |
+| [hb-68-enrolled-enacts-3129-05.yml](code-change/hb-68-enrolled-enacts-3129-05.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.05 | 3 | 3v / 1i / 0o | 19 |
+| [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 1v / 1i / 0o | 17 |
-| [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 1v / 0i / 0o | 16 |
+| [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 2v / 0i / 0o | 17 |
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | 19 |
 | [sb-1-enrolled-amends-3335-02.yml](code-change/sb-1-enrolled-amends-3335-02.yml) | code-change | SB 1 As Enrolled amends RC 3335.02 | 3 | 2v / 0i / 0o | 15 |
@@ -87,7 +87,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 3 | 2v / 0i / 0o | 27 |
 | [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 3 | 3v / 0i / 0o | 22 |
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | 23 |
-| [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 1v / 1i / 0o | 28 |
+| [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 2v / 2i / 0o | 35 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 20 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 2v / 0i / 0o | 24 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 20 |

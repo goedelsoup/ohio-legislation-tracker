@@ -20,12 +20,12 @@ Sorted by: type, then slug.
 | [acluohio-moe-v-yost-stay-release.md](acluohio-moe-v-yost-stay-release.md) | document | ACLU of Ohio press release of April 29, 2025 on the Supreme Court of Ohio's stay in Moe v. Yost. | yes | 1 | 1 | 0 |
 | [buckeyeflame-2026-03-30-moe-v-yost-argument.md](buckeyeflame-2026-03-30-moe-v-yost-argument.md) | document | The Buckeye Flame's report (H.L. Comeriato, March 30, 2026) that the Supreme Court of Ohio heard argument in Moe v. Yost on March 24, 2026. | yes | 1 | 1 | 0 |
 | [courtnewsohio-2026-0324-moe-v-yost-preview.md](courtnewsohio-2026-0324-moe-v-yost-preview.md) | document | Court News Ohio preview (March 17, 2026) of the Supreme Court's March 24, 2026 oral argument in Moe v. Yost. | yes | 1 | 1 | 0 |
-| [lis-135-hb68-00-in.md](lis-135-hb68-00-in.md) | document | The As Introduced text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
-| [lis-135-hb68-01-rh.md](lis-135-hb68-01-rh.md) | document | The As Reported by the House Public Health Policy Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 2 | 0 |
+| [lis-135-hb68-00-in.md](lis-135-hb68-00-in.md) | document | The As Introduced text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 8 | 0 |
+| [lis-135-hb68-01-rh.md](lis-135-hb68-01-rh.md) | document | The As Reported by the House Public Health Policy Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 6 | 0 |
 | [lis-135-hb68-02-ph.md](lis-135-hb68-02-ph.md) | document | The As Passed by the House text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
-| [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 3 | 0 |
+| [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 4 | 0 |
 | [lis-135-hb68-04-ps.md](lis-135-hb68-04-ps.md) | document | The As Passed by the Senate text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
-| [lis-135-hb68-05-en.md](lis-135-hb68-05-en.md) | document | The As Enrolled text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-135-hb68-05-en.md](lis-135-hb68-05-en.md) | document | The As Enrolled text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 3 | 0 |
 | [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-h-2024-01-10.md](lis-135-journal-h-2024-01-10.md) | document | The House Journal for January 10, 2024 — prints Governor DeWine's HB 68 veto message and records the House override. | yes | 1 | 2 | 0 |
 | [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |

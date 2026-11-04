@@ -71,10 +71,10 @@ description: |
   Freedom Amendment or parental-rights questions argued here [inference].
 
   Attorney General Yost resigned, and Andy Wilson took office on June 8, 2026 ([verified] —
-  [AG release, June 8, 2026](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). Yost was sued in his official capacity, so his successor is substituted
-  automatically under the rules for public officers [inference]. The court's docket has not
-  been read to confirm any change of caption [open]. Yost's new employer, Alliance Defending
-  Freedom, is an advocacy organization; any role it has in this case has not been checked.
+  [AG release, June 8, 2026](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). The suit
+  names Yost as Attorney General. If that is in his official capacity, his successor is
+  substituted automatically under the rules for public officers [inference]. The court's
+  docket has not been read to confirm any change of caption [open].
 
   The suit contests the
   enactment of RC 3129.02 specifically, so it carries a `contests` edge to that

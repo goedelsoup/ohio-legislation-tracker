@@ -25,7 +25,7 @@ properties:
 links:
   - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
     relationship: arises-from
-    claim_tag: verified
+    claim_tag: inference
     source: orc-3129-02
   - target: ../issue-area/health-care.yml
     relationship: concerns

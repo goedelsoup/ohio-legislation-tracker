@@ -31,7 +31,7 @@ properties:
 links:
   - target: ../code-change/hb-68-enrolled-enacts-3313-5320.yml
     relationship: arises-from
-    claim_tag: verified
+    claim_tag: inference
     source: orc-3313-5320
   - target: ../issue-area/education.yml
     relationship: concerns

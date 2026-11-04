@@ -1,10 +1,9 @@
 ---
 name: "Ohio House — House Bill 249 status (136th General Assembly)"
-description: Draft.
+description: "Ohio House status page for HB 249 (136th GA): actions, sponsors and cosponsors."
 type: document
 retrieved: 2026-11-04
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb249/status
@@ -16,4 +15,17 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+Actions:
+- **House:** introduced 4/29/2025, referred to Judiciary 5/7/2025, then reported and passed on 3/25/2026.
+- **Senate:** introduced 3/26/2026 and referred to Judiciary 4/15/2026.
+No later action is listed. The primary sponsors are Angela N. King (R-84) and Josh Williams (R-44). The cosponsors include Click, Jim Thomas, Young, Lorenz, Dovilla and Stewart.
+
+## What it does not establish
+
+It gives no vote tally and no hearing dates.
+
+## Currency
+
+Read 2026-11-04. No action after 4/15/2026 as of that date.

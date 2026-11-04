@@ -1,10 +1,9 @@
 ---
 name: "Ohio House — House Bill 249 (136th General Assembly)"
-description: Draft.
+description: "Ohio House bill page for HB 249 (136th GA), the Indecent Exposure Modernization Act."
 type: document
 retrieved: 2026-11-04
 ttl_days: 90
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb249
@@ -16,4 +15,14 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+The long title is "To amend sections 2907.09, 2907.39, and 4301.25 of the Revised Code to enact the Indecent Exposure Modernization Act." The current version is As Passed by the House. The page lists the House and Senate Judiciary committees, and it links the As Introduced, As Reported and As Passed by House texts.
+
+## What it does not establish
+
+It gives no vote counts and no bill analysis or fiscal note in the text that was read.
+
+## Currency
+
+Read 2026-11-04. It is a living page.

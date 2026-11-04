@@ -64,7 +64,7 @@ Sorted by: kind, then alphabetically.
 | [gary-click-2026-hd88-primary.yml](candidacy/gary-click-2026-hd88-primary.yml) | candidacy | Gary Click, 88th House District Republican primary, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 25 |
 | [gayle-manning-2026-sd13-general.yml](candidacy/gayle-manning-2026-sd13-general.yml) | candidacy | Gayle Manning, 13th Senate District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 27 |
 | [jim-thomas-2026-hd49-general.yml](candidacy/jim-thomas-2026-hd49-general.yml) | candidacy | Jim Thomas, 49th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
-| [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 26 |
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 8v / 3i / 1o | 3v / 0i / 0o | 52 |
@@ -304,7 +304,7 @@ Sorted by: kind, then alphabetically.
 | [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 10v / 3i / 0o | 6v / 0i / 0o | 74 |
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
-| [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 10v / 3i / 1o | 5v / 0i / 0o | 67 |
+| [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 11v / 3i / 1o | 5v / 0i / 0o | 70 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 5 | 5v / 1i / 1o | 4v / 0i / 0o | 43 |
 | [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |

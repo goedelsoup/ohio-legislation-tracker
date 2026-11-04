@@ -144,7 +144,7 @@ Sorted by: type, then slug.
 | [orc-3344-01-2005-03-31.md](orc-3344-01-2005-03-31.md) | statute | RC 3344.01 as SB 224 (125th GA) left it — the baseline SB 1 (136th GA) amended. | yes | 1 | 1 | 0 |
 | [orc-3344-01-2025-06-27.md](orc-3344-01-2025-06-27.md) | statute | RC 3344.01 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-0216-2025-06-27.md](orc-3345-0216-2025-06-27.md) | statute | RC 3345.0216 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
-| [orc-3345-0217-2025-06-27.md](orc-3345-0217-2025-06-27.md) | statute | RC 3345.0217 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 4 | 0 |
+| [orc-3345-0217-2025-06-27.md](orc-3345-0217-2025-06-27.md) | statute | RC 3345.0217 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 5 | 0 |
 | [orc-3345-0218-2025-06-27.md](orc-3345-0218-2025-06-27.md) | statute | RC 3345.0218 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 2 | 0 |
 | [orc-3345-0219-2025-06-27.md](orc-3345-0219-2025-06-27.md) | statute | RC 3345.0219 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
 | [orc-3345-029-2025-06-27.md](orc-3345-029-2025-06-27.md) | statute | RC 3345.029 as SB 1 (136th GA) left it, pinned to codes.ohio.gov's dated version. | yes | 1 | 3 | 0 |
@@ -197,6 +197,7 @@ Sorted by: type, then slug.
 | [statenews-2026-11-04-house-supermajority.md](statenews-2026-11-04-house-supermajority.md) | document | Statehouse News Bureau (Karen Kasler), Nov. 4, 2026 — Democratic gains could end the Republican supermajority in the Ohio House; the Senate supermajority is undecided. | yes | 1 | 6 | 0 |
 | [wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md](wayback-https-www-legislature-ohio-gov-legislation-135-hb68.md) | document | Wayback capture of legislature.ohio.gov's HB 68 (135th GA) status page, 2026-02-09 — a JavaScript shell holding no status data. | yes | 1 | 1 | 0 |
 | [whio-2026-11-04-faber-concedes.md](whio-2026-11-04-faber-concedes.md) | document | WHIO (Brooke Jones), Nov. 4, 2026 — Republican Keith Faber concedes the uncalled Ohio AG race to Democrat John Kulewicz; AP has Kulewicz ahead by just under 28,500 votes with 99% counted. | yes | 1 | 2 | 0 |
+| [wosu-2025-07-02-universities-respond-sb1.md](wosu-2025-07-02-universities-respond-sb1.md) | document | WOSU / The Ohio Newsroom (Kendall Crawford), July 2, 2025 — how Ohio's public universities responded as SB 1 took effect: 24 identity centers and DEI offices closed, new compliance offices, program cuts. | yes | 1 | 1 | 0 |
 | [woub-2025-04-01-sb1-legal-action.md](woub-2025-04-01-sb1-legal-action.md) | document | April 1, 2025: AAUP and ACLU of Ohio weighed suits against SB 1; Cirino said the bill was on firm legal ground. | yes | 1 | 1 | 0 |
 | [wyso-2026-11-04-kulewicz-wins-ag.md](wyso-2026-11-04-kulewicz-wins-ag.md) | document | WYSO/WOSU (Mark Ferenchik), Nov. 4, 2026 — Kulewicz apparently wins Ohio AG; Democrats win governor and U.S. Senate and lead other statewide races; Supreme Court races reported. | yes | 1 | 2 | 0 |
 

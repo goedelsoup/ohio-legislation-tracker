@@ -28,6 +28,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | 6v / 0i / 0o | 107 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 8v / 7i / 3o | 2v / 0i / 0o | 111 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 1v / 0i / 0o | 81 |
+| [hb-798-136th.yml](bill/hb-798-136th.yml) | bill | HB 798 (136th GA) — Privacy Protection Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 59 |
 | [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 5v / 0i / 0o | 80 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
@@ -45,6 +46,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | — | 19 |
 | [hb-693-as-introduced.yml](bill-version/hb-693-as-introduced.yml) | bill-version | HB 693 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
 | [hb-698-as-introduced.yml](bill-version/hb-698-as-introduced.yml) | bill-version | HB 698 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
+| [hb-798-as-introduced.yml](bill-version/hb-798-as-introduced.yml) | bill-version | HB 798 (136th GA), As Introduced | 2 | 1v / 1i / 0o | — | 23 |
 | [hb-8-as-enrolled.yml](bill-version/hb-8-as-enrolled.yml) | bill-version | Sub. HB 8 (135th) — As Enrolled | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-96-as-enrolled.yml](bill-version/hb-96-as-enrolled.yml) | bill-version | HB 96 (136th GA), As Enrolled | 2 | 3v / 0i / 0o | — | 20 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 1i / 0o | — | 24 |
@@ -101,6 +103,8 @@ Sorted by: kind, then alphabetically.
 | [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 5v / 1i / 1o | — | 30 |
 | [hb-698-introduced-amends-3345-454.yml](code-change/hb-698-introduced-amends-3345-454.yml) | code-change | HB 698 As Introduced amends RC 3345.454 (proposed) | 3 | 1v / 1i / 0o | — | 23 |
 | [hb-698-introduced-repeals-3345-456.yml](code-change/hb-698-introduced-repeals-3345-456.yml) | code-change | HB 698 As Introduced repeals RC 3345.456 (proposed) | 3 | 1v / 1i / 0o | — | 19 |
+| [hb-798-introduced-amends-3319-90.yml](code-change/hb-798-introduced-amends-3319-90.yml) | code-change | HB 798 As Introduced amends RC 3319.90 (proposed) | 3 | 1v / 3i / 0o | — | 31 |
+| [hb-798-introduced-amends-3345-90.yml](code-change/hb-798-introduced-amends-3345-90.yml) | code-change | HB 798 As Introduced amends RC 3345.90 (proposed) | 3 | 1v / 1i / 0o | — | 24 |
 | [hb-8-enrolled-enacts-3313-473.yml](code-change/hb-8-enrolled-enacts-3313-473.yml) | code-change | HB 8 (135th) enacts RC 3313.473 | 3 | 8v / 2i / 0o | — | 31 |
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | — | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | — | 19 |
@@ -217,7 +221,7 @@ Sorted by: kind, then alphabetically.
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 6v / 4i / 2o | — | 39 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 6v / 2i / 1o | 1v / 0i / 0o | 48 |
-| [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 5v / 1i / 1o | 0v / 1i / 0o | 54 |
+| [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 6v / 1i / 1o | 0v / 1i / 0o | 54 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 4v / 4i / 0o | 0v / 1i / 0o | 48 |
 | [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 1v / 0i / 0o | 43 |
 | [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 7v / 3i / 1o | 3v / 0i / 0o | 67 |
@@ -264,6 +268,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-house-hearing-2026-05-19.yml](legislative-action/hb-698-house-hearing-2026-05-19.yml) | legislative-action | HB 698 third hearing in House Workforce and Higher Education, 2026-05-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-798-house-referral-2026-05-13.yml](legislative-action/hb-798-house-referral-2026-05-13.yml) | legislative-action | HB 798 referred to House Judiciary, 2026-05-13 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-8-effective-2025-04-09.yml](legislative-action/hb-8-effective-2025-04-09.yml) | legislative-action | HB 8 takes effect, 2025-04-09 | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-8-house-concurrence-2024-12-18.yml](legislative-action/hb-8-house-concurrence-2024-12-18.yml) | legislative-action | HB 8 House concurrence in Senate amendments, 2024-12-18 | 14 | 4v / 2i / 0o | 11v / 0i / 0o | 78 |
 | [hb-8-senate-committee-report-2024-12-18.yml](legislative-action/hb-8-senate-committee-report-2024-12-18.yml) | legislative-action | HB 8 reported by Senate Education, 2024-12-18 | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
@@ -303,7 +308,7 @@ Sorted by: kind, then alphabetically.
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 37 |
 | [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 7 | 2v / 1i / 0o | 6v / 0i / 0o | 46 |
 | [johnathan-newman.yml](legislator/johnathan-newman.yml) | legislator | Rep. Johnathan Newman | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 26 |
-| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 10v / 3i / 0o | 6v / 0i / 0o | 74 |
+| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 11v / 3i / 0o | 6v / 0i / 0o | 78 |
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 11v / 3i / 1o | 5v / 0i / 0o | 70 |

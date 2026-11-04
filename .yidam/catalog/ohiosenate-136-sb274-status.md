@@ -1,10 +1,9 @@
 ---
 name: "Ohio Senate, SB 274 (136th GA) status"
-description: Draft.
+description: "Ohio Senate status page for SB 274: introduced 9/30/2025, referred to Senate Health 10/1/2025, no later action. Sponsors Cirino and Brenner."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiosenate.gov/legislation/136/sb274/status
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio Senate status history for S.B. 274, read 2026-11-04:
+- 9-30-2025: Introduced.
+- 10-1-2025: Referred to the Health committee.
+
+No later action is listed. The primary sponsors are Jerry C. Cirino and Andrew O. Brenner.

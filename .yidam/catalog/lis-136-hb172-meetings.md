@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 172 of the 136th GA"
-description: Draft.
+description: "LIS committee-meeting list for HB 172: House Health meetings May 21, Oct 15 (canceled), Oct 22 and Nov 19, 2025, chaired by Jean Schmidt."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb172/meetings/
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 172 (136th GA), read 2026-11-04. House Health, chair Jean Schmidt, Room 121 at 10:00: 2025-05-21; 2025-10-15 (canceled); 2025-10-22; 2025-11-19. No later meeting is listed.

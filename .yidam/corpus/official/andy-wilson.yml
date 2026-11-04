@@ -5,7 +5,11 @@ description: |
   [Dave Yost](dave-yost.yml) resigned, and he began serving on June 8, 2026. He spoke of
   "the next seven months", the remainder of the term, which ends in January 2027. He had
   been director of the Ohio Department of Public Safety ([verified] —
-  [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)).
+  [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). He took the oath on
+  June 5 at the Clark County Court of Common Pleas, before Judge Douglas M. Rastatter
+  ([verified] — [Cleveland Jewish News](../../catalog/cjn-2026-06-12-wilson-52nd-ag.md)). That
+  was two days before Yost's resignation took effect. An oath taken in advance does not
+  start a tenure, so `took_office` stays June 8, the day he began serving [inference].
 
   If Moe v. Yost names Yost in his official capacity, Wilson is substituted as the defendant
   automatically under the rules for public officers [inference]. The caption change has not

@@ -31,9 +31,10 @@ Sorted by: kind, then alphabetically.
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | 6v / 0i / 0o | 107 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 9v / 7i / 3o | 2v / 0i / 0o | 114 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 1v / 0i / 0o | 81 |
+| [hb-796-136th.yml](bill/hb-796-136th.yml) | bill | HB 796 (136th GA) — house inmates and prisoners by biological sex | 5 | 4v / 2i / 2o | 1v / 0i / 0o | 54 |
 | [hb-798-136th.yml](bill/hb-798-136th.yml) | bill | HB 798 (136th GA) — Privacy Protection Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 59 |
 | [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 5v / 0i / 0o | 80 |
-| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 50 |
+| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 5v / 2i / 1o | 1v / 0i / 0o | 53 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
@@ -54,6 +55,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | — | 19 |
 | [hb-693-as-introduced.yml](bill-version/hb-693-as-introduced.yml) | bill-version | HB 693 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
 | [hb-698-as-introduced.yml](bill-version/hb-698-as-introduced.yml) | bill-version | HB 698 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
+| [hb-796-as-introduced.yml](bill-version/hb-796-as-introduced.yml) | bill-version | HB 796 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 17 |
 | [hb-798-as-introduced.yml](bill-version/hb-798-as-introduced.yml) | bill-version | HB 798 (136th GA), As Introduced | 2 | 1v / 1i / 0o | — | 23 |
 | [hb-8-as-enrolled.yml](bill-version/hb-8-as-enrolled.yml) | bill-version | Sub. HB 8 (135th) — As Enrolled | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-838-as-introduced.yml](bill-version/hb-838-as-introduced.yml) | bill-version | HB 838 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 23 |
@@ -167,7 +169,7 @@ Sorted by: kind, then alphabetically.
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
 | [rc-2907-39.yml](code-section/rc-2907-39.yml) | code-section | RC 2907.39 — Adult entertainment establishments; juveniles | 2 | 3v / 0i / 0o | — | 23 |
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 30 |
-| [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 3v / 1i / 0o | — | 35 |
+| [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 5v / 1i / 0o | — | 38 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 3v / 0i / 0o | — | 28 |
 | [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 2 | 4v / 0i / 0o | — | 24 |
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
@@ -228,6 +230,7 @@ Sorted by: kind, then alphabetically.
 | [house-insurance-136th.yml](committee/house-insurance-136th.yml) | committee | House Insurance Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
 | [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | — | 31 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 7v / 0i / 1o | — | 35 |
+| [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 41 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 3v / 1i / 1o | — | 23 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 28 |
@@ -299,6 +302,8 @@ Sorted by: kind, then alphabetically.
 | [hb-698-house-hearing-2026-05-19.yml](legislative-action/hb-698-house-hearing-2026-05-19.yml) | legislative-action | HB 698 third hearing in House Workforce and Higher Education, 2026-05-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-796-house-referral-2026-05-13.yml](legislative-action/hb-796-house-referral-2026-05-13.yml) | legislative-action | HB 796 referred to House Public Safety, 2026-05-13 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [hb-796-introduced-2026-03-25.yml](legislative-action/hb-796-introduced-2026-03-25.yml) | legislative-action | HB 796 introduced in the House, 2026-03-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-798-house-referral-2026-05-13.yml](legislative-action/hb-798-house-referral-2026-05-13.yml) | legislative-action | HB 798 referred to House Judiciary, 2026-05-13 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-8-effective-2025-04-09.yml](legislative-action/hb-8-effective-2025-04-09.yml) | legislative-action | HB 8 takes effect, 2025-04-09 | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-8-house-concurrence-2024-12-18.yml](legislative-action/hb-8-house-concurrence-2024-12-18.yml) | legislative-action | HB 8 House concurrence in Senate amendments, 2024-12-18 | 14 | 4v / 2i / 0o | 11v / 0i / 0o | 78 |

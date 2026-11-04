@@ -57,5 +57,9 @@ links:
     relationship: vetoes
   - target: ../code-change/hb-96-enrolled-enacts-3375-47.yml
     relationship: vetoes
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-journal-h-2025-07-21
   - target: ../legislative-action.ont.yml
     relationship: instance-of

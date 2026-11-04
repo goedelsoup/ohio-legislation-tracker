@@ -14,5 +14,9 @@ properties:
 links:
   - target: ../bill/hb-8-135th.yml
     relationship: acts-on
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: thehill-2025-01-hb8-signed
   - target: ../legislative-action.ont.yml
     relationship: instance-of

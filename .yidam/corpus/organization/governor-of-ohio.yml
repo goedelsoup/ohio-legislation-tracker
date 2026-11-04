@@ -1,0 +1,17 @@
+class: organization
+label: Governor of Ohio (the office)
+description: |
+  The office of the Governor of Ohio, the State's chief executive. A bill passed by both
+  houses is presented to the governor, who may sign it or return it with objections. For an
+  appropriation bill, the governor may object to items, and an override needs three-fifths of
+  each house ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)).
+
+  The office is the node; who held it when is an [official](../official/mike-dewine.yml)
+  holding it. It is typed state-agency because org_type has no value for an elected
+  executive office. The attorney general's office is typed the same way
+  ([ohio-attorney-general](ohio-attorney-general.yml)).
+properties:
+  org_type: state-agency
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

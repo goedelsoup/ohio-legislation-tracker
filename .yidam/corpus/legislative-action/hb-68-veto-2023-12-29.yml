@@ -51,5 +51,9 @@ links:
     relationship: vetoes
   - target: ../code-change/hb-68-enrolled-enacts-3345-562.yml
     relationship: vetoes
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-135-journal-h-2024-01-10
   - target: ../legislative-action.ont.yml
     relationship: instance-of

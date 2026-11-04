@@ -1,0 +1,14 @@
+class: organization
+label: Supreme Court of Ohio
+description: |
+  The State's court of last resort. It now hears [Moe v. Yost](../challenge/moe-v-yost.yml)
+  as case 2025-0472. It accepted the appeal on July 22, 2025 ([verified] —
+  [2025-Ohio-2537](../../catalog/scoohio-2025-ohio-2537.md)). On April 29, 2025 its seven
+  justices stayed the Tenth District's judgment 4–3. The bench was Kennedy, C.J., and
+  Fischer, DeWine, Brunner, Deters, Hawkins and Shanahan, JJ. ([verified] —
+  [2025-Ohio-1483](../../catalog/scoohio-2025-ohio-1483.md)).
+properties:
+  org_type: court
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

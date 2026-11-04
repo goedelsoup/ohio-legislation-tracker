@@ -40,5 +40,9 @@ links:
     relationship: contests
   - target: ../code-change/hb-96-enrolled-enacts-3375-47.yml
     relationship: contests
+  - target: ../legislator/gary-click.yml
+    relationship: brought-by
+    claim_tag: verified
+    source: nbc4-2026-01-lgbtq-library-override-push
   - target: ../challenge.ont.yml
     relationship: instance-of

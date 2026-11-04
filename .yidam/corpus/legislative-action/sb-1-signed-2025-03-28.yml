@@ -11,5 +11,9 @@ properties:
 links:
   - target: ../bill/sb-1-136th.yml
     relationship: acts-on
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: inference
+    source: ohiohouse-136-sb1-status
   - target: ../legislative-action.ont.yml
     relationship: instance-of

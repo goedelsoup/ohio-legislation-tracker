@@ -1,0 +1,12 @@
+class: bill-version
+label: HB 485 (136th GA) As Introduced
+description: |
+  The version introduced September 29, 2025 ([verified] — [source](../../catalog/lis-136-hb485-api-record.md)).
+properties:
+  version_label: As Introduced
+  version_date: 2025-09-29
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

@@ -1,0 +1,12 @@
+class: bill-version
+label: HB 485 (136th GA) As Reported by the House Education Committee
+description: |
+  The version House Education reported November 18, 2025 ([verified] — [source](../../catalog/lis-136-hb485-api-record.md)).
+properties:
+  version_label: As Reported by the House Education Committee
+  version_date: 2025-11-18
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

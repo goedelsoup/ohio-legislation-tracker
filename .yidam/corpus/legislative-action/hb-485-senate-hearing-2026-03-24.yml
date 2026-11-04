@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 485 second hearing in Senate Education, 2026-03-24
+description: |
+  Chaired by Andrew O. Brenner ([verified] — [meetings](../../catalog/lis-136-hb485-meetings.md)). The content of this hearing was not read; it is the last action LIS lists.
+properties:
+  action_type: hearing
+  action_date: 2026-03-24
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb485-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,0 +1,14 @@
+class: legislative-action
+label: HB 485 introduced in the House, 2025-09-29
+description: |
+  Introduced by Rep. Melanie Miller ([verified] — [status](../../catalog/ohiohouse-136-hb485-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-09-29
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../bill-version/hb-485-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

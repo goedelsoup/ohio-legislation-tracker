@@ -1,0 +1,51 @@
+class: legislative-action
+label: HB 485 reported by House Education, 2025-11-18
+description: |
+  Reported on an 8–4 favorable-passage vote ([verified] —
+  [votes](../../catalog/ohiohouse-136-hb485-votes.md)). The yeas were Bird, Click, Fowler
+  Arthur, Manning, Newman, Odioso, Ritter and Jim Thomas; the nays Brennan, Joseph A.
+  Miller III, Piccolantonio and Robinson. Edges record the members with nodes here.
+properties:
+  action_type: reported
+  action_date: 2025-11-18
+  yeas: 8
+  nays: 4
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-status
+  - target: ../bill-version/hb-485-as-reported-by-house-committee.yml
+    relationship: produced
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislator/gary-click.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislator/gayle-manning.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislator/johnathan-newman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislator/kevin-ritter.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislator/jim-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-votes
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

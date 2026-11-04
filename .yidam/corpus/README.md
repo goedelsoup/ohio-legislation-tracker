@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 47 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
+| [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 4 | 3v / 4i / 0o | 38 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 12v / 1i / 0o | 92 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 6v / 6i / 2o | 97 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 79 |

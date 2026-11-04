@@ -1,0 +1,15 @@
+class: code-section
+label: RC 3350.10 — Northeast Ohio medical university
+description: |
+  The board-of-trustees provision for Northeast Ohio Medical University. SB 1 (136th GA) amended it effective June 27,
+  2025 ([verified] — [RC 3350.10 as of 2025-06-27](../../catalog/orc-3350-10-2025-06-27.md)).
+properties:
+  section_number: "3350.10"
+  chapter: "3350"
+  heading: "Northeast Ohio medical university"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

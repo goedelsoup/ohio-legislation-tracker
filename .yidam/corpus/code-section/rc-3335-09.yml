@@ -1,0 +1,15 @@
+class: code-section
+label: RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction
+description: |
+  The board-of-trustees provision for the Ohio State University. SB 1 (136th GA) amended it effective June 27,
+  2025 ([verified] — [RC 3335.09 as of 2025-06-27](../../catalog/orc-3335-09-2025-06-27.md)).
+properties:
+  section_number: "3335.09"
+  chapter: "3335"
+  heading: "Powers of board of trustees regarding president, professors, other employees, and course of instruction"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

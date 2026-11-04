@@ -1,0 +1,15 @@
+class: code-section
+label: RC 3356.01 — Appointment of trustees - term
+description: |
+  The board-of-trustees provision for Youngstown State University. SB 1 (136th GA) amended it effective June 27,
+  2025 ([verified] — [RC 3356.01 as of 2025-06-27](../../catalog/orc-3356-01-2025-06-27.md)).
+properties:
+  section_number: "3356.01"
+  chapter: "3356"
+  heading: "Appointment of trustees - term"
+  current_as_of: 2025-06-27
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

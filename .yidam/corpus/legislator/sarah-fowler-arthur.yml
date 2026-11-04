@@ -1,0 +1,25 @@
+class: legislator
+label: Rep. Sarah Fowler Arthur
+description: |
+  Republican member of the Ohio House from the 99th District. She chairs the
+  [House Education Committee](../committee/house-education-136th.yml) as of November 4, 2026
+  ([verified] — [roster](../../catalog/ohiohouse-136-cmte-education.md)).
+  [SB 34](../bill/sb-34-136th.yml) has sat in her committee since February 4, 2026 with no
+  hearing ([verified] — [SB 34 committee page](../../catalog/ohiohouse-136-sb34-committee.md)).
+  In the 135th General Assembly she voted against tabling SB 104's bathroom amendment, for
+  the amendment and for the bill ([verified] —
+  [House Journal](../../catalog/lis-135-journal-h-2024-06-26.md)). That this is the same
+  "Fowler Arthur" is a match by name [inference].
+properties:
+  chamber: house
+  district: 99
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/house-education-136th.yml
+    relationship: chairs
+  - target: ../committee/house-education-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

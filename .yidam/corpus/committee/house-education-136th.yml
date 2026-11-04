@@ -1,0 +1,31 @@
+class: committee
+label: House Education Committee (136th GA)
+description: |
+  The House standing committee to which [SB 34](../bill/sb-34-136th.yml), the Senate's
+  founding-documents display bill, was
+  [referred on February 4, 2026](../legislative-action/sb-34-house-referral-2026-02-04.yml).
+  No House hearing on it is listed as of November 4, 2026 ([verified] —
+  [SB 34 committee page](../../catalog/ohiohouse-136-sb34-committee.md)).
+
+  The roster as of November 4, 2026 ([verified] —
+  [committee page](../../catalog/ohiohouse-136-cmte-education.md)):
+  - **Officers:** [Sarah Fowler Arthur](../legislator/sarah-fowler-arthur.yml)
+    (District 99, R) chairs it, Mike Odioso (District 30, R) is vice chair and Sean P.
+    Brennan (District 14, D) is ranking member.
+  - **Size:** 13 members, 9 Republican and 4 Democratic.
+  - **Members seeded here:** [Adam Bird](../legislator/adam-bird.yml), who moved SB 104's
+    bathroom amendment in the 135th, and [Gary Click](../legislator/gary-click.yml).
+    [Johnathan Newman](../legislator/johnathan-newman.yml) and
+    [Kevin Ritter](../legislator/kevin-ritter.yml) sponsor HB 583, which went to Finance,
+    not here. [Jim Thomas](../legislator/jim-thomas.yml) chairs Judiciary.
+
+  A flattened rendering of the page puts each officer label beside the wrong name. This node
+  follows the page markup, where each label comes after its member.
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

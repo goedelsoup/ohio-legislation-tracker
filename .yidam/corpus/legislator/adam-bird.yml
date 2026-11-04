@@ -8,13 +8,23 @@ description: |
   ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-06-26.md)). See
   [the amendment](../legislative-action/sb-104-house-amendment-2621-2024-06-26.yml).
 
-  His party and district are not in the journal, and his member page could not be fetched
-  (HTTP 500), so neither is recorded here [open]. He voted against tabling his amendment,
+  The journal gives neither party nor district, and his member page at the short URL
+  returned HTTP 500. The 136th House Education roster lists "Adam C. Bird", District 63,
+  Republican, as a member ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-education.md)). That he is the 135th journal's
+  "Bird" is a match by name; the journal lists no other member of that name [inference].
+  An earlier draft left his party and district [open]. He voted against tabling his amendment,
   for it and for passage ([verified] — same).
 properties:
   chamber: house
+  district: 63
+  party: republican
 links:
   - target: ../general-assembly/135th-general-assembly.yml
     relationship: serves-in
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/house-education-136th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -1,0 +1,15 @@
+class: legislative-action
+label: HB 68 sent to the Governor, 2023-12-18
+description: |
+  Sent to the Governor ([verified] —
+  [status](../../catalog/ohiohouse-135-hb68-status.md)). Presentment on 12/18 and a veto
+  dated 12/29 fall within the ten-day window the Ohio Constitution, Art. II §16, allows
+  [inference].
+properties:
+  action_type: sent-to-governor
+  action_date: 2023-12-18
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

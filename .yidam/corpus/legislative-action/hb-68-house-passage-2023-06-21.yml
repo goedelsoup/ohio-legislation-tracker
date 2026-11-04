@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 68 passed by the House, 2023-06-21
+description: |
+  Passed by the House, 64–28 ([verified] —
+  [status](../../catalog/ohiohouse-135-hb68-status.md),
+  [votes](../../catalog/ohiohouse-135-hb68-votes.md)).
+properties:
+  action_type: passed
+  action_date: 2023-06-21
+  yeas: 64
+  nays: 28
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

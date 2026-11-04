@@ -1,0 +1,13 @@
+class: legislative-action
+label: HB 68 introduced in the Senate, 2023-09-12
+description: |
+  Introduced in the Senate after House passage ([verified] —
+  [status](../../catalog/ohiohouse-135-hb68-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2023-09-12
+links:
+  - target: ../bill/hb-68-135th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

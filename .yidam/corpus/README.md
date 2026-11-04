@@ -279,7 +279,7 @@ Sorted by: kind, then alphabetically.
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 4 | 2v / 0i / 0o | 23 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 6v / 1i / 0o | 44 |
 | [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | 40 |
-| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 6 | 3v / 1i / 0o | 31 |
+| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 6 | 5v / 2i / 1o | 44 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 3 | 4v / 1i / 0o | 26 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 33 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |

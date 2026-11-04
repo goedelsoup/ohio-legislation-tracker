@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260209100412/https://www.legislature.ohio.gov/legislation/135/hb68/status
     description: the identifier this entry was added by, pinned to what `wayback:https://www.legislature.ohio.gov/legislation/135/hb68/status` named when https://archive.org/wayback/available?url=https%3A%2F%2Fwww.legislature.ohio.gov%2Flegislation%2F135%2Fhb68%2Fstatus was read
+artifacts:
+  - sha256: 8efc908f4e9e28092c1520ea5d8a3bd900220e6b999a422c587333af003dafef
+    bytes: 5436
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:https://www.legislature.ohio.gov/legislation/135/hb68/status

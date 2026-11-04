@@ -1,0 +1,20 @@
+class: bill-version
+label: Sub. HB 8 (135th) — As Enrolled
+description: |
+  The act as passed by both houses: the Senate passed it 24–7 and the House concurred
+  57–31, both on December 18, 2024 ([verified] —
+  [status](../../catalog/ohiohouse-135-hb8-status.md);
+  [votes](../../catalog/ohiohouse-135-hb8-votes.md)). It amends 3313.6022, 3314.03 and
+  3326.11 and enacts 3313.473 and 3313.6030 ([verified] —
+  [As Enrolled](../../catalog/lis-135-hb8-05-en.md)). Only
+  [3313.473](../code-change/hb-8-enrolled-enacts-3313-473.yml) is seeded. The other
+  sections concern released-time religious instruction and the application of the act to
+  community and STEM schools.
+properties:
+  version_label: As Enrolled
+  version_date: 2024-12-18
+links:
+  - target: ../bill/hb-8-135th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

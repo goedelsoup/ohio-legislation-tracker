@@ -20,7 +20,8 @@ Sorted by: type, then slug.
 | [acluohio-moe-v-yost-stay-release.md](acluohio-moe-v-yost-stay-release.md) | document | ACLU of Ohio press release of April 29, 2025 on the Supreme Court of Ohio's stay in Moe v. Yost. | yes | 1 | 1 | 0 |
 | [buckeyeflame-2026-03-30-moe-v-yost-argument.md](buckeyeflame-2026-03-30-moe-v-yost-argument.md) | document | The Buckeye Flame's report (H.L. Comeriato, March 30, 2026) that the Supreme Court of Ohio heard argument in Moe v. Yost on March 24, 2026. | yes | 1 | 1 | 0 |
 | [courtnewsohio-2026-0324-moe-v-yost-preview.md](courtnewsohio-2026-0324-moe-v-yost-preview.md) | document | Court News Ohio preview (March 17, 2026) of the Supreme Court's March 24, 2026 oral argument in Moe v. Yost. | yes | 1 | 1 | 0 |
-| [lis-135-hb68-00-in.md](lis-135-hb68-00-in.md) | document | The As Introduced text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 8 | 0 |
+| [lis-135-hb6-01-rh.md](lis-135-hb6-01-rh.md) | document | HB 6 (135th GA) as reported by House Higher Education on 2023-05-10, the bill's last version. Its 3313.5319 and 3345.562 are word for word the text HB 68 enacted. | yes | 1 | 3 | 0 |
+| [lis-135-hb68-00-in.md](lis-135-hb68-00-in.md) | document | The As Introduced text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 9 | 0 |
 | [lis-135-hb68-01-rh.md](lis-135-hb68-01-rh.md) | document | The As Reported by the House Public Health Policy Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 6 | 0 |
 | [lis-135-hb68-02-ph.md](lis-135-hb68-02-ph.md) | document | The As Passed by the House text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-135-hb68-03-rs.md](lis-135-hb68-03-rs.md) | document | The As Reported by the Senate Government Oversight Committee text of HB 68 (135th GA), from the Legislative Information System API. | yes | 1 | 4 | 0 |

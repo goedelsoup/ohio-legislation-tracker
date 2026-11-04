@@ -22,6 +22,8 @@ properties:
 links:
   - target: ../code-section/rc-3701-13.yml
     relationship: implements
+  - target: ../code-section/rc-3702-30.yml
+    relationship: implements
   - target: ../organization/ohio-department-of-health.yml
     relationship: promulgated-by
   - target: ../administrative-rule.ont.yml

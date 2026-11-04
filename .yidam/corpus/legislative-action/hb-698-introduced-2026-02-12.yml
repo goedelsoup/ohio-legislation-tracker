@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 698 introduced in the House, 2026-02-12
+description: |
+  Introduced in the House with Tom Young as sole primary sponsor ([verified] — [status](../../catalog/ohiohouse-136-hb698-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2026-02-12
+links:
+  - target: ../bill/hb-698-136th.yml
+    relationship: acts-on
+  - target: ../legislator/tom-young.yml
+    relationship: taken-by
+  - target: ../bill-version/hb-698-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

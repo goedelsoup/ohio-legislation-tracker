@@ -1,0 +1,21 @@
+class: code-change
+label: HB 698 As Introduced amends RC 3345.45 (proposed)
+description: |
+  Proposed, not enacted: HB 698 is in committee. Each board of trustees would adopt its own
+  instructional workload policy, with a minimum no lower than "the prevailing Ohio standards
+  for undergraduate instruction". The Chancellor would be barred from prescribing
+  "alternative ranges or minimum standards", reversing SB 1's model of Chancellor-developed
+  standards ([verified] — [introduced text](../../catalog/lis-136-hb698-00-in.md)). ODHE
+  planned to finish those standards by September 30, 2025 ([verified] —
+  [ODHE presentation](../../catalog/odhe-2025-trustees-sb1-presentation.md)). If it did,
+  the bill would displace standards already in use [inference]; whether they issued is
+  [open].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-698-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-45.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

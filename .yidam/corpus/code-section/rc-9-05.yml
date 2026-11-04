@@ -28,6 +28,12 @@ description: |
   agency has read the section's declaration of policy as governing its own records, though the
   section directs no agency to act [inference]. How it bears on birth-certificate amendments
   themselves is [open].
+
+  [HB 136](../bill/hb-136-136th.yml) and [SB 70](../bill/sb-70-136th.yml), the Ohio Fairness
+  Act (136th, in committee), would make every Revised Code provision on sex discrimination
+  include gender identity or expression ([verified] —
+  [introduced text](../../catalog/lis-136-hb136-00-in.md)). That would not make gender identity
+  a replacement for sex, which is what this section rules out [inference].
 properties:
   section_number: "9.05"
   chapter: "9"

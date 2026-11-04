@@ -1,0 +1,64 @@
+class: bill
+label: HB 136 (136th GA) — prohibit sexual orientation and gender identity discrimination
+description: |
+  House Bill 136 of the 136th General Assembly is the House version of the Ohio Fairness
+  Act. It was introduced [February 25, 2025](../legislative-action/hb-136-introduced-2025-02-25.yml)
+  by Reps. [Tristan Rader](../legislator/tristan-rader.yml) and
+  [Crystal Lett](../legislator/crystal-lett.yml), with 31 cosponsors, all Democrats. It was
+  referred to [House Judiciary](../committee/house-judiciary-136th.yml) on
+  [March 5, 2025](../legislative-action/hb-136-house-referral-2025-03-05.yml). No hearing or
+  later action is listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb136-status.md),
+  [LIS record](../../catalog/lis-136-hb136-api-record.md),
+  [meetings](../../catalog/lis-136-hb136-meetings.md)).
+
+  **What it would do** ([verified] — [introduced text](../../catalog/lis-136-hb136-00-in.md);
+  see [the version](../bill-version/hb-136-as-introduced.yml)):
+  - A new 4112.01(C): "any provision respecting sex discrimination includes discrimination
+    because of a person's sexual orientation or gender identity or expression". It applies
+    "for purposes of the Revised Code", not only Chapter 4112. Neither term is defined.
+  - The Ohio Civil Rights Commission gains mediation as an informal method (4112.05).
+  - An uncodified Section 3 says the act "upholds existing religious exemptions".
+  Because the protection works through "sex", it would reach employment, housing and public
+  accommodations wherever Chapter 4112 already bars sex discrimination [inference]. The
+  Buckeye Flame lists those three areas ([verified] that it says so —
+  [guide](../../catalog/buckeyeflame-2026-10-06-lgbtq-legislation-guide.md)).
+
+  **Against RC 9.05.** HB 96's [RC 9.05](../code-section/rc-9-05.yml) says gender identity
+  "cannot be recognized as a replacement for sex". HB 136 would not replace sex with gender
+  identity. It would add gender-identity discrimination to what counts as sex discrimination
+  [inference]. So the two could stand together in the Code, but the later-enacted one would
+  set how courts read "sex discrimination" [inference]. Whether 9.05's definitions would
+  narrow the new clause is [open].
+
+  **History.** The Buckeye Flame calls this the fourth House introduction of the Ohio
+  Fairness Act, and SB 70 the twelfth in the legislature overall ([verified] that it says so
+  — guide, above). The Senate version is [SB 70](sb-70-136th.yml). Neither has had a hearing
+  in twenty months. Both die on December 31, 2026 unless they pass [inference].
+properties:
+  number: HB 136
+  measure_type: bill
+  originating_chamber: house
+  short_title: Prohibit sexual orientation, gender identity discrimination
+  introduced: 2025-02-25
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/tristan-rader.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb136-status
+  - target: ../legislator/crystal-lett.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb136-status
+  - target: sb-70-136th.yml
+    relationship: companion-of
+    claim_tag: verified
+    source: buckeyeflame-2026-10-06-lgbtq-legislation-guide
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

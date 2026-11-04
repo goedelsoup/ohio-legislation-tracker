@@ -1,0 +1,43 @@
+class: bill
+label: SB 70 (136th GA) — the Ohio Fairness Act
+description: |
+  Senate Bill 70 of the 136th General Assembly, the Ohio Fairness Act, was introduced
+  [February 4, 2025](../legislative-action/sb-70-introduced-2025-02-04.yml) by Sen.
+  [Nickie J. Antonio](../legislator/nickie-antonio.yml), with eight Democratic cosponsors. It
+  was referred to
+  [Senate Government Oversight and Reform](../committee/senate-government-oversight-136th.yml)
+  on [February 12, 2025](../legislative-action/sb-70-senate-referral-2025-02-12.yml). No
+  hearing or later action is listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiosenate-136-sb70-status.md),
+  [LIS record](../../catalog/lis-136-sb70-api-record.md),
+  [meetings](../../catalog/lis-136-sb70-meetings.md)).
+
+  Its long title is [HB 136](hb-136-136th.yml)'s, amending 4112.01 and 4112.05, with the
+  words "to enact the Ohio Fairness Act" added ([verified] — LIS record). Its text was not
+  read. That its body matches HB 136's is [inference] from the title. The Buckeye Flame
+  counts it as the twelfth introduction of the act and names HB 136 as its House companion
+  ([verified] that it says so —
+  [guide](../../catalog/buckeyeflame-2026-10-06-lgbtq-legislation-guide.md)).
+properties:
+  number: SB 70
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Enact the Ohio Fairness Act
+  introduced: 2025-02-04
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/nickie-antonio.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiosenate-136-sb70-status
+  - target: hb-136-136th.yml
+    relationship: companion-of
+    claim_tag: verified
+    source: buckeyeflame-2026-10-06-lgbtq-legislation-guide
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

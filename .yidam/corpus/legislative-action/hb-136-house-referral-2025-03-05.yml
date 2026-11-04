@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 136 referred to House Judiciary, 2025-03-05
+description: |
+  Referred to the House Judiciary Committee, the last action listed as of 2026-11-04 ([verified] — [status](../../catalog/ohiohouse-136-hb136-status.md); no meeting in [LIS](../../catalog/lis-136-hb136-meetings.md)).
+properties:
+  action_type: referred
+  action_date: 2025-03-05
+links:
+  - target: ../bill/hb-136-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb136-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

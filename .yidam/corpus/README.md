@@ -20,6 +20,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | 2v / 1i / 0o | 45 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 36 |
+| [hb-136-136th.yml](bill/hb-136-136th.yml) | bill | HB 136 (136th GA) — prohibit sexual orientation and gender identity discrimination | 6 | 4v / 4i / 1o | 3v / 0i / 0o | 64 |
 | [hb-155-136th.yml](bill/hb-155-136th.yml) | bill | HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 6 | 2v / 1i / 0o | 3v / 0i / 0o | 46 |
 | [hb-172-136th.yml](bill/hb-172-136th.yml) | bill | HB 172 (136th GA) — prohibit mental health services to minors without parental consent | 6 | 5v / 4i / 0o | 2v / 0i / 0o | 69 |
 | [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 4v / 3i / 0o | 2v / 0i / 0o | 66 |
@@ -44,7 +45,9 @@ Sorted by: kind, then alphabetically.
 | [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 3v / 1i / 0o | 3v / 0i / 0o | 48 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
+| [sb-70-136th.yml](bill/sb-70-136th.yml) | bill | SB 70 (136th GA) — the Ohio Fairness Act | 5 | 3v / 1i / 0o | 2v / 0i / 0o | 43 |
 | [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 2v / 1i / 0o | 2v / 1i / 0o | 45 |
+| [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 17 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
 | [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
@@ -227,7 +230,7 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |
-| [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 3v / 1i / 1o | — | 40 |
+| [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 4v / 2i / 1o | — | 46 |
 | [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 22 |
 | [house-community-revitalization-136th.yml](committee/house-community-revitalization-136th.yml) | committee | House Community Revitalization Committee (136th GA) | 2 | 1v / 0i / 0o | — | 15 |
 | [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 2v / 0i / 0o | — | 31 |
@@ -235,13 +238,14 @@ Sorted by: kind, then alphabetically.
 | [house-health-136th.yml](committee/house-health-136th.yml) | committee | House Health Committee (136th GA) | 2 | 1v / 0i / 0o | — | 15 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 5v / 1i / 1o | — | 33 |
 | [house-insurance-136th.yml](committee/house-insurance-136th.yml) | committee | House Insurance Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
-| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | — | 31 |
+| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | — | 33 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 7v / 0i / 1o | — | 35 |
 | [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 41 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 3v / 1i / 1o | — | 23 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 28 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 4v / 0i / 1o | — | 23 |
+| [senate-government-oversight-136th.yml](committee/senate-government-oversight-136th.yml) | committee | Senate Government Oversight and Reform Committee (136th GA) | 2 | 2v / 1i / 0o | — | 18 |
 | [senate-health-136th.yml](committee/senate-health-136th.yml) | committee | Senate Health Committee (136th GA) | 2 | 1v / 0i / 0o | — | 15 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 40 |
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 2v / 1i / 0o | — | 27 |
@@ -265,6 +269,8 @@ Sorted by: kind, then alphabetically.
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | — | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 1v / 1i / 0o | — | 26 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | — | 22 |
+| [hb-136-house-referral-2025-03-05.yml](legislative-action/hb-136-house-referral-2025-03-05.yml) | legislative-action | HB 136 referred to House Judiciary, 2025-03-05 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-136-introduced-2025-02-25.yml](legislative-action/hb-136-introduced-2025-02-25.yml) | legislative-action | HB 136 introduced in the House, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-155-house-hearing-2025-05-06.yml](legislative-action/hb-155-house-hearing-2025-05-06.yml) | legislative-action | HB 155 first hearing in House Education, 2025-05-06 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-155-house-hearing-2025-05-20.yml](legislative-action/hb-155-house-hearing-2025-05-20.yml) | legislative-action | HB 155 second hearing in House Education, 2025-05-20 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-155-house-referral-2025-03-19.yml](legislative-action/hb-155-house-referral-2025-03-19.yml) | legislative-action | HB 155 referred to House Education, 2025-03-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
@@ -356,6 +362,8 @@ Sorted by: kind, then alphabetically.
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 7 | 2v / 0i / 0o | 4v / 0i / 0o | 38 |
+| [sb-70-introduced-2025-02-04.yml](legislative-action/sb-70-introduced-2025-02-04.yml) | legislative-action | SB 70 introduced in the Senate, 2025-02-04 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [sb-70-senate-referral-2025-02-12.yml](legislative-action/sb-70-senate-referral-2025-02-12.yml) | legislative-action | SB 70 referred to Senate Government Oversight and Reform, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [sb-71-introduced-2025-02-04.yml](legislative-action/sb-71-introduced-2025-02-04.yml) | legislative-action | SB 71 introduced in the Senate, 2025-02-04 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [sb-71-senate-referral-2025-02-12.yml](legislative-action/sb-71-senate-referral-2025-02-12.yml) | legislative-action | SB 71 referred to Senate Health, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 8v / 0i / 0o | 6v / 0i / 0o | 63 |
@@ -365,7 +373,7 @@ Sorted by: kind, then alphabetically.
 | [beth-lear.yml](legislator/beth-lear.yml) | legislator | Rep. Beth Lear | 2 | 3v / 1i / 0o | 1v / 0i / 0o | 28 |
 | [beth-liston.yml](legislator/beth-liston.yml) | legislator | Sen. Beth Liston | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 6v / 0i / 0o | 45 |
-| [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
+| [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 9v / 4i / 0o | 4v / 0i / 0o | 70 |
 | [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | 5v / 0i / 0o | 60 |
@@ -378,11 +386,12 @@ Sorted by: kind, then alphabetically.
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 11v / 3i / 1o | 5v / 0i / 0o | 70 |
-| [nickie-antonio.yml](legislator/nickie-antonio.yml) | legislator | Sen. Nickie J. Antonio | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 15 |
+| [nickie-antonio.yml](legislator/nickie-antonio.yml) | legislator | Sen. Nickie J. Antonio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 5 | 5v / 1i / 1o | 4v / 0i / 0o | 43 |
 | [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 7v / 0i / 0o | 66 |
+| [tristan-rader.yml](legislator/tristan-rader.yml) | legislator | Rep. Tristan Rader | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [andy-wilson.yml](official/andy-wilson.yml) | official | Andy Wilson, Attorney General of Ohio (from June 8, 2026) | 2 | 3v / 3i / 0o | 1v / 0i / 0o | 28 |
 | [dave-yost.yml](official/dave-yost.yml) | official | Dave Yost, Attorney General of Ohio (to June 7, 2026) | 2 | 8v / 2i / 0o | 1v / 0i / 0o | 37 |
 | [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 40 |

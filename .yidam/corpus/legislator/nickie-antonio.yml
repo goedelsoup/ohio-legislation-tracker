@@ -1,7 +1,7 @@
 class: legislator
 label: Sen. Nickie J. Antonio
 description: |
-  Democratic member of the Ohio Senate from the 23rd District in the 136th General Assembly, and a primary sponsor of [SB 71](../bill/sb-71-136th.yml), the Senate conversion-therapy ban for minors ([verified] — [status](../../catalog/ohiosenate-136-sb71-status.md), [LIS record](../../catalog/lis-136-sb71-api-record.md)). Any leadership post she holds was not read here.
+  Democratic member of the Ohio Senate from the 23rd District in the 136th General Assembly, and a primary sponsor of [SB 71](../bill/sb-71-136th.yml), the Senate conversion-therapy ban for minors ([verified] — [status](../../catalog/ohiosenate-136-sb71-status.md), [LIS record](../../catalog/lis-136-sb71-api-record.md)). She is the sole primary sponsor of [SB 70](../bill/sb-70-136th.yml), the Ohio Fairness Act ([verified] — [status](../../catalog/ohiosenate-136-sb70-status.md)). Any leadership post she holds was not read here.
 properties:
   chamber: senate
   district: 23

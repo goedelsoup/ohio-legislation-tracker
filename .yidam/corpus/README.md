@@ -269,7 +269,7 @@ Sorted by: kind, then alphabetically.
 | [hb-8-senate-passage-2024-12-18.yml](legislative-action/hb-8-senate-passage-2024-12-18.yml) | legislative-action | HB 8 passed by the Senate, 2024-12-18 | 7 | 4v / 0i / 0o | 5v / 0i / 0o | 44 |
 | [hb-8-signed-2025-01-08.yml](legislative-action/hb-8-signed-2025-01-08.yml) | legislative-action | HB 8 signed by Governor DeWine, 2025-01-08 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | — | 22 |
-| [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 4v / 1i / 0o | — | 34 |
+| [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 5v / 1i / 0o | — | 38 |
 | [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 5 | 6v / 2i / 0o | 3v / 0i / 0o | 69 |
 | [hb-96-senate-override-2025-10-01.yml](legislative-action/hb-96-senate-override-2025-10-01.yml) | legislative-action | HB 96 item 66 overridden by the Senate, 2025-10-01 | 2 | 5v / 3i / 0o | — | 42 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | — | 15 |

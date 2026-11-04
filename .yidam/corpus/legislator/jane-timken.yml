@@ -1,0 +1,29 @@
+class: legislator
+label: Sen. Jane Timken
+description: |
+  Republican senator for the 29th District (Stark County), of Jackson Township. She is a
+  former chair of the Ohio Republican Party. She was appointed in January 2025 to the seat
+  left vacant by Sen. Kirk Schuring's death ([verified] —
+  [Ohio Capital Journal](../../catalog/ocj-2025-01-27-timken-appointed-senate.md)).
+
+  She voted yes when [Senate Higher Education](../committee/senate-higher-education-136th.yml)
+  reported SB 1 on February 12, 2025 ([verified] — [journal](../../catalog/lis-136-journal-s-2025-02-12.md)).
+  At that time [Roegner](kristina-roegner.yml) chaired the committee. As of October 9, 2025,
+  Senate President McColley made Timken chair; she had been vice chair, and Roegner became
+  vice chair ([verified] — [release](../../catalog/ohiosenate-2025-10-timken-chair-higher-ed.md)).
+  So she did not chair the committee while it heard SB 1, but she did chair it during any
+  later SB 1-related work, for example the March 31, 2026 compliance determination that HB 96
+  would have given it. The veto removed that role [inference].
+properties:
+  chamber: senate
+  district: 29
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/senate-higher-education-136th.yml
+    relationship: chairs
+  - target: ../committee/senate-higher-education-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

@@ -60,7 +60,7 @@ Sorted by: kind, then alphabetically.
 | [andrea-white-2026-hd36-general.yml](candidacy/andrea-white-2026-hd36-general.yml) | candidacy | Andrea White, 36th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [andrew-brenner-2026-hd61-primary.yml](candidacy/andrew-brenner-2026-hd61-primary.yml) | candidacy | Andrew Brenner, 61st House District Republican primary, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [angela-king-2026-hd84-general.yml](candidacy/angela-king-2026-hd84-general.yml) | candidacy | Angela King, 84th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
-| [gary-click-2026-hd88-general.yml](candidacy/gary-click-2026-hd88-general.yml) | candidacy | Gary Click, 88th House District general election, 2026 | 3 | 1v / 0i / 1o | 2v / 0i / 0o | 23 |
+| [gary-click-2026-hd88-general.yml](candidacy/gary-click-2026-hd88-general.yml) | candidacy | Gary Click, 88th House District general election, 2026 | 3 | 2v / 1i / 0o | 2v / 0i / 0o | 31 |
 | [gary-click-2026-hd88-primary.yml](candidacy/gary-click-2026-hd88-primary.yml) | candidacy | Gary Click, 88th House District Republican primary, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 25 |
 | [gayle-manning-2026-sd13-general.yml](candidacy/gayle-manning-2026-sd13-general.yml) | candidacy | Gayle Manning, 13th Senate District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 27 |
 | [jim-thomas-2026-hd49-general.yml](candidacy/jim-thomas-2026-hd49-general.yml) | candidacy | Jim Thomas, 49th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
@@ -294,7 +294,7 @@ Sorted by: kind, then alphabetically.
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 34 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 6v / 0i / 0o | 45 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
-| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 6v / 3i / 1o | 4v / 0i / 0o | 59 |
+| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 7v / 4i / 0o | 4v / 0i / 0o | 62 |
 | [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | 5v / 0i / 0o | 60 |
 | [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 39 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 6v / 1i / 0o | 1v / 0i / 0o | 33 |

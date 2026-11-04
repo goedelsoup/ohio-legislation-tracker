@@ -1,9 +1,12 @@
 class: impact
-label: Ohio public universities eliminate low-enrollment undergraduate programs under SB 1
+label: Ohio public colleges and universities eliminate low-enrollment undergraduate programs under SB 1
 description: |
   RC [3345.454](../code-section/rc-3345-454.yml) requires eliminating undergraduate programs
   that average fewer than five degrees a year over three years, unless the chancellor grants
-  a waiver.
+  a waiver. The section applies only to a state institution that has tenured faculty
+  ([verified] — [RC 3345.454](../../catalog/orc-3345-454-2025-06-27.md)). Its definition of
+  state institution is borrowed from RC 3345.011, which reaches community colleges as well
+  as universities [inference].
 
   **The counts so far:**
   - **April 16, 2026:** eight universities had marked 86 programs for elimination ([verified]
@@ -17,20 +20,37 @@ description: |
     position cuts to the law ([verified] —
     [Dayton Daily News](../../catalog/ddn-sb1-impacts-tragedy.md)).
 
+  **Community colleges.** Two-year colleges report under the same rule ([verified] —
+  [Signal Cleveland](../../catalog/signalcleveland-community-colleges-cut-programs-sb1.md),
+  September 30, 2025):
+  - Cuyahoga Community College is ending 30 associate degree programs. About half are
+    apprenticeship programs, such as carpentry, ironworking and drywall finishing.
+  - Sinclair found 14 programs below the threshold. Most fold into other programs, but its
+    community and public service degree ends with no replacement.
+  - Columbus State cut five and asked for waivers on seven more.
+  - Stark State flagged none. Its officials said the rule does not reach a college with no
+    tenured faculty, which matches the section's opening sentence [verified].
+  Those three colleges alone account for 49 programs by fall 2025. So the Dayton Daily
+  News's 270 almost certainly includes community colleges, which explains much of its gap
+  from the April university count [inference]. ODHE's list itself has not been read, so
+  its exact composition stays [open].
+
   **What the counts measure.** The two counts are not like for like [inference]. The larger
-  one is ODHE's closure list as the paper reports it. It probably counts community colleges
-  and closures not caused by the five-degree rule, but that is not established [open].
+  one is ODHE's closure list as the paper reports it, and it probably counts community
+  colleges (above). Whether it also counts closures not caused by the five-degree rule is
+  [open].
   Wright State's 15 includes 14 programs identified for cutting before SB 1 passed
   [verified]. So the number of programs SB 1 itself ended is smaller than either count
   [inference].
 
   **Who is hit.** The cut lists fall heavily on the humanities and small sciences: Africana
   and ethnic studies, women's and gender studies, languages, music, physics, chemistry and
-  mathematics BAs [verified]. Students in these programs face teach-outs or transfer, and
+  mathematics BAs [verified]. At community colleges the cuts reach the skilled trades and
+  apprenticeships too (Signal Cleveland, above). Students in these programs face teach-outs or transfer, and
   faculty face retrenchment [inference]. How many students and faculty statewide are
   affected is [open].
 properties:
-  affected: undergraduate students and faculty in low-completion degree programs at Ohio public universities
+  affected: undergraduate students and faculty in low-completion degree programs at Ohio public universities and community colleges that have tenured faculty
   direction: burden
   claim_tag: verified
 links:

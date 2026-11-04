@@ -21,7 +21,7 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 5v / 2i / 0o | 37 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
-| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
+| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 11v / 1i / 0o | 86 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 5v / 5i / 2o | 89 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 7v / 4i / 1o | 72 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 52 |
@@ -135,7 +135,7 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 3v / 0i / 0o | 22 |
-| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 3v / 0i / 0o | 26 |
+| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | 31 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 4v / 2i / 0o | 37 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
@@ -189,13 +189,13 @@ Sorted by: kind, then alphabetically.
 | [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
-| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 3 | 3v / 1i / 0o | 20 |
+| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 4 | 4v / 1i / 0o | 25 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 3 | 3v / 2i / 0o | 27 |
-| [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 1v / 0i / 1o | 17 |
-| [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 3 | 4v / 1i / 0o | 26 |
+| [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 4v / 0i / 0o | 22 |
+| [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 31 |
 | [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 4 | 1v / 0i / 0o | 22 |
-| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 4 | 3v / 1i / 0o | 32 |
-| [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 4 | 3v / 0i / 1o | 29 |
+| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 5 | 4v / 1i / 0o | 37 |
+| [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 5 | 4v / 0i / 1o | 34 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 5v / 3i / 0o | 30 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 7v / 1i / 1o | 86 |

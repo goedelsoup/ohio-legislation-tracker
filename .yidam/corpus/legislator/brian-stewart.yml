@@ -7,11 +7,16 @@ description: |
   [status](../../catalog/ohiohouse-136-hb96-status.md)). He chaired House Finance
   [inference], which is not seeded. He sits on House Judiciary as of November 4, 2026
   ([verified] — [roster](../../catalog/ohiohouse-136-cmte-judiciary.md)).
+
+  In the 135th General Assembly he was one of HB 68's cosponsors, listed among the
+  Representatives ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md); [HB 68](../bill/hb-68-135th.yml)).
 properties:
   chamber: house
   district: 12
   party: republican
 links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
   - target: ../committee/house-judiciary-136th.yml

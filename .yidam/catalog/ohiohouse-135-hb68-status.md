@@ -33,7 +33,23 @@ table, verbatim in substance:
 - 4-24-2024: Effective
 
 The primary sponsor is Gary Click (District 88, R). The tab lists 47 House cosponsors and
-10 Senate cosponsors by name.
+10 Senate cosponsors by name. The names below were re-read on 2026-11-04 from the stored
+artifact, in the page's order:
+
+- **Representatives (47):** Cindy Abrams; Tim Barhorst; Adam C. Bird; Sara P. Carruthers;
+  Thaddeus J. Claggett; Rodney Creech; Al Cutrona; Bill Dean; Steve Demetriou; Dave Dobos;
+  Jay Edwards; Ron Ferguson; Sarah Fowler Arthur; Jennifer Gross; Thomas Hall; Adam Holmes;
+  James M. Hoops; Marilyn S. John; Mark Johnson; Don Jones; Kris Jordan; Darrell Kick;
+  Angela N. King; Roy Klopfenstein; Brian E. Lampton; Beth Lear; Brian Lorenz; Susan
+  Manchester; Adam Mathews; Riordan T. McClain; Derek Merrin; Kevin D. Miller; Melanie
+  Miller; Thomas F. Patton; Phil Plummer; Jena Powell; Tracy M. Richardson; Monica Robb
+  Blasdel; Jean Schmidt; Dick Stein; Brian Stewart; Reggie Stoltzfus; D. J. Swearingen;
+  Scott Wiggam; Josh Williams; Bernard Willis; Tom Young.
+- **Senators (10):** Niraj Antani; Jerry C. Cirino; Theresa Gavarone; Rob McColley; Sandra
+  O'Brien; Michele Reynolds; Kristina D. Roegner; Michael A. Rulli; Tim Schaffer; Shane
+  Wilkin.
+
+The cosponsor list gives names only, with no districts or parties.
 
 ## What it does not establish
 

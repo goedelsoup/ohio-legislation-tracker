@@ -41,6 +41,20 @@ description: |
 
   Its stage is recorded as `veto-overridden`, not `effective`. The stage that matters for
   its health-care provisions is the litigation over them; see Moe v. Yost.
+
+  Five cosponsors have nodes here, and their sponsored-by edges mark cosponsorship, not
+  primary sponsorship ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md)):
+  - Representatives [Jena Powell](../legislator/jena-powell.yml),
+    [Josh Williams](../legislator/josh-williams.yml), [Tom Young](../legislator/tom-young.yml)
+    and [Brian Stewart](../legislator/brian-stewart.yml).
+  - Senator [Jerry Cirino](../legislator/jerry-cirino.yml).
+
+  Of HB 693's thirteen cosponsors, eight also cosponsored HB 68: Claggett, Gross, Thomas
+  Hall, Marilyn John, Angela King, Klopfenstein, Lear and Swearingen. Its joint primary
+  sponsor Williams did too ([verified] — [status](../../catalog/ohiohouse-135-hb68-status.md),
+  [HB 693 status](../../catalog/ohiohouse-136-hb693-status.md)). The match is by name
+  alone, since the HB 68 list gives no districts [inference]. HB 693's Levi Dean is not HB
+  68's Bill Dean.
 properties:
   number: HB 68
   introduced: 2023-02-27
@@ -53,6 +67,16 @@ links:
   - target: ../general-assembly/135th-general-assembly.yml
     relationship: introduced-in
   - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../legislator/jena-powell.yml
+    relationship: sponsored-by
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+  - target: ../legislator/brian-stewart.yml
+    relationship: sponsored-by
+  - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
   - target: ../issue-area/health-care.yml
     relationship: concerns

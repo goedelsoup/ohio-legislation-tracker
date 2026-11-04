@@ -16,6 +16,11 @@ description: |
   HB 693 has had two hearings here, on March 11 and March 25, 2026, and every witness was a
   proponent. No opponent hearing or vote is listed ([verified] —
   [hearings](../../catalog/ohiohouse-136-hb693-committee.md)).
+
+  Four of its eight Republicans cosponsored [HB 68](../bill/hb-68-135th.yml) in the 135th
+  General Assembly: Mathews, Plummer, Stewart and Williams. The chair, Thomas, is not on that
+  list ([verified] — [HB 68 status](../../catalog/ohiohouse-135-hb68-status.md)). The match
+  is by name [inference].
 properties:
   chamber: house
   committee_type: standing

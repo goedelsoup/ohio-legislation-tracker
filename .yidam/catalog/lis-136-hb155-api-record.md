@@ -1,10 +1,9 @@
 ---
 name: "LIS API legislation record, H.B. 155 of the 136th GA"
-description: Draft.
+description: "The LIS JSON record for HB 155: one version (As Introduced), sponsors Lear and Williams, enacting RC 3313.475 to prohibit DEI in public schools."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb155/
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API record for H.B. 155 (136th GA), read 2026-11-04. It has one version, As Introduced. The sponsors are Beth Lear (HD61) and Josh Williams (HD44); the cosponsors are Gary Click, Jennifer Gross, Thomas Hall, Riordan T. McClain, Diane Mullins and Heidi Workman. The long title amends 3314.03, 3326.11 and 3328.24 and enacts 3313.475 "to prohibit diversity, equity, and inclusion in public schools". The local_impact_statement is "No - Minimal cost".

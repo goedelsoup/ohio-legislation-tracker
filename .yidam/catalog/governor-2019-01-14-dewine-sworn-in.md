@@ -8,10 +8,13 @@ obtained: false
 location:
   - kind: url
     value: https://governor.ohio.gov/media/news-and-media/011419
+    description: The swearing-in release, January 14, 2019.
   - kind: url
     value: https://governor.ohio.gov/media/news-and-media/011419a
+    description: The inauguration release, January 14, 2019.
   - kind: url
     value: https://governor.ohio.gov/administration/governor
+    description: The governor’s biography page.
 ---
 
 Not obtained. On 2026-11-04 every listed location returned HTTP 404 to catalog-fetch, and

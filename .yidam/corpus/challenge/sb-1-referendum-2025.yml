@@ -1,0 +1,36 @@
+class: challenge
+label: SB 1 repeal referendum (2025) — failed for want of signatures
+description: |
+  A referendum petition under Article II, Section 1c of the Ohio Constitution to repeal
+  [SB 1](../bill/sb-1-136th.yml) before it took effect.
+  - **Certification:** Attorney General Yost certified its title and summary by May 5, 2025.
+    He added that certification "should not be construed as an affirmation of the
+    enforceability and constitutionality of the referendum petition" ([verified] —
+    [Ohio Capital Journal](../../catalog/ocj-2025-05-05-sb1-referendum-signatures.md)).
+  - **Requirement:** about 248,092 valid signatures, 6% of the last gubernatorial vote, from
+    at least 44 counties [verified]. Success would have suspended SB 1 pending a November 4,
+    2025 vote [inference, from Art. II §1c's suspension rule].
+  - **Result:** Youngstown State faculty, organized through the Ohio Education Association
+    chapter, led more than 1,700 volunteers to nearly 195,000 signatures, short of the
+    threshold. SB 1 took effect on June 27, 2025 ([verified] —
+    [Statehouse News Bureau](../../catalog/statenews-2025-06-27-sb1-repeal-falls-short.md)).
+    Organizers cited the 90-day window falling over the summer break [verified].
+
+  No petition was filed with the Secretary of State as far as these sources show [inference].
+  The challenge ended without a filing.
+
+  **Litigation.** None was filed by the effective date. The Ohio AAUP and the ACLU of Ohio had
+  weighed suits in April 2025 ([verified] —
+  [WOUB](../../catalog/woub-2025-04-01-sb1-legal-action.md)), but on June 27, 2025 "nobody has
+  sued over SB 1" ([verified] — Statehouse News Bureau). No suit is recorded here through
+  November 2026. Searches on 2026-11-04 found none, but a docket search was not run, so this is
+  not proof of absence [open].
+properties:
+  challenge_type: referendum
+  forum: the ballot (November 4, 2025 general election, had it qualified)
+  outcome: failed
+links:
+  - target: ../bill/sb-1-136th.yml
+    relationship: contests
+  - target: ../challenge.ont.yml
+    relationship: instance-of

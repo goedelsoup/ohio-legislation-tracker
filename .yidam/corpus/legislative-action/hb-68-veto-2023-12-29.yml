@@ -7,11 +7,19 @@ description: |
   administrative rules on gender-reassignment surgery for minors, which became OAC 3701-59-06
   and 3701-83-60 [inference]. The action carries no `taken-by` edge, because the executive
   is not a class in this corpus (see the ontology decision).
+
+  It was a full veto, not a line-item one, so it struck every change in the enrolled
+  version. It carries a `vetoes` edge to both code-changes even though the stated objection
+  reached only one of them.
 properties:
   action_type: vetoed
   action_date: 2023-12-29
 links:
   - target: ../bill/hb-68-135th.yml
     relationship: acts-on
+  - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
+    relationship: vetoes
+  - target: ../code-change/hb-68-enrolled-enacts-3313-5320.yml
+    relationship: vetoes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

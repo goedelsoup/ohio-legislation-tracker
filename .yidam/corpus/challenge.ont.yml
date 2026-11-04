@@ -28,3 +28,7 @@ edges:
     target: bill
     direction: out
     description: The bill or enacted law challenged.
+  - relationship: contests
+    target: code-change
+    direction: out
+    description: The specific provision a challenge targets, where it is narrower than the whole bill.

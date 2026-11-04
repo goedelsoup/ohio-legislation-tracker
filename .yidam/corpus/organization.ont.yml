@@ -25,3 +25,7 @@ edges:
     target: code-section
     direction: out
     description: A section a state agency is charged with administering or enforcing.
+  - relationship: lobbied-on
+    target: bill
+    direction: out
+    description: Lobbying activity on the bill reported to JLEC, distinct from testimony.

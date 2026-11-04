@@ -22,3 +22,6 @@ edges:
     target: code-section
     direction: out
     description: The section edited.
+  - relationship: conflicts-with
+    target: code-change
+    description: Another change to the same section that RC 1.52 must harmonize or choose between.

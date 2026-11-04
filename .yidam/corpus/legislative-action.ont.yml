@@ -45,3 +45,7 @@ edges:
     target: bill-version
     direction: out
     description: The new text this step created, for amendments, substitutes, and passage.
+  - relationship: vetoes
+    target: code-change
+    direction: out
+    description: A change a veto or line-item veto struck; a full veto reaches every change in the version.

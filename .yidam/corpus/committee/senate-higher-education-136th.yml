@@ -2,7 +2,7 @@ class: committee
 label: Senate Higher Education Committee (136th GA)
 description: |
   The Senate standing committee that heard SB 1 in January and February 2025 [inference].
-  Sen. Jerry Cirino, the bill's sponsor, sits on it [inference]. The full roster has not been
+  Sen. Jerry Cirino, the bill's sponsor, chairs it [inference]. The full roster has not been
   read [open].
 properties:
   chamber: senate

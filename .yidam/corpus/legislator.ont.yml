@@ -28,3 +28,7 @@ edges:
     target: committee
     direction: out
     description: A committee assignment; chair, vice-chair, or ranking role is said in prose.
+  - relationship: chairs
+    target: committee
+    direction: out
+    description: The member presides over the committee and controls its hearing calendar.

@@ -49,3 +49,10 @@ edges:
     target: issue-area
     direction: out
     description: A policy domain the measure addresses.
+  - relationship: companion-of
+    target: bill
+    description: A same-subject bill moving in the other chamber in the same assembly.
+  - relationship: incorporated-into
+    target: bill
+    direction: out
+    description: A bill whose substance was folded into this target, typically by substitute or budget amendment.

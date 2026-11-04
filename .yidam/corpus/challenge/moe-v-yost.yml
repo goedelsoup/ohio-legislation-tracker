@@ -13,8 +13,9 @@ description: |
     and stayed the appellate ruling, so the ban remains in force.
   - **Around March 2026:** oral argument was heard.
 
-  Whether the Supreme Court has ruled since mid-2026 is [open]. The sports section is not
-  contested here. Even a final loss for the state would leave the surgery restriction in
+  Whether the Supreme Court has ruled since mid-2026 is [open]. The suit contests the
+  enactment of RC 3129.02 specifically, so it carries a `contests` edge to that code-change
+  and none to the sports section's. Even a final loss for the state would leave the surgery restriction in
   ODH rule, which rests on separate authority [inference].
 properties:
   challenge_type: litigation
@@ -23,6 +24,8 @@ properties:
   outcome: pending
 links:
   - target: ../bill/hb-68-135th.yml
+    relationship: contests
+  - target: ../code-change/hb-68-enrolled-enacts-3129-02.yml
     relationship: contests
   - target: ../challenge.ont.yml
     relationship: instance-of

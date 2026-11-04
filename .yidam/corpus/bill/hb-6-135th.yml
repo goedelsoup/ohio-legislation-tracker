@@ -7,8 +7,8 @@ description: |
   is linked.
 
   HB 6 itself did not pass. Its substance was folded into HB 68 by substitute in House
-  committee in June 2023, which is how the sports provisions became law in RC 3313.5320
-  [inference]. The stage `failed` records that the bill died with the 135th General
+  committee in June 2023 [inference]; that is the `incorporated-into` edge, and it is how the
+  sports provisions became law in RC 3313.5320. The stage `failed` records that the bill died with the 135th General
   Assembly [inference]. A tracker reading `failed` alone would miss that its policy was
   enacted.
 properties:
@@ -24,5 +24,7 @@ links:
     relationship: sponsored-by
   - target: ../issue-area/education.yml
     relationship: concerns
+  - target: ../bill/hb-68-135th.yml
+    relationship: incorporated-into
   - target: ../bill.ont.yml
     relationship: instance-of

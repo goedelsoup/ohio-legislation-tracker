@@ -26,3 +26,7 @@ edges:
     target: code-section
     direction: out
     description: The Revised Code section that authorizes or is carried out by the rule.
+  - relationship: promulgated-by
+    target: organization
+    direction: out
+    description: The agency that adopted the rule.

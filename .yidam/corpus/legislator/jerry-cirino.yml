@@ -4,7 +4,8 @@ description: |
   Republican member of the Ohio Senate from the 18th District (Lake County and parts of
   northeast Ohio) [inference]. He sponsored SB 1 in the 136th General Assembly, having
   carried the predecessor bill, SB 83, in the 135th [inference]. SB 1 was heard in the Senate
-  Higher Education Committee, of which he is a member [inference].
+  Higher Education Committee, which he chairs [inference]; as chair he set the bill's
+  hearing calendar.
 properties:
   chamber: senate
   district: 18
@@ -14,5 +15,7 @@ links:
     relationship: serves-in
   - target: ../committee/senate-higher-education-136th.yml
     relationship: member-of
+  - target: ../committee/senate-higher-education-136th.yml
+    relationship: chairs
   - target: ../legislator.ont.yml
     relationship: instance-of

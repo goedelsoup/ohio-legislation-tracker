@@ -1,0 +1,47 @@
+class: bill
+label: HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections)
+description: |
+  The Democratic answer to HB 68: one bill that would repeal every section HB 68 enacted that
+  this corpus seeds, and replace them with a parental right of "equitable access" to care
+  ([verified] — [introduced text](../../catalog/lis-136-hb327-00-in.md); see
+  [the version](../bill-version/hb-327-as-introduced.yml)).
+
+  The primary sponsors are Reps. [Karen Brownlee](../legislator/karen-brownlee.yml) (D28) and
+  [Darnell Brewer](../legislator/darnell-brewer.yml) (D22). All 20 cosponsors are Democrats,
+  among them Judiciary ranking member Synenberg ([verified] —
+  [status](../../catalog/ohiohouse-136-hb327-status.md)).
+
+  It was [introduced](../legislative-action/hb-327-introduced-2025-06-03.yml) on June 3, 2025
+  and [referred](../legislative-action/hb-327-house-referral-2025-06-11.yml) to
+  [Children and Human Services](../committee/house-children-human-services-136th.yml) on June 11.
+  It has had no hearing in seventeen months ([verified] —
+  [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)).
+
+  Its course is predictable [inference]: a minority-party repeal of a law that the same
+  majority enacted over a veto, sent to a committee with a 7–4 Republican majority, on which
+  sits [Click](../legislator/gary-click.yml), HB 68's primary sponsor. Its value to the tracker
+  is as a marker: it names, section by section, what repeal would take. It sits opposite
+  [HB 693](hb-693-136th.yml), which would extend Chapter 3129 rather than repeal it.
+properties:
+  number: HB 327
+  measure_type: bill
+  originating_chamber: house
+  short_title: Parents' Rights to Inclusion, Diversity, and Equity (P.R.I.D.E.) Act
+  introduced: 2025-06-03
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/karen-brownlee.yml
+    relationship: sponsored-by
+  - target: ../legislator/darnell-brewer.yml
+    relationship: sponsored-by
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../issue-area/family-law.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

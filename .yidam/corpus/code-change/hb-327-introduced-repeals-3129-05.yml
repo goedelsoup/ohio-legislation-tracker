@@ -1,0 +1,16 @@
+class: code-change
+label: HB 327 As Introduced repeals RC 3129.05 (proposed)
+description: |
+  Proposed, not enacted: HB 327 would repeal RC 3129.05 outright in its Section 3 ([verified] —
+  [introduced text](../../catalog/lis-136-hb327-00-in.md)). The section was enacted by
+  [HB 68](hb-68-enrolled-enacts-3129-05.yml). The bill has had no hearing since its June 11, 2025
+  referral ([verified] — [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)).
+properties:
+  change_type: repeal
+links:
+  - target: ../bill-version/hb-327-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3129-05.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

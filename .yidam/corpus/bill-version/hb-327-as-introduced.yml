@@ -1,0 +1,24 @@
+class: bill-version
+label: HB 327 (136th GA), As Introduced
+description: |
+  The introduced text of HB 327, 16 pages ([verified] — [text](../../catalog/lis-136-hb327-00-in.md)).
+  - **Repeals:** 3109.054; 3129.01 to 3129.06; 3313.473; 3313.5320; 3319.90; 3345.562; and
+    3345.90 (Section 3).
+  - **Enacts:** 3131.01, a parent's rights to "equitable access" for the child to
+    evidence-based medical and behavioral health care, hygiene care including bathrooms,
+    and inclusive education. It applies "notwithstanding any conflicting provision".
+  - **Amends:** 3314.03 and 3326.11, the community-school and STEM-school applicability lists.
+    The text layer does not show what is struck, so dropping the repealed sections from
+    those lists is [inference].
+
+  Code-change nodes are kept for the nine seeded sections it would repeal. 3313.473,
+  3319.90 and 3345.90 are not in the corpus, and what they provide has not been read here
+  [open].
+properties:
+  version_label: As Introduced
+  version_date: 2025-06-03
+links:
+  - target: ../bill/hb-327-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

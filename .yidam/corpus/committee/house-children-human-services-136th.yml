@@ -1,0 +1,22 @@
+class: committee
+label: House Children and Human Services Committee (136th GA)
+description: |
+  The House standing committee holding [HB 327](../bill/hb-327-136th.yml), which was referred
+  here June 11, 2025 and has had no hearing ([verified] —
+  [status](../../catalog/ohiohouse-136-hb327-status.md)).
+
+  The roster, read November 4, 2026, lists Chair Jodi Salvo (R), Vice Chair Crystal Lett
+  (listed as D, unusual for a vice chair) and Ranking Member
+  [Darnell Brewer](../legislator/darnell-brewer.yml) (D). There are eleven members, seven R and
+  four D ([verified] — [roster](../../catalog/ohiohouse-136-cmte-children-human-services.md)).
+  Both of HB 327's sponsors sit on it, and so does [Gary Click](../legislator/gary-click.yml),
+  primary sponsor of HB 68 and of HB 693. A sponsor's own committee not hearing the sponsor's
+  bill is the ordinary fate of minority-party bills [inference].
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

@@ -13,5 +13,7 @@ links:
     relationship: acts-on
   - target: ../committee/house-judiciary-136th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb693-committee
   - target: ../legislative-action.ont.yml
     relationship: instance-of

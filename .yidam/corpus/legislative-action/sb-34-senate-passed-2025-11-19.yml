@@ -6,7 +6,8 @@ description: |
   Manning, Kent Smith and Weinstein ([verified] —
   [votes](../../catalog/ohiohouse-136-sb34-votes.md)). The yeas include
   [Cirino](../legislator/jerry-cirino.yml), [Roegner](../legislator/kristina-roegner.yml)
-  and [Timken](../legislator/jane-timken.yml) ([verified] — same).
+  and [Timken](../legislator/jane-timken.yml), and its sponsor
+  [Terry Johnson](../legislator/terry-johnson.yml) ([verified] — same).
 properties:
   action_type: passed
   action_date: 2025-11-19
@@ -16,7 +17,9 @@ links:
   - target: ../bill/sb-34-136th.yml
     relationship: acts-on
   - target: ../legislator/terry-johnson.yml
-    relationship: taken-by
+    relationship: yea-by
+    claim_tag: verified
+    source: ohiohouse-136-sb34-votes
   - target: ../bill-version/sb-34-as-passed-by-senate.yml
     relationship: produced
   - target: ../legislator/jerry-cirino.yml

@@ -25,8 +25,6 @@ properties:
 links:
   - target: ../bill/sb-104-135th.yml
     relationship: acts-on
-  - target: ../legislator/josh-williams.yml
-    relationship: taken-by
   - target: ../bill-version/sb-104-as-passed-by-house.yml
     relationship: produced
   - target: ../legislator/gary-click.yml

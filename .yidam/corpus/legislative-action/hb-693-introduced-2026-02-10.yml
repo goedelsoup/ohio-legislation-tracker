@@ -11,8 +11,12 @@ links:
     relationship: acts-on
   - target: ../legislator/gary-click.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb693-status
   - target: ../legislator/josh-williams.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb693-status
   - target: ../bill-version/hb-693-as-introduced.yml
     relationship: produced
   - target: ../legislative-action.ont.yml

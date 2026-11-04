@@ -11,8 +11,12 @@ links:
     relationship: acts-on
   - target: ../legislator/karen-brownlee.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb327-status
   - target: ../legislator/darnell-brewer.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb327-status
   - target: ../bill-version/hb-327-as-introduced.yml
     relationship: produced
   - target: ../legislative-action.ont.yml

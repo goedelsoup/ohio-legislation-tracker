@@ -11,5 +11,7 @@ links:
     relationship: acts-on
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb698-committee
   - target: ../legislative-action.ont.yml
     relationship: instance-of

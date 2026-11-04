@@ -21,6 +21,8 @@ properties:
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
+    claim_tag: verified
+    source: ohiosenate-136-cmte-judiciary
   - target: ../committee/senate-higher-education-136th.yml
     relationship: chairs
   - target: ../committee/senate-higher-education-136th.yml

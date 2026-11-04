@@ -27,5 +27,7 @@ properties:
 links:
   - target: ../general-assembly/135th-general-assembly.yml
     relationship: serves-in
+    claim_tag: verified
+    source: lis-135-journal-h-2023-01-03
   - target: ../legislator.ont.yml
     relationship: instance-of

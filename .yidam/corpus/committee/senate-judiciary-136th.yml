@@ -1,0 +1,27 @@
+class: committee
+label: Senate Judiciary Committee (136th GA)
+description: |
+  The Senate standing committee to which [HB 249](../bill/hb-249-136th.yml), the House-passed
+  drag ban, was [referred on April 15, 2026](../legislative-action/hb-249-senate-referral-2026-04-15.yml).
+  Nothing is listed since ([verified] — [HB 249 status](../../catalog/ohiohouse-136-hb249-status.md)).
+
+  The roster as of November 4, 2026 ([verified] —
+  [committee page](../../catalog/ohiosenate-136-cmte-judiciary.md)):
+  - **Officers:** [Theresa Gavarone](../legislator/theresa-gavarone.yml) (District 2, R)
+    chairs it, Michele Reynolds (3, R) is vice chair and Paula Hicks-Hudson (11, D) is
+    ranking member.
+  - **Members:** Louis W. Blessing III (8, R), Al Cutrona (33, R), Kent Smith (21, D) and
+    [Jane Timken](../legislator/jane-timken.yml) (29, R).
+  - **Size:** 7 members, 5 Republican and 2 Democratic.
+
+  The Republicans hold five of seven seats, so a vote to report HB 249 would not need a
+  Democrat [inference]. Whether the chair will schedule it in the lame duck is the open
+  question carried on the bill.
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

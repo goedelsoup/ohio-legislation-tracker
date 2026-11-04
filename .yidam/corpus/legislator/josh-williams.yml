@@ -46,5 +46,7 @@ links:
     relationship: member-of
   - target: ../committee/house-workforce-higher-education-136th.yml
     relationship: member-of
+  - target: ../committee/house-finance-136th.yml
+    relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

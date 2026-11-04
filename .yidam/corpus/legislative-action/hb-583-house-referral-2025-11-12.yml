@@ -10,5 +10,7 @@ properties:
 links:
   - target: ../bill/hb-583-136th.yml
     relationship: acts-on
+  - target: ../committee/house-finance-136th.yml
+    relationship: taken-by
   - target: ../legislative-action.ont.yml
     relationship: instance-of

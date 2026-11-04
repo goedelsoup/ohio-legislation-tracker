@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 249 referred to Senate Judiciary, 2026-04-15
+description: |
+  Introduced in the Senate on March 26, 2026, the day after House passage, and referred to
+  the Senate Judiciary Committee on April 15, 2026. Nothing later is listed as of November
+  4, 2026 ([verified] — [status](../../catalog/ohiohouse-136-hb249-status.md)). The committee
+  is chaired by [Theresa Gavarone](../legislator/theresa-gavarone.yml) ([verified] —
+  [roster](../../catalog/ohiosenate-136-cmte-judiciary.md)).
+properties:
+  action_type: referred
+  action_date: 2026-04-15
+links:
+  - target: ../bill/hb-249-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-judiciary-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

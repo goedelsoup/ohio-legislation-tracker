@@ -1,10 +1,9 @@
 ---
 name: Ohio House — HB 327 (136th GA) committee activity
-description: Draft.
+description: "HB 327 (136th GA) committee tab: no hearings listed as of 2026-11-04."
 type: document
 retrieved: 2026-11-04
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb327/committee
@@ -16,4 +15,14 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+The committee tab for HB 327 (136th GA) lists sponsors and cosponsors and **no hearings**, as of 2026-11-04.
+
+## What it does not establish
+
+Whether a hearing was requested or scheduled and cancelled.
+
+## Currency
+
+Read 2026-11-04.

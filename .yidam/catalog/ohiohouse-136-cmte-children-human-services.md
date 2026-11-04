@@ -1,10 +1,9 @@
 ---
 name: Ohio House — Children and Human Services Committee (136th GA) roster
-description: Draft.
+description: "House Children and Human Services roster (2026-11-04): Chair Salvo, Ranking Member Brewer; HB 327's sponsors and HB 68's sponsor Click are members."
 type: document
 retrieved: 2026-11-04
 ttl_days: 180
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/committees/children-and-human-services
@@ -16,4 +15,20 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+## What it establishes
+
+The House Children and Human Services Committee roster as listed 2026-11-04:
+- **Chair:** Jodi Salvo (D51 R).
+- **Vice Chair:** Crystal Lett (D11 D), as printed. A minority-party vice chair is unusual and may be a page error.
+- **Ranking Member:** Darnell T. Brewer (D22 D).
+- **Members:** Karen Brownlee (28 D), Ashley Bryant Bailey (26 D), Gary Click (88 R), Kellie Deeter (54 R), Sarah Fowler Arthur (99 R), Melanie Miller (67 R), Mike Odioso (30 R), Tracy M. Richardson (86 R).
+
+That makes eleven members: seven Republicans and four Democrats.
+
+## What it does not establish
+
+The roster at earlier dates; the page is undated.
+
+## Currency
+
+Undated roster; re-read on TTL.

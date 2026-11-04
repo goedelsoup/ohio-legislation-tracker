@@ -18,22 +18,22 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | — | 39 |
-| [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | — | 30 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | — | 55 |
-| [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | — | 47 |
-| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | — | 59 |
-| [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | — | 57 |
-| [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 0v / 1i / 0o | 42 |
-| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | — | 95 |
-| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 7v / 6i / 2o | — | 102 |
-| [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | — | 79 |
-| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | — | 70 |
-| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | — | 64 |
-| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | — | 78 |
-| [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 5v / 1i / 0o | — | 66 |
-| [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 3v / 2i / 1o | — | 61 |
-| [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | — | 38 |
+| [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | 2v / 1i / 0o | 45 |
+| [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 36 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 2v / 0i / 0o | 59 |
+| [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
+| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
+| [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 65 |
+| [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 1v / 1i / 0o | 44 |
+| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | 6v / 0i / 0o | 107 |
+| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 7v / 6i / 2o | 2v / 0i / 0o | 106 |
+| [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 1v / 0i / 0o | 81 |
+| [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 5v / 0i / 0o | 80 |
+| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
+| [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
+| [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
+| [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 3v / 2i / 1o | 1v / 0i / 0o | 63 |
+| [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
 | [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | — | 23 |
@@ -67,9 +67,9 @@ Sorted by: kind, then alphabetically.
 | [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
-| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 8v / 3i / 1o | 1v / 0i / 0o | 48 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 20v / 9i / 2o | 4v / 0i / 0o | 161 |
-| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | — | 36 |
+| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 8v / 3i / 1o | 3v / 0i / 0o | 52 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 20v / 9i / 2o | 6v / 0i / 0o | 165 |
+| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 38 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | — | 26 |
 | [hb-249-passed-house-amends-2907-39.yml](code-change/hb-249-passed-house-amends-2907-39.yml) | code-change | HB 249 As Passed by the House amends RC 2907.39 (proposed) | 3 | 0v / 1i / 1o | — | 32 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
@@ -147,19 +147,19 @@ Sorted by: kind, then alphabetically.
 | [rc-123-30.yml](code-section/rc-123-30.yml) | code-section | RC 123.30 — Flag display on state buildings and grounds | 2 | 5v / 1i / 1o | — | 31 |
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
 | [rc-2907-39.yml](code-section/rc-2907-39.yml) | code-section | RC 2907.39 — Adult entertainment establishments; juveniles | 2 | 3v / 0i / 0o | — | 23 |
-| [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | — | 28 |
+| [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 30 |
 | [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 2v / 1i / 0o | — | 30 |
-| [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 3 | 3v / 0i / 0o | — | 30 |
-| [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 3 | 3v / 0i / 0o | — | 22 |
+| [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 3v / 0i / 0o | — | 28 |
+| [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 2 | 3v / 0i / 0o | — | 20 |
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
-| [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | — | 38 |
-| [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | — | 20 |
+| [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
+| [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 4v / 2i / 0o | — | 35 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | — | 35 |
 | [rc-3313-802.yml](code-section/rc-3313-802.yml) | code-section | RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force) | 2 | 2v / 1i / 0o | — | 23 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | — | 25 |
 | [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | — | 26 |
-| [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | — | 20 |
+| [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3335-09.yml](code-section/rc-3335-09.yml) | code-section | RC 3335.09 — Powers of board of trustees regarding president, professors, other employees, and course of instruction | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3337-01.yml](code-section/rc-3337-01.yml) | code-section | RC 3337.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | — | 15 |
@@ -169,20 +169,20 @@ Sorted by: kind, then alphabetically.
 | [rc-3344-01.yml](code-section/rc-3344-01.yml) | code-section | RC 3344.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3345-0216.yml](code-section/rc-3345-0216.yml) | code-section | RC 3345.0216 — Statements of commitment | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3345-0217.yml](code-section/rc-3345-0217.yml) | code-section | RC 3345.0217 — Policy on diversity, equity, and inclusion and other concepts | 2 | 2v / 0i / 0o | — | 19 |
-| [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | — | 18 |
-| [rc-3345-0219.yml](code-section/rc-3345-0219.yml) | code-section | RC 3345.0219 — Policy and report guidelines | 11 | 1v / 0i / 0o | — | 32 |
+| [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [rc-3345-0219.yml](code-section/rc-3345-0219.yml) | code-section | RC 3345.0219 — Policy and report guidelines | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 50 |
 | [rc-3345-029.yml](code-section/rc-3345-029.yml) | code-section | RC 3345.029 — Syllabus requirements | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3345-382.yml](code-section/rc-3345-382.yml) | code-section | RC 3345.382 — American civic literacy course requirement | 2 | 4v / 1i / 0o | — | 29 |
 | [rc-3345-45.yml](code-section/rc-3345-45.yml) | code-section | RC 3345.45 — Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding | 2 | 1v / 0i / 0o | — | 19 |
 | [rc-3345-451.yml](code-section/rc-3345-451.yml) | code-section | RC 3345.451 — Student and peer faculty evaluations | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3345-452.yml](code-section/rc-3345-452.yml) | code-section | RC 3345.452 — Faculty annual performance evaluations | 2 | 1v / 0i / 0o | — | 14 |
-| [rc-3345-453.yml](code-section/rc-3345-453.yml) | code-section | RC 3345.453 — Post-tenure review | 3 | 3v / 0i / 0o | — | 30 |
-| [rc-3345-454.yml](code-section/rc-3345-454.yml) | code-section | RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs | 3 | 1v / 0i / 0o | — | 21 |
-| [rc-3345-455.yml](code-section/rc-3345-455.yml) | code-section | RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure | 3 | 1v / 0i / 0o | — | 16 |
-| [rc-3345-456.yml](code-section/rc-3345-456.yml) | code-section | RC 3345.456 — Collective bargaining of retrenchment policies | 4 | 1v / 1i / 0o | — | 23 |
+| [rc-3345-453.yml](code-section/rc-3345-453.yml) | code-section | RC 3345.453 — Post-tenure review | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 32 |
+| [rc-3345-454.yml](code-section/rc-3345-454.yml) | code-section | RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 23 |
+| [rc-3345-455.yml](code-section/rc-3345-455.yml) | code-section | RC 3345.455 — Collective bargaining of workloads, faculty evaluations, and tenure | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [rc-3345-456.yml](code-section/rc-3345-456.yml) | code-section | RC 3345.456 — Collective bargaining of retrenchment policies | 4 | 1v / 1i / 0o | 2v / 0i / 0o | 27 |
 | [rc-3345-562.yml](code-section/rc-3345-562.yml) | code-section | RC 3345.562 — Intercollegiate single-sex teams | 2 | 3v / 1i / 0o | — | 27 |
 | [rc-3345-591.yml](code-section/rc-3345-591.yml) | code-section | RC 3345.591 — Interactions with the People's Republic of China | 2 | 2v / 0i / 0o | — | 18 |
-| [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | — | 16 |
+| [rc-3345-80.yml](code-section/rc-3345-80.yml) | code-section | RC 3345.80 — Five-year institutional cost summaries | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [rc-3345-88.yml](code-section/rc-3345-88.yml) | code-section | RC 3345.88 — Affirmations on equal opportunity and prohibitions on training for certain concepts and segregation policies | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3345-90.yml](code-section/rc-3345-90.yml) | code-section | RC 3345.90 — Single-sex facilities and accommodations (higher education) | 2 | 3v / 0i / 0o | — | 22 |
 | [rc-3350-10.yml](code-section/rc-3350-10.yml) | code-section | RC 3350.10 — Northeast Ohio medical university | 2 | 1v / 0i / 0o | — | 15 |
@@ -198,7 +198,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3702-30.yml](code-section/rc-3702-30.yml) | code-section | RC 3702.30 — Licensing of health care facilities | 2 | 2v / 1i / 1o | — | 26 |
 | [rc-3722-06.yml](code-section/rc-3722-06.yml) | code-section | RC 3722.06 — Hospital licensing rules | 2 | 3v / 1i / 0o | — | 28 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | — | 14 |
-| [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | — | 16 |
+| [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 2v / 1i / 1o | — | 32 |
 | [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 22 |
 | [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 2v / 0i / 0o | — | 31 |
@@ -212,17 +212,17 @@ Sorted by: kind, then alphabetically.
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 4v / 0i / 1o | — | 23 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 40 |
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 2v / 1i / 0o | — | 27 |
-| [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | — | 26 |
-| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | — | 32 |
+| [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
+| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 6v / 4i / 2o | — | 39 |
-| [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 6v / 2i / 1o | — | 46 |
-| [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | — | 31 |
-| [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | — | 41 |
-| [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 7v / 3i / 1o | — | 61 |
-| [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 4v / 2i / 1o | — | 42 |
-| [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 6v / 2i / 1o | — | 43 |
-| [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 7v / 3i / 2o | — | 46 |
-| [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | — | 37 |
+| [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 6v / 2i / 1o | 1v / 0i / 0o | 48 |
+| [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | 1v / 0i / 0o | 33 |
+| [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 1v / 0i / 0o | 43 |
+| [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 7v / 3i / 1o | 3v / 0i / 0o | 67 |
+| [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 4v / 2i / 1o | 1v / 0i / 0o | 44 |
+| [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 6v / 2i / 1o | 2v / 0i / 0o | 47 |
+| [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 7v / 3i / 2o | 2v / 0i / 0o | 50 |
+| [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 1v / 0i / 0o | 39 |
 | [civil-rights.yml](issue-area/civil-rights.yml) | issue-area | Civil Rights and State Recognition | 3 | 2v / 1i / 0o | — | 18 |
 | [criminal-law.yml](issue-area/criminal-law.yml) | issue-area | Criminal Law | 3 | 1v / 1i / 0o | — | 16 |
 | [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | — | 72 |
@@ -230,94 +230,94 @@ Sorted by: kind, then alphabetically.
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 1v / 1i / 0o | — | 26 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | — | 22 |
 | [hb-249-house-passage-2026-03-25.yml](legislative-action/hb-249-house-passage-2026-03-25.yml) | legislative-action | HB 249 passed by the House, 2026-03-25 | 3 | 1v / 0i / 0o | — | 20 |
-| [hb-249-senate-referral-2026-04-15.yml](legislative-action/hb-249-senate-referral-2026-04-15.yml) | legislative-action | HB 249 referred to Senate Judiciary, 2026-04-15 | 3 | 2v / 0i / 0o | — | 18 |
-| [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | — | 16 |
-| [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | — | 19 |
-| [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | — | 16 |
-| [hb-583-introduced-2025-11-10.yml](legislative-action/hb-583-introduced-2025-11-10.yml) | legislative-action | HB 583 introduced in the House, 2025-11-10 | 5 | 1v / 0i / 0o | — | 19 |
-| [hb-6-house-committee-report-2023-05-10.yml](legislative-action/hb-6-house-committee-report-2023-05-10.yml) | legislative-action | HB 6 reported by House Higher Education, 2023-05-10 | 4 | 2v / 0i / 0o | 1v / 0i / 0o | 23 |
-| [hb-6-house-referral-2023-02-16.yml](legislative-action/hb-6-house-referral-2023-02-16.yml) | legislative-action | HB 6 referred to House Higher Education, 2023-02-16 | 3 | 1v / 0i / 0o | — | 14 |
-| [hb-6-introduced-2023-02-15.yml](legislative-action/hb-6-introduced-2023-02-15.yml) | legislative-action | HB 6 introduced in the House, 2023-02-15 | 3 | 1v / 0i / 0o | — | 14 |
+| [hb-249-senate-referral-2026-04-15.yml](legislative-action/hb-249-senate-referral-2026-04-15.yml) | legislative-action | HB 249 referred to Senate Judiciary, 2026-04-15 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
+| [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-583-introduced-2025-11-10.yml](legislative-action/hb-583-introduced-2025-11-10.yml) | legislative-action | HB 583 introduced in the House, 2025-11-10 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [hb-6-house-committee-report-2023-05-10.yml](legislative-action/hb-6-house-committee-report-2023-05-10.yml) | legislative-action | HB 6 reported by House Higher Education, 2023-05-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 25 |
+| [hb-6-house-referral-2023-02-16.yml](legislative-action/hb-6-house-referral-2023-02-16.yml) | legislative-action | HB 6 referred to House Higher Education, 2023-02-16 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-6-introduced-2023-02-15.yml](legislative-action/hb-6-introduced-2023-02-15.yml) | legislative-action | HB 6 introduced in the House, 2023-02-15 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-68-effective-2024-04-24.yml](legislative-action/hb-68-effective-2024-04-24.yml) | legislative-action | HB 68 takes effect, 2024-04-24 | 2 | 2v / 1i / 0o | — | 21 |
-| [hb-68-house-committee-report-2023-06-14.yml](legislative-action/hb-68-house-committee-report-2023-06-14.yml) | legislative-action | HB 68 reported by House Public Health Policy, 2023-06-14 | 6 | 2v / 0i / 0o | 1v / 1i / 0o | 30 |
+| [hb-68-house-committee-report-2023-06-14.yml](legislative-action/hb-68-house-committee-report-2023-06-14.yml) | legislative-action | HB 68 reported by House Public Health Policy, 2023-06-14 | 6 | 2v / 0i / 0o | 3v / 0i / 0o | 32 |
 | [hb-68-house-concurrence-2023-12-13.yml](legislative-action/hb-68-house-concurrence-2023-12-13.yml) | legislative-action | HB 68 House concurrence in Senate amendments, 2023-12-13 | 4 | 1v / 1i / 0o | 1v / 0i / 0o | 23 |
 | [hb-68-house-override-2024-01-10.yml](legislative-action/hb-68-house-override-2024-01-10.yml) | legislative-action | HB 68 veto overridden by the House, 2024-01-10 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [hb-68-house-passage-2023-06-21.yml](legislative-action/hb-68-house-passage-2023-06-21.yml) | legislative-action | HB 68 passed by the House, 2023-06-21 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
-| [hb-68-house-referral-2023-02-28.yml](legislative-action/hb-68-house-referral-2023-02-28.yml) | legislative-action | HB 68 referred to House Public Health Policy, 2023-02-28 | 3 | 1v / 0i / 0o | — | 15 |
-| [hb-68-introduced-2023-02-27.yml](legislative-action/hb-68-introduced-2023-02-27.yml) | legislative-action | HB 68 introduced in the House, 2023-02-27 | 4 | 1v / 0i / 0o | — | 18 |
-| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 4 | 2v / 0i / 0o | — | 22 |
+| [hb-68-house-referral-2023-02-28.yml](legislative-action/hb-68-house-referral-2023-02-28.yml) | legislative-action | HB 68 referred to House Public Health Policy, 2023-02-28 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [hb-68-introduced-2023-02-27.yml](legislative-action/hb-68-introduced-2023-02-27.yml) | legislative-action | HB 68 introduced in the House, 2023-02-27 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 20 |
+| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 4 | 2v / 0i / 0o | 1v / 0i / 0o | 24 |
 | [hb-68-senate-introduction-2023-09-12.yml](legislative-action/hb-68-senate-introduction-2023-09-12.yml) | legislative-action | HB 68 introduced in the Senate, 2023-09-12 | 2 | 1v / 0i / 0o | — | 13 |
 | [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 3v / 0i / 0o | — | 20 |
 | [hb-68-senate-passage-2023-12-13.yml](legislative-action/hb-68-senate-passage-2023-12-13.yml) | legislative-action | HB 68 passed by the Senate, 2023-12-13 | 3 | 3v / 0i / 0o | — | 28 |
-| [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | — | 15 |
-| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 12 | 3v / 1i / 0o | 1v / 0i / 0o | 59 |
-| [hb-693-house-hearing-2026-03-11.yml](legislative-action/hb-693-house-hearing-2026-03-11.yml) | legislative-action | HB 693 first hearing in House Judiciary, 2026-03-11 | 3 | 1v / 0i / 0o | — | 15 |
-| [hb-693-house-hearing-2026-03-25.yml](legislative-action/hb-693-house-hearing-2026-03-25.yml) | legislative-action | HB 693 second hearing in House Judiciary, 2026-03-25 | 3 | 1v / 0i / 0o | — | 17 |
-| [hb-693-house-referral-2026-02-18.yml](legislative-action/hb-693-house-referral-2026-02-18.yml) | legislative-action | HB 693 referred to House Judiciary, 2026-02-18 | 3 | 1v / 0i / 0o | — | 16 |
-| [hb-693-introduced-2026-02-10.yml](legislative-action/hb-693-introduced-2026-02-10.yml) | legislative-action | HB 693 introduced in the House, 2026-02-10 | 5 | 1v / 0i / 0o | — | 19 |
-| [hb-698-house-hearing-2026-02-24.yml](legislative-action/hb-698-house-hearing-2026-02-24.yml) | legislative-action | HB 698 first hearing in House Workforce and Higher Education, 2026-02-24 | 3 | 1v / 0i / 0o | — | 15 |
-| [hb-698-house-hearing-2026-05-12.yml](legislative-action/hb-698-house-hearing-2026-05-12.yml) | legislative-action | HB 698 second hearing in House Workforce and Higher Education, 2026-05-12 | 3 | 1v / 0i / 0o | — | 17 |
-| [hb-698-house-hearing-2026-05-19.yml](legislative-action/hb-698-house-hearing-2026-05-19.yml) | legislative-action | HB 698 third hearing in House Workforce and Higher Education, 2026-05-19 | 3 | 1v / 0i / 0o | — | 15 |
-| [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | — | 14 |
-| [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | — | 16 |
+| [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 12 | 3v / 1i / 0o | 10v / 0i / 0o | 77 |
+| [hb-693-house-hearing-2026-03-11.yml](legislative-action/hb-693-house-hearing-2026-03-11.yml) | legislative-action | HB 693 first hearing in House Judiciary, 2026-03-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [hb-693-house-hearing-2026-03-25.yml](legislative-action/hb-693-house-hearing-2026-03-25.yml) | legislative-action | HB 693 second hearing in House Judiciary, 2026-03-25 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [hb-693-house-referral-2026-02-18.yml](legislative-action/hb-693-house-referral-2026-02-18.yml) | legislative-action | HB 693 referred to House Judiciary, 2026-02-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-693-introduced-2026-02-10.yml](legislative-action/hb-693-introduced-2026-02-10.yml) | legislative-action | HB 693 introduced in the House, 2026-02-10 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [hb-698-house-hearing-2026-02-24.yml](legislative-action/hb-698-house-hearing-2026-02-24.yml) | legislative-action | HB 698 first hearing in House Workforce and Higher Education, 2026-02-24 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [hb-698-house-hearing-2026-05-12.yml](legislative-action/hb-698-house-hearing-2026-05-12.yml) | legislative-action | HB 698 second hearing in House Workforce and Higher Education, 2026-05-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [hb-698-house-hearing-2026-05-19.yml](legislative-action/hb-698-house-hearing-2026-05-19.yml) | legislative-action | HB 698 third hearing in House Workforce and Higher Education, 2026-05-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-8-effective-2025-04-09.yml](legislative-action/hb-8-effective-2025-04-09.yml) | legislative-action | HB 8 takes effect, 2025-04-09 | 2 | 1v / 0i / 0o | — | 15 |
-| [hb-8-house-concurrence-2024-12-18.yml](legislative-action/hb-8-house-concurrence-2024-12-18.yml) | legislative-action | HB 8 House concurrence in Senate amendments, 2024-12-18 | 14 | 4v / 2i / 0o | 9v / 2i / 0o | 78 |
-| [hb-8-senate-committee-report-2024-12-18.yml](legislative-action/hb-8-senate-committee-report-2024-12-18.yml) | legislative-action | HB 8 reported by Senate Education, 2024-12-18 | 3 | 3v / 0i / 0o | — | 26 |
+| [hb-8-house-concurrence-2024-12-18.yml](legislative-action/hb-8-house-concurrence-2024-12-18.yml) | legislative-action | HB 8 House concurrence in Senate amendments, 2024-12-18 | 14 | 4v / 2i / 0o | 11v / 0i / 0o | 78 |
+| [hb-8-senate-committee-report-2024-12-18.yml](legislative-action/hb-8-senate-committee-report-2024-12-18.yml) | legislative-action | HB 8 reported by Senate Education, 2024-12-18 | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [hb-8-senate-passage-2024-12-18.yml](legislative-action/hb-8-senate-passage-2024-12-18.yml) | legislative-action | HB 8 passed by the Senate, 2024-12-18 | 7 | 4v / 0i / 0o | 5v / 0i / 0o | 44 |
 | [hb-8-signed-2025-01-08.yml](legislative-action/hb-8-signed-2025-01-08.yml) | legislative-action | HB 8 signed by Governor DeWine, 2025-01-08 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | — | 22 |
 | [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 4v / 1i / 0o | — | 34 |
-| [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 5 | 6v / 2i / 0o | 1v / 0i / 0o | 65 |
+| [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 5 | 6v / 2i / 0o | 3v / 0i / 0o | 69 |
 | [hb-96-senate-override-2025-10-01.yml](legislative-action/hb-96-senate-override-2025-10-01.yml) | legislative-action | HB 96 item 66 overridden by the Senate, 2025-10-01 | 2 | 5v / 3i / 0o | — | 42 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | — | 15 |
-| [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 38 |
+| [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 6 | 3v / 0i / 0o | 3v / 0i / 0o | 40 |
 | [sb-1-house-introduction-2025-02-18.yml](legislative-action/sb-1-house-introduction-2025-02-18.yml) | legislative-action | SB 1 introduced in the House, 2025-02-18 | 2 | 1v / 0i / 0o | — | 13 |
 | [sb-1-house-passage-2025-03-19.yml](legislative-action/sb-1-house-passage-2025-03-19.yml) | legislative-action | SB 1 passed by the House, 2025-03-19 | 3 | 3v / 0i / 0o | — | 35 |
-| [sb-1-house-referral-2025-02-26.yml](legislative-action/sb-1-house-referral-2025-02-26.yml) | legislative-action | SB 1 referred to House Workforce and Higher Education, 2025-02-26 | 3 | 1v / 0i / 0o | — | 15 |
-| [sb-1-introduced-2025-01-22.yml](legislative-action/sb-1-introduced-2025-01-22.yml) | legislative-action | SB 1 introduced in the Senate, 2025-01-22 | 4 | 1v / 0i / 0o | — | 18 |
-| [sb-1-senate-committee-report-2025-02-12.yml](legislative-action/sb-1-senate-committee-report-2025-02-12.yml) | legislative-action | SB 1 reported by Senate Higher Education, 2025-02-12 | 6 | 3v / 1i / 0o | 2v / 0i / 0o | 34 |
+| [sb-1-house-referral-2025-02-26.yml](legislative-action/sb-1-house-referral-2025-02-26.yml) | legislative-action | SB 1 referred to House Workforce and Higher Education, 2025-02-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [sb-1-introduced-2025-01-22.yml](legislative-action/sb-1-introduced-2025-01-22.yml) | legislative-action | SB 1 introduced in the Senate, 2025-01-22 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 20 |
+| [sb-1-senate-committee-report-2025-02-12.yml](legislative-action/sb-1-senate-committee-report-2025-02-12.yml) | legislative-action | SB 1 reported by Senate Higher Education, 2025-02-12 | 6 | 3v / 1i / 0o | 3v / 0i / 0o | 36 |
 | [sb-1-senate-concurrence-2025-03-26.yml](legislative-action/sb-1-senate-concurrence-2025-03-26.yml) | legislative-action | SB 1 Senate concurrence in House amendments, 2025-03-26 | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 29 |
 | [sb-1-senate-passage-2025-02-12.yml](legislative-action/sb-1-senate-passage-2025-02-12.yml) | legislative-action | SB 1 passed by the Senate, 2025-02-12 | 3 | 2v / 1i / 0o | — | 32 |
-| [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | — | 15 |
+| [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | — | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
-| [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 5 | 3v / 1i / 0o | 0v / 2i / 0o | 47 |
-| [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 13 | 3v / 0i / 0o | 7v / 2i / 0o | 69 |
-| [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | — | 19 |
-| [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | — | 20 |
-| [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 7 | 2v / 0i / 0o | 3v / 0i / 0o | 35 |
-| [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 6v / 1i / 0o | — | 44 |
-| [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | — | 40 |
-| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 6 | 5v / 2i / 1o | — | 44 |
-| [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 3 | 4v / 1i / 0o | — | 26 |
-| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | — | 33 |
-| [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | — | 19 |
-| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 6v / 3i / 1o | — | 51 |
-| [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | — | 50 |
-| [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | — | 31 |
-| [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 6v / 1i / 0o | — | 31 |
-| [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | — | 31 |
-| [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 6 | 2v / 1i / 0o | — | 32 |
-| [johnathan-newman.yml](legislator/johnathan-newman.yml) | legislator | Rep. Johnathan Newman | 3 | 3v / 1i / 0o | — | 22 |
-| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 10v / 3i / 0o | — | 62 |
-| [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | — | 19 |
-| [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | — | 23 |
-| [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 5 | 10v / 3i / 1o | — | 55 |
-| [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 4 | 4v / 2i / 1o | — | 31 |
-| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 3v / 0i / 0o | — | 18 |
-| [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 4 | 2v / 0i / 0o | — | 22 |
-| [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | — | 52 |
+| [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 5 | 3v / 1i / 0o | 3v / 0i / 0o | 49 |
+| [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 12 | 3v / 0i / 0o | 9v / 0i / 0o | 67 |
+| [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
+| [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 7 | 2v / 0i / 0o | 4v / 0i / 0o | 38 |
+| [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 8v / 0i / 0o | 6v / 0i / 0o | 63 |
+| [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | 4v / 0i / 0o | 48 |
+| [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 7 | 5v / 1i / 1o | 6v / 0i / 0o | 59 |
+| [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 4 | 4v / 1i / 0o | 3v / 0i / 0o | 34 |
+| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 6v / 0i / 0o | 45 |
+| [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 27 |
+| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 6v / 3i / 1o | 4v / 0i / 0o | 59 |
+| [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | 5v / 0i / 0o | 60 |
+| [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 39 |
+| [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 6v / 1i / 0o | 1v / 0i / 0o | 33 |
+| [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 37 |
+| [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 7 | 2v / 1i / 0o | 6v / 0i / 0o | 46 |
+| [johnathan-newman.yml](legislator/johnathan-newman.yml) | legislator | Rep. Johnathan Newman | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 26 |
+| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 10v / 3i / 0o | 6v / 0i / 0o | 74 |
+| [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
+| [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 10v / 3i / 1o | 5v / 0i / 0o | 67 |
+| [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 5 | 5v / 1i / 1o | 4v / 0i / 0o | 43 |
+| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |
+| [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 7v / 0i / 0o | 66 |
 | [andy-wilson.yml](official/andy-wilson.yml) | official | Andy Wilson, Attorney General of Ohio (from June 8, 2026) | 2 | 2v / 2i / 0o | 1v / 0i / 0o | 24 |
 | [dave-yost.yml](official/dave-yost.yml) | official | Dave Yost, Attorney General of Ohio (to June 2026) | 2 | 4v / 0i / 1o | 1v / 0i / 0o | 25 |
 | [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 26 |
-| [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | — | 16 |
+| [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [governor-of-ohio.yml](organization/governor-of-ohio.yml) | organization | Governor of Ohio (the office) | 1 | 1v / 0i / 0o | — | 17 |
-| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | — | 54 |
-| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 13v / 6i / 3o | — | 120 |
-| [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | — | 19 |
-| [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | — | 22 |
-| [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | — | 23 |
+| [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 1v / 0i / 0o | 56 |
+| [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 13v / 6i / 3o | 10v / 0i / 0o | 140 |
+| [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 26 |
+| [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 0v / 2i / 0o | 27 |
 | [supreme-court-of-ohio.yml](organization/supreme-court-of-ohio.yml) | organization | Supreme Court of Ohio | 1 | 2v / 0i / 0o | — | 14 |
 <!-- /REGEN -->
 

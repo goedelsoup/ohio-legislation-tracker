@@ -70,6 +70,8 @@ Sorted by: type, then slug.
 | [lis-136-sb1-03-rh.md](lis-136-sb1-03-rh.md) | document | The As Reported by House Committee text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 3 | 0 |
 | [lis-136-sb1-04-ph.md](lis-136-sb1-04-ph.md) | document | The As Passed by House text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
 | [lis-136-sb1-05-en.md](lis-136-sb1-05-en.md) | document | The As Enrolled text of SB 1 (136th GA), from the Legislative Information System API. | yes | 1 | 1 | 0 |
+| [lis-136-sb34-00-in.md](lis-136-sb34-00-in.md) | document | The As Introduced text of SB 34 (136th GA). | yes | 1 | 3 | 0 |
+| [lis-136-sb34-02-ps.md](lis-136-sb34-02-ps.md) | document | The As Passed by the Senate text (Sub. SB 34, 136th GA). | yes | 1 | 4 | 0 |
 | [lis-136-sb461-00-in.md](lis-136-sb461-00-in.md) | document | SB 461 (136th GA) As Introduced — the Strengthening Ohio Civics Act (LSC PDF). | yes | 1 | 2 | 0 |
 | [moe-v-yost-2025-ohio-914.md](moe-v-yost-2025-ohio-914.md) | document | Tenth District Court of Appeals decision of March 18, 2025, No. 24AP-483 — reverses the trial court and declares HB 68's prescription ban unconstitutional. | yes | 1 | 11 | 0 |
 | [nbc4-2025-11-hb583-database-filtering.md](nbc4-2025-11-hb583-database-filtering.md) | document | NBC4 (David Rees), Nov. 20, 2025 — HB 583 introduced; Center for Christian Virtue supports it, Ohio Federation of Teachers and library workers oppose. | yes | 1 | 2 | 0 |
@@ -130,6 +132,10 @@ Sorted by: type, then slug.
 | [ohiohouse-136-sb1-status.md](ohiohouse-136-sb1-status.md) | document | The status table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 17 | 0 |
 | [ohiohouse-136-sb1-votes.md](ohiohouse-136-sb1-votes.md) | document | The votes table for SB 1 of the 136th GA on ohiohouse.gov. | yes | 1 | 1 | 0 |
 | [ohiohouse-136-sb1.md](ohiohouse-136-sb1.md) | document | The Ohio House's page for SB 1 of the 136th General Assembly, with its sponsors, versions, effective date and long title. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-sb34-committee.md](ohiohouse-136-sb34-committee.md) | document | The committee-activity page for SB 34 of the 136th GA. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-sb34-status.md](ohiohouse-136-sb34-status.md) | document | The status table for SB 34 of the 136th GA. | yes | 1 | 3 | 0 |
+| [ohiohouse-136-sb34-votes.md](ohiohouse-136-sb34-votes.md) | document | The recorded votes on SB 34 of the 136th GA. | yes | 1 | 2 | 0 |
+| [ohiohouse-136-sb34.md](ohiohouse-136-sb34.md) | document | The Ohio House's legislation page for SB 34 of the 136th GA, the Historical Educational Displays Act. | yes | 1 | 2 | 0 |
 | [ohiohouse-136-sb461-status.md](ohiohouse-136-sb461-status.md) | document | Ohio legislature status table for SB 461 (136th GA). | yes | 1 | 1 | 0 |
 | [ohiohouse-136-sb461.md](ohiohouse-136-sb461.md) | document | Ohio legislature bill page for SB 461 (136th GA), "Enact the Strengthening Ohio Civics Act". | yes | 1 | 1 | 0 |
 | [ohiohouse-2025-young-appointed-chair.md](ohiohouse-2025-young-appointed-chair.md) | document | Jan. 17, 2025 release: Speaker Huffman appointed Tom Young chair of House Workforce and Higher Education for the 136th GA. | yes | 1 | 2 | 0 |

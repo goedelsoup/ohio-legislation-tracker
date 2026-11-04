@@ -1,0 +1,23 @@
+class: code-section
+label: RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force)
+description: |
+  A section that [SB 34](../bill/sb-34-136th.yml) would enact. It does not exist in the
+  Revised Code as of November 4, 2026: SB 34 is pending in the House, so nothing has enacted
+  it [inference]. The Senate text lists nine eligible documents: the Mayflower Compact, the
+  Declaration of Independence, the Northwest Ordinance, the U.S. and Ohio mottoes (by
+  reference to 3313.801), the Ten Commandments, the Magna Carta, the Bill of Rights, the
+  U.S. Constitution and the Articles of Confederation ([verified] —
+  [As Passed by the Senate](../../catalog/lis-136-sb34-02-ps.md)).
+
+  Its (A)(1) cross-references 3313.801 for the mottoes, and (B) uses 3313.753's definition
+  of school premises ([verified] — same). Neither is seeded here.
+properties:
+  section_number: "3313.802"
+  chapter: "3313"
+  heading: "Display of founding documents in classrooms (proposed; not in force)"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

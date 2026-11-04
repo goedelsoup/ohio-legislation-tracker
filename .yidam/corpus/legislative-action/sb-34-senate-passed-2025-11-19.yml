@@ -1,0 +1,23 @@
+class: legislative-action
+label: SB 34 passed by the Senate, 2025-11-19
+description: |
+  The Senate passed Sub. SB 34 23–10, the day after Senate Education reported it 4–2. The
+  nays were Antonio, Blackshear, Craig, DeMora, Hicks-Hudson, Ingram, Liston, Nathan
+  Manning, Kent Smith and Weinstein ([verified] —
+  [votes](../../catalog/ohiohouse-136-sb34-votes.md)). The yeas include
+  [Cirino](../legislator/jerry-cirino.yml), [Roegner](../legislator/kristina-roegner.yml)
+  and [Timken](../legislator/jane-timken.yml) ([verified] — same).
+properties:
+  action_type: passed
+  action_date: 2025-11-19
+  yeas: 23
+  nays: 10
+links:
+  - target: ../bill/sb-34-136th.yml
+    relationship: acts-on
+  - target: ../legislator/terry-johnson.yml
+    relationship: taken-by
+  - target: ../bill-version/sb-34-as-passed-by-senate.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

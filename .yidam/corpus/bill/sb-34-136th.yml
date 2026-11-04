@@ -1,0 +1,59 @@
+class: bill
+label: SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments)
+description: |
+  It would enact RC [3313.802](../code-section/rc-3313-802.yml), requiring school boards to
+  display founding documents, the Ten Commandments among the options, in classrooms. It
+  also extends the section to community, STEM and college-preparatory boarding schools
+  through 3314.03, 3326.11 and 3328.24 ([verified] —
+  [bill page](../../catalog/ohiohouse-136-sb34.md),
+  [As Introduced](../../catalog/lis-136-sb34-00-in.md)).
+
+  **What the Senate changed.** Comparing the
+  [introduced](../bill-version/sb-34-as-introduced.yml) and
+  [Senate-passed](../bill-version/sb-34-as-passed-by-senate.yml) texts:
+  - **Classrooms:** every classroom became only grades 4–12 history and social-studies
+    classrooms.
+  - **Documents:** "at least one" of nine documents became "at least four".
+  - **Who must comply:** the duty now binds only districts that receive donated funds or
+    displays. "This section does not apply to a school district that does not receive
+    donated funds or displays."
+  ([verified] — [As Introduced](../../catalog/lis-136-sb34-00-in.md),
+  [As Passed by the Senate](../../catalog/lis-136-sb34-02-ps.md)). Under the passed text a
+  board can comply with four documents that exclude the Ten Commandments. A board that
+  takes no donation owes nothing [inference].
+
+  **Lifecycle** ([verified] — [status](../../catalog/ohiohouse-136-sb34-status.md),
+  [votes](../../catalog/ohiohouse-136-sb34-votes.md),
+  [committee](../../catalog/ohiohouse-136-sb34-committee.md)):
+  - **Senate:** introduced 1/28/2025 by [Sen. Terry Johnson](../legislator/terry-johnson.yml)
+    and referred to Education 1/29. It had six hearings between 2/11 and 11/18/2025. The
+    committee page lists 3 proponent and 26 opponent witness entries; opponents include the
+    ACLU of Ohio. Education reported it 4–2 on 11/18, and the Senate
+    [passed it 23–10](../legislative-action/sb-34-senate-passed-2025-11-19.yml) on 11/19.
+  - **House:** introduced 11/25/2025 and
+    [referred to Education](../legislative-action/sb-34-house-referral-2026-02-04.yml)
+    2/4/2026. There have been no House hearings since.
+
+  **Outlook.** The passed text's compliance date, July 1, 2026, has already gone by while
+  the bill sits in the House. Enacted as is, it would set a deadline already past, so a
+  House version would likely change it [inference]. The 136th General Assembly ends
+  December 31, 2026, and a bill not enacted by then dies [inference]. No source read
+  addresses whether a Ten Commandments display would survive an Establishment Clause
+  challenge [open].
+properties:
+  number: SB 34
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Enact the Historical Educational Displays Act
+  introduced: 2025-01-28
+  stage: in-second-chamber
+  stage_as_of: 2026-02-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

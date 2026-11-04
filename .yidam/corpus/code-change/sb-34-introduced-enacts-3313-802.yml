@@ -1,0 +1,14 @@
+class: code-change
+label: SB 34 (136th) As Introduced enacts RC 3313.802
+description: |
+  Enacts the display duty in its first form: every classroom, at least one document, every
+  district by July 1, 2026 ([verified] — [As Introduced](../../catalog/lis-136-sb34-00-in.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-34-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-802.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

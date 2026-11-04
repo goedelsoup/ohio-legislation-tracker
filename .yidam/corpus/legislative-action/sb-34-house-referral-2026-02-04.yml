@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 34 referred to House Education, 2026-02-04
+description: |
+  Introduced in the House on November 25, 2025 and referred to the House Education
+  Committee on February 4, 2026. No House hearing is listed as of November 4, 2026
+  ([verified] — [status](../../catalog/ohiohouse-136-sb34-status.md),
+  [committee](../../catalog/ohiohouse-136-sb34-committee.md)).
+properties:
+  action_type: referred
+  action_date: 2026-02-04
+links:
+  - target: ../bill/sb-34-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -3,8 +3,11 @@ label: Sub. HB 68 As Enrolled enacts RC 3129.05
 description: |
   The enrolled version of HB 68 enacts RC 3129.05 (Enforcement). Codes.ohio.gov lists one version of the
   section: "April 24, 2024 – Enacted by House Bill 68 - 135th General Assembly"
-  ([verified] — [RC 3129.05](../../catalog/orc-3129-05.md)). Whether the introduced
-  version carried it is not checked [open].
+  ([verified] — [RC 3129.05](../../catalog/orc-3129-05.md)).
+
+  Present in every version, from the [introduced](../../catalog/lis-135-hb68-00-in.md) text on, but narrowed by the [House committee substitute](../../catalog/lis-135-hb68-01-rh.md) ([verified]). The introduced 3129.05(B) let an individual sue for any violation of the chapter, with a two-year limitations period that a minor could extend to twenty years after turning eighteen. The House committee cut it, leaving only the sentence that preserves common-law actions.
+
+  The 3129.05(A) cross-reference survives from the introduced text. There, 3129.06 was a mental-health professionals' annual reporting duty to the Department of Health, which a licensee could violate. The House committee deleted that duty and renumbered the Medicaid exclusion from 3129.07 to 3129.06, leaving (A)'s list unchanged ([verified] — [introduced](../../catalog/lis-135-hb68-00-in.md), [House committee substitute](../../catalog/lis-135-hb68-01-rh.md), [enrolled](../../catalog/lis-135-hb68-05-en.md)). The enacted (A) therefore treats a "violation of … section 3129.06", which is a Medicaid coverage rule, as licensee misconduct. The reference is a drafting vestige [inference].
 properties:
   change_type: enact
 links:

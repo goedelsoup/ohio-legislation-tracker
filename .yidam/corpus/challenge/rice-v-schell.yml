@@ -22,8 +22,9 @@ description: |
 
   The Duke tracker dates the dismissal May 12, 2026, and The College Fix reports the July 2
   opinion. Both may be true: a dismissal in May and a ruling on the motions that followed in
-  July [inference]. The docket would settle it; neither the docket nor the opinion was read
-  [open].
+  July [inference]. The docket would settle it, but Justia's docket and opinion pages refused
+  the fetch on 2026-11-04, so neither was read [open]. The case number is left unset until a
+  read source states it.
 
   **What it decided about SB 1.** Nothing on the merits. The ruling turned on injury and on
   a university's discretion over its own programs. The College Fix headline says the law was

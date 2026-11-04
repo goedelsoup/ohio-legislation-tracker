@@ -26,3 +26,9 @@ The Ohio House's status table for HB 96 (136th GA). Read on retrieval. Dated act
   the same 10/1/2025.
 
 The page does not say which items were vetoed or overridden.
+
+Re-read on 2026-11-04 for anything after the overrides. The newest dated row is the Senate's
+10/1/2025 override. Above it sits an undated "Effective" row: "Operating appropriations
+effective June 30, 2025. Other provisions generally effective September 30, 2025. Some
+provisions subject to special effective dates." As of 2026-11-04 the table lists no further
+override in either chamber.

@@ -1,22 +1,35 @@
 class: bill
 label: SB 1 (136th GA) — Advance Ohio Higher Education Act
 description: |
-  Senate Bill 1 of the 136th General Assembly, sponsored by Sen. Jerry Cirino [inference].
-  It overhauls governance of Ohio's public universities and colleges [inference]:
-  - it restricts diversity, equity and inclusion offices and training
-  - it limits institutional positions on "controversial" topics
-  - it adds post-tenure review
-  - it requires a civics course
-  - it bars faculty strikes
+  Senate Bill 1 of the 136th General Assembly, "Enact Advance Ohio Higher Education Act".
+  Jerry C. Cirino is the primary sponsor, with 15 Senate and 32 House cosponsors
+  ([verified] — [SB 1 page](../../catalog/ohiohouse-136-sb1.md)). It overhauls the
+  governance of Ohio's public universities and colleges. It:
+  - restricts diversity, equity and inclusion offices and training, under RC 3345.0217
+  - bars institutional positions on "controversial" beliefs, also under RC 3345.0217
+  - adds annual evaluations and post-tenure review, under RC 3345.452 and 3345.453
+  - requires an American civic literacy course, under RC 3345.382
+  - bars strikes by full-time faculty, under RC 4117.14(D)(1)(n)
 
-  The sequence [inference]:
-  - The Senate passed it in February 2025.
-  - The House passed it on March 26, 2025.
-  - Governor DeWine signed it on March 28, 2025.
-  - It took effect June 27, 2025.
+  Each item is verified at its section's 2025-06-27 text, on the linked code-change nodes.
 
-  Which Revised Code sections it enacted and amended has not been read; that is the gap
-  blocking its code-change nodes [open].
+  Its sequence ([verified] — [status](../../catalog/ohiohouse-136-sb1-status.md),
+  [votes](../../catalog/ohiohouse-136-sb1-votes.md)):
+  - Introduced in the Senate 1/22/2025 and referred to Higher Education 1/29.
+  - Reported 5–2 and passed the Senate 21–11 on 2/12/2025.
+  - Introduced in the House 2/18 and referred to Workforce and Higher Education 2/26.
+  - Reported 9–4 and passed the House 59–34 on 3/19/2025.
+  - The Senate concurred 20–11 on 3/26/2025.
+  - Signed by the Governor 3/28/2025; effective 6/27/2025.
+
+  An earlier draft of this node put House passage on March 26. That was the Senate's
+  concurrence, not House passage.
+
+  The footprint is in [the enrolled version](../bill-version/sb-1-as-enrolled.yml):
+  - 16 sections enacted, with 3333.045 repealed and re-enacted
+  - 3345.45, 4117.14 and 4117.15 amended
+  - fourteen university board-charter sections amended (3335.02 through 3364.01), not yet
+    seeded [open]
 properties:
   number: SB 1
   measure_type: bill

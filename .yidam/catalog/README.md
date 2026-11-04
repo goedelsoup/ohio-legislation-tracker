@@ -42,10 +42,10 @@ Sorted by: type, then slug.
 | [lis-135-hb8-05-en.md](lis-135-hb8-05-en.md) | document | Sub. HB 8 (135th GA), As Enrolled — enacts RC 3313.473 (parental-involvement policy, incl. notice of a student's request to identify as another gender) and 3313.6030 (released time). | yes | 1 | 4 | 0 |
 | [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-h-2023-05-10.md](lis-135-journal-h-2023-05-10.md) | document | The Ohio House's official journal for Wednesday, May 10, 2023, which prints the Higher Education Committee's report on HB 6 (135th). | yes | 1 | 2 | 0 |
-| [lis-135-journal-h-2023-06-14.md](lis-135-journal-h-2023-06-14.md) | document | The House Journal for June 14, 2023 — the Public Health Policy committee report on HB 68. | yes | 1 | 2 | 0 |
+| [lis-135-journal-h-2023-06-14.md](lis-135-journal-h-2023-06-14.md) | document | The House Journal for June 14, 2023 — the Public Health Policy committee report on HB 68. | yes | 1 | 3 | 0 |
 | [lis-135-journal-h-2024-01-10.md](lis-135-journal-h-2024-01-10.md) | document | The House Journal for January 10, 2024 — prints Governor DeWine's HB 68 veto message and records the House override. | yes | 1 | 2 | 0 |
 | [lis-135-journal-h-2024-06-26.md](lis-135-journal-h-2024-06-26.md) | document | The Ohio House's official journal for Wednesday, June 26, 2024 (pp. ~1790–1835), recording the floor amendment that put the Protect All Students Act into SB 104. | yes | 1 | 6 | 0 |
-| [lis-135-journal-h-2024-12-18.md](lis-135-journal-h-2024-12-18.md) | document | The House Journal for December 18, 2024 — the House concurs in the Senate amendments to HB 8, 57–31, by name. | yes | 1 | 1 | 0 |
+| [lis-135-journal-h-2024-12-18.md](lis-135-journal-h-2024-12-18.md) | document | The House Journal for December 18, 2024 — the House concurs in the Senate amendments to HB 8, 57–31, by name. | yes | 1 | 2 | 0 |
 | [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-01-03.md](lis-135-journal-s-2023-01-03.md) | document | The Senate Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 4 | 0 |
@@ -112,7 +112,7 @@ Sorted by: type, then slug.
 | [ohiohouse-135-hb6-votes.md](ohiohouse-135-hb6-votes.md) | document | The Ohio House's votes page for HB 6 (135th GA): the Higher Education Committee's 8–6 favorable-passage vote of 2023-05-10, by name. | yes | 1 | 3 | 0 |
 | [ohiohouse-135-hb6.md](ohiohouse-135-hb6.md) | document | The Ohio House's page for HB 6 of the 135th GA (Save Women's Sports Act): long title, current version, committee, primary sponsor and 33 cosponsors. | yes | 1 | 3 | 0 |
 | [ohiohouse-135-hb68-status.md](ohiohouse-135-hb68-status.md) | document | The status tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 25 | 0 |
-| [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 10 | 0 |
+| [ohiohouse-135-hb68-votes.md](ohiohouse-135-hb68-votes.md) | document | The votes tab for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 11 | 0 |
 | [ohiohouse-135-hb68.md](ohiohouse-135-hb68.md) | document | The legislation page for HB 68 of the 135th GA on ohiohouse.gov. | yes | 1 | 0 | 0 |
 | [ohiohouse-135-hb8-committee.md](ohiohouse-135-hb8-committee.md) | document | HB 8 (135th) committee activity — six House hearings in 2023, seven Senate Education hearings from Dec. 2023 to Dec. 2024. | yes | 1 | 2 | 0 |
 | [ohiohouse-135-hb8-status.md](ohiohouse-135-hb8-status.md) | document | HB 8 (135th GA) status history — introduced 2/15/2023; House passed 6/21/2023; Senate passed and House concurred 12/18/2024; signed 1/8/2025; effective 4/9/2025. | yes | 1 | 5 | 0 |
@@ -155,6 +155,7 @@ Sorted by: type, then slug.
 | [ohiohouse-136-sb461.md](ohiohouse-136-sb461.md) | document | Ohio legislature bill page for SB 461 (136th GA), "Enact the Strengthening Ohio Civics Act". | yes | 1 | 1 | 0 |
 | [ohiohouse-2023-01-young-higher-ed-chair.md](ohiohouse-2023-01-young-higher-ed-chair.md) | document | Ohio House release of January 24, 2023: Speaker Jason Stephens appointed Rep. Tom Young (R-Washington Township) to chair the House Higher Education Committee. | yes | 1 | 2 | 0 |
 | [ohiohouse-2025-young-appointed-chair.md](ohiohouse-2025-young-appointed-chair.md) | document | Jan. 17, 2025 release: Speaker Huffman appointed Tom Young chair of House Workforce and Higher Education for the 136th GA. | yes | 1 | 2 | 0 |
+| [ohiohouse-member-andrea-white.md](ohiohouse-member-andrea-white.md) | document | Rep. Andrea White's member page — District 36, Republican, of Kettering. | yes | 1 | 2 | 0 |
 | [ohiosenate-136-cmte-education.md](ohiosenate-136-cmte-education.md) | document | The Ohio Senate Education Committee's page, with its roster, read November 4, 2026. | yes | 1 | 2 | 0 |
 | [ohiosenate-136-cmte-higher-education.md](ohiosenate-136-cmte-higher-education.md) | document | The Ohio Senate's Higher Education Committee page, read 2026-11-04: Chair Jane M. Timken, Vice Chair Kristina D. Roegner, Ranking Member Catherine D. Ingram, and four other members. | yes | 1 | 3 | 0 |
 | [ohiosenate-136-cmte-judiciary.md](ohiosenate-136-cmte-judiciary.md) | document | The Ohio Senate Judiciary Committee's page, with its roster, read November 4, 2026. | yes | 1 | 3 | 0 |

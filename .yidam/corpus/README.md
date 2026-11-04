@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
+| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 3v / 3i / 1o | 77 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 6v / 3i / 1o | 61 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 52 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 7v / 0i / 0o | 75 |
@@ -31,6 +32,7 @@ Sorted by: kind, then alphabetically.
 | [hb-68-as-passed-senate.yml](bill-version/hb-68-as-passed-senate.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-as-reported-house-committee.yml](bill-version/hb-68-as-reported-house-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by House Public Health Policy | 3 | 1v / 0i / 0o | 19 |
 | [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | 19 |
+| [hb-693-as-introduced.yml](bill-version/hb-693-as-introduced.yml) | bill-version | HB 693 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 20 |
 | [hb-698-as-introduced.yml](bill-version/hb-698-as-introduced.yml) | bill-version | HB 698 (136th GA), As Introduced | 2 | 1v / 0i / 0o | 20 |
 | [hb-96-as-enrolled.yml](bill-version/hb-96-as-enrolled.yml) | bill-version | HB 96 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | 18 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 1i / 0o | 24 |
@@ -49,6 +51,8 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 2v / 1i / 0o | 23 |
 | [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 3v / 0i / 0o | 22 |
+| [hb-693-introduced-amends-3109-054.yml](code-change/hb-693-introduced-amends-3109-054.yml) | code-change | HB 693 As Introduced amends RC 3109.054 (proposed) | 3 | 2v / 2i / 0o | 23 |
+| [hb-693-introduced-amends-3129-01.yml](code-change/hb-693-introduced-amends-3129-01.yml) | code-change | HB 693 As Introduced amends RC 3129.01 (proposed) | 3 | 2v / 2i / 0o | 30 |
 | [hb-698-introduced-amends-3345-45.yml](code-change/hb-698-introduced-amends-3345-45.yml) | code-change | HB 698 As Introduced amends RC 3345.45 (proposed) | 3 | 2v / 1i / 1o | 21 |
 | [hb-698-introduced-amends-3345-454.yml](code-change/hb-698-introduced-amends-3345-454.yml) | code-change | HB 698 As Introduced amends RC 3345.454 (proposed) | 3 | 1v / 1i / 0o | 23 |
 | [hb-698-introduced-repeals-3345-456.yml](code-change/hb-698-introduced-repeals-3345-456.yml) | code-change | HB 698 As Introduced repeals RC 3345.456 (proposed) | 3 | 1v / 1i / 0o | 19 |
@@ -87,8 +91,8 @@ Sorted by: kind, then alphabetically.
 | [sb-1-enrolled-enacts-3345-591.yml](code-change/sb-1-enrolled-enacts-3345-591.yml) | code-change | SB 1 As Enrolled enacts RC 3345.591 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-enrolled-enacts-3345-80.yml](code-change/sb-1-enrolled-enacts-3345-80.yml) | code-change | SB 1 As Enrolled enacts RC 3345.80 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | 15 |
-| [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 2v / 0i / 0o | 22 |
-| [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 1v / 1i / 0o | 24 |
+| [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 28 |
+| [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 2v / 1i / 0o | 30 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 3 | 3v / 0i / 0o | 30 |
 | [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 3 | 3v / 0i / 0o | 22 |
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | 23 |
@@ -131,6 +135,7 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 3v / 0i / 0o | 22 |
+| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 1v / 0i / 0o | 19 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 4v / 2i / 0o | 37 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
@@ -160,6 +165,8 @@ Sorted by: kind, then alphabetically.
 | [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 3v / 1i / 0o | 55 |
+| [hb-693-house-referral-2026-02-18.yml](legislative-action/hb-693-house-referral-2026-02-18.yml) | legislative-action | HB 693 referred to House Judiciary, 2026-02-18 | 3 | 1v / 0i / 0o | 16 |
+| [hb-693-introduced-2026-02-10.yml](legislative-action/hb-693-introduced-2026-02-10.yml) | legislative-action | HB 693 introduced in the House, 2026-02-10 | 5 | 1v / 0i / 0o | 19 |
 | [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 14 |
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 16 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | 22 |
@@ -178,9 +185,10 @@ Sorted by: kind, then alphabetically.
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 2 | 2v / 1i / 0o | 17 |
-| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 2 | 2v / 1i / 0o | 18 |
+| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 3 | 3v / 2i / 0o | 27 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 1v / 0i / 1o | 17 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 3 | 4v / 1i / 0o | 26 |
+| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 2 | 2v / 0i / 1o | 21 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 4 | 3v / 0i / 1o | 29 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 5v / 3i / 0o | 30 |

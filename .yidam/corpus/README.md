@@ -22,8 +22,8 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 3v / 0i / 0o | 28 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
-| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 3v / 3i / 1o | 77 |
-| [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 6v / 3i / 1o | 61 |
+| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 5v / 5i / 2o | 89 |
+| [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 7v / 4i / 1o | 72 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 52 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 7v / 0i / 0o | 75 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
@@ -135,7 +135,7 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 3v / 0i / 0o | 22 |
-| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 1v / 0i / 0o | 19 |
+| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 3v / 0i / 0o | 26 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 4v / 2i / 0o | 37 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 1v / 0i / 0o | 15 |
@@ -165,8 +165,13 @@ Sorted by: kind, then alphabetically.
 | [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 3v / 1i / 0o | 55 |
+| [hb-693-house-hearing-2026-03-11.yml](legislative-action/hb-693-house-hearing-2026-03-11.yml) | legislative-action | HB 693 first hearing in House Judiciary, 2026-03-11 | 3 | 1v / 0i / 0o | 15 |
+| [hb-693-house-hearing-2026-03-25.yml](legislative-action/hb-693-house-hearing-2026-03-25.yml) | legislative-action | HB 693 second hearing in House Judiciary, 2026-03-25 | 3 | 1v / 0i / 0o | 17 |
 | [hb-693-house-referral-2026-02-18.yml](legislative-action/hb-693-house-referral-2026-02-18.yml) | legislative-action | HB 693 referred to House Judiciary, 2026-02-18 | 3 | 1v / 0i / 0o | 16 |
 | [hb-693-introduced-2026-02-10.yml](legislative-action/hb-693-introduced-2026-02-10.yml) | legislative-action | HB 693 introduced in the House, 2026-02-10 | 5 | 1v / 0i / 0o | 19 |
+| [hb-698-house-hearing-2026-02-24.yml](legislative-action/hb-698-house-hearing-2026-02-24.yml) | legislative-action | HB 698 first hearing in House Workforce and Higher Education, 2026-02-24 | 3 | 1v / 0i / 0o | 15 |
+| [hb-698-house-hearing-2026-05-12.yml](legislative-action/hb-698-house-hearing-2026-05-12.yml) | legislative-action | HB 698 second hearing in House Workforce and Higher Education, 2026-05-12 | 3 | 1v / 0i / 0o | 17 |
+| [hb-698-house-hearing-2026-05-19.yml](legislative-action/hb-698-house-hearing-2026-05-19.yml) | legislative-action | HB 698 third hearing in House Workforce and Higher Education, 2026-05-19 | 3 | 1v / 0i / 0o | 15 |
 | [hb-698-house-referral-2026-02-18.yml](legislative-action/hb-698-house-referral-2026-02-18.yml) | legislative-action | HB 698 referred to House Workforce and Higher Education, 2026-02-18 | 3 | 1v / 0i / 0o | 14 |
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 16 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | 22 |
@@ -184,11 +189,12 @@ Sorted by: kind, then alphabetically.
 | [sb-1-senate-referral-2025-01-29.yml](legislative-action/sb-1-senate-referral-2025-01-29.yml) | legislative-action | SB 1 referred to Senate Higher Education, 2025-01-29 | 3 | 1v / 0i / 0o | 15 |
 | [sb-1-sent-to-governor-2025-03-26.yml](legislative-action/sb-1-sent-to-governor-2025-03-26.yml) | legislative-action | SB 1 sent to the Governor, 2025-03-26 | 2 | 1v / 0i / 0o | 13 |
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 2 | 1v / 1i / 0o | 15 |
-| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 2 | 2v / 1i / 0o | 17 |
+| [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 3 | 3v / 1i / 0o | 20 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 3 | 3v / 2i / 0o | 27 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 1v / 0i / 1o | 17 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 3 | 4v / 1i / 0o | 26 |
-| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 2 | 2v / 0i / 1o | 21 |
+| [jim-thomas.yml](legislator/jim-thomas.yml) | legislator | Rep. Jim Thomas | 4 | 1v / 0i / 0o | 22 |
+| [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 4 | 3v / 1i / 0o | 32 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 4 | 3v / 0i / 1o | 29 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 1v / 1i / 0o | 16 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 5v / 3i / 0o | 30 |

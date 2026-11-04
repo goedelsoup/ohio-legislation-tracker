@@ -1,0 +1,15 @@
+class: legislative-action
+label: HB 698 first hearing in House Workforce and Higher Education, 2026-02-24
+description: |
+  Sponsor testimony from Representative Young, who also chairs the committee ([verified] —
+  [hearings](../../catalog/ohiohouse-136-hb698-committee.md)).
+properties:
+  action_type: hearing
+  action_date: 2026-02-24
+links:
+  - target: ../bill/hb-698-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

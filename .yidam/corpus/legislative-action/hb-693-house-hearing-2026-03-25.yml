@@ -1,0 +1,17 @@
+class: legislative-action
+label: HB 693 second hearing in House Judiciary, 2026-03-25
+description: |
+  Eighteen witnesses, all proponents. They include the Heritage Foundation, Alliance
+  Defending Freedom, the Center for Christian Virtue and Concerned Women for America
+  ([verified] — [hearings](../../catalog/ohiohouse-136-hb693-committee.md)). It is the last
+  hearing listed as of 2026-11-04. No opponent testimony has been taken.
+properties:
+  action_type: hearing
+  action_date: 2026-03-25
+links:
+  - target: ../bill/hb-693-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

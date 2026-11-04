@@ -1,0 +1,22 @@
+class: legislator
+label: Rep. Jim Thomas
+description: |
+  Republican member of the Ohio House from the 49th District. He chairs the House Judiciary
+  Committee as of November 4, 2026 ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-judiciary.md)). [HB 693](../bill/hb-693-136th.yml),
+  the Affirming Families First Act, has sat in that committee since February 2026. It has
+  had two hearings and no vote ([verified] —
+  [hearings](../../catalog/ohiohouse-136-hb693-committee.md)).
+properties:
+  chamber: house
+  district: 49
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: chairs
+  - target: ../committee/house-judiciary-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

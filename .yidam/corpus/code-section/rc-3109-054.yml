@@ -8,6 +8,12 @@ description: |
   a gender perception differing from biological sex
   ([verified] — [RC 3109.054](../../catalog/orc-3109-054.md)). It borrows the definition of
   gender transition services from 3129.01 [verified].
+
+  Pending: [HB 693](../bill/hb-693-136th.yml), introduced February 10, 2026 and in House
+  Judiciary since February 18, would extend the protection to a parent's decision to
+  "affirm the child's sex", a term defined in a new 3129.10. Its companion change to
+  3109.04 would bar courts from treating affirmation as contrary to the child's best
+  interest ([verified] — [change](../code-change/hb-693-introduced-amends-3109-054.yml)).
 properties:
   section_number: "3109.054"
   chapter: "3109"

@@ -12,6 +12,12 @@ description: |
 
   Every prohibition in 3129.02, .03 and .06 and the custody rule in 3109.054 turns on these
   terms [inference].
+
+  Pending: [HB 693](../bill/hb-693-136th.yml), in House Judiciary since February 18, 2026,
+  would define "female" and "male" and make "sex" a synonym of biological sex. It would also
+  narrow the section's reach to 3129.01 to 3129.06, so that the new 3129.10 to 3129.351
+  carry their own definitions ([verified] —
+  [change](../code-change/hb-693-introduced-amends-3129-01.yml)).
 properties:
   section_number: "3129.01"
   chapter: "3129"

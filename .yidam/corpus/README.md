@@ -69,7 +69,8 @@ Sorted by: kind, then alphabetically.
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 8v / 3i / 1o | 3v / 0i / 0o | 52 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 20v / 9i / 2o | 6v / 0i / 0o | 165 |
-| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 38 |
+| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 4v / 2i / 2o | 2v / 1i / 0o | 52 |
+| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | — | 26 |
 | [hb-249-passed-house-amends-2907-39.yml](code-change/hb-249-passed-house-amends-2907-39.yml) | code-change | HB 249 As Passed by the House amends RC 2907.39 (proposed) | 3 | 0v / 1i / 1o | — | 32 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
@@ -314,12 +315,14 @@ Sorted by: kind, then alphabetically.
 | [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 40 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [governor-of-ohio.yml](organization/governor-of-ohio.yml) | organization | Governor of Ohio (the office) | 1 | 1v / 0i / 0o | — | 17 |
+| [miami-university.yml](organization/miami-university.yml) | organization | Miami University | 1 | 1v / 2i / 0o | — | 17 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 1v / 0i / 0o | 56 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 14v / 7i / 3o | 10v / 0i / 0o | 145 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 26 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 0v / 2i / 0o | 27 |
 | [supreme-court-of-ohio.yml](organization/supreme-court-of-ohio.yml) | organization | Supreme Court of Ohio | 1 | 2v / 0i / 0o | — | 14 |
+| [us-district-court-southern-district-of-ohio.yml](organization/us-district-court-southern-district-of-ohio.yml) | organization | U.S. District Court for the Southern District of Ohio | 1 | 1v / 1i / 0o | — | 13 |
 <!-- /REGEN -->
 
 ## Semantic index status

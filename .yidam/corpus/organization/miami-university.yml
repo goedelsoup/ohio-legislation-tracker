@@ -1,0 +1,17 @@
+class: organization
+label: Miami University
+description: |
+  A state university in Oxford, Ohio, and so a state institution of higher education bound
+  by [SB 1](../bill/sb-1-136th.yml) [inference]. It closed DEI-related offices, committees
+  and programs in implementing SB 1, and defended that closure in
+  [Rice v. Schell](../challenge/rice-v-schell.yml) ([verified] —
+  [Duke tracker](../../catalog/duke-campus-speech-rice-v-schell.md)).
+
+  `org_type` is `other`. The vocabulary has no value for a public university, and a state
+  university is not a state agency in the sense the other `state-agency` nodes are
+  [inference].
+properties:
+  org_type: other
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

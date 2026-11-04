@@ -1,0 +1,54 @@
+class: bill
+label: HB 796 (136th GA) — house inmates and prisoners by biological sex
+description: |
+  House Bill 796 of the 136th General Assembly was introduced
+  [March 25, 2026](../legislative-action/hb-796-introduced-2026-03-25.yml) by Rep.
+  [Josh Williams](../legislator/josh-williams.yml), alone. It was referred to
+  [House Public Safety](../committee/house-public-safety-136th.yml) on
+  [May 13, 2026](../legislative-action/hb-796-house-referral-2026-05-13.yml). That was the
+  same day his [HB 798](hb-798-136th.yml) and [HB 838](hb-838-136th.yml) were referred. No
+  hearing or later action is listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb796-status.md),
+  [meetings](../../catalog/lis-136-hb796-meetings.md)).
+
+  **What it would do** ([verified] — [introduced text](../../catalog/lis-136-hb796-00-in.md);
+  see [the version](../bill-version/hb-796-as-introduced.yml)):
+  - County and municipal jails must separate inmates by biological sex, notwithstanding
+    DRC's minimum jail standards (new 5120.10(A)(3)).
+  - Everyone sentenced to the Department of Rehabilitation and Correction must be housed by
+    biological sex while in its custody (5120.16(A)).
+  - For city infirmaries, "males and females" means biological sex (751.08).
+  It adds no penalty, exception or enforcement mechanism.
+
+  **Which definition it uses.** The bill defines "biological sex" by cross-reference to RC
+  [3129.01](../code-section/rc-3129-01.yml), HB 68's chapter, and not to
+  [RC 9.05](../code-section/rc-9-05.yml), HB 96's code-wide "sex" ([verified] — text). It is
+  the second of Williams's 2026 bills to borrow a Chapter 3129 term for adults, after HB 838's
+  "gender reassignment surgery" [verified]. Why it prefers 3129.01 to 9.05 is [open]. RC 9.05
+  already supplies a meaning of "sex" for any section that lacks one, so the bill's practical
+  change is the housing mandate itself, not the definition [inference].
+
+  Whether DRC or any Ohio jail now houses any transgender person by gender identity is
+  [open]; no source here reports current practice. The bill dies with the 136th General
+  Assembly on December 31, 2026 unless it passes [inference].
+properties:
+  number: HB 796
+  measure_type: bill
+  originating_chamber: house
+  short_title: Ensure inmates, prisoners housed according to biological sex
+  introduced: 2026-03-25
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb796-status
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

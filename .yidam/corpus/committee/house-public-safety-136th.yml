@@ -1,0 +1,16 @@
+class: committee
+label: House Public Safety Committee (136th GA)
+description: |
+  The House standing committee to which [HB 796](../bill/hb-796-136th.yml) was
+  [referred on May 13, 2026](../legislative-action/hb-796-house-referral-2026-05-13.yml)
+  ([verified] — [status](../../catalog/ohiohouse-136-hb796-status.md)). It has held no
+  meeting on the bill ([verified] — [meetings](../../catalog/lis-136-hb796-meetings.md)). The
+  roster was not read.
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

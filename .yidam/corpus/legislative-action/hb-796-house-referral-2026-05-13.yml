@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 796 referred to House Public Safety, 2026-05-13
+description: |
+  Referred to the House Public Safety Committee ([verified] —
+  [status](../../catalog/ohiohouse-136-hb796-status.md)). It is the last action listed as of
+  2026-11-04, and LIS records no committee meeting on the bill ([verified] —
+  [meetings](../../catalog/lis-136-hb796-meetings.md)).
+properties:
+  action_type: referred
+  action_date: 2026-05-13
+links:
+  - target: ../bill/hb-796-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-public-safety-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb796-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

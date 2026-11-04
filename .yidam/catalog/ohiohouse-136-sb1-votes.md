@@ -8,6 +8,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/sb1/votes
+artifacts:
+  - sha256: 1983f964e5f933cd9a1061235dfec9965e77d4bc0e44d8ac17284389dabb71a7
+    bytes: 79949
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 Draft. Not yet read.

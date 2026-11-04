@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 136 (136th GA)"
-description: Draft.
+description: "LIS committee-meeting list for HB 136: empty."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb136/meetings/
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 136 (136th GA), read 2026-11-04. It is an empty list: no committee meeting is recorded for the bill.

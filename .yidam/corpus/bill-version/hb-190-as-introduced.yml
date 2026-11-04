@@ -1,0 +1,39 @@
+class: bill-version
+label: HB 190 (136th GA), As Introduced
+description: |
+  The introduced text of HB 190, introduced March 24, 2025 ([verified] —
+  [text](../../catalog/lis-136-hb190-00-in.md);
+  [status](../../catalog/ohiohouse-136-hb190-status.md)).
+  - **Amends:** 3313.473, 3314.03, 3326.11 and 3328.24.
+  - **Enacts:** 3313.475.
+  - **Uncodified:** Section 3 names it the Given Name Act. Section 4 states the RC 1.52
+    composites for 3314.03, 3326.11 and 3328.24.
+
+  **New 3313.475** ([verified] — text):
+  - (A) defines biological sex by reproductive markers "as listed on" a birth certificate
+    issued at or near birth.
+  - (B)(1) bars employees and contractors from knowingly addressing an unemancipated minor
+    student by a non-birth-certificate name, or a pronoun or title inconsistent with
+    biological sex, without a parent's written permission.
+  - (B)(2) bars them from giving students their own sex-inconsistent pronouns or asking
+    students for preferred pronouns.
+  - (C) requires a student's request for a gender-affirming accommodation to be reported to
+    an administrator, and by the administrator to the parent.
+  - (D) bars schools from compelling staff or students to use non-legal names or
+    sex-inconsistent pronouns.
+  - (F) has the Department of Education and Workforce investigate complaints and withhold 10%
+    of monthly foundation aid from a school found in violation until it complies.
+  - (G) gives a parent an action for an injunction and fees for a knowing violation of (B).
+
+  Its definition of biological sex predates RC [9.05](../code-section/rc-9-05.yml), which HB 96
+  enacted three months later, and does not cite it [inference]. A code-change node is kept only
+  for the one seeded section it amends, 3313.473. The text extraction runs struck and inserted
+  words together, so which words are new is read from context [inference].
+properties:
+  version_label: As Introduced
+  version_date: 2025-03-24
+links:
+  - target: ../bill/hb-190-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

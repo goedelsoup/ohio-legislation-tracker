@@ -1,0 +1,24 @@
+class: code-change
+label: HB 190 As Introduced amends RC 3313.473 (proposed)
+description: |
+  Proposed, not enacted: HB 190 is in committee. It adds a division (B)(6) to the parental
+  involvement policy HB 8 requires. The policy must ensure full compliance with new RC
+  3313.475 and describe a parent's right to sue under 3313.475(G) ([verified] —
+  [introduced text](../../catalog/lis-136-hb190-00-in.md)). That (B)(6) is the inserted text is
+  read from context, since 3313.475 does not yet exist [inference].
+
+  The rest of the section is carried as HB 8 left it ([verified] —
+  [RC 3313.473](../code-section/rc-3313-473.yml)), including (B)(2)'s duty to tell a parent
+  of "any request by a student to identify as a gender that does not align with the
+  student's biological sex". So the amendment adds no new disclosure duty to 3313.473
+  itself. The parallel duty in 3313.475(C) and the speech rules sit in the new section
+  [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-190-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-473.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

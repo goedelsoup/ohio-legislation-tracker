@@ -24,8 +24,10 @@ description: |
   the Save Women's Sports Act title ([verified] — [HB 68 House committee
   version](../bill-version/hb-68-as-reported-house-committee.yml)). That is the
   `incorporated-into` edge, and it is how the sports provisions became law, in RC 3313.5320
-  as renumbered. That the text carried over substantially unchanged has not been checked
-  against HB 6's As Reported text [open].
+  as renumbered. The text carried over verbatim. HB 6's As Reported 3313.5319 and 3345.562
+  match HB 68's committee substitute and enrolled act word for word ([verified] —
+  [HB 6 As Reported](../../catalog/lis-135-hb6-01-rh.md)). HB 68 took HB 6's committee
+  text, not its introduced text.
 
   The stage `failed` records that the bill died with the 135th General Assembly at its
   sine die adjournment on 2024-12-30, with no action after May 2023 [inference]. A tracker

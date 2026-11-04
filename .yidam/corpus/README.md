@@ -21,15 +21,19 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 1v / 1i / 0o | 21 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 5 | 0v / 4i / 0o | 30 |
-| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 7v / 1i / 0o | 59 |
+| [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 2v / 0i / 1o | 49 |
-| [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 2 | 1v / 0i / 1o | 17 |
-| [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 0v / 1i / 0o | 15 |
+| [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | 20 |
+| [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | 22 |
+| [hb-68-as-passed-house.yml](bill-version/hb-68-as-passed-house.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the House | 3 | 1v / 0i / 0o | 15 |
+| [hb-68-as-passed-senate.yml](bill-version/hb-68-as-passed-senate.yml) | bill-version | Sub. HB 68 (135th GA), As Passed by the Senate | 3 | 1v / 0i / 0o | 15 |
+| [hb-68-as-reported-house-committee.yml](bill-version/hb-68-as-reported-house-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by House Public Health Policy | 3 | 1v / 0i / 0o | 19 |
+| [hb-68-as-reported-senate-committee.yml](bill-version/hb-68-as-reported-senate-committee.yml) | bill-version | Sub. HB 68 (135th GA), As Reported by Senate Government Oversight | 3 | 1v / 0i / 0o | 19 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | 17 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 9v / 3i / 1o | 71 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3129-01.yml](code-change/hb-68-enrolled-enacts-3129-01.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.01 | 3 | 1v / 0i / 0o | 16 |
-| [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 1v / 0i / 0o | 16 |
+| [hb-68-enrolled-enacts-3129-02.yml](code-change/hb-68-enrolled-enacts-3129-02.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.02 | 3 | 2v / 0i / 0o | 18 |
 | [hb-68-enrolled-enacts-3129-03.yml](code-change/hb-68-enrolled-enacts-3129-03.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.03 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3129-04.yml](code-change/hb-68-enrolled-enacts-3129-04.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.04 | 3 | 1v / 0i / 0o | 16 |
 | [hb-68-enrolled-enacts-3129-05.yml](code-change/hb-68-enrolled-enacts-3129-05.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.05 | 3 | 1v / 0i / 0o | 16 |
@@ -97,16 +101,16 @@ Sorted by: kind, then alphabetically.
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 0v / 1i / 0o | 25 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | 22 |
 | [hb-68-effective-2024-04-24.yml](legislative-action/hb-68-effective-2024-04-24.yml) | legislative-action | HB 68 takes effect, 2024-04-24 | 2 | 1v / 0i / 0o | 14 |
-| [hb-68-house-committee-report-2023-06-14.yml](legislative-action/hb-68-house-committee-report-2023-06-14.yml) | legislative-action | HB 68 reported by House Public Health Policy, 2023-06-14 | 3 | 1v / 1i / 0o | 20 |
+| [hb-68-house-committee-report-2023-06-14.yml](legislative-action/hb-68-house-committee-report-2023-06-14.yml) | legislative-action | HB 68 reported by House Public Health Policy, 2023-06-14 | 4 | 2v / 0i / 0o | 22 |
 | [hb-68-house-concurrence-2023-12-13.yml](legislative-action/hb-68-house-concurrence-2023-12-13.yml) | legislative-action | HB 68 House concurrence in Senate amendments, 2023-12-13 | 3 | 1v / 1i / 0o | 19 |
 | [hb-68-house-override-2024-01-10.yml](legislative-action/hb-68-house-override-2024-01-10.yml) | legislative-action | HB 68 veto overridden by the House, 2024-01-10 | 2 | 1v / 1i / 0o | 17 |
-| [hb-68-house-passage-2023-06-21.yml](legislative-action/hb-68-house-passage-2023-06-21.yml) | legislative-action | HB 68 passed by the House, 2023-06-21 | 2 | 1v / 0i / 0o | 16 |
+| [hb-68-house-passage-2023-06-21.yml](legislative-action/hb-68-house-passage-2023-06-21.yml) | legislative-action | HB 68 passed by the House, 2023-06-21 | 3 | 1v / 0i / 0o | 18 |
 | [hb-68-house-referral-2023-02-28.yml](legislative-action/hb-68-house-referral-2023-02-28.yml) | legislative-action | HB 68 referred to House Public Health Policy, 2023-02-28 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-introduced-2023-02-27.yml](legislative-action/hb-68-introduced-2023-02-27.yml) | legislative-action | HB 68 introduced in the House, 2023-02-27 | 4 | 1v / 0i / 0o | 18 |
-| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 3 | 1v / 0i / 1o | 18 |
+| [hb-68-senate-committee-report-2023-12-13.yml](legislative-action/hb-68-senate-committee-report-2023-12-13.yml) | legislative-action | HB 68 reported by Senate Government Oversight, 2023-12-13 | 4 | 1v / 0i / 1o | 20 |
 | [hb-68-senate-introduction-2023-09-12.yml](legislative-action/hb-68-senate-introduction-2023-09-12.yml) | legislative-action | HB 68 introduced in the Senate, 2023-09-12 | 2 | 1v / 0i / 0o | 13 |
 | [hb-68-senate-override-2024-01-24.yml](legislative-action/hb-68-senate-override-2024-01-24.yml) | legislative-action | HB 68 veto overridden by the Senate, 2024-01-24 | 2 | 2v / 0i / 0o | 18 |
-| [hb-68-senate-passage-2023-12-13.yml](legislative-action/hb-68-senate-passage-2023-12-13.yml) | legislative-action | HB 68 passed by the Senate, 2023-12-13 | 2 | 1v / 0i / 0o | 17 |
+| [hb-68-senate-passage-2023-12-13.yml](legislative-action/hb-68-senate-passage-2023-12-13.yml) | legislative-action | HB 68 passed by the Senate, 2023-12-13 | 3 | 1v / 0i / 0o | 19 |
 | [hb-68-senate-referral-2023-09-13.yml](legislative-action/hb-68-senate-referral-2023-09-13.yml) | legislative-action | HB 68 referred to Senate Government Oversight, 2023-09-13 | 3 | 1v / 0i / 0o | 15 |
 | [hb-68-sent-to-governor-2023-12-18.yml](legislative-action/hb-68-sent-to-governor-2023-12-18.yml) | legislative-action | HB 68 sent to the Governor, 2023-12-18 | 2 | 1v / 1i / 0o | 15 |
 | [hb-68-veto-2023-12-29.yml](legislative-action/hb-68-veto-2023-12-29.yml) | legislative-action | HB 68 vetoed by Governor DeWine, 2023-12-29 | 11 | 2v / 3i / 0o | 44 |

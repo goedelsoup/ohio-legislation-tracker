@@ -1,0 +1,50 @@
+class: bill
+label: HB 838 (136th GA) — prohibit coverage for gender reassignment surgery
+description: |
+  House Bill 838 of the 136th General Assembly was introduced
+  [April 30, 2026](../legislative-action/hb-838-introduced-2026-04-30.yml) by Rep.
+  [Josh Williams](../legislator/josh-williams.yml), alone. It was referred to
+  [House Insurance](../committee/house-insurance-136th.yml) on
+  [May 13, 2026](../legislative-action/hb-838-house-referral-2026-05-13.yml), the same day
+  as his [HB 798](hb-798-136th.yml). No hearing or later action is listed as of November 4,
+  2026 ([verified] — [status](../../catalog/ohiohouse-136-hb838-status.md),
+  [meetings](../../catalog/lis-136-hb838-meetings.md)).
+
+  **What it would do** ([verified] — [introduced text](../../catalog/lis-136-hb838-00-in.md);
+  see [the version](../bill-version/hb-838-as-introduced.yml)):
+  - Ohio Medicaid could not cover gender reassignment surgery (new 5164.21).
+  - Neither the state nor any local authority could offer its officers or employees a health
+    plan that covers it, including a self-insured plan or one set by a collective bargaining
+    agreement (new 9.051). The ban would override future bargaining agreements (4117.10).
+  - A local authority that does not certify compliance to the attorney general would lose a
+    quarter of its local government fund payments for twelve months (new 5747.506).
+
+  **It carries HB 68's definition to adults.** "Gender reassignment surgery" takes its
+  meaning from RC [3129.01](../code-section/rc-3129-01.yml) ([verified] — text). That
+  definition reaches "an individual", not only a minor ([verified] —
+  [RC 3129.01](../../catalog/orc-3129-01.md)). HB 68 used it to bar surgery for minors. HB 838
+  would use it to end public payment for adults on Medicaid or a public payroll [inference].
+  It does not reach hormones or other transition care [verified]. How many Ohioans now get
+  such surgery through Medicaid or a public plan is [open].
+
+  As with HB 798, the bill has had no hearing in the five and a half months since referral.
+  It dies with the 136th General Assembly on December 31, 2026 unless it passes [inference].
+properties:
+  number: HB 838
+  measure_type: bill
+  originating_chamber: house
+  short_title: Prohibit certain coverage for gender reassignment surgery
+  introduced: 2026-04-30
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb838-status
+  - target: ../issue-area/health-care.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

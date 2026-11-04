@@ -1,0 +1,16 @@
+class: committee
+label: House Insurance Committee (136th GA)
+description: |
+  The House standing committee to which [HB 838](../bill/hb-838-136th.yml) was
+  [referred on May 13, 2026](../legislative-action/hb-838-house-referral-2026-05-13.yml)
+  ([verified] — [status](../../catalog/ohiohouse-136-hb838-status.md)). It has held no
+  meeting on the bill ([verified] — [meetings](../../catalog/lis-136-hb838-meetings.md)). The
+  roster was not read.
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

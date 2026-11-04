@@ -33,6 +33,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 1v / 0i / 0o | 81 |
 | [hb-798-136th.yml](bill/hb-798-136th.yml) | bill | HB 798 (136th GA) — Privacy Protection Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 59 |
 | [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 5v / 0i / 0o | 80 |
+| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 50 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
@@ -55,6 +56,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-as-introduced.yml](bill-version/hb-698-as-introduced.yml) | bill-version | HB 698 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
 | [hb-798-as-introduced.yml](bill-version/hb-798-as-introduced.yml) | bill-version | HB 798 (136th GA), As Introduced | 2 | 1v / 1i / 0o | — | 23 |
 | [hb-8-as-enrolled.yml](bill-version/hb-8-as-enrolled.yml) | bill-version | Sub. HB 8 (135th) — As Enrolled | 2 | 2v / 0i / 0o | — | 20 |
+| [hb-838-as-introduced.yml](bill-version/hb-838-as-introduced.yml) | bill-version | HB 838 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 23 |
 | [hb-96-as-enrolled.yml](bill-version/hb-96-as-enrolled.yml) | bill-version | HB 96 (136th GA), As Enrolled | 2 | 3v / 0i / 0o | — | 20 |
 | [sb-1-as-enrolled.yml](bill-version/sb-1-as-enrolled.yml) | bill-version | SB 1 (136th GA), As Enrolled | 3 | 3v / 1i / 0o | — | 24 |
 | [sb-1-as-introduced.yml](bill-version/sb-1-as-introduced.yml) | bill-version | SB 1 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 14 |
@@ -165,7 +167,7 @@ Sorted by: kind, then alphabetically.
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
 | [rc-2907-39.yml](code-section/rc-2907-39.yml) | code-section | RC 2907.39 — Adult entertainment establishments; juveniles | 2 | 3v / 0i / 0o | — | 23 |
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 30 |
-| [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 2v / 1i / 0o | — | 30 |
+| [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 3v / 1i / 0o | — | 35 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 3v / 0i / 0o | — | 28 |
 | [rc-3129-03.yml](code-section/rc-3129-03.yml) | code-section | RC 3129.03 — Mental health care | 2 | 4v / 0i / 0o | — | 24 |
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
@@ -223,6 +225,7 @@ Sorted by: kind, then alphabetically.
 | [house-finance-136th.yml](committee/house-finance-136th.yml) | committee | House Finance Committee (136th GA) | 2 | 3v / 1i / 0o | — | 36 |
 | [house-health-136th.yml](committee/house-health-136th.yml) | committee | House Health Committee (136th GA) | 2 | 1v / 0i / 0o | — | 15 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 5v / 1i / 1o | — | 33 |
+| [house-insurance-136th.yml](committee/house-insurance-136th.yml) | committee | House Insurance Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
 | [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | — | 31 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 7v / 0i / 1o | — | 35 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 41 |
@@ -302,6 +305,8 @@ Sorted by: kind, then alphabetically.
 | [hb-8-senate-committee-report-2024-12-18.yml](legislative-action/hb-8-senate-committee-report-2024-12-18.yml) | legislative-action | HB 8 reported by Senate Education, 2024-12-18 | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [hb-8-senate-passage-2024-12-18.yml](legislative-action/hb-8-senate-passage-2024-12-18.yml) | legislative-action | HB 8 passed by the Senate, 2024-12-18 | 7 | 4v / 0i / 0o | 5v / 0i / 0o | 44 |
 | [hb-8-signed-2025-01-08.yml](legislative-action/hb-8-signed-2025-01-08.yml) | legislative-action | HB 8 signed by Governor DeWine, 2025-01-08 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
+| [hb-838-house-referral-2026-05-13.yml](legislative-action/hb-838-house-referral-2026-05-13.yml) | legislative-action | HB 838 referred to House Insurance, 2026-05-13 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [hb-838-introduced-2026-04-30.yml](legislative-action/hb-838-introduced-2026-04-30.yml) | legislative-action | HB 838 introduced in the House, 2026-04-30 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | — | 22 |
 | [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 5v / 1i / 0o | — | 38 |
 | [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 5 | 6v / 2i / 0o | 3v / 0i / 0o | 69 |

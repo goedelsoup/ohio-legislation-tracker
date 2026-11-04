@@ -1,0 +1,24 @@
+class: candidacy
+label: Sarah Fowler Arthur, 99th House District general election, 2026
+description: |
+  Rep. [Sarah Fowler Arthur](../legislator/sarah-fowler-arthur.yml), House Education chair, beat
+  Democrat Louis Murphy 28,521 to 20,227 in unofficial returns ([verified] —
+  [Star Beacon](../../catalog/starbeacon-2026-11-fowler-arthur-re-elected.md)).
+properties:
+  election_date: 2026-11-03
+  contest: general
+  office: state-house
+  district: 99
+  result: won
+  votes: 28521
+links:
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: run-by
+    claim_tag: verified
+    source: starbeacon-2026-11-fowler-arthur-re-elected
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: starbeacon-2026-11-fowler-arthur-re-elected
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

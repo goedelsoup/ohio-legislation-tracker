@@ -1,0 +1,24 @@
+class: candidacy
+label: Jim Thomas, 49th House District general election, 2026
+description: |
+  Rep. [Jim Thomas](../legislator/jim-thomas.yml), House Judiciary chair, lost to Democrat Krista
+  Allison in unofficial returns ([verified] —
+  [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)). The source does
+  not number the district; 49 is his current seat [inference].
+properties:
+  election_date: 2026-11-03
+  contest: general
+  office: state-house
+  district: 49
+  result: lost
+links:
+  - target: ../legislator/jim-thomas.yml
+    relationship: run-by
+    claim_tag: verified
+    source: statenews-2026-11-04-house-supermajority
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: statenews-2026-11-04-house-supermajority
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

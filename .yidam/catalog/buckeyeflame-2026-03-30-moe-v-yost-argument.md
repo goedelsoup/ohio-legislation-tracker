@@ -22,7 +22,7 @@ An Ohio LGBTQ+ news outlet's report, written from an advocacy standpoint. It was
 - It reports that "The Supreme Court of Ohio heard oral arguments on March 24" in the case.
 - Mathura J. Sridharan argued for the State of Ohio, the Attorney General's office and the State Medical Board of Ohio.
 - Justice Brunner pressed the State on the lack of medical evidence for the ban.
-- Counsel for the families is quoted. The article spells the name "Brock", while other press coverage spells it "Bock". The spelling is unsettled here.
+- Counsel for the families is quoted. The article spells the name "Brock". The spelling is not confirmed by a court source.
 - As of March 30, 2026, no decision was expected "for weeks – perhaps even months".
 
 ## What it does not establish

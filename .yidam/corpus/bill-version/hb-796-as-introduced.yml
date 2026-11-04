@@ -1,0 +1,17 @@
+class: bill-version
+label: HB 796 (136th GA), As Introduced
+description: |
+  The introduced text of HB 796, introduced March 25, 2026 ([verified] —
+  [text](../../catalog/lis-136-hb796-00-in.md);
+  [status](../../catalog/ohiohouse-136-hb796-status.md)). It amends 751.08 (city
+  infirmaries), 5120.10 (jails) and 5120.16 (DRC prisons) to require housing or separation by
+  biological sex, as defined in RC [3129.01](../code-section/rc-3129-01.yml) [verified].
+  None of the three sections is seeded, so it has no code-change node.
+properties:
+  version_label: As Introduced
+  version_date: 2026-03-25
+links:
+  - target: ../bill/hb-796-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 796 introduced in the House, 2026-03-25
+description: |
+  Introduced in the House with Josh Williams as sole sponsor ([verified] —
+  [status](../../catalog/ohiohouse-136-hb796-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2026-03-25
+links:
+  - target: ../bill/hb-796-136th.yml
+    relationship: acts-on
+  - target: ../legislator/josh-williams.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb796-status
+  - target: ../bill-version/hb-796-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

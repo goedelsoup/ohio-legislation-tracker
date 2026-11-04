@@ -221,6 +221,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-faculty-bargaining-narrowed.yml](impact/sb-1-faculty-bargaining-narrowed.yml) | impact | Faculty unions bargain without the strike and without tenure, evaluation or retrenchment terms | 5 | 7v / 3i / 1o | 3v / 0i / 0o | 67 |
 | [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 4v / 2i / 1o | 1v / 0i / 0o | 44 |
 | [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 6v / 2i / 1o | 2v / 0i / 0o | 47 |
+| [sb-1-public-course-syllabi.yml](impact/sb-1-public-course-syllabi.yml) | impact | Students and the public can read every undergraduate syllabus at Ohio's public colleges before enrolling | 3 | 6v / 3i / 2o | 1v / 0i / 0o | 59 |
 | [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 7v / 3i / 2o | 2v / 0i / 0o | 50 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 0v / 1i / 0o | 39 |
 | [civil-rights.yml](issue-area/civil-rights.yml) | issue-area | Civil Rights and State Recognition | 3 | 2v / 1i / 0o | — | 18 |

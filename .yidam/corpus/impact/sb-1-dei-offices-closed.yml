@@ -1,0 +1,41 @@
+class: impact
+label: Ohio public universities close DEI offices and identity centers under SB 1
+description: |
+  RC 3345.0217(B)(1) requires each board's policy to prohibit existing and new DEI offices
+  and departments, and bars renaming them ([verified] —
+  [RC 3345.0217](../../catalog/orc-3345-0217-2025-06-27.md)). The universities complied.
+  By the week SB 1 took effect, they had confirmed closing 24 identity centers and DEI
+  offices ([verified] — [WOSU](../../catalog/wosu-2025-07-02-universities-respond-sb1.md)),
+  among them:
+  - Ohio State's Center for Belonging and Social Change;
+  - the University of Cincinnati's Women's Center;
+  - Kent State's LGBTQ Center.
+  Three universities did not answer, but their office pages were defunct or redirected
+  ([verified] — same).
+
+  **Who bears it.** The centers served particular student populations, so the loss of
+  dedicated support falls on those students: women, LGBTQ students, students of colour
+  [inference]. Kent State's own statement called the closings "a loss" ([verified] — same).
+  The burden is administrative too. Kent State put SB 1's yearly cost at $1.5–2 million, and
+  BGSU opened a new compliance office ([verified] — same). Proponents frame the change as a
+  benefit to intellectual diversity and equal treatment ([verified] that Cirino so framed
+  it — same), so the direction is mixed by perspective. For the closed offices' users it is
+  a burden [inference].
+
+  Unknowns, each [open]:
+  - the full list of the 24;
+  - whether staff were laid off or reassigned (HB 698 would audit that very question; see
+    [HB 698](../bill/hb-698-136th.yml));
+  - community colleges' counts;
+  - closures after July 2025.
+properties:
+  affected: students served by identity centers and DEI offices at Ohio's public universities, and the offices' staff
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/sb-1-enrolled-enacts-3345-0217.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

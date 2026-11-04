@@ -1,0 +1,16 @@
+class: bill-version
+label: HB 249 (136th GA) As Passed by the House
+description: |
+  The current version, passed March 25, 2026 ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb249-02-ph.md);
+  [status](../../catalog/ohiohouse-136-hb249-status.md)). It amends 2907.09, 2907.39 and
+  4301.25. The 4301.25 amendment only renumbers a cross-reference for liquor-permit
+  revocation, so it is not seeded [inference].
+properties:
+  version_label: As Passed by the House
+  version_date: 2026-03-25
+links:
+  - target: ../bill/hb-249-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

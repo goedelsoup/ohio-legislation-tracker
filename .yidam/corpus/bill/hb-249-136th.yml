@@ -1,0 +1,52 @@
+class: bill
+label: HB 249 (136th GA) — Indecent Exposure Modernization Act
+description: |
+  It amends RC 2907.09, 2907.39 and 4301.25 ([verified] —
+  [bill page](../../catalog/ohiohouse-136-hb249.md)). It is known as Ohio's drag ban
+  ([verified] that it is so reported —
+  [Buckeye Flame](../../catalog/buckeyeflame-2026-03-25-drag-ban-passes-house.md)), and it
+  does two things:
+  - **Adult cabaret performance:** a new offense for performing one, harmful to juveniles
+    or obscene, outside an adult cabaret where minors may be present. Its performer list
+    includes those who "exhibit a gender identity that is different from" their biological
+    sex ([the 2907.39 change](../code-change/hb-249-passed-house-amends-2907-39.yml)).
+  - **Public indecency:** it would widen the offense from "private parts" to the defined
+    "private area" ([the 2907.09 change](../code-change/hb-249-passed-house-amends-2907-09.yml)).
+  Sponsor Williams said its purpose includes keeping transgender Ohioans out of gendered
+  locker rooms. He cited a Xenia YMCA acquittal ([verified] — same).
+
+  The lifecycle, from the status page ([verified] —
+  [status](../../catalog/ohiohouse-136-hb249-status.md)):
+  - **House:** introduced 4/29/2025, referred to [Judiciary](../committee/house-judiciary-136th.yml)
+    5/7/2025, then reported and [passed](../legislative-action/hb-249-house-passage-2026-03-25.yml)
+    on 3/25/2026.
+  - **Senate:** introduced 3/26/2026 and referred to Judiciary 4/15/2026. Nothing since.
+  The hearings, per an advocacy guide ([verified] —
+  [Buckeye Flame guide](../../catalog/buckeyeflame-2026-10-06-lgbtq-legislation-guide.md)):
+  sponsor on 5/28/2025, proponents on 10/29/2025 and opponents on 3/18/2026.
+
+  **Outlook.** It is the furthest-advanced anti-LGBTQ bill of the 136th seeded here outside
+  SB 1 [inference]. To become law it needs Senate passage and DeWine's signature before
+  December 31, 2026 [inference]. An override needs three-fifths of each house
+  ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)), which is 60 of
+  the House's 99 [inference]. The House passed the bill with 63 [verified]. Whether the
+  Senate takes it up in the lame duck is [open].
+properties:
+  number: HB 249
+  measure_type: bill
+  originating_chamber: house
+  short_title: Indecent Exposure Modernization Act
+  introduced: 2025-04-29
+  stage: in-second-chamber
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/angela-king.yml
+    relationship: sponsored-by
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

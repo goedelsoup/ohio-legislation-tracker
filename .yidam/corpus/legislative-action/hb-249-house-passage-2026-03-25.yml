@@ -1,0 +1,20 @@
+class: legislative-action
+label: HB 249 passed by the House, 2026-03-25
+description: |
+  Reported by House Judiciary and passed by the House the same day ([verified] —
+  [status](../../catalog/ohiohouse-136-hb249-status.md)). The vote was 63–32, largely on
+  party lines. Rep. Jamie Callender (R-Concord) voted no ([verified] —
+  [Buckeye Flame](../../catalog/buckeyeflame-2026-03-25-drag-ban-passes-house.md)). The
+  official roll call was not read.
+properties:
+  action_type: passed
+  action_date: 2026-03-25
+  yeas: 63
+  nays: 32
+links:
+  - target: ../bill/hb-249-136th.yml
+    relationship: acts-on
+  - target: ../bill-version/hb-249-as-passed-by-house.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

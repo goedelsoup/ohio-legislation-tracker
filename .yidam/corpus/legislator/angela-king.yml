@@ -1,0 +1,19 @@
+class: legislator
+label: Rep. Angela N. King
+description: |
+  Republican member of the Ohio House from the 84th District in the 136th General Assembly.
+  She is the first-named primary sponsor of [HB 249](../bill/hb-249-136th.yml), with
+  [Josh Williams](josh-williams.yml) ([verified] —
+  [status](../../catalog/ohiohouse-136-hb249-status.md)). She discussed the Xenia YMCA
+  public-indecency case at length before the House vote ([verified] —
+  [Buckeye Flame](../../catalog/buckeyeflame-2026-03-25-drag-ban-passes-house.md)).
+  Whether she was re-elected in 2026 is [open].
+properties:
+  chamber: house
+  district: 84
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

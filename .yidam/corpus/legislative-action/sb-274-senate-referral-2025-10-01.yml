@@ -1,0 +1,17 @@
+class: legislative-action
+label: SB 274 referred to Senate Health, 2025-10-01
+description: |
+  Referred to the Senate Health Committee the day after introduction ([verified] —
+  [status](../../catalog/ohiosenate-136-sb274-status.md)).
+properties:
+  action_type: referred
+  action_date: 2025-10-01
+links:
+  - target: ../bill/sb-274-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiosenate-136-sb274-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

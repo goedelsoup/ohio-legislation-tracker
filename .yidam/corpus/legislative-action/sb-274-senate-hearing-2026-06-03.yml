@@ -1,0 +1,18 @@
+class: legislative-action
+label: SB 274 first hearing in Senate Health, 2026-06-03
+description: |
+  The only meeting LIS lists for the bill: Senate Health, chaired by Stephen A. Huffman, in
+  the South Hearing Room ([verified] — [meetings](../../catalog/lis-136-sb274-meetings.md)).
+  No witness list was read.
+properties:
+  action_type: hearing
+  action_date: 2026-06-03
+links:
+  - target: ../bill/sb-274-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-health-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb274-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

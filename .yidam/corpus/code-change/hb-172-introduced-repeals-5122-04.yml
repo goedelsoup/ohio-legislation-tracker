@@ -1,0 +1,17 @@
+class: code-change
+label: HB 172 As Introduced repeals RC 5122.04 (proposed)
+description: |
+  Proposed, not enacted: HB 172 is in committee. Section 3 repeals RC 5122.04 outright
+  ([verified] — [introduced text](../../catalog/lis-136-hb172-00-in.md)). Minors 14 and older
+  would lose their only statutory right to outpatient counseling, up to six sessions, without
+  a parent's knowledge [inference]. The bill puts nothing in its place, so the general rule
+  that a minor's treatment needs a parent's consent would govern [inference].
+properties:
+  change_type: repeal
+links:
+  - target: ../bill-version/hb-172-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-5122-04.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

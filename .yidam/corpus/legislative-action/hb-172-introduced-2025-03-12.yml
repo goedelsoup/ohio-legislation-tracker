@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 172 introduced in the House, 2025-03-12
+description: |
+  Introduced in the House with Johnathan Newman as sole primary sponsor ([verified] —
+  [status](../../catalog/ohiohouse-136-hb172-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-03-12
+links:
+  - target: ../bill/hb-172-136th.yml
+    relationship: acts-on
+  - target: ../legislator/johnathan-newman.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb172-status
+  - target: ../bill-version/hb-172-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

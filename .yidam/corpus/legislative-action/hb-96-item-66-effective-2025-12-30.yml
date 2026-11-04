@@ -1,0 +1,34 @@
+class: legislative-action
+label: HB 96 item 66 effective, 2025-12-30
+description: |
+  The levy restrictions in HB 96 item 66 took effect once both chambers had overridden the
+  veto. The Ohio School Boards Association's digest says "Item No. 66 will become effective
+  law in 90 days on Dec. 30, 2025" ([verified] —
+  [OSBA](../../catalog/osba-2025-09-29-facts-flash.md)). The Statehouse News Bureau gives
+  "about 90 days" ([verified] —
+  [Statehouse News](../../catalog/statenews-2025-10-01-senate-overrides-levies.md)).
+
+  The date is a trade association's statement, not an official one. The Constitution counts
+  ninety days from filing with the Secretary of State, and December 30 is ninety days after
+  the October 1 override, so the item was presumably filed that day [inference]. The
+  Secretary of State's Advisory 2025-06, which would confirm it, answered 403 and was not
+  read [open].
+
+  **What took effect** ([verified] —
+  [Dinsmore](../../catalog/dinsmore-2025-hb96-levy-override.md)):
+  - No new replacement levies for any political subdivision.
+  - No new fixed-sum emergency or substitute levies for school districts, and no renewal of
+    existing ones after January 2026. Continuing substitute levies may remain.
+  - A carryover-balance condition, "within 100% of the prior year's expenses", before a
+    current expense levy may go on the ballot.
+
+  It is the only one of HB 96's 67 vetoed items to become law [verified]; see the
+  [Senate override](hb-96-senate-override-2025-10-01.yml).
+properties:
+  action_type: effective
+  action_date: 2025-12-30
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -22,12 +22,9 @@ description: |
 
   The Duke tracker dates the dismissal May 12, 2026, and The College Fix reports the July 2
   opinion. Both may be true: a dismissal in May and a ruling on the motions that followed in
-  July [inference]. The docket would settle it. Justia's docket and opinion pages refused the
-  fetch, so neither was read (recorded as not obtained:
-  [docket](../../catalog/justia-docket-ohsd-1-26-cv-00155.md),
-  [Document 46](../../catalog/justia-ohsd-1-26-cv-00155-doc-46.md)). Their addresses name the
-  case as No. 1:26-cv-00155 in the Southern District's Cincinnati division [inference]. That
-  number is not entered as `case_number` until a read source states it [open].
+  July [inference]. The docket would settle it, but Justia's docket and opinion pages refused
+  the fetch on 2026-11-04, so neither was read [open]. The case number is left unset until a
+  read source states it.
 
   **What it decided about SB 1.** Nothing on the merits. The ruling turned on injury and on
   a university's discretion over its own programs. The College Fix headline says the law was

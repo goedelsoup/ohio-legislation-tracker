@@ -72,6 +72,8 @@ links:
     relationship: introduced-in
   - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-sb1
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../bill.ont.yml

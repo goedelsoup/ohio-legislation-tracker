@@ -52,14 +52,24 @@ links:
     relationship: introduced-in
   - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/josh-williams.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/gary-click.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/jena-powell.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../legislator/brian-stewart.yml
     relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-135-sb104
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../bill.ont.yml

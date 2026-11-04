@@ -1,0 +1,42 @@
+class: impact
+label: Ohio public universities eliminate low-enrollment undergraduate programs under SB 1
+description: |
+  RC [3345.454](../code-section/rc-3345-454.yml) requires eliminating undergraduate programs
+  that average fewer than five degrees a year over three years, unless the chancellor grants
+  a waiver.
+
+  **The counts so far:**
+  - **April 16, 2026:** eight universities had marked 86 programs for elimination ([verified]
+    — [Ohio Capital Journal](../../catalog/ocj-2026-04-16-sb1-90-programs.md)).
+    - Kent State had the most (19), then Ohio University (16), Wright State (15), Shawnee
+      State (11), Toledo (9), Ohio State (8), Bowling Green (6) and Cincinnati (2).
+    - Cleveland State and Miami had cut none because of SB 1.
+    - Youngstown State, Akron and Central State were waiting for spring 2026 graduates.
+  - **July 22, 2026:** the Dayton Daily News reported "roughly 270 programs" on ODHE's list
+    as closing after SB 1, 27 of them in the arts. Central State attributed 16 professor
+    position cuts to the law ([verified] —
+    [Dayton Daily News](../../catalog/ddn-sb1-impacts-tragedy.md)).
+
+  **What the counts measure.** The two counts are not like for like [inference]. The larger
+  one is ODHE's closure list as the paper reports it. It probably counts community colleges
+  and closures not caused by the five-degree rule, but that is not established [open].
+  Wright State's 15 includes 14 programs identified for cutting before SB 1 passed
+  [verified]. So the number of programs SB 1 itself ended is smaller than either count
+  [inference].
+
+  **Who is hit.** The cut lists fall heavily on the humanities and small sciences: Africana
+  and ethnic studies, women's and gender studies, languages, music, physics, chemistry and
+  mathematics BAs [verified]. Students in these programs face teach-outs or transfer, and
+  faculty face retrenchment [inference]. How many students and faculty statewide are
+  affected is [open].
+properties:
+  affected: undergraduate students and faculty in low-completion degree programs at Ohio public universities
+  direction: burden
+  claim_tag: verified
+links:
+  - target: ../code-change/sb-1-enrolled-enacts-3345-454.yml
+    relationship: arises-from
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

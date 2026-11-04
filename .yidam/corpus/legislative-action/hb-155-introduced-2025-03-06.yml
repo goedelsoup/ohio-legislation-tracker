@@ -1,0 +1,17 @@
+class: legislative-action
+label: HB 155 introduced in the House, 2025-03-06
+description: |
+  Introduced in the House with Beth Lear and Josh Williams as joint primary sponsors
+  ([verified] — [status](../../catalog/ohiohouse-136-hb155-status.md)). Lear has no node here.
+properties:
+  action_type: introduced
+  action_date: 2025-03-06
+links:
+  - target: ../bill/hb-155-136th.yml
+    relationship: acts-on
+  - target: ../legislator/josh-williams.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb155-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

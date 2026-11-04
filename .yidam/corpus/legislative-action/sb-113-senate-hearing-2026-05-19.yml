@@ -1,0 +1,19 @@
+class: legislative-action
+label: SB 113 third hearing in Senate Education, 2026-05-19
+description: |
+  Senate Education, chaired by the bill's sponsor, Andrew Brenner ([verified] —
+  [meetings](../../catalog/lis-136-sb113-meetings.md)). No witness list was read.
+  It came fourteen months after the second hearing and two weeks after Brenner lost his House
+  primary. No vote followed.
+properties:
+  action_type: hearing
+  action_date: 2026-05-19
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb113-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

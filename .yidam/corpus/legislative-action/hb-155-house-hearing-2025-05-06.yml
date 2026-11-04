@@ -1,0 +1,17 @@
+class: legislative-action
+label: HB 155 first hearing in House Education, 2025-05-06
+description: |
+  House Education, chaired by Sarah Fowler Arthur ([verified] —
+  [meetings](../../catalog/lis-136-hb155-meetings.md)). No witness list was read.
+properties:
+  action_type: hearing
+  action_date: 2025-05-06
+links:
+  - target: ../bill/hb-155-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb155-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

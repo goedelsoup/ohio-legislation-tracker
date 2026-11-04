@@ -1,0 +1,17 @@
+class: legislative-action
+label: SB 113 second hearing in Senate Education, 2025-03-25
+description: |
+  Senate Education, chaired by the bill's sponsor, Andrew Brenner ([verified] —
+  [meetings](../../catalog/lis-136-sb113-meetings.md)). No witness list was read.
+properties:
+  action_type: hearing
+  action_date: 2025-03-25
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb113-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

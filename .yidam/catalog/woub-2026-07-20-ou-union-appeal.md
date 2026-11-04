@@ -1,0 +1,13 @@
+---
+name: "WOUB — Ohio University's appeal of the faculty union vote still before a judge"
+description: Draft.
+type: document
+retrieved: 2026-11-04
+ttl_days: 90
+obtained: false
+location:
+  - kind: url
+    value: https://woub.org/2026/07/20/ohio-university-challenging-faculty-union-still-in-front-judge/
+---
+
+Draft. Not yet read.

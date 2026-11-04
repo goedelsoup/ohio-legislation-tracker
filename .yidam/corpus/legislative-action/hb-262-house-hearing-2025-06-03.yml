@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 262 first hearing, House Community Revitalization, 2025-06-03
+description: |
+  First hearing, chaired by Gary Click: sponsor testimony from Williams and Lear ([verified] — [committee page](../../catalog/ohiohouse-136-hb262-committee.md), [meetings](../../catalog/lis-136-hb262-meetings.md)).
+properties:
+  action_type: hearing
+  action_date: 2025-06-03
+links:
+  - target: ../bill/hb-262-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-community-revitalization-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb262-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

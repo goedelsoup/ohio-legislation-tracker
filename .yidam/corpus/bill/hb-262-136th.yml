@@ -1,0 +1,58 @@
+class: bill
+label: HB 262 (136th GA) — designate Natural Family Month
+description: |
+  House Bill 262 of the 136th General Assembly was introduced
+  [May 13, 2025](../legislative-action/hb-262-introduced-2025-05-13.yml) by Reps.
+  [Beth Lear](../legislator/beth-lear.yml) and [Josh Williams](../legislator/josh-williams.yml),
+  with 26 Republican cosponsors. It was referred to
+  [House Community Revitalization](../committee/house-community-revitalization-136th.yml)
+  the next day ([verified] — [status](../../catalog/ohiohouse-136-hb262-status.md)).
+
+  **What it would do.** It enacts one sentence, RC 5.2541. The weeks from Mother's Day to
+  Father's Day "shall be designated as 'Natural Family Month'" ([verified] —
+  [introduced text](../../catalog/lis-136-hb262-00-in.md)). It does not define "natural
+  family", and it attaches no duty, observance or money to the designation [verified]. The
+  period covers most of June, which is observed as Pride Month [inference]. Opponents who
+  testified included Equality Ohio and Men Having Babies, a group for gay fathers ([verified]
+  that they testified — [committee page](../../catalog/ohiohouse-136-hb262-committee.md)).
+  That the bill is meant as a counter to Pride Month is [inference]; its text does not say
+  so.
+
+  **Hearings.** Four, all chaired by [Gary Click](../legislator/gary-click.yml), a cosponsor
+  ([verified] — [meetings](../../catalog/lis-136-hb262-meetings.md)):
+  - [June 3, 2025](../legislative-action/hb-262-house-hearing-2025-06-03.yml): sponsor
+    testimony.
+  - [June 10, 2025](../legislative-action/hb-262-house-hearing-2025-06-10.yml): thirteen
+    opponent entries.
+  - [September 30, 2025](../legislative-action/hb-262-house-hearing-2025-09-30.yml): six
+    proponents, including the Center for Christian Virtue and Mission America.
+  - [October 14, 2025](../legislative-action/hb-262-house-hearing-2025-10-14.yml): no
+    witnesses.
+  No committee vote is listed in the year since ([verified] — committee page). Why a bill with
+  four hearings, a cosponsor in the chair and 28 Republican sponsors was not reported is
+  [open]. Lear leaves the House in January 2027 after losing a Senate primary
+  (see [her node](../legislator/beth-lear.yml)). The bill dies on December 31, 2026 unless it
+  passes [inference].
+properties:
+  number: HB 262
+  measure_type: bill
+  originating_chamber: house
+  short_title: Designate Natural Family Month
+  introduced: 2025-05-13
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/beth-lear.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb262-status
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb262-status
+  - target: ../issue-area/family-law.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

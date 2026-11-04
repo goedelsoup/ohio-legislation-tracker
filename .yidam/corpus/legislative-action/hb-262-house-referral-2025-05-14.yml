@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 262 referred to House Community Revitalization, 2025-05-14
+description: |
+  Referred to the House Community Revitalization Committee ([verified] — [status](../../catalog/ohiohouse-136-hb262-status.md)).
+properties:
+  action_type: referred
+  action_date: 2025-05-14
+links:
+  - target: ../bill/hb-262-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-community-revitalization-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb262-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

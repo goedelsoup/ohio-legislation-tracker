@@ -1,0 +1,28 @@
+class: candidacy
+label: Beth Lear, 19th Senate District Republican primary, 2026
+description: |
+  Rep. [Beth Lear](../legislator/beth-lear.yml) left her 61st House District seat to run for
+  the 19th Senate District, which [Andrew Brenner](../legislator/andrew-brenner.yml) was
+  leaving. She lost the Republican primary to Ryan Rivers, 17,042 to 18,344 (48.2% to 51.8%)
+  ([verified] —
+  [Secretary of State canvass](../../catalog/ohiosos-2026-05-primary-republican-official.md),
+  [NBC4](../../catalog/nbc4i-2026-05-statehouse-veterans-lose-primary.md)).
+properties:
+  election_date: 2026-05-05
+  contest: primary
+  office: state-senate
+  district: 19
+  result: lost
+  votes: 17042
+  vote_share: 48.2
+links:
+  - target: ../legislator/beth-lear.yml
+    relationship: run-by
+    claim_tag: verified
+    source: ohiosos-2026-05-primary-republican-official
+  - target: ../general-assembly/137th-general-assembly.yml
+    relationship: for-term-in
+    claim_tag: verified
+    source: ohiosos-2026-05-primary-republican-official
+  - target: ../candidacy.ont.yml
+    relationship: instance-of

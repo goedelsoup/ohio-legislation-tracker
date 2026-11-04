@@ -1,0 +1,18 @@
+class: legislative-action
+label: HB 262 introduced in the House, 2025-05-13
+description: |
+  Introduced by Reps. Lear and Williams with 26 cosponsors ([verified] — [status](../../catalog/ohiohouse-136-hb262-status.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-05-13
+links:
+  - target: ../bill/hb-262-136th.yml
+    relationship: acts-on
+  - target: ../legislator/beth-lear.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb262-status
+  - target: ../bill-version/hb-262-as-introduced.yml
+    relationship: produced
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 262 fourth hearing, House Community Revitalization, 2025-10-14
+description: |
+  Fourth hearing, chaired by Gary Click. No witnesses and no vote are listed; it is the last committee activity as of 2026-11-04 ([verified] — [committee page](../../catalog/ohiohouse-136-hb262-committee.md), [meetings](../../catalog/lis-136-hb262-meetings.md)).
+properties:
+  action_type: hearing
+  action_date: 2025-10-14
+links:
+  - target: ../bill/hb-262-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-community-revitalization-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb262-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

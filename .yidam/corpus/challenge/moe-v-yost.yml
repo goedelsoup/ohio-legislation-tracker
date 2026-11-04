@@ -24,12 +24,36 @@ description: |
     prescription ban. Mentel, P.J. concurred. Dorrian, J. concurred in judgment only and
     would have limited relief to the parent-appellants.
 
-  Later events [inference]:
-  - **April 2025:** the Supreme Court of Ohio accepted the state's appeal (case 2025-0472)
-    and stayed the appellate ruling, so the ban remains in force.
-  - **Around March 2026:** oral argument was heard.
+  In the Supreme Court of Ohio, No. 2025-0472:
+  - **April 3, 2025:** the Tenth District denied the State's stay motion. The State
+    appealed and moved for a stay in the Supreme Court the same day
+    ([verified] — [ACLU of Ohio case page](../../catalog/acluohio-moe-v-yost-case-page.md),
+    a party's account).
+  - **April 29, 2025:** the Supreme Court granted the State's emergency motion for a stay
+    pending appeal. Kennedy, C.J., and Fischer and Brunner, JJ. dissented, a 4–3 vote
+    ([verified] — [2025-Ohio-1483](../../catalog/scoohio-2025-ohio-1483.md)). The trial
+    court had never entered the ordered injunction, so the ban has stayed in force
+    throughout ([verified] — [ACLU of Ohio release](../../catalog/acluohio-moe-v-yost-stay-release.md)).
+  - **July 22, 2025:** the Supreme Court accepted the appeal. Brunner, J. dissented in part
+    and would not have accepted it
+    ([verified] — [2025-Ohio-2537](../../catalog/scoohio-2025-ohio-2537.md)).
+  - **October 20, 2025:** the State filed its merit brief. Its two propositions of law
+    answer the Tenth District's two holdings: neither the due course of law clause nor the
+    HCFA creates "a parental right to obtain drug-based 'gender transitions' for a child"
+    ([verified] — [merit brief](../../catalog/ohioag-2025-10-20-hb68-merit-brief.md)).
+  - **March 24, 2026:** oral argument was scheduled
+    ([verified] — [Court News Ohio preview](../../catalog/courtnewsohio-2026-0324-moe-v-yost-preview.md)).
+    That it was heard that day rests on press reports and is [inference].
 
-  Whether the Supreme Court has ruled since mid-2026 is [open]. The suit contests the
+  An earlier draft of this node said the court accepted and stayed the case together in
+  April 2025. The stay was April 29 and the acceptance July 22, three months later.
+
+  Searches on 2026-11-04 found no merits decision. Whether the court has ruled is [open],
+  and the court's public docket renders by script, so it could not be read.
+  Attorney General Yost's reported resignation in June 2026 would change the caption's
+  named appellant [inference]; this is not confirmed from a court source.
+
+  The suit contests the
   enactment of RC 3129.02 specifically, so it carries a `contests` edge to that
   code-change and none to the sports section's. Even a final loss for the state would leave
   the surgery ban, which is not challenged, and the ODH surgery rule in force [inference].

@@ -1,0 +1,9 @@
+format_version: 1
+phase: rice-v-schell-docket
+type: Investigation
+input:
+  commit: e9f27a043e093cc9e0646c9eccdbdb3055239f3e
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 55196eb600e11525e017fcb65eb223756b19e103316c1109b49e011a335e334c
+  kuten: inquiry
+  kuten_revision: 2

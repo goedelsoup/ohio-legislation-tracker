@@ -1,5 +1,5 @@
 ---
-name: Freeman Mathis & Gary, Judicial overreach or constitutional right: Ohio case spotlights judicial power versus regulatory power
+name: "Freeman Mathis & Gary, Judicial overreach or constitutional right — Ohio case spotlights judicial power versus regulatory power"
 description: Draft.
 type: document
 retrieved: 2026-11-04

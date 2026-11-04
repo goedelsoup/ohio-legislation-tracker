@@ -1,0 +1,42 @@
+class: code-change
+label: HB 96 (136th) enacts RC 3375.47 (wholly vetoed)
+description: |
+  As passed by both houses, HB 96 enacted RC 3375.47, which requires public libraries to
+  place material "related to sexual orientation or gender identity or expression" out of
+  the primary view of minors ([verified] —
+  [enrolled text, p. 1307](../../catalog/lis-136-hb96-07-en.md)). Item 67 of the
+  [line-item veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml) struck the
+  whole section, so the change never took effect ([verified] —
+  [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md);
+  [lookup](../../catalog/orc-3375-47.md)).
+
+  **Override status.** On July 21, 2025 the House overrode item 66 only and left item 67
+  "pending" ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  - That week Speaker Huffman named the library item as one he was considering, and
+    Rep. [Gary Click](../legislator/gary-click.yml) called it the most important
+    ([verified] — [OCJ](../../catalog/ocj-2025-07-24-other-veto-overrides.md)).
+  - In January 2026 Click said "I continue to remain hopeful for an override", and leaders
+    had not confirmed a vote ([verified] —
+    [NBC4](../../catalog/nbc4-2026-01-lgbtq-library-override-push.md)).
+  - No override of item 67 has been found as of November 4, 2026; the section is still
+    absent from the code ([verified] — [lookup](../../catalog/orc-3375-47.md)).
+  - Lawmakers have until the end of 2026 to act ([verified] that OCJ so reports —
+    [OCJ](../../catalog/ocj-2025-07-24-other-veto-overrides.md)). An override needs
+    three-fifths of each house ([verified] —
+    [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)).
+  - The lame-duck session is therefore the last window for this General Assembly, and the
+    last with the supermajority the 2026 election likely broke (see the
+    [137th General Assembly](../general-assembly/137th-general-assembly.yml)) [inference].
+  - The Senate laid the remaining items on the table on October 1, 2025 ([verified] — see
+    [the Senate override](../legislative-action/hb-96-senate-override-2025-10-01.yml)), so
+    an override would first need the Senate to take item 67 from the table [inference].
+    Whether it will is [open].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-96-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-3375-47.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

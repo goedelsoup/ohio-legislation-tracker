@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 6v / 6i / 2o | 97 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 79 |
 | [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 3v / 0i / 1o | 49 |
-| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 61 |
+| [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 64 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 78 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 8 | 4v / 1i / 0o | 63 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 38 |
@@ -84,6 +84,7 @@ Sorted by: kind, then alphabetically.
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | 19 |
 | [hb-96-enrolled-enacts-123-30.yml](code-change/hb-96-enrolled-enacts-123-30.yml) | code-change | HB 96 (136th) enacts RC 123.30 | 3 | 3v / 0i / 0o | 21 |
+| [hb-96-enrolled-enacts-3375-47.yml](code-change/hb-96-enrolled-enacts-3375-47.yml) | code-change | HB 96 (136th) enacts RC 3375.47 (wholly vetoed) | 3 | 9v / 2i / 1o | 42 |
 | [hb-96-enrolled-enacts-9-05.yml](code-change/hb-96-enrolled-enacts-9-05.yml) | code-change | HB 96 (136th) enacts RC 9.05 | 3 | 2v / 0i / 0o | 19 |
 | [sb-1-enrolled-amends-3335-02.yml](code-change/sb-1-enrolled-amends-3335-02.yml) | code-change | SB 1 As Enrolled amends RC 3335.02 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-3335-09.yml](code-change/sb-1-enrolled-amends-3335-09.yml) | code-change | SB 1 As Enrolled amends RC 3335.09 | 3 | 2v / 0i / 0o | 15 |
@@ -167,6 +168,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3361-01.yml](code-section/rc-3361-01.yml) | code-section | RC 3361.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3362-01.yml](code-section/rc-3362-01.yml) | code-section | RC 3362.01 — Appointment of trustees - term | 2 | 1v / 0i / 0o | 15 |
 | [rc-3364-01.yml](code-section/rc-3364-01.yml) | code-section | RC 3364.01 — University of Toledo - board of trustees | 2 | 1v / 0i / 0o | 15 |
+| [rc-3375-47.yml](code-section/rc-3375-47.yml) | code-section | RC 3375.47 — Library placement of sexual-orientation and gender-identity material (vetoed; never codified) | 2 | 6v / 1i / 0o | 36 |
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 1v / 2i / 0o | 19 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 16 |
@@ -225,7 +227,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-introduced-2026-02-12.yml](legislative-action/hb-698-introduced-2026-02-12.yml) | legislative-action | HB 698 introduced in the House, 2026-02-12 | 4 | 1v / 0i / 0o | 16 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | 22 |
 | [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 4v / 1i / 0o | 34 |
-| [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 3 | 6v / 2i / 0o | 58 |
+| [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 4 | 6v / 2i / 0o | 61 |
 | [hb-96-senate-override-2025-10-01.yml](legislative-action/hb-96-senate-override-2025-10-01.yml) | legislative-action | HB 96 item 66 overridden by the Senate, 2025-10-01 | 2 | 5v / 3i / 0o | 42 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | 15 |
 | [sb-1-house-committee-report-2025-03-19.yml](legislative-action/sb-1-house-committee-report-2025-03-19.yml) | legislative-action | SB 1 reported by House Workforce and Higher Education, 2025-03-19 | 4 | 3v / 0i / 0o | 30 |
@@ -243,7 +245,7 @@ Sorted by: kind, then alphabetically.
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 2 | 2v / 0i / 1o | 19 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 4 | 4v / 1i / 0o | 25 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |
-| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 4 | 4v / 2i / 0o | 33 |
+| [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 4 | 5v / 2i / 0o | 39 |
 | [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 4 | 3v / 1i / 0o | 29 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 5v / 1i / 0o | 27 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 31 |

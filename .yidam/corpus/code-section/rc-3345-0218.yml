@@ -10,8 +10,12 @@ properties:
 links:
   - target: ../code-section/rc-3345-0217.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0218-2025-06-27
   - target: ../code-section/rc-3345-0219.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3345-0218-2025-06-27
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../code-section.ont.yml

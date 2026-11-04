@@ -10,6 +10,8 @@ properties:
 links:
   - target: ../code-section/rc-4117-14.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-4117-15-2025-06-27
   - target: ../issue-area/labor-relations.yml
     relationship: concerns
   - target: ../code-section.ont.yml

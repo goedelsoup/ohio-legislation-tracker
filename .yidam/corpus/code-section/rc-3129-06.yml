@@ -14,6 +14,8 @@ properties:
 links:
   - target: ../code-section/rc-3129-04.yml
     relationship: cross-references
+    claim_tag: verified
+    source: orc-3129-06
   - target: ../issue-area/health-care.yml
     relationship: concerns
   - target: ../code-section.ont.yml

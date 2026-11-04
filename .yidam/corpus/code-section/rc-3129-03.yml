@@ -14,8 +14,6 @@ properties:
   heading: Mental health care
   current_as_of: 2024-04-24
 links:
-  - target: ../code-section/rc-3129-01.yml
-    relationship: cross-references
   - target: ../issue-area/health-care.yml
     relationship: concerns
   - target: ../code-section.ont.yml

@@ -38,6 +38,7 @@ Sorted by: type, then slug.
 | [lis-135-hb8-05-en.md](lis-135-hb8-05-en.md) | document | Sub. HB 8 (135th GA), As Enrolled — enacts RC 3313.473 (parental-involvement policy, incl. notice of a student's request to identify as another gender) and 3313.6030 (released time). | yes | 1 | 4 | 0 |
 | [lis-135-journal-h-2023-01-03.md](lis-135-journal-h-2023-01-03.md) | document | The House Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-h-2024-01-10.md](lis-135-journal-h-2024-01-10.md) | document | The House Journal for January 10, 2024 — prints Governor DeWine's HB 68 veto message and records the House override. | yes | 1 | 2 | 0 |
+| [lis-135-journal-h-2024-06-26.md](lis-135-journal-h-2024-06-26.md) | document | The Ohio House's official journal for Wednesday, June 26, 2024 (pp. ~1790–1835), recording the floor amendment that put the Protect All Students Act into SB 104. | yes | 1 | 4 | 0 |
 | [lis-135-journal-h-2024-12-30.md](lis-135-journal-h-2024-12-30.md) | document | The House Journal for December 30, 2024, the 207th and last day of the 135th General Assembly. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-01-03.md](lis-135-journal-s-2023-01-03.md) | document | The Senate Journal for the first day of the 135th General Assembly, January 3, 2023. | yes | 1 | 1 | 0 |
 | [lis-135-journal-s-2023-12-13.md](lis-135-journal-s-2023-12-13.md) | document | The Senate Journal for December 13, 2023 — HB 68's committee report and Senate passage. | yes | 1 | 2 | 0 |

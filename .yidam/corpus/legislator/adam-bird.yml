@@ -1,0 +1,20 @@
+class: legislator
+label: Rep. Adam Bird
+description: |
+  Ohio House member in the 135th General Assembly. On June 26, 2024 he offered floor
+  amendment 2621 to SB 104. It added the Protect All Students Act, the single-sex
+  bathroom rules now at RC [3319.90](../code-section/rc-3319-90.yml) and
+  [3345.90](../code-section/rc-3345-90.yml). The House adopted it 59–32
+  ([verified] — [House Journal](../../catalog/lis-135-journal-h-2024-06-26.md)). See
+  [the amendment](../legislative-action/sb-104-house-amendment-2621-2024-06-26.yml).
+
+  His party and district are not in the journal, and his member page could not be fetched
+  (HTTP 500), so neither is recorded here [open]. He voted against tabling his amendment,
+  for it and for passage ([verified] — same).
+properties:
+  chamber: house
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

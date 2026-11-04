@@ -1,0 +1,18 @@
+class: legislative-action
+label: SB 113 referred to Senate Education, 2025-02-26
+description: |
+  Referred to the Senate Education Committee, which its sponsor chairs ([verified] —
+  [status](../../catalog/ohiosenate-136-sb113-status.md)). It is the last action on the status
+  page as of 2026-11-04.
+properties:
+  action_type: referred
+  action_date: 2025-02-26
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiosenate-136-sb113-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

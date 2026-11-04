@@ -1,0 +1,42 @@
+class: bill
+label: HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools
+description: |
+  House Bill 155 of the 136th General Assembly was introduced
+  [March 6, 2025](../legislative-action/hb-155-introduced-2025-03-06.yml) by Reps. Beth Lear
+  (HD 61) and [Josh Williams](../legislator/josh-williams.yml), with cosponsors including
+  [Gary Click](../legislator/gary-click.yml). It was referred to
+  [House Education](../committee/house-education-136th.yml) on
+  [March 19](../legislative-action/hb-155-house-referral-2025-03-19.yml) and heard on
+  [May 6](../legislative-action/hb-155-house-hearing-2025-05-06.yml) and
+  [May 20, 2025](../legislative-action/hb-155-house-hearing-2025-05-20.yml). No later action is
+  listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiohouse-136-hb155-status.md),
+  [meetings](../../catalog/lis-136-hb155-meetings.md)).
+
+  It is the House twin of [SB 113](sb-113-136th.yml): the long titles match word for word
+  ([verified] — [HB 155 record](../../catalog/lis-136-hb155-api-record.md),
+  [SB 113 record](../../catalog/lis-136-sb113-api-record.md)). Its text was not read, so that
+  the bodies match is [inference]. The analysis is carried on SB 113.
+properties:
+  number: HB 155
+  measure_type: bill
+  originating_chamber: house
+  short_title: Prohibit diversity, equity, and inclusion in public schools
+  introduced: 2025-03-06
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiohouse-136-hb155-status
+  - target: sb-113-136th.yml
+    relationship: companion-of
+    claim_tag: verified
+    source: lis-136-sb113-api-record
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

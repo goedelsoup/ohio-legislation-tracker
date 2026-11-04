@@ -1,0 +1,58 @@
+class: bill
+label: SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools
+description: |
+  Senate Bill 113 of the 136th General Assembly was introduced
+  [February 25, 2025](../legislative-action/sb-113-introduced-2025-02-25.yml) by Sen.
+  [Andrew Brenner](../legislator/andrew-brenner.yml), with cosponsors including
+  [Jerry Cirino](../legislator/jerry-cirino.yml). It was referred the next day to
+  [Senate Education](../committee/senate-education-136th.yml), which Brenner chairs, and
+  heard on [March 4](../legislative-action/sb-113-senate-hearing-2025-03-04.yml) and
+  [March 25, 2025](../legislative-action/sb-113-senate-hearing-2025-03-25.yml) and
+  [May 19, 2026](../legislative-action/sb-113-senate-hearing-2026-05-19.yml). No later action
+  is listed as of November 4, 2026 ([verified] —
+  [status](../../catalog/ohiosenate-136-sb113-status.md),
+  [meetings](../../catalog/lis-136-sb113-meetings.md)).
+
+  **What it would do.** It carries SB 1's DEI ban down to K-12. A new RC 3313.475 would have
+  every district, community school, STEM school and college-preparatory boarding school
+  adopt, within ninety days, a policy barring DEI training, DEI offices old and new, DEI in
+  job descriptions, consultants who promote admissions or hiring on the basis of race, sex,
+  sexual orientation or gender identity, and renamed substitutes. Students, parents and
+  employees could complain to the board, which must hold a hearing ([verified] —
+  [introduced text](../../catalog/lis-136-sb113-00-in.md); see
+  [the version](../bill-version/sb-113-as-introduced.yml)).
+
+  The anti-renaming clause in (A)(6) mirrors RC
+  [3345.0217](../code-section/rc-3345-0217.yml)(B)(1) for universities, which led them to close
+  [24 identity centers and offices](../impact/sb-1-dei-offices-closed.yml) [inference]. Unlike
+  SB 1, it ties no state money to compliance and gives no private action [verified].
+
+  **Why it has not moved.** Brenner chairs the committee that holds it, and in twenty months
+  he has not called a vote on his own bill. That is read off the record, and why is [open]. The House twin,
+  [HB 155](hb-155-136th.yml), has not moved since May 2025. Both sponsors leave in January
+  2027: Brenner lost the HD 61 primary and HB 155's Beth Lear lost the SD 19 primary ([verified]
+  — see [Brenner](../legislator/andrew-brenner.yml)). Both bills die on December 31, 2026
+  unless they pass [inference].
+properties:
+  number: SB 113
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Prohibit diversity, equity, and inclusion in public schools
+  introduced: 2025-02-25
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: ohiosenate-136-sb113-status
+  - target: hb-155-136th.yml
+    relationship: companion-of
+    claim_tag: verified
+    source: lis-136-hb155-api-record
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

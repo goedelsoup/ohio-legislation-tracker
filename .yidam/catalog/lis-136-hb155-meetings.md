@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 155 of the 136th GA"
-description: Draft.
+description: "LIS committee-meeting list for HB 155: House Education meetings May 6 and May 20, 2025, chaired by Sarah Fowler Arthur."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb155/meetings/
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 155 (136th GA), read 2026-11-04. House Education, chair Sarah Fowler Arthur, neither canceled: 2025-05-06; 2025-05-20. No later meeting is listed.

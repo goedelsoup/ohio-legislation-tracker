@@ -1,10 +1,9 @@
 ---
 name: "Ohio House, HB 155 (136th GA) status"
-description: Draft.
+description: "Ohio House status page for HB 155: introduced 3/6/2025, referred to House Education 3/19/2025, no later action. Sponsors Lear (HD61) and Williams (HD44)."
 type: document
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://ohiohouse.gov/legislation/136/hb155/status
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio House status history for H.B. 155, read 2026-11-04:
+- 3/6/2025: Introduced.
+- 3/19/2025: Referred to the Education committee.
+
+No later action is listed. The primary sponsors are Beth Lear (District 61, R) and Josh Williams (District 44, R); the cosponsors are Gary Click, Jennifer Gross, Thomas Hall, Riordan T. McClain, Diane Mullins and Heidi Workman.

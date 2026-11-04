@@ -1,0 +1,12 @@
+class: bill-version
+label: HB 485 (136th GA) As Passed by the House
+description: |
+  The current version, passed November 19, 2025 ([verified] — [source](../../catalog/lis-136-hb485-02-ph.md)).
+properties:
+  version_label: As Passed by the House
+  version_date: 2025-11-19
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

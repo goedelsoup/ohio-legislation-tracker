@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 485 second hearing in House Education, 2025-10-28
+description: |
+  Chaired by Sarah Fowler Arthur ([verified] — [meetings](../../catalog/lis-136-hb485-meetings.md)). Former Rep. Jena Powell testified as a proponent ([verified] — [committee record](../../catalog/ohiohouse-136-hb485-committee.md)).
+properties:
+  action_type: hearing
+  action_date: 2025-10-28
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb485-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

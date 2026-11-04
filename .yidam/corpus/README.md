@@ -28,6 +28,7 @@ Sorted by: kind, then alphabetically.
 | [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 58 |
 | [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 2v / 1i / 0o | 67 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 55 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 65 |
 | [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 1v / 1i / 0o | 44 |
@@ -54,6 +55,9 @@ Sorted by: kind, then alphabetically.
 | [hb-262-as-introduced.yml](bill-version/hb-262-as-introduced.yml) | bill-version | HB 262 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
+| [hb-485-as-introduced.yml](bill-version/hb-485-as-introduced.yml) | bill-version | HB 485 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 12 |
+| [hb-485-as-passed-by-house.yml](bill-version/hb-485-as-passed-by-house.yml) | bill-version | HB 485 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 12 |
+| [hb-485-as-reported-by-house-committee.yml](bill-version/hb-485-as-reported-by-house-committee.yml) | bill-version | HB 485 (136th GA) As Reported by the House Education Committee | 2 | 1v / 0i / 0o | — | 12 |
 | [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | — | 23 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | — | 20 |
 | [hb-68-as-introduced.yml](bill-version/hb-68-as-introduced.yml) | bill-version | HB 68 (135th GA), As Introduced | 2 | 1v / 0i / 0o | — | 22 |
@@ -295,6 +299,17 @@ Sorted by: kind, then alphabetically.
 | [hb-300-introduced-2025-05-21.yml](legislative-action/hb-300-introduced-2025-05-21.yml) | legislative-action | HB 300 introduced in the House, 2025-05-21 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [hb-485-house-committee-report-2025-11-18.yml](legislative-action/hb-485-house-committee-report-2025-11-18.yml) | legislative-action | HB 485 reported by House Education, 2025-11-18 | 11 | 1v / 0i / 0o | 8v / 0i / 0o | 51 |
+| [hb-485-house-hearing-2025-10-07.yml](legislative-action/hb-485-house-hearing-2025-10-07.yml) | legislative-action | HB 485 first hearing in House Education, 2025-10-07 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-house-hearing-2025-10-28.yml](legislative-action/hb-485-house-hearing-2025-10-28.yml) | legislative-action | HB 485 second hearing in House Education, 2025-10-28 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-house-hearing-2025-11-13.yml](legislative-action/hb-485-house-hearing-2025-11-13.yml) | legislative-action | HB 485 third hearing in House Education, 2025-11-13 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-house-hearing-2025-11-18.yml](legislative-action/hb-485-house-hearing-2025-11-18.yml) | legislative-action | HB 485 fourth hearing in House Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-house-passage-2025-11-19.yml](legislative-action/hb-485-house-passage-2025-11-19.yml) | legislative-action | HB 485 passed by the House, 2025-11-19 | 17 | 1v / 0i / 0o | 14v / 0i / 0o | 74 |
+| [hb-485-house-referral-2025-10-01.yml](legislative-action/hb-485-house-referral-2025-10-01.yml) | legislative-action | HB 485 referred to House Education, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-introduced-2025-09-29.yml](legislative-action/hb-485-introduced-2025-09-29.yml) | legislative-action | HB 485 introduced in the House, 2025-09-29 | 3 | 1v / 0i / 0o | — | 14 |
+| [hb-485-senate-hearing-2026-03-10.yml](legislative-action/hb-485-senate-hearing-2026-03-10.yml) | legislative-action | HB 485 first hearing in Senate Education, 2026-03-10 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-senate-hearing-2026-03-24.yml](legislative-action/hb-485-senate-hearing-2026-03-24.yml) | legislative-action | HB 485 second hearing in Senate Education, 2026-03-24 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [hb-485-senate-referral-2026-02-11.yml](legislative-action/hb-485-senate-referral-2026-02-11.yml) | legislative-action | HB 485 referred to Senate Education, 2026-02-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-583-introduced-2025-11-10.yml](legislative-action/hb-583-introduced-2025-11-10.yml) | legislative-action | HB 583 introduced in the House, 2025-11-10 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-6-house-committee-report-2023-05-10.yml](legislative-action/hb-6-house-committee-report-2023-05-10.yml) | legislative-action | HB 6 reported by House Higher Education, 2023-05-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 25 |
@@ -386,6 +401,7 @@ Sorted by: kind, then alphabetically.
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 26 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 3v / 0i / 0o | 29 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 6 | 11v / 3i / 1o | 5v / 0i / 0o | 70 |
+| [melanie-miller.yml](legislator/melanie-miller.yml) | legislator | Rep. Melanie Miller | 2 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [nickie-antonio.yml](legislator/nickie-antonio.yml) | legislator | Sen. Nickie J. Antonio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 5 | 5v / 1i / 1o | 4v / 0i / 0o | 43 |
 | [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |

@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 485 referred to Senate Education, 2026-02-11
+description: |
+  Introduced in the Senate 11/25/2025 and referred to Senate Education eleven weeks later ([verified] — [status](../../catalog/ohiohouse-136-hb485-status.md)).
+properties:
+  action_type: referred
+  action_date: 2026-02-11
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: ohiohouse-136-hb485-status
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

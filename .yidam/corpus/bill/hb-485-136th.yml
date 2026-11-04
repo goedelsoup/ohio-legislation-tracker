@@ -1,0 +1,55 @@
+class: bill
+label: HB 485 (136th GA) — the Baby Olivia Act
+description: |
+  Would enact RC 3313.6034, requiring human growth and development instruction in grades 5
+  through 12 of public schools ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). The instruction must
+  include a high-definition ultrasound video of at least three minutes and the "meet baby
+  Olivia video developed by live action" or a similar one. Parents may review the materials,
+  and a parent's written request excuses a student. The Department of Education and
+  Workforce must audit each district every year and publish its findings within 120 days.
+  It also amends 3301.0718, 3302.07, 3314.03, 3326.11 and 3328.24, carrying the duty to
+  community, STEM and college-preparatory boarding schools ([verified] —
+  [LIS record](../../catalog/lis-136-hb485-api-record.md)); none of those sections is
+  seeded, and the 3301.0718 and 3302.07 amendments were not read.
+
+  Sponsor [Melanie Miller](../legislator/melanie-miller.yml) has 34 cosponsors (same
+  record).
+
+  **Lifecycle** ([verified] — [status](../../catalog/ohiohouse-136-hb485-status.md),
+  [meetings](../../catalog/lis-136-hb485-meetings.md)):
+  - **House:** introduced 9/29/2025 and referred to Education 10/1. Four hearings under chair
+    [Sarah Fowler Arthur](../legislator/sarah-fowler-arthur.yml), the last on 11/18, when the
+    committee [reported it 8–4](../legislative-action/hb-485-house-committee-report-2025-11-18.yml).
+    The House [passed it 59–27](../legislative-action/hb-485-house-passage-2025-11-19.yml)
+    the next day.
+  - **Senate:** introduced 11/25/2025, referred to Education on 2/11/2026, and heard on 3/10
+    and 3/24 under chair [Andrew Brenner](../legislator/andrew-brenner.yml). Nothing since.
+  Former Rep. [Jena Powell](../legislator/jena-powell.yml) testified as a proponent in House
+  Education on 10/28/2025 ([verified] —
+  [committee record](../../catalog/ohiohouse-136-hb485-committee.md)).
+
+  **Against the existing code.** The parental opt-out mirrors HB 8's
+  [RC 3313.473](../code-section/rc-3313-473.yml), which already lets a parent excuse a child
+  from instruction with sexuality content. HB 485 adds a mandatory curriculum to which that
+  style of opt-out attaches, rather than a notice regime [inference]. Unless the Senate acts,
+  the bill dies with the General Assembly on December 31, 2026 [inference].
+properties:
+  number: HB 485
+  measure_type: bill
+  originating_chamber: house
+  short_title: Enact the Baby Olivia Act
+  introduced: 2025-09-29
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/melanie-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-hb485-api-record
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

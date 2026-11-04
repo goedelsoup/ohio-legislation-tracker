@@ -1,0 +1,16 @@
+class: legislative-action
+label: HB 485 fourth hearing in House Education, 2025-11-18
+description: |
+  Chaired by Sarah Fowler Arthur ([verified] — [meetings](../../catalog/lis-136-hb485-meetings.md)).
+properties:
+  action_type: hearing
+  action_date: 2025-11-18
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb485-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

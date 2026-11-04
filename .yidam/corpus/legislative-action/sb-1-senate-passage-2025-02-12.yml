@@ -1,9 +1,23 @@
 class: legislative-action
 label: SB 1 passed by the Senate, 2025-02-12
 description: |
-  Passed by the Senate, 21–11, the day it was reported ([verified] —
-  [status](../../catalog/ohiohouse-136-sb1-status.md),
-  [votes](../../catalog/ohiohouse-136-sb1-votes.md)).
+  Passed by the Senate 21–11 on third consideration, the day it was reported ([verified] —
+  [status](../../catalog/ohiohouse-136-sb1-status.md), [journal](../../catalog/lis-136-journal-s-2025-02-12.md)).
+
+  Six floor amendments were moved, and every one was tabled on Senator Reineke's motion
+  ([verified] — [journal](../../catalog/lis-136-journal-s-2025-02-12.md)):
+  - **DeMora (21–11):** strike the 4117.14 and 4117.15 faculty-impasse amendments and
+    3345.452, .453, .455 and .456.
+  - **Weinstein (23–9):** narrow "indoctrinate any social, political, or religious point of
+    view" to matters lacking "disciplinary expert consensus".
+  - **Smith (23–9):** hand the 3345.382 civics course to the chancellor and strip its
+    prescribed content.
+  - **Ingram's three amendments (23–9 each):** a legal-compliance, licensure, accreditation
+    and grant exception to the DEI-training ban; deleting the 3345.0217 ban on renamed DEI
+    offices; and deleting the ban on new DEI scholarships.
+
+  The House later wrote an accreditation, licensure and legal-compliance exception of its own,
+  so part of Ingram's first amendment survived in another form [inference].
 properties:
   action_type: passed
   action_date: 2025-02-12

@@ -1,7 +1,7 @@
 class: official
-label: Dave Yost, Attorney General of Ohio (to June 2026)
+label: Dave Yost, Attorney General of Ohio (to June 7, 2026)
 description: |
-  Ohio Attorney General until June 2026, and the named defendant in
+  Ohio Attorney General until June 7, 2026, and the named defendant in
   [Moe v. Yost](../challenge/moe-v-yost.yml) with the State Medical Board and the State
   ([verified] — [2025-Ohio-914](../../catalog/moe-v-yost-2025-ohio-914.md) ¶2). His office
   sought to narrow the trial court's HB 68 order in April 2024 ([verified] —
@@ -11,9 +11,13 @@ description: |
 
   He resigned to join the Alliance Defending Freedom, and [Andy Wilson](andy-wilson.yml)
   began serving on June 8, 2026 ([verified] —
-  [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). The day his
-  resignation took effect is not stated there. Secondary reports say June 7. So
-  `left_office` is held at month precision [open].
+  [AG release](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). He announced the
+  resignation on May 7, 2026, "effective June 7th" ([verified] —
+  [Cleveland 19](../../catalog/cleveland19-2026-05-07-yost-resigns.md)), so `left_office` is
+  that date. The report does not say whether June 7 was his last day or his first day out.
+  Either way he was gone by June 8, when Wilson began serving [inference]. The interval is
+  half-open, so the two tenures do not overlap. That leaves June 7 itself without a holder
+  only if the resignation took effect at the start of that day [inference].
 
   He was sworn in as Ohio's 51st attorney general on January 14, 2019 ([verified] —
   [AG newsletter, Feb. 2019](../../catalog/ohioag-2019-02-introducing-yost.md)). That is the
@@ -23,7 +27,7 @@ description: |
   ([verified] — [Wikipedia](../../catalog/wikipedia-mike-dewine.md)).
 properties:
   took_office: 2019-01-14
-  left_office: 2026-06
+  left_office: 2026-06-07
 links:
   - target: ../organization/ohio-attorney-general.yml
     relationship: holds

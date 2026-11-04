@@ -1,0 +1,44 @@
+class: legislative-action
+label: HB 96 line-item vetoes by Governor DeWine, 2025-06-30
+description: |
+  Governor Mike DeWine signed Am. Sub. HB 96 and objected to 67 items of it, by a statement
+  of reasons dated June 30, 2025 ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  The House received the statement on July 1, 2025 ([verified] —
+  [House Journal, July 1](../../catalog/lis-136-journal-h-2025-07-01.md)).
+
+  **No seeded section was touched.** None of the 67 items strikes text in RC 3333.045,
+  3345.029, 3345.0216, 3345.0217, 3345.382, 3345.451, 3345.453 or 3345.591, nor any HB 68
+  section ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  So the action carries no `vetoes` edge: this corpus has no code-change for the provisions
+  it struck.
+
+  **Item 8 reaches SB 1 all the same.**
+  - [SECTION 381.250(B)(1)(c)](../../catalog/lis-136-hb96-07-en.md), an uncodified
+    appropriation section, set aside $75 million of FY2027 State Share of Instruction
+    (SSI). No state university could receive any of it unless the House and Senate standing
+    committees on higher education determined that it had fully complied with eight SB 1
+    sections for the previous fiscal year [verified].
+  - The veto deleted every reference to the committees, the reports to their chairs and the
+    March 31, 2026 determination and Controlling Board release. The Governor's reason was
+    that legislative determination violates the separation of powers, and that "the Ohio
+    Department of Higher Education is well positioned to determine compliance" ([verified] —
+    [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  - Item 8 was not overridden (see the
+    [Senate override](hb-96-senate-override-2025-10-01.yml)). The surviving text still bars
+    payment to a university that has not "fully complied", and still has the Chancellor
+    reduce payments to any university "determined noncompliant". It names no one to make
+    the determination, which leaves it to the Chancellor and ODHE [inference].
+
+  Other items include item 67, which struck the public-library restrictions in RC 3375.47,
+  and item 66, which struck school-district property-tax levy restrictions and was the only
+  item overridden. The action carries no `taken-by` edge, because the executive is not a
+  class in this corpus.
+properties:
+  action_type: line-item-vetoed
+  action_date: 2025-06-30
+  journal_ref: House Journal 2025-07-21, pp. 1028–1089
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

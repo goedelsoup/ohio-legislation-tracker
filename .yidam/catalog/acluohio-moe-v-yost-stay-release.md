@@ -1,8 +1,8 @@
 ---
 name: ACLU of Ohio — press release on the Supreme Court's stay in Moe v. Yost
-description: Draft.
+description: ACLU of Ohio press release of April 29, 2025 on the Supreme Court of Ohio's stay in Moe v. Yost.
 type: document
-obtained: false
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: url
@@ -15,4 +15,14 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The plaintiffs' counsel's press release. It is a party's account, used only for what the
+court record does not state. Read on retrieval. It states:
+- The Tenth District denied the state's stay motion on April 3, 2025.
+- The state then moved in the Supreme Court.
+- The Franklin County Common Pleas court never entered the injunction the Tenth District
+  ordered, so "the ban ... has remained in effect".
+- It quotes Legal Director Freda Levenson.
+
+## What it does not establish
+
+The court's own wording, which is in 2025-Ohio-1483.

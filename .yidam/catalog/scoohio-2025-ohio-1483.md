@@ -1,8 +1,8 @@
 ---
 name: Supreme Court of Ohio case announcements, 2025-Ohio-1483
-description: Draft.
+description: Supreme Court of Ohio case announcements of April 29, 2025 — includes the stay order in Moe v. Yost (2025-0472).
 type: document
-obtained: false
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: url
@@ -15,4 +15,18 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Supreme Court of Ohio's case announcements for April 29, 2025, published by the Reporter
+of Decisions as 2025-Ohio-1483. Read on retrieval from the PDF via `pdftotext -layout`. The
+Moe v. Yost entry, verbatim:
+
+> 2025-0472. Moe v. Yost.
+> Franklin App. No. 24AP-483, 2025-Ohio-914. On appellants' emergency motion for stay
+> pending appeal. Motion granted.
+> Kennedy, C.J., and Fischer and Brunner, JJ., dissent.
+
+So the stay was granted over three dissents, a 4–3 vote of the seven-member court.
+
+## What it does not establish
+
+The terms of the stay beyond "granted", and the dissenters' reasons. No opinion accompanies
+the entry.

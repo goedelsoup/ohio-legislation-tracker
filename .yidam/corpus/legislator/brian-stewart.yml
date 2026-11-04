@@ -4,8 +4,10 @@ description: |
   Republican member of the Ohio House from the 12th District, and primary sponsor of HB 96,
   the 136th GA's operating budget ([verified] — [HB 96 page](../../catalog/ohiohouse-136-hb96.md)).
   He was one of the House's three conference managers on it ([verified] —
-  [status](../../catalog/ohiohouse-136-hb96-status.md)). He chaired House Finance
-  [inference], which is not seeded. He sits on House Judiciary as of November 4, 2026
+  [status](../../catalog/ohiohouse-136-hb96-status.md)). He chairs
+  [House Finance](../committee/house-finance-136th.yml) as of November 4, 2026 ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-finance.md)); an earlier draft held this only
+  as an inference. He sits on House Judiciary as of November 4, 2026
   ([verified] — [roster](../../catalog/ohiohouse-136-cmte-judiciary.md)).
 
   In the 135th General Assembly he was one of HB 68's cosponsors, listed among the
@@ -20,6 +22,10 @@ links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: serves-in
   - target: ../committee/house-judiciary-136th.yml
+    relationship: member-of
+  - target: ../committee/house-finance-136th.yml
+    relationship: chairs
+  - target: ../committee/house-finance-136th.yml
     relationship: member-of
   - target: ../legislator.ont.yml
     relationship: instance-of

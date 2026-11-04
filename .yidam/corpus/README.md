@@ -228,7 +228,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-low-enrollment-programs-eliminated.yml](impact/sb-1-low-enrollment-programs-eliminated.yml) | impact | Ohio public colleges and universities eliminate low-enrollment undergraduate programs under SB 1 | 3 | 7v / 4i / 3o | 1v / 0i / 0o | 64 |
 | [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 6v / 2i / 1o | 2v / 0i / 0o | 47 |
 | [sb-1-public-course-syllabi.yml](impact/sb-1-public-course-syllabi.yml) | impact | Students and the public can read every undergraduate syllabus at Ohio's public colleges before enrolling | 3 | 6v / 3i / 2o | 1v / 0i / 0o | 59 |
-| [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 7v / 3i / 2o | 2v / 0i / 0o | 50 |
+| [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 8v / 4i / 2o | 2v / 0i / 0o | 61 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 0v / 1i / 0o | 39 |
 | [civil-rights.yml](issue-area/civil-rights.yml) | issue-area | Civil Rights and State Recognition | 3 | 2v / 1i / 0o | — | 18 |
 | [criminal-law.yml](issue-area/criminal-law.yml) | issue-area | Criminal Law | 3 | 1v / 1i / 0o | — | 16 |

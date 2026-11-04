@@ -293,7 +293,7 @@ Sorted by: kind, then alphabetically.
 | [josh-williams.yml](legislator/josh-williams.yml) | legislator | Rep. Josh Williams | 7 | 10v / 3i / 0o | 62 |
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 3 | 2v / 0i / 0o | 19 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 4 | 3v / 0i / 0o | 23 |
-| [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 5 | 8v / 0i / 0o | 38 |
+| [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 5 | 10v / 3i / 1o | 55 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 4 | 3v / 1i / 0o | 25 |
 | [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 2 | 3v / 0i / 0o | 18 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 4 | 2v / 0i / 0o | 22 |

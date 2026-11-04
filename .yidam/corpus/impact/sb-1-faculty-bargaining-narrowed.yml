@@ -12,7 +12,7 @@ description: |
     ([verified] — [RC 3345.456](../../catalog/orc-3345-456-2025-06-27.md)).
 
   **The first case.** Ohio University's faculty union, about 795 eligible faculty certified
-  by SERB in May 2025, is bargaining a first contract under these rules. Members say they
+  by [SERB](../organization/state-employment-relations-board.yml) in May 2025, is bargaining a first contract under these rules. Members say they
   cannot bargain:
   - tenure or post-tenure review;
   - clauses relocating tenured faculty when departments close, like the one Wright State's
@@ -42,8 +42,6 @@ links:
     relationship: arises-from
   - target: ../code-change/sb-1-enrolled-enacts-3345-456.yml
     relationship: arises-from
-  - target: ../organization/state-employment-relations-board.yml
-    relationship: concerns
   - target: ../issue-area/education.yml
     relationship: concerns
   - target: ../impact.ont.yml

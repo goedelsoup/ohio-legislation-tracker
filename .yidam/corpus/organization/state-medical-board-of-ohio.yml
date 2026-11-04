@@ -1,0 +1,23 @@
+class: organization
+label: State Medical Board of Ohio
+description: |
+  The licensing board for physicians, a state agency. Under HB 68 a violation of RC 3129.02,
+  3129.03 or 3129.06 is "unprofessional conduct" subject to discipline by "the applicable
+  professional licensing board" ([verified] — [RC 3129.05(A)](../../catalog/orc-3129-05.md)).
+  The statute does not name the board. For the physicians who prescribe the puberty blockers
+  and cross-sex hormones that 3129.02(A)(2) bars, that board is the State Medical Board
+  [inference]. Other licensees, such as nurses or counselors, would answer to their own
+  boards, which are not seeded [open].
+
+  It is a named defendant in Moe v. Yost, alongside the Attorney General and the State
+  ([verified] — [10th Dist. opinion](../../catalog/moe-v-yost-2025-ohio-914.md)). Whether it
+  has disciplined anyone under 3129.05(A) has not been checked [open].
+properties:
+  org_type: state-agency
+links:
+  - target: ../code-section/rc-3129-05.yml
+    relationship: administers
+  - target: ../code-section/rc-3129-02.yml
+    relationship: administers
+  - target: ../organization.ont.yml
+    relationship: instance-of

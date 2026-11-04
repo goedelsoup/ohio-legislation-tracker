@@ -1,0 +1,54 @@
+class: organization
+label: Chancellor of Higher Education (Ohio Department of Higher Education)
+description: |
+  The state officer who heads the Department of Higher Education, a state agency
+  ([verified] — [RC 3345.45](../../catalog/orc-3345-45-2025-06-27.md) names both). SB 1 makes
+  the chancellor the administrator of most of its new regime ([verified], each from the
+  section's 2025-06-27 text):
+  - develops and delivers trustee training, and sets its levels
+    ([RC 3333.045](../../catalog/orc-3333-045-2025-06-27.md))
+  - decides requests for exceptions to the DEI-training ban
+    ([RC 3345.0217](../../catalog/orc-3345-0217-2025-06-27.md))
+  - sets the guidelines for every SB 1 policy and report, and posts what institutions submit
+    ([RC 3345.0219](../../catalog/orc-3345-0219-2025-06-27.md))
+  - receives the syllabus-compliance reports and compiles a report of them
+    ([RC 3345.029](../../catalog/orc-3345-029-2025-06-27.md))
+  - reviews and approves each institution's civics-course plan
+    ([RC 3345.382](../../catalog/orc-3345-382-2025-06-27.md))
+  - develops faculty-workload standards with the institutions and receives the five-year
+    workload policies ([RC 3345.45](../../catalog/orc-3345-45-2025-06-27.md))
+  - writes the minimum standard questions for student evaluations of faculty
+    ([RC 3345.451](../../catalog/orc-3345-451-2025-06-27.md))
+  - grants waivers from the low-enrollment degree-program elimination rule
+    ([RC 3345.454](../../catalog/orc-3345-454-2025-06-27.md))
+  - receives reports and notices of partnerships with institutions in China
+    ([RC 3345.591](../../catalog/orc-3345-591-2025-06-27.md))
+  - reports the five-year institutional cost summaries to the General Assembly
+    ([RC 3345.80](../../catalog/orc-3345-80-2025-06-27.md))
+
+  The guidelines and approvals issued since June 27, 2025 have not been read [open].
+properties:
+  org_type: state-agency
+links:
+  - target: ../code-section/rc-3333-045.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-0217.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-0219.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-029.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-382.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-45.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-451.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-454.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-591.yml
+    relationship: administers
+  - target: ../code-section/rc-3345-80.yml
+    relationship: administers
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -29,7 +29,8 @@ description: |
   Unknowns, each [open]:
   - how many students are affected;
   - discipline cases under schools' policies;
-  - whether the change in Attorney General in January 2027 alters enforcement guidance.
+  - whether the expected change in Attorney General in January 2027 alters enforcement guidance
+    (see [the Attorney General](../organization/ohio-attorney-general.yml)).
 properties:
   affected: transgender students at Ohio K-12 schools and colleges, and the schools that must designate and police facilities
   direction: burden

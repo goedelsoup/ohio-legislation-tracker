@@ -1,0 +1,38 @@
+class: bill
+label: HB 6 (136th GA) — Advance Ohio Higher Education Act (House version)
+description: |
+  The House's own Advance Ohio Higher Education Act. It carries the same short title as
+  [SB 1](sb-1-136th.yml), and its long title opens with the same sections ("To amend sections
+  3335.02, 3335.09, 3337.01, 3339.01 …") ([verified] —
+  [HB 6 page](../../catalog/ohiohouse-136-hb6.md)). Neither bill's text has been compared
+  here, so "companion" rests on the shared title [inference].
+
+  [Tom Young](../legislator/tom-young.yml) introduced it on January 23, 2025. It was
+  referred on January 28 to Workforce and Higher Education, the committee he chairs. Nothing
+  further is listed ([verified] — [status](../../catalog/ohiohouse-136-hb6-status.md)). SB 1
+  reached the same committee and passed instead; it was signed March 28, 2025
+  ([verified] — [SB 1](sb-1-136th.yml)). Moving the Senate bill and letting the House
+  version sit is the usual fate of a companion once the other chamber's version arrives
+  [inference]. Young chaired the committee that reported SB 1, so HB 6 was set aside in his
+  own committee rather than defeated [inference].
+
+  Like [HB 698](hb-698-136th.yml), it is a Young bill left without a vote in his own
+  committee. Young lost re-election in unofficial 2026 returns, and both bills die when the 136th General Assembly ends on
+  December 31, 2026 [inference].
+properties:
+  number: HB 6
+  measure_type: bill
+  originating_chamber: house
+  short_title: Enact Advance Ohio Higher Education Act
+  introduced: 2025-01-23
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

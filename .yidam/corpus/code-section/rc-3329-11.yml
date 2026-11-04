@@ -1,0 +1,26 @@
+class: code-section
+label: RC 3329.11 — Online library database providers to schools (proposed by HB 583)
+description: |
+  Not in force. As proposed by [HB 583](../bill/hb-583-136th.yml), a school district "or
+  school district employee" may offer digital or online library database resources to
+  students in grades K–12 only if the provider verifies the same filtering duties that
+  [RC 3375.03](rc-3375-03.yml) places on library vendors. The same three-strike remedies
+  follow, and noncompliance is reported to the attorney general ([verified] —
+  [As Introduced](../../catalog/lis-136-hb583-01-in.md)). Amendments to RC 3314.03 and
+  3326.11 extend it to community schools and STEM schools [verified].
+
+  The sponsors said districts that contract with vendors other than INFOhio "would not" be
+  touched ([verified] that Ritter said so —
+  [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)). The text applies to any
+  provider of such resources [verified], so that claim is about practical reach, not legal
+  scope [inference].
+properties:
+  section_number: "3329.11"
+  chapter: "3329"
+  heading: "Online library database providers to schools (proposed)"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

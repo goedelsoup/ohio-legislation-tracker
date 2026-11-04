@@ -1,0 +1,19 @@
+class: legislator
+label: Rep. Kevin Ritter
+description: |
+  Republican member of the Ohio House from the 94th District in the 136th General Assembly
+  ([verified] — [status](../../catalog/ohiohouse-136-hb583-status.md)), from Marietta
+  ([verified] — [NBC4](../../catalog/nbc4-2025-11-hb583-database-filtering.md)). He is the
+  first-named primary sponsor of [HB 583](../bill/hb-583-136th.yml), with
+  [Johnathan Newman](johnathan-newman.yml). In House Finance he described its three-strike
+  rule for online-database vendors ([verified] —
+  [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)).
+properties:
+  chamber: house
+  district: 94
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

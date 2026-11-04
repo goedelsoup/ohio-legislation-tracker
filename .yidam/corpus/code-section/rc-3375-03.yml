@@ -1,0 +1,27 @@
+class: code-section
+label: RC 3375.03 — Online library database providers to public libraries (proposed by HB 583)
+description: |
+  Not in force. As proposed by [HB 583](../bill/hb-583-136th.yml), a public library may
+  offer digital or online library database resources to minors only if the provider
+  verifies that its safety policies and technology protection measures prevent users from
+  "sending, receiving, viewing, or downloading" material that is obscene, harmful to
+  juveniles, depicts child sexual exploitation, or promotes illegal drugs, tobacco,
+  alcohol, gambling "or other illegal activities". The measures must also filter or block
+  such material ([verified] — [As Introduced](../../catalog/lis-136-hb583-01-in.md)).
+
+  Those terms come from [RC 2907.01](../../catalog/orc-2907-01.md) [verified]. The same
+  definitions underlie [HB 249](../bill/hb-249-136th.yml)'s adult-cabaret offense
+  ([verified] — see [RC 2907.39](rc-2907-39.yml)). The vetoed library mandate,
+  [RC 3375.47](rc-3375-47.yml), named sexual orientation and gender identity
+  outright; this section does not [verified]. Whether vendors would over-block LGBTQ
+  material to avoid strikes is [open].
+properties:
+  section_number: "3375.03"
+  chapter: "3375"
+  heading: "Online library database providers to public libraries (proposed)"
+  current_as_of: 2026-11-04
+links:
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

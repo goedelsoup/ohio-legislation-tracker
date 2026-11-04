@@ -1,0 +1,20 @@
+class: legislator
+label: Rep. Johnathan Newman
+description: |
+  Republican member of the Ohio House from the 80th District in the 136th General Assembly
+  ([verified] — [status](../../catalog/ohiohouse-136-hb583-status.md)), from Troy
+  ([verified] — [NBC4](../../catalog/nbc4-2025-11-hb583-database-filtering.md)). He is a
+  joint primary sponsor of [HB 583](../bill/hb-583-136th.yml), with
+  [Kevin Ritter](kevin-ritter.yml). His example for the committee was a parent whose son, in
+  a school database, saw a boy "pretending to be a girl, wearing girls' clothes" ([verified]
+  — [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)). The example concerns gender
+  expression, not obscenity as RC 2907.01 defines it [inference].
+properties:
+  chamber: house
+  district: 80
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

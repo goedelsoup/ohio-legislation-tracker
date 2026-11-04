@@ -1,0 +1,23 @@
+class: bill-version
+label: HB 583 (136th) — As Introduced
+description: |
+  The only version, dated November 10, 2025 ([verified] —
+  [As Introduced](../../catalog/lis-136-hb583-01-in.md);
+  [status](../../catalog/ohiohouse-136-hb583-status.md)). It amends 3314.03 and 3326.11,
+  which apply the school regime to community and STEM schools, and enacts ten sections.
+  Seeded here are the school and library provider sections, 3329.11 and 3375.03.
+
+  **A cross-reference anomaly.** RC 3375.032, the library provider's release-of-funds
+  section, refers to deposits "pursuant to sections 3329.11 and 3329.12" and to divisions of
+  3329.11, which are the school sections. The parallel state-agency section, 4113.37, refers
+  correctly to its own regime ([verified] — same). Read literally, a library vendor could
+  only seek release of funds by reference to the school statute [inference]. It looks like
+  a copy-edit error that a substitute bill would fix [inference].
+properties:
+  version_label: As Introduced
+  version_date: 2025-11-10
+links:
+  - target: ../bill/hb-583-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

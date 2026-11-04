@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://lailluminator.com/2026/08/25/louisiana-teacher-asks-supreme-court-to-stop-ten-commandments-displays-in-classrooms/
+artifacts:
+  - sha256: 872150210ea56f340f6799353e712796f81ca3c116c5bc298b1bf1ab09be2ce6
+    bytes: 215657
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 Draft. Not yet read.

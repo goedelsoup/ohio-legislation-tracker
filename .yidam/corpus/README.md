@@ -20,7 +20,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 3 | 1v / 1i / 0o | 21 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 3 | 1v / 0i / 0o | 19 |
-| [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 4v / 1i / 1o | 55 |
+| [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 57 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 5 | 9v / 1i / 0o | 62 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 2v / 0i / 0o | 41 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 4v / 0i / 0o | 58 |
@@ -45,8 +45,8 @@ Sorted by: kind, then alphabetically.
 | [hb-68-enrolled-enacts-3129-04.yml](code-change/hb-68-enrolled-enacts-3129-04.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.04 | 3 | 2v / 0i / 0o | 17 |
 | [hb-68-enrolled-enacts-3129-05.yml](code-change/hb-68-enrolled-enacts-3129-05.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.05 | 3 | 3v / 1i / 0o | 19 |
 | [hb-68-enrolled-enacts-3129-06.yml](code-change/hb-68-enrolled-enacts-3129-06.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3129.06 | 3 | 2v / 0i / 0o | 17 |
-| [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 1v / 1i / 0o | 17 |
-| [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 2v / 0i / 0o | 17 |
+| [hb-68-enrolled-enacts-3313-5320.yml](code-change/hb-68-enrolled-enacts-3313-5320.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3313.5320 (as 3313.5319) | 3 | 2v / 1i / 0o | 23 |
+| [hb-68-enrolled-enacts-3345-562.yml](code-change/hb-68-enrolled-enacts-3345-562.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3345.562 | 3 | 3v / 0i / 0o | 22 |
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | 19 |
 | [sb-1-enrolled-amends-3335-02.yml](code-change/sb-1-enrolled-amends-3335-02.yml) | code-change | SB 1 As Enrolled amends RC 3335.02 | 3 | 2v / 0i / 0o | 15 |

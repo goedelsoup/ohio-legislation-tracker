@@ -5,7 +5,13 @@ description: |
   numbered it 3313.5319, and it was later recodified as 3313.5320 under RC 103.131 ([verified] —
   [RC 3313.5320](../../catalog/orc-3313-5320.md)). The change type is `enact`, not
   `renumber`. The renumbering was codification after enactment, not something the bill did
-  [inference]. The introduced version made no such change [inference].
+  [inference]. The introduced version made no such change ([verified] — [HB 68 As
+  Introduced](../../catalog/lis-135-hb68-00-in.md), whose title enacts no 3313 section).
+
+  The enacted text is HB 6's, verbatim. The section is word-identical to HB 6 As Reported by
+  House Higher Education on 2023-05-10 ([verified] —
+  [HB 6 As Reported](../../catalog/lis-135-hb6-01-rh.md)), so its drafting history runs
+  through [HB 6](../bill/hb-6-135th.yml), not HB 68's own introduced text.
 properties:
   change_type: enact
 links:

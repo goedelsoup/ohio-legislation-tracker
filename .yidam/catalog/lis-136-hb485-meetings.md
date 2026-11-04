@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 485 (136th GA)"
-description: Draft.
+description: "LIS committee-meeting list for HB 485: four House Education meetings (Oct 7 - Nov 18, 2025) chaired by Sarah Fowler Arthur, and two Senate Education meetings (Mar 10 and Mar 24, 2026) chaired by Andrew O. Brenner."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/meetings/
@@ -16,4 +15,8 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 485 (136th GA), read 2026-11-04:
+- **House Education, chaired by Sarah Fowler Arthur:** 2025-10-07, 2025-10-28, 2025-11-13 and 2025-11-18.
+- **Senate Education, chaired by Andrew O. Brenner:** 2026-03-10 and 2026-03-24.
+
+No later meeting is listed.

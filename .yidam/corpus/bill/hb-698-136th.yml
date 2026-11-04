@@ -1,0 +1,61 @@
+class: bill
+label: HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act
+description: |
+  House Bill 698 of the 136th General Assembly, introduced February 12, 2026 by Rep. Tom
+  Young, the sole primary sponsor, and referred to the House Workforce and Higher Education
+  Committee on February 18 ([verified] — [status](../../catalog/ohiohouse-136-hb698-status.md)). No later action is listed as of
+  November 4, 2026.
+
+  It is an enforcement bill for [SB 1](sb-1-136th.yml). It puts money behind the
+  statute's duties by tying them to a set-aside of state share of instruction (SSI) funds
+  ([verified] — [introduced text](../../catalog/lis-136-hb698-00-in.md)):
+  - **Annual certification:** each state institution certifies to the Chancellor that it
+    complies with eight SB 1 sections, including the DEI prohibitions of 3345.0217, the
+    civic literacy course of 3345.382, and post-tenure review under 3345.453 (new 3345.0220).
+  - **DEI reassignments:** institutions inventory and justify every DEI employee reassigned
+    by September 25, 2025, and the Chancellor judges whether the new duties are
+    "substantially different" (new 3345.0221).
+  - **Board control:** the bill rewrites faculty workload (3345.45) and retrenchment
+    (3345.454) policy to put both in the boards' hands. It repeals 3345.456.
+  - **Payroll in Ohio Checkbook:** state-institution salaries go into the state
+    expenditure database (113.70, 113.73).
+  - **Withholding:** from FY2028, noncompliance withholds the institution's share of the
+    set-aside, which is not released on later compliance (3345.0220(F), 3345.0222(D)).
+
+  For FY2027 it reaches back into HB 96. Uncodified Section 4 has the Chancellor determine
+  each state university's compliance on the effective date and again 91 days later, and
+  withhold its share of the set-aside in HB 96 §381.250(B)(1)(c) on a finding of
+  noncompliance ([verified] — [introduced text](../../catalog/lis-136-hb698-00-in.md)). That is the $75 million SSI condition
+  whose compliance determination the Governor's item 8 veto moved away from the House and
+  Senate committees ([verified] — [veto](../legislative-action/hb-96-line-item-veto-2025-06-30.yml)).
+  The bill would make the Chancellor's role in that determination explicit and add new
+  grounds for withholding [inference].
+
+  Section 4 as introduced has two divisions lettered (E), and they contradict each other.
+  One resumes disbursement once a university comes back into compliance. The other says
+  withheld funds "shall not be released regardless of subsequent compliance
+  determinations" ([verified] — [introduced text](../../catalog/lis-136-hb698-00-in.md)). It is a drafting defect that a
+  substitute would have to resolve [inference].
+
+  The sponsor chairs the committee the bill was referred to ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-workforce-higher-education.md)). Nine months
+  without a report suggests the bill is stalled, but the hearing record has not been read
+  [open]. The 136th General Assembly ends December 31, 2026, and a bill not passed by then
+  dies [inference].
+properties:
+  number: HB 698
+  measure_type: bill
+  originating_chamber: house
+  short_title: S.B. 1 Compliance Supplemental Appropriation Act
+  introduced: 2026-02-12
+  stage: in-committee
+  stage_as_of: 2026-11-04
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

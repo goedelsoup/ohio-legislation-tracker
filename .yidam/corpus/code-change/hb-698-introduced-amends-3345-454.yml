@@ -1,0 +1,23 @@
+class: code-change
+label: HB 698 As Introduced amends RC 3345.454 (proposed)
+description: |
+  Proposed, not enacted. Within 90 days each board would adopt a retrenchment policy with 19
+  required terms, (C)(1)(a)–(s). Among them ([verified] — [introduced text](../../catalog/lis-136-hb698-00-in.md)):
+  - The board holds the authority to initiate retrenchment.
+  - It may be initiated for "any lawful academic or operational reason".
+  - Seniority, tenure, rank or service confer no right of retention, and there is no bumping.
+  - Faculty with 30 to 35 years of service credit are exempt until 35, a term that prevails
+    over conflicting bargaining agreements.
+
+  The 30-to-35-year carve-back now in [3345.456](../code-section/rc-3345-456.yml) would move
+  here, and 3345.456 would be repealed [inference]. From FY2028, noncompliance with this
+  section is grounds to withhold the SSI set-aside under new 3345.0222.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-698-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-454.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

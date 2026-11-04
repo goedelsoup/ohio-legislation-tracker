@@ -2,6 +2,11 @@ class: code-section
 label: RC 3345.454 — Policies on tenure and retrenchment and elimination of undergraduate degree programs
 description: |
   Tenure and retrenchment policies, plus mandatory elimination of undergraduate programs averaging fewer than five degrees a year over three years, absent a chancellor's waiver ([verified] — [RC 3345.454 as of 2025-06-27](../../catalog/orc-3345-454-2025-06-27.md)).
+
+  Pending: [HB 698](../code-change/hb-698-introduced-amends-3345-454.yml) as introduced would
+  require a 19-term retrenchment policy within 90 days. It would end seniority-based
+  retention and bumping, and would tie compliance to the SSI set-aside. It is in House
+  committee, not enacted ([verified] — [status](../../catalog/ohiohouse-136-hb698-status.md)).
 properties:
   section_number: "3345.454"
   chapter: "3345"

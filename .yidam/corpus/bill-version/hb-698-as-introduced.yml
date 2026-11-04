@@ -1,0 +1,20 @@
+class: bill-version
+label: HB 698 (136th GA), As Introduced
+description: |
+  The introduced text of HB 698, 18 pages, introduced February 12, 2026. No LSC draft number
+  is printed ([verified] — [text](../../catalog/lis-136-hb698-00-in.md)).
+  - **Amends:** 113.70, 113.73, 3345.45 and 3345.454.
+  - **Enacts:** 107.037, 3345.0220, 3345.0221 and 3345.0222.
+  - **Repeals:** 3345.456.
+  - **Uncodified:** Section 4 governs the FY2027 SSI set-aside under HB 96 §381.250(B)(1)(c).
+
+  Code-change nodes are kept only for the three seeded sections it would change, 3345.45,
+  3345.454 and 3345.456. The other sections it touches are not in the corpus.
+properties:
+  version_label: As Introduced
+  version_date: 2026-02-12
+links:
+  - target: ../bill/hb-698-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

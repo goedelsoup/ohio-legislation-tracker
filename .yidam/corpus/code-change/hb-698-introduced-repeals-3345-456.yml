@@ -1,0 +1,19 @@
+class: code-change
+label: HB 698 As Introduced repeals RC 3345.456 (proposed)
+description: |
+  Proposed, not enacted. Section 3 of the bill repeals 3345.456 outright ([verified] —
+  [introduced text](../../catalog/lis-136-hb698-00-in.md)). Its substance, bargaining over retrenchment only for faculty with
+  30 to 35 years of retirement service, reappears as a policy term in amended
+  3345.454(C)(2). That term prevails over any conflicting collective bargaining provision
+  "entered into on or after the effective date of this amendment". So the carve-back would
+  move rather than disappear, but as a term in the trustees' policy instead of a bargaining
+  rule [inference].
+properties:
+  change_type: repeal
+links:
+  - target: ../bill-version/hb-698-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3345-456.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

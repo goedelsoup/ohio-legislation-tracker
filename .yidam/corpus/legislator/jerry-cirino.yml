@@ -1,14 +1,17 @@
 class: legislator
 label: Sen. Jerry Cirino
 description: |
-  Republican member of the Ohio Senate from the 18th District (Lake County and parts of
-  northeast Ohio) [inference]. He sponsored SB 1 in the 136th General Assembly, having carried
+  Republican member of the Ohio Senate from the 18th District ([verified] —
+  [committee roster](../../catalog/ohiosenate-136-cmte-higher-education.md)). The district's
+  geography, Lake County and parts of northeast Ohio, is not from a read source [inference]. He sponsored SB 1 in the 136th General Assembly, having carried
   the predecessor bill, SB 83, in the 135th [inference].
 
   He sat on the Senate Higher Education Committee and voted to report SB 1 ([verified] —
   [journal](../../catalog/lis-136-journal-s-2025-02-12.md)). An earlier reading had him as its chair. The journal shows Senator Roegner
-  submitting the committee's report, which by the chamber's practice the chair does, so his
-  chairmanship is withdrawn [inference]. He voted to concur in the House amendments
+  submitting the committee's report, so his chairmanship was withdrawn. The committee page
+  now lists him as a member, with Timken as chair and Roegner as vice chair ([verified] —
+  [roster](../../catalog/ohiosenate-136-cmte-higher-education.md)). The earlier premise,
+  that the chair submits the report by practice, is not supported: Roegner is vice chair. He voted to concur in the House amendments
   ([verified] — [journal](../../catalog/lis-136-journal-s-2025-03-26.md)).
 properties:
   chamber: senate

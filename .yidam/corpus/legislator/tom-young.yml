@@ -1,0 +1,29 @@
+class: legislator
+label: Rep. Tom Young
+description: |
+  Republican member of the Ohio House from the 37th District. He chairs the House Workforce
+  and Higher Education Committee as of November 4, 2026 ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-workforce-higher-education.md)).
+
+  He voted to report SB 1 out of that committee on March 19, 2025, listed first on the roll,
+  and moved the title amendments ([verified] —
+  [journal](../../catalog/lis-136-journal-h-2025-03-19.md)). Whether he was already chair then
+  is not shown by the journal [open]; see the
+  [committee](../committee/house-workforce-higher-education-136th.yml).
+
+  He is the sole primary sponsor of [HB 698](../bill/hb-698-136th.yml), the SB 1 enforcement
+  bill, which was referred to his own committee ([verified] —
+  [status](../../catalog/ohiohouse-136-hb698-status.md)).
+properties:
+  chamber: house
+  district: 37
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: chairs
+  - target: ../committee/house-workforce-higher-education-136th.yml
+    relationship: member-of
+  - target: ../legislator.ont.yml
+    relationship: instance-of

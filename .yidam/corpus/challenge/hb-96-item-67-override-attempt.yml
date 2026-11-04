@@ -1,0 +1,44 @@
+class: challenge
+label: Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47)
+description: |
+  The Republican effort to restore [RC 3375.47](../code-section/rc-3375-47.yml) over
+  Governor DeWine's item-67 veto
+  ([the enactment](../code-change/hb-96-enrolled-enacts-3375-47.yml)).
+
+  The `filed` date is the day the House left item 67 pending, its first recorded action on
+  the item [inference].
+
+  **How it stands** (as of November 4, 2026):
+  - **House:** on July 21, 2025 it overrode item 66 only and left item 67 "pending"
+    ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
+  - **Speaker Huffman** then named the library item as one he was considering, and
+    Rep. [Gary Click](../legislator/gary-click.yml) called it the most important
+    ([verified] — [OCJ](../../catalog/ocj-2025-07-24-other-veto-overrides.md)).
+  - **Senate:** on October 1, 2025 it laid the items it did not override on the table
+    ([verified] — see [the Senate override](../legislative-action/hb-96-senate-override-2025-10-01.yml)).
+  - **January 2026:** Click was "hopeful", but no vote had been confirmed ([verified] —
+    [NBC4](../../catalog/nbc4-2026-01-lgbtq-library-override-push.md)).
+  - **Today:** the section is absent from the codified Revised Code ([verified] —
+    [lookup](../../catalog/orc-3375-47.md)).
+  - **Deadline:** lawmakers have until the end of 2026 ([verified] that OCJ so reports —
+    [OCJ](../../catalog/ocj-2025-07-24-other-veto-overrides.md)). An override needs
+    three-fifths of each house ([verified] —
+    [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)).
+
+  **Outlook.** The attempt has stalled for sixteen months, and it has to start in the House
+  and pass a Senate that tabled the item [inference]. Whether it is revived in the lame
+  duck is [open]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
+  override, sits in House Finance ([verified] — see that node). Calling it a successor
+  would be [inference]; its sponsors did not say so.
+properties:
+  challenge_type: veto-override-attempt
+  filed: 2025-07-21
+  forum: the General Assembly
+  outcome: pending
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: contests
+  - target: ../code-change/hb-96-enrolled-enacts-3375-47.yml
+    relationship: contests
+  - target: ../challenge.ont.yml
+    relationship: instance-of

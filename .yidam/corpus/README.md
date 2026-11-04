@@ -53,6 +53,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | 19 |
 | [sb-461-as-introduced.yml](bill-version/sb-461-as-introduced.yml) | bill-version | SB 461 (136th GA) As Introduced | 2 | 1v / 0i / 0o | 16 |
+| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 3 | 8v / 3i / 1o | 44 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 3 | 20v / 9i / 2o | 144 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 36 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | 26 |
@@ -88,7 +89,7 @@ Sorted by: kind, then alphabetically.
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | 19 |
 | [hb-96-enrolled-enacts-123-30.yml](code-change/hb-96-enrolled-enacts-123-30.yml) | code-change | HB 96 (136th) enacts RC 123.30 | 3 | 3v / 0i / 0o | 21 |
-| [hb-96-enrolled-enacts-3375-47.yml](code-change/hb-96-enrolled-enacts-3375-47.yml) | code-change | HB 96 (136th) enacts RC 3375.47 (wholly vetoed) | 3 | 9v / 2i / 1o | 42 |
+| [hb-96-enrolled-enacts-3375-47.yml](code-change/hb-96-enrolled-enacts-3375-47.yml) | code-change | HB 96 (136th) enacts RC 3375.47 (wholly vetoed) | 3 | 9v / 2i / 1o | 43 |
 | [hb-96-enrolled-enacts-9-05.yml](code-change/hb-96-enrolled-enacts-9-05.yml) | code-change | HB 96 (136th) enacts RC 9.05 | 3 | 2v / 0i / 0o | 19 |
 | [sb-1-enrolled-amends-3335-02.yml](code-change/sb-1-enrolled-amends-3335-02.yml) | code-change | SB 1 As Enrolled amends RC 3335.02 | 3 | 2v / 0i / 0o | 15 |
 | [sb-1-enrolled-amends-3335-09.yml](code-change/sb-1-enrolled-amends-3335-09.yml) | code-change | SB 1 As Enrolled amends RC 3335.09 | 3 | 2v / 0i / 0o | 15 |

@@ -1,26 +1,51 @@
 class: bill
 label: HB 6 (135th GA) — Save Women's Sports Act
 description: |
-  House Bill 6 of the 135th General Assembly. It required sex-designated interscholastic
-  teams and barred transgender girls from girls' teams [inference]. Its sponsors were Reps.
-  Jena Powell and Gary Click [inference]; Powell is not yet seeded, which is why only Click
-  is linked.
+  House Bill 6 of the 135th General Assembly, the Save Women's Sports Act. Its long title
+  enacts RC 3313.5319 and 3345.562 "to require schools, state institutions of higher
+  education, and private colleges to designate separate single-sex teams and sports for each
+  sex" ([verified] — [HB 6 page](../../catalog/ohiohouse-135-hb6.md)).
 
-  HB 6 itself did not pass. Its substance was folded into HB 68 by substitute in House
-  committee in June 2023 [inference]; that is the `incorporated-into` edge, and it is how the
-  sports provisions became law in RC 3313.5320. The stage `failed` records that the bill died with the 135th General
-  Assembly [inference]. A tracker reading `failed` alone would miss that its policy was
-  enacted.
+  Sponsors ([verified] — [HB 6 page](../../catalog/ohiohouse-135-hb6.md)):
+  - **Primary sponsor:** [Jena Powell](../legislator/jena-powell.yml), alone.
+  - **Cosponsors:** 33, including [Gary Click](../legislator/gary-click.yml), who
+    sponsored HB 68, and [Brian Stewart](../legislator/brian-stewart.yml).
+
+  An earlier draft called Click a joint sponsor. He is a cosponsor.
+
+  The record ([verified] — [status](../../catalog/ohiohouse-135-hb6-status.md),
+  [votes](../../catalog/ohiohouse-135-hb6-votes.md)):
+  - **2023-02-15:** introduced.
+  - **2023-02-16:** referred to House Higher Education.
+  - **2023-05-10:** reported 8–6. No action follows.
+
+  HB 6 itself did not pass. Its substance went into law through HB 68, whose House
+  committee substitute of June 14, 2023 added sections numbered 3313.5319 and 3345.562 under
+  the Save Women's Sports Act title ([verified] — [HB 68 House committee
+  version](../bill-version/hb-68-as-reported-house-committee.yml)). That is the
+  `incorporated-into` edge, and it is how the sports provisions became law, in RC 3313.5320
+  as renumbered. That the text carried over substantially unchanged has not been checked
+  against HB 6's As Reported text [open].
+
+  The stage `failed` records that the bill died with the 135th General Assembly at its
+  sine die adjournment on 2024-12-30, with no action after May 2023 [inference]. A tracker
+  reading `failed` alone would miss that its policy was enacted.
 properties:
   number: HB 6
   measure_type: bill
   originating_chamber: house
   short_title: Save Women's Sports Act
+  introduced: 2023-02-15
   stage: failed
+  stage_as_of: 2026-11-04
 links:
   - target: ../general-assembly/135th-general-assembly.yml
     relationship: introduced-in
+  - target: ../legislator/jena-powell.yml
+    relationship: sponsored-by
   - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+  - target: ../legislator/brian-stewart.yml
     relationship: sponsored-by
   - target: ../issue-area/education.yml
     relationship: concerns

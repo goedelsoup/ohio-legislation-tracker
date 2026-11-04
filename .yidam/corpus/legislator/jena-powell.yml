@@ -1,0 +1,17 @@
+class: legislator
+label: Rep. Jena Powell
+description: |
+  Republican member of the Ohio House from the 80th District in the 135th General Assembly,
+  and the sole primary sponsor of HB 6, the Save Women's Sports Act ([verified] — [HB 6 page](../../catalog/ohiohouse-135-hb6.md)).
+  HB 68 carried HB 6's two section numbers, 3313.5319 and 3345.562, into law, but she is
+  not listed among HB 68's sponsors in this corpus. Whether she cosponsored HB 68 has not
+  been checked [open].
+properties:
+  chamber: house
+  district: 80
+  party: republican
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: serves-in
+  - target: ../legislator.ont.yml
+    relationship: instance-of

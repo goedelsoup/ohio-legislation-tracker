@@ -1,0 +1,19 @@
+class: legislative-action
+label: HB 6 reported by House Higher Education, 2023-05-10
+description: |
+  Reported by House Higher Education, 8–6 for favorable passage ([verified] — [status](../../catalog/ohiohouse-135-hb6-status.md), [votes](../../catalog/ohiohouse-135-hb6-votes.md)).
+  This was HB 6's last action. It never reached the House floor, and HB 68's House committee
+  substitute took up its two sections five weeks later, on June 14, 2023 [verified]. The
+  As Reported text is the bill's last version and is not seeded.
+properties:
+  action_type: reported
+  action_date: 2023-05-10
+  yeas: 8
+  nays: 6
+links:
+  - target: ../bill/hb-6-135th.yml
+    relationship: acts-on
+  - target: ../committee/house-higher-education-135th.yml
+    relationship: taken-by
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

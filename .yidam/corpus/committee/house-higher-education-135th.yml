@@ -1,0 +1,22 @@
+class: committee
+label: House Higher Education Committee (135th GA)
+description: |
+  The House standing committee that heard HB 6. HB 6 was referred to it on February 16, 2023
+  ([verified] — [status](../../catalog/ohiohouse-135-hb6-status.md)). It reported the bill 8–6 on May 10, 2023 ([verified] — [votes](../../catalog/ohiohouse-135-hb6-votes.md)):
+  - YEAS: Bird, Dean, Merrin, Pavliga, Santucci, Williams, Willis, Young.
+  - NAYS: Abdullahi, Lightbody, Manning, J. Miller, Robinson, Weinstein.
+
+  Its chair and full roster have not been read [open]. Several of these members turn up
+  again in the 136th GA's [House Workforce and Higher Education
+  Committee](house-workforce-higher-education-136th.yml), which reported SB 1. Young,
+  Santucci and Williams voted yes there too ([verified] —
+  [journal](../../catalog/lis-136-journal-h-2025-03-19.md)). Manning, who voted
+  against HB 6 here, voted for SB 1 there.
+properties:
+  chamber: house
+  committee_type: standing
+links:
+  - target: ../general-assembly/135th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

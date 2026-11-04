@@ -204,7 +204,7 @@ Sorted by: kind, then alphabetically.
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 2v / 1i / 0o | 27 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 26 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 32 |
-| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 4v / 3i / 1o | 29 |
+| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 6v / 4i / 2o | 39 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 6v / 2i / 1o | 46 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 2v / 3i / 0o | 31 |
 | [sb-1-dei-offices-closed.yml](impact/sb-1-dei-offices-closed.yml) | impact | Ohio public universities close DEI offices and identity centers under SB 1 | 3 | 6v / 2i / 1o | 41 |
@@ -278,13 +278,13 @@ Sorted by: kind, then alphabetically.
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 20 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 4 | 2v / 0i / 0o | 23 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 6v / 1i / 0o | 44 |
-| [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 5v / 0i / 1o | 36 |
+| [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | 40 |
 | [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 6 | 3v / 1i / 0o | 31 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 3 | 4v / 1i / 0o | 26 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 7 | 5v / 0i / 0o | 33 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 3 | 2v / 0i / 0o | 19 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 5 | 5v / 2i / 0o | 41 |
-| [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 6v / 1i / 0o | 41 |
+| [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 6 | 8v / 2i / 0o | 50 |
 | [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | 31 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 5v / 1i / 0o | 27 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 31 |

@@ -36,6 +36,7 @@ properties:
   - name: stage_as_of
     type: date
     description: The date the stage was last read from the legislature's record.
+edge_policy: exhaustive
 edges:
   - relationship: introduced-in
     target: general-assembly

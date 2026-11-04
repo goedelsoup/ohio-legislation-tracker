@@ -19,6 +19,7 @@ properties:
     type: string
     values: [republican, democratic, independent, other]
     description: Party affiliation as listed by the chamber.
+edge_policy: exhaustive
 edges:
   - relationship: serves-in
     target: general-assembly

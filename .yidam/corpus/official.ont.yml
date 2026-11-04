@@ -25,6 +25,7 @@ interval:
   start: took_office
   end: left_office
   exclusive_over: holds
+edge_policy: exhaustive
 edges:
   - relationship: holds
     target: organization

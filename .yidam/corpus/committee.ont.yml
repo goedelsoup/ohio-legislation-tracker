@@ -16,6 +16,7 @@ properties:
     type: string
     values: [standing, subcommittee, select, joint, conference]
     description: The kind of committee.
+edge_policy: exhaustive
 edges:
   - relationship: constituted-in
     target: general-assembly

@@ -21,6 +21,7 @@ properties:
     type: string
     values: [proposed, effective, amended, rescinded]
     description: Where the rule stands in rulemaking.
+edge_policy: exhaustive
 edges:
   - relationship: implements
     target: code-section

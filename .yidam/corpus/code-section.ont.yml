@@ -24,6 +24,7 @@ properties:
   - name: current_as_of
     type: date
     description: The effective date of the text this node describes.
+edge_policy: exhaustive
 edges:
   - relationship: cross-references
     target: code-section

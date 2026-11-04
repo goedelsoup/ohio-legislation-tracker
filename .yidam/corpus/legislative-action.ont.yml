@@ -28,6 +28,7 @@ properties:
     type: string
     retrievable: true
     description: The House or Senate Journal page or record locator.
+edge_policy: exhaustive
 edges:
   - relationship: acts-on
     target: bill

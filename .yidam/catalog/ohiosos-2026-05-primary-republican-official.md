@@ -20,9 +20,13 @@ artifacts:
 The Secretary of State's "May 5, 2026 Primary/Special Election Official Canvass", Republican ballot. It is a spreadsheet with a contents sheet and sheets by office class: Master, Statewide Offices, Justice of the Supreme Court, U.S. Congress, Judge of Court of Appeals, State Central Committee, and General Assembly. Each sheet has one row per county, plus a Total row and a Percentage row.
 - **Statewide totals:** 7,896,681 registered voters and 1,791,152 ballots counted (Total row).
 - **Treasurer of State:** Jay Edwards (R) 412,114 (0.5306) and Kristina D. Roegner (R) 364,556 (0.4694). No other candidate is listed.
-- Read on 2026-11-04 with a standard-library XML parse of the workbook. The Total row equals the sum of the 88 county rows.
+- **General Assembly sheet** (Total and Percentage rows):
+  - State Representative, 88th District: Gary Click 6,884 (0.52278), Eric Watson 6,284 (0.47722).
+  - State Representative, 61st District: Andrew O. Brenner 6,027 (0.42955), Shawn Stevens 8,004 (0.57045).
+  - State Senator, 19th District: Beth Lear 17,042 (0.48160), Ryan Rivers 18,344 (0.51840).
+- Read on 2026-11-04 with a standard-library XML parse of the workbook. On the Statewide Offices sheet the Total row equals the sum of the 88 county rows.
 
 ## What it does not establish
 
 - The Democratic or other parties' ballots. Those are separate files.
-- The General Assembly sheet was not read in this pass. It holds the legislative primaries, such as HD 88 and HD 61, which are cited elsewhere from local unofficial reports.
+- General Assembly contests other than HD 88, HD 61 and SD 19. The sheet holds them but they were not read.

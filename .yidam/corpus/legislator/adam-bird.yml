@@ -11,13 +11,20 @@ description: |
   The journal gives neither party nor district, and his member page at the short URL
   returned HTTP 500. The 136th House Education roster lists "Adam C. Bird", District 63,
   Republican, as a member ([verified] —
-  [roster](../../catalog/ohiohouse-136-cmte-education.md)). That he is the 135th journal's
-  "Bird" is a match by name; the journal lists no other member of that name [inference]. He voted against tabling his amendment,
-  for it and for passage ([verified] — same).
+  [roster](../../catalog/ohiohouse-136-cmte-education.md)). The journal gives only "Bird", but the
+  135th's full-chamber roll calls on ohiohouse.gov name him: "Adam C. Bird" voted yes on
+  SB 104's House passage, and no other Bird appears ([verified] —
+  [SB 104 votes](../../catalog/ohiohouse-135-sb104-votes.md)). An earlier draft held the
+  match as an inference. He voted against tabling his amendment, for it and for passage
+  ([verified] — House Journal).
 
   Earlier in the 135th he sat on [House Public Health Policy](../committee/house-public-health-policy-135th.yml)
   and voted yes on its 7–6 HB 68 report ([verified] —
-  [House Journal 6/14/2023](../../catalog/lis-135-journal-h-2023-06-14.md)). He also chaired
+  [House Journal 6/14/2023](../../catalog/lis-135-journal-h-2023-06-14.md);
+  [HB 68 votes](../../catalog/ohiohouse-135-hb68-votes.md), by full name). He also sat on
+  [House Higher Education](../committee/house-higher-education-135th.yml) and voted yes on its
+  8–6 HB 6 report on May 10, 2023 ([verified] —
+  [HB 6 votes](../../catalog/ohiohouse-135-hb6-votes.md)). He also chaired
   House Primary and Secondary Education until May 1, 2024. That day Speaker Stephens removed
   him as chair and member, one of six Republican chairs removed ([verified] —
   [WOUB](../../catalog/woub-2024-05-02-speaker-removes-chairs.md)). So he offered amendment 2621
@@ -34,11 +41,19 @@ links:
     relationship: serves-in
   - target: ../committee/house-education-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-education
   - target: ../committee/house-finance-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-finance
   - target: ../committee/house-higher-education-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb6-votes
   - target: ../committee/house-public-health-policy-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb68-votes
   - target: ../legislator.ont.yml
     relationship: instance-of

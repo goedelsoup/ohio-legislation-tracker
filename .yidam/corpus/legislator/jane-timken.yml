@@ -25,7 +25,11 @@ links:
     relationship: chairs
   - target: ../committee/senate-higher-education-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiosenate-136-cmte-higher-education
   - target: ../committee/senate-judiciary-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiosenate-136-cmte-judiciary
   - target: ../legislator.ont.yml
     relationship: instance-of

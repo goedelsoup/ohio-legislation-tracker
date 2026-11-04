@@ -59,11 +59,11 @@ links:
     source: ohiohouse-135-sb104-votes
   - target: ../legislator/adam-bird.yml
     relationship: yea-by
-    claim_tag: inference
-    source: lis-135-journal-h-2024-06-26
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
   - target: ../legislator/sarah-fowler-arthur.yml
     relationship: yea-by
-    claim_tag: inference
-    source: lis-135-journal-h-2024-06-26
+    claim_tag: verified
+    source: ohiohouse-135-sb104-votes
   - target: ../legislative-action.ont.yml
     relationship: instance-of

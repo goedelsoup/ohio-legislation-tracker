@@ -23,11 +23,17 @@ links:
     relationship: serves-in
   - target: ../committee/house-judiciary-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-judiciary
   - target: ../committee/house-finance-136th.yml
     relationship: chairs
   - target: ../committee/house-finance-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-finance
   - target: ../committee/house-public-health-policy-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb68-votes
   - target: ../legislator.ont.yml
     relationship: instance-of

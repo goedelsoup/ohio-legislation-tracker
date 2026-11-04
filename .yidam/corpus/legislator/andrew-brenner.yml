@@ -10,8 +10,9 @@ description: |
   - **SB 104 (135th):** with [Cirino](jerry-cirino.yml), he was a joint sponsor of the
     College Credit Plus bill that became the bathroom law ([verified] —
     [House Journal, June 26, 2024](../../catalog/lis-135-journal-h-2024-06-26.md), which
-    lists "Senators Cirino, Brenner"). That the 135th's Brenner is the same senator is a
-    match by name [inference].
+    lists "Senators Cirino, Brenner"; [bill page](../../catalog/ohiohouse-135-sb104.md), which names
+    the primary sponsors as Jerry C. Cirino and Andrew O. Brenner). An earlier draft held the
+    match by surname as an inference.
   - **HB 8 (135th):** he submitted Senate Education's 5–2 report on December 18, 2024 (see
     [the 135th committee](../committee/senate-education-135th.yml)).
 
@@ -36,9 +37,15 @@ links:
     relationship: chairs
   - target: ../committee/senate-education-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiosenate-136-cmte-education
   - target: ../committee/senate-government-oversight-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb68-votes
   - target: ../committee/senate-education-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb8-votes
   - target: ../legislator.ont.yml
     relationship: instance-of

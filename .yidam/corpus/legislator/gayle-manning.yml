@@ -42,9 +42,15 @@ links:
     relationship: serves-in
   - target: ../committee/house-higher-education-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb6-votes
   - target: ../committee/house-education-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-education
   - target: ../committee/house-finance-136th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-136-cmte-finance
   - target: ../legislator.ont.yml
     relationship: instance-of

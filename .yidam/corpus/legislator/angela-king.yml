@@ -22,5 +22,7 @@ links:
     relationship: serves-in
   - target: ../committee/house-public-health-policy-135th.yml
     relationship: member-of
+    claim_tag: verified
+    source: ohiohouse-135-hb68-votes
   - target: ../legislator.ont.yml
     relationship: instance-of

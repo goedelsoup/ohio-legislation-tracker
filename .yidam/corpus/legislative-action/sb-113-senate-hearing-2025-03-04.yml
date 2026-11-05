@@ -2,7 +2,8 @@ class: legislative-action
 label: SB 113 first hearing in Senate Education, 2025-03-04
 description: |
   Senate Education, chaired by the bill's sponsor, Andrew Brenner ([verified] —
-  [meetings](../../catalog/lis-136-sb113-meetings.md)). No witness list was read.
+  [meetings](../../catalog/lis-136-sb113-meetings.md)). Brenner gave
+  sponsor testimony to the committee he chairs ([verified] — [committee tab](../../catalog/ohiosenate-136-sb113-committee.md)).
 properties:
   action_type: hearing
   action_date: 2025-03-04

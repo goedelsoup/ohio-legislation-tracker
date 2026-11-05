@@ -1,7 +1,12 @@
 class: legislative-action
 label: HB 485 second hearing in Senate Education, 2026-03-24
 description: |
-  Chaired by Andrew O. Brenner ([verified] — [meetings](../../catalog/lis-136-hb485-meetings.md)). The content of this hearing was not read; it is the last action LIS lists.
+  Chaired by Andrew O. Brenner ([verified] — [meetings](../../catalog/lis-136-hb485-meetings.md)).
+  It took 11 proponents and no opponents: among them Dr. William Lile, Right to Life Action
+  Coalition of Ohio, Ohio Right to Life, the Center for Christian Virtue, the Ohio Christian
+  Alliance, Ohio Value Voters and Jena Powell ([verified] — [Senate committee tab](../../catalog/ohiosenate-136-hb485-committee.md)). It is the last action LIS
+  lists. No opponent hearing has followed, which is usually the step before a committee vote
+  [inference].
 properties:
   action_type: hearing
   action_date: 2026-03-24

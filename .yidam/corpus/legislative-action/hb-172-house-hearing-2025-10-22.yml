@@ -2,7 +2,9 @@ class: legislative-action
 label: HB 172 second hearing in House Health, 2025-10-22
 description: |
   A meeting set for October 15 was canceled, and the bill was heard on October 22 instead
-  ([verified] — [meetings](../../catalog/lis-136-hb172-meetings.md)). No witness list was read.
+  ([verified] — [meetings](../../catalog/lis-136-hb172-meetings.md)). It took 11
+  proponents and no opponents, among them Ohio Value Voters, Mission America, Protect Ohio
+  Children and the Ohio Christian Education Network ([verified] — [committee tab](../../catalog/ohiohouse-136-hb172-committee.md)).
 properties:
   action_type: hearing
   action_date: 2025-10-22

@@ -1,10 +1,9 @@
 ---
 name: "Ohio Senate — S.B. 274 (136th GA) committee activity"
-description: Draft.
+description: "Ohio Senate committee tab for SB 274: one Senate Health hearing, 6/3/2026, joint sponsor testimony by Sens. Brenner and Cirino."
 type: document
 retrieved: 2026-11-05
 ttl_days: 3650
-obtained: false
 location:
   - kind: url
     value: https://www.ohiosenate.gov/legislation/136/sb274/committee
@@ -16,4 +15,4 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The Ohio Senate committee-activity tab for S.B. 274 (136th GA), read 2026-11-05. One hearing: Senate Health, June 3, 2026, 1st hearing. Witness: 'Sen. Andrew Brenner & Sen. Jerry Cirino', Ohio Senate, sponsor. No other hearing or witness is listed.

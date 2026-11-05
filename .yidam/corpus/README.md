@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 58 |
 | [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 3v / 0i / 0o | 67 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 55 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 5v / 3i / 0o | 1v / 0i / 0o | 65 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 65 |
 | [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 1v / 1i / 0o | 44 |
@@ -282,7 +282,7 @@ Sorted by: kind, then alphabetically.
 | [hb-155-house-hearing-2025-05-06.yml](legislative-action/hb-155-house-hearing-2025-05-06.yml) | legislative-action | HB 155 first hearing in House Education, 2025-05-06 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-155-house-hearing-2025-05-20.yml](legislative-action/hb-155-house-hearing-2025-05-20.yml) | legislative-action | HB 155 second hearing in House Education, 2025-05-20 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-155-house-referral-2025-03-19.yml](legislative-action/hb-155-house-referral-2025-03-19.yml) | legislative-action | HB 155 referred to House Education, 2025-03-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
-| [hb-155-introduced-2025-03-06.yml](legislative-action/hb-155-introduced-2025-03-06.yml) | legislative-action | HB 155 introduced in the House, 2025-03-06 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [hb-155-introduced-2025-03-06.yml](legislative-action/hb-155-introduced-2025-03-06.yml) | legislative-action | HB 155 introduced in the House, 2025-03-06 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-172-house-hearing-2025-05-21.yml](legislative-action/hb-172-house-hearing-2025-05-21.yml) | legislative-action | HB 172 first hearing in House Health, 2025-05-21 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-172-house-hearing-2025-10-22.yml](legislative-action/hb-172-house-hearing-2025-10-22.yml) | legislative-action | HB 172 second hearing in House Health, 2025-10-22 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-172-house-hearing-2025-11-19.yml](legislative-action/hb-172-house-hearing-2025-11-19.yml) | legislative-action | HB 172 third hearing in House Health, 2025-11-19 | 3 | 1v / 0i / 1o | 1v / 0i / 0o | 18 |
@@ -375,15 +375,15 @@ Sorted by: kind, then alphabetically.
 | [sb-113-senate-hearing-2025-03-25.yml](legislative-action/sb-113-senate-hearing-2025-03-25.yml) | legislative-action | SB 113 second hearing in Senate Education, 2025-03-25 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-senate-referral-2025-02-26.yml](legislative-action/sb-113-senate-referral-2025-02-26.yml) | legislative-action | SB 113 referred to Senate Education, 2025-02-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
-| [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 4 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
+| [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 7 | 2v / 0i / 0o | 4v / 0i / 0o | 38 |
-| [sb-70-introduced-2025-02-04.yml](legislative-action/sb-70-introduced-2025-02-04.yml) | legislative-action | SB 70 introduced in the Senate, 2025-02-04 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [sb-70-introduced-2025-02-04.yml](legislative-action/sb-70-introduced-2025-02-04.yml) | legislative-action | SB 70 introduced in the Senate, 2025-02-04 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-70-senate-referral-2025-02-12.yml](legislative-action/sb-70-senate-referral-2025-02-12.yml) | legislative-action | SB 70 referred to Senate Government Oversight and Reform, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
-| [sb-71-introduced-2025-02-04.yml](legislative-action/sb-71-introduced-2025-02-04.yml) | legislative-action | SB 71 introduced in the Senate, 2025-02-04 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
+| [sb-71-introduced-2025-02-04.yml](legislative-action/sb-71-introduced-2025-02-04.yml) | legislative-action | SB 71 introduced in the Senate, 2025-02-04 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-71-senate-referral-2025-02-12.yml](legislative-action/sb-71-senate-referral-2025-02-12.yml) | legislative-action | SB 71 referred to Senate Health, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 8v / 0i / 0o | 6v / 0i / 0o | 63 |
 | [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 5 | 6v / 0i / 1o | 4v / 0i / 0o | 48 |

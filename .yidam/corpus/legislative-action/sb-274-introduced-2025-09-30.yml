@@ -17,5 +17,7 @@ links:
     relationship: taken-by
     claim_tag: verified
     source: ohiosenate-136-sb274-status
+  - target: ../bill-version/sb-274-as-introduced.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

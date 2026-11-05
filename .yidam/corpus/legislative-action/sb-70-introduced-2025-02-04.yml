@@ -12,5 +12,7 @@ links:
     relationship: taken-by
     claim_tag: verified
     source: ohiosenate-136-sb70-status
+  - target: ../bill-version/sb-70-as-introduced.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

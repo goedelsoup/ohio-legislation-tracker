@@ -33,6 +33,10 @@ description: |
   2027: Brenner lost the HD 61 primary and HB 155's [Beth Lear](../legislator/beth-lear.yml) lost the SD 19 primary ([verified]
   — see [Brenner](../legislator/andrew-brenner.yml)). Both bills die on December 31, 2026
   unless they pass [inference].
+
+  Its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
+  them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
+  [HB 155](hb-155-136th.yml)).
 properties:
   number: SB 113
   measure_type: bill

@@ -1,0 +1,13 @@
+class: bill-version
+label: SB 70 (136th GA) As Introduced
+description: |
+  The version of S.B. 70, introduced 2025-02-04 ([verified] —
+  [introduced text](../../catalog/lis-136-sb70-00-in.md)).
+properties:
+  version_label: As Introduced
+  version_date: 2025-02-04
+links:
+  - target: ../bill/sb-70-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

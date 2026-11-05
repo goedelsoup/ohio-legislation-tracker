@@ -15,8 +15,22 @@ description: |
 
   It is the House twin of [SB 113](sb-113-136th.yml): the long titles match word for word
   ([verified] — [HB 155 record](../../catalog/lis-136-hb155-api-record.md),
-  [SB 113 record](../../catalog/lis-136-sb113-api-record.md)). Its text was not read, so that
-  the bodies match is [inference]. The analysis is carried on SB 113.
+  [SB 113 record](../../catalog/lis-136-sb113-api-record.md)). Its new 3313.475 is SB 113's word
+  for word ([verified] — [introduced text](../../catalog/lis-136-hb155-00-in.md)). The analysis
+  is carried on SB 113.
+
+  **It was drafted on a later base text.** The two bills differ only in the existing law they
+  reprint (same source):
+  - HB 155's 3314.03 list of sections community schools must obey includes HB 8's
+    [3313.473](../code-section/rc-3313-473.yml) and 3313.474, and 3319.90. SB 113's list
+    does not, and it keeps 3313.6025, which HB 155's drops.
+  - HB 155 says it presents 3314.03 as amended by H.B. 8, H.B. 214, H.B. 250, S.B. 104,
+    S.B. 168, S.B. 208 and S.B. 234 of the 135th. SB 113 names only H.B. 214, H.B. 250 and
+    S.B. 168.
+  So SB 113 reprints 3314.03 as it stood before HB 8 and SB 104 amended it, and HB 155, filed
+  nine days later, as it stood after [inference]. Under RC 1.52 a stale reprint would not by
+  itself undo those later amendments, but the Senate bill would need a rebased substitute
+  before enactment [inference]. Why HB 155's base drops 3313.6025 is [open].
 properties:
   number: HB 155
   measure_type: bill

@@ -57,8 +57,8 @@ links:
     source: ohiohouse-136-hb300-status
   - target: sb-71-136th.yml
     relationship: companion-of
-    claim_tag: inference
-    source: lis-136-sb71-api-record
+    claim_tag: verified
+    source: lis-136-sb71-00-in
   - target: ../issue-area/health-care.yml
     relationship: concerns
   - target: ../issue-area/civil-rights.yml

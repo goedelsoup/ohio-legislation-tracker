@@ -1,0 +1,13 @@
+class: bill-version
+label: SB 274 (136th GA) As Introduced
+description: |
+  The version of S.B. 274, introduced 2025-09-30 ([verified] —
+  [introduced text](../../catalog/lis-136-sb274-00-in.md)).
+properties:
+  version_label: As Introduced
+  version_date: 2025-09-30
+links:
+  - target: ../bill/sb-274-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

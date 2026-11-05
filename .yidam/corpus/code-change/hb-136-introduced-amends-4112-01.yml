@@ -1,0 +1,19 @@
+class: code-change
+label: HB 136 As Introduced amends RC 4112.01 (proposed)
+description: |
+  Proposed, not enacted. It adds division (C): "For purposes of the Revised Code, any
+  provision respecting sex discrimination includes discrimination because of a person's
+  sexual orientation or gender identity or expression" ([verified] —
+  [text](../../catalog/lis-136-hb136-00-in.md)). A word-level diff against the current section finds no
+  other addition or deletion ([verified] — [RC 4112.01](../../catalog/orc-4112-01.md)).
+  Neither term is defined, and the impairment exclusion for "gender identity disorders"
+  stays as it is (same). See [RC 4112.01](../code-section/rc-4112-01.yml).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-136-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-4112-01.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

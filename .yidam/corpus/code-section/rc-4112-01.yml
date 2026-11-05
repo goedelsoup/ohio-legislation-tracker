@@ -1,0 +1,39 @@
+class: code-section
+label: RC 4112.01 — Civil rights commission definitions
+description: |
+  The definitions for Ohio's civil-rights chapter. It was last amended by HB 352 (133rd GA),
+  effective April 15, 2021 ([verified] — [RC 4112.01](../../catalog/orc-4112-01.md)).
+  - **Sex is a protected class; orientation and identity are not.** Sex appears in the
+    chapter's protected-class lists. Division (B) reads "because of sex" to include
+    pregnancy and related conditions for 4112.02(A) to (F). Neither sexual orientation nor
+    gender identity is named (same).
+  - **The impairment exclusion.** The definition of "physical or mental impairment" excludes
+    homosexuality and bisexuality, and "transvestism, transsexualism … gender identity
+    disorders not resulting from physical impairments" (same). So those conditions cannot
+    found a disability claim under the chapter [inference].
+
+  **What is proposed.** [HB 136](../bill/hb-136-136th.yml) and its Senate twin
+  [SB 70](../bill/sb-70-136th.yml) would add one division, (C): "For purposes of the Revised
+  Code, any provision respecting sex discrimination includes discrimination because of a
+  person's sexual orientation or gender identity or expression." A diff of each bill's text
+  against the current section finds nothing else added or struck ([verified] — same;
+  [HB 136 code change](../code-change/hb-136-introduced-amends-4112-01.yml),
+  [SB 70 code change](../code-change/sb-70-introduced-amends-4112-01.yml)).
+
+  Two consequences follow from what the bills leave alone [inference]:
+  - (C) reaches the whole Revised Code, not just this chapter, because it works through
+    every sex-discrimination provision rather than through the class lists.
+  - The impairment exclusion would stand next to (C). Gender identity would become protected
+    as sex discrimination while "gender identity disorders" stayed outside disability.
+    The two would not conflict, since they operate under different classes.
+  Both bills were referred in early 2025, and neither has had a hearing (see the bill nodes).
+properties:
+  section_number: "4112.01"
+  chapter: "4112"
+  heading: "Civil rights commission definitions"
+  current_as_of: 2026-11-05
+links:
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

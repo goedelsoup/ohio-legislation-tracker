@@ -1,0 +1,25 @@
+class: code-section
+label: RC 4112.05 — Filing a charge of unlawful discriminatory practice
+description: |
+  The Ohio Civil Rights Commission's charge procedure. It was last amended by HB 352 (133rd
+  GA), effective April 15, 2021 ([verified] — [RC 4112.05](../../catalog/orc-4112-05.md)).
+  Eight times it names the informal methods the commission uses to resolve a charge:
+  "conference, conciliation, and persuasion", often alongside "alternative dispute
+  resolution" (same).
+
+  [HB 136](../bill/hb-136-136th.yml) and [SB 70](../bill/sb-70-136th.yml) would insert
+  "mediation," into all eight, and change nothing else in the section ([verified] — same;
+  [HB 136 code change](../code-change/hb-136-introduced-amends-4112-05.yml),
+  [SB 70 code change](../code-change/sb-70-introduced-amends-4112-05.yml)). Whether the
+  commission already mediates under "alternative dispute resolution" is [open]. If it does,
+  the insertion names a practice rather than creating one [inference].
+properties:
+  section_number: "4112.05"
+  chapter: "4112"
+  heading: "Filing a charge of unlawful discriminatory practice"
+  current_as_of: 2026-11-05
+links:
+  - target: ../issue-area/civil-rights.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

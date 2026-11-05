@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://www.ohiohouse.gov/legislation/136/hb155/committee
+artifacts:
+  - sha256: 8440e33efc306fc2141fb9ff584f781dc47eb5f90b318d6a7fbbee5ab5500061
+    bytes: 38183
+    media_type: text/html
+    retrieved: 2026-11-05
+    from: 0
 ---
 
 Draft. Not yet read.

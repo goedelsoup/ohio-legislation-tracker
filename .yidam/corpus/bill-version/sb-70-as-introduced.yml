@@ -3,6 +3,13 @@ label: SB 70 (136th GA) As Introduced
 description: |
   The version of S.B. 70, introduced 2025-02-04 ([verified] —
   [introduced text](../../catalog/lis-136-sb70-00-in.md)).
+  It amends RC 4112.01 to add division (C), which reads sex-discrimination provisions
+  code-wide to include sexual orientation and gender identity or expression. It also amends
+  4112.05 to add mediation to the Civil Rights Commission's informal methods. A diff against
+  the current Code finds no other change ([verified] —
+  [RC 4112.01](../../catalog/orc-4112-01.md), [RC 4112.05](../../catalog/orc-4112-05.md);
+  see the code changes to [4112.01](../code-change/sb-70-introduced-amends-4112-01.yml) and
+  [4112.05](../code-change/sb-70-introduced-amends-4112-05.yml)).
 properties:
   version_label: As Introduced
   version_date: 2025-02-04

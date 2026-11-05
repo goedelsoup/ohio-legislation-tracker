@@ -1,0 +1,17 @@
+class: code-change
+label: SB 70 As Introduced amends RC 4112.05 (proposed)
+description: |
+  Proposed, not enacted. It inserts "mediation," into each of the eight occurrences of
+  "conference, conciliation, and persuasion", and changes nothing else ([verified] —
+  [text](../../catalog/lis-136-sb70-00-in.md), diffed against
+  [RC 4112.05](../../catalog/orc-4112-05.md)). See
+  [RC 4112.05](../code-section/rc-4112-05.yml).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-70-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-4112-05.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

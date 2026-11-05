@@ -5,8 +5,11 @@ description: |
   [text](../../catalog/lis-136-hb136-00-in.md)). It amends 4112.01, adding division (C), so
   that sex-discrimination provisions throughout the Revised Code include sexual orientation and
   gender identity or expression. It amends 4112.05 to add mediation. Its uncodified Section 3
-  preserves existing religious exemptions. Neither section is seeded, so it has no
-  code-change node.
+  preserves existing religious exemptions. A diff against the current Code confirms those are
+  its only changes ([verified] — [RC 4112.01](../../catalog/orc-4112-01.md),
+  [RC 4112.05](../../catalog/orc-4112-05.md)); see the code changes to
+  [4112.01](../code-change/hb-136-introduced-amends-4112-01.yml) and
+  [4112.05](../code-change/hb-136-introduced-amends-4112-05.yml).
 properties:
   version_label: As Introduced
   version_date: 2025-02-25

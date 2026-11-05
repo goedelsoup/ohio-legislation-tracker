@@ -48,7 +48,7 @@ Sorted by: kind, then alphabetically.
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
 | [sb-70-136th.yml](bill/sb-70-136th.yml) | bill | SB 70 (136th GA) — the Ohio Fairness Act | 5 | 4v / 0i / 0o | 2v / 0i / 0o | 44 |
 | [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 3v / 0i / 0o | 3v / 0i / 0o | 46 |
-| [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 17 |
+| [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-155-as-introduced.yml](bill-version/hb-155-as-introduced.yml) | bill-version | HB 155 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
 | [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
@@ -85,7 +85,7 @@ Sorted by: kind, then alphabetically.
 | [sb-34-as-introduced.yml](bill-version/sb-34-as-introduced.yml) | bill-version | SB 34 (136th) — As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [sb-34-as-passed-by-senate.yml](bill-version/sb-34-as-passed-by-senate.yml) | bill-version | SB 34 (136th) — As Passed by the Senate (Sub.) | 2 | 2v / 0i / 0o | — | 16 |
 | [sb-461-as-introduced.yml](bill-version/sb-461-as-introduced.yml) | bill-version | SB 461 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 16 |
-| [sb-70-as-introduced.yml](bill-version/sb-70-as-introduced.yml) | bill-version | SB 70 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
+| [sb-70-as-introduced.yml](bill-version/sb-70-as-introduced.yml) | bill-version | SB 70 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 20 |
 | [sb-71-as-introduced.yml](bill-version/sb-71-as-introduced.yml) | bill-version | SB 71 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [andrea-white-2026-hd36-general.yml](candidacy/andrea-white-2026-hd36-general.yml) | candidacy | Andrea White, 36th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [andrew-brenner-2026-hd61-primary.yml](candidacy/andrew-brenner-2026-hd61-primary.yml) | candidacy | Andrew Brenner, 61st House District Republican primary, 2026 | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
@@ -102,6 +102,8 @@ Sorted by: kind, then alphabetically.
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 21v / 11i / 3o | 6v / 0i / 0o | 180 |
 | [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 4v / 2i / 1o | 2v / 1i / 0o | 53 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
+| [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
+| [hb-136-introduced-amends-4112-05.yml](code-change/hb-136-introduced-amends-4112-05.yml) | code-change | HB 136 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |
 | [hb-172-introduced-amends-3129-03.yml](code-change/hb-172-introduced-amends-3129-03.yml) | code-change | HB 172 As Introduced amends RC 3129.03 (proposed) | 3 | 1v / 2i / 0o | — | 20 |
 | [hb-172-introduced-amends-3313-473.yml](code-change/hb-172-introduced-amends-3313-473.yml) | code-change | HB 172 As Introduced amends RC 3313.473 (proposed) | 3 | 2v / 3i / 0o | — | 23 |
 | [hb-172-introduced-repeals-5122-04.yml](code-change/hb-172-introduced-repeals-5122-04.yml) | code-change | HB 172 As Introduced repeals RC 5122.04 (proposed) | 3 | 1v / 2i / 0o | — | 17 |
@@ -182,6 +184,8 @@ Sorted by: kind, then alphabetically.
 | [sb-34-introduced-enacts-3313-802.yml](code-change/sb-34-introduced-enacts-3313-802.yml) | code-change | SB 34 (136th) As Introduced enacts RC 3313.802 | 3 | 1v / 0i / 0o | — | 14 |
 | [sb-34-passed-senate-enacts-3313-802.yml](code-change/sb-34-passed-senate-enacts-3313-802.yml) | code-change | SB 34 (136th) As Passed by the Senate enacts RC 3313.802 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-461-introduced-amends-3345-382.yml](code-change/sb-461-introduced-amends-3345-382.yml) | code-change | SB 461 As Introduced amends RC 3345.382 (proposed) | 3 | 1v / 3i / 0o | — | 32 |
+| [sb-70-introduced-amends-4112-01.yml](code-change/sb-70-introduced-amends-4112-01.yml) | code-change | SB 70 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
+| [sb-70-introduced-amends-4112-05.yml](code-change/sb-70-introduced-amends-4112-05.yml) | code-change | SB 70 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |
 | [rc-123-30.yml](code-section/rc-123-30.yml) | code-section | RC 123.30 — Flag display on state buildings and grounds | 2 | 5v / 1i / 1o | — | 31 |
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
 | [rc-2907-39.yml](code-section/rc-2907-39.yml) | code-section | RC 2907.39 — Adult entertainment establishments; juveniles | 2 | 3v / 0i / 0o | — | 23 |
@@ -235,6 +239,8 @@ Sorted by: kind, then alphabetically.
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 6v / 3i / 1o | — | 39 |
 | [rc-3702-30.yml](code-section/rc-3702-30.yml) | code-section | RC 3702.30 — Licensing of health care facilities | 2 | 2v / 1i / 1o | — | 26 |
 | [rc-3722-06.yml](code-section/rc-3722-06.yml) | code-section | RC 3722.06 — Hospital licensing rules | 2 | 3v / 1i / 0o | — | 28 |
+| [rc-4112-01.yml](code-section/rc-4112-01.yml) | code-section | RC 4112.01 — Civil rights commission definitions | 2 | 2v / 2i / 0o | — | 39 |
+| [rc-4112-05.yml](code-section/rc-4112-05.yml) | code-section | RC 4112.05 — Filing a charge of unlawful discriminatory practice | 2 | 2v / 1i / 1o | — | 25 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |

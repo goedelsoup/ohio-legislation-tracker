@@ -1,11 +1,12 @@
 class: legislator
 label: Rep. Darnell T. Brewer
 description: |
-  Democratic member of the Ohio House from the 22th District in the 136th General Assembly,
+  Democratic member of the Ohio House from the 22nd District in the 136th General Assembly,
   and a primary sponsor of [HB 327](../bill/hb-327-136th.yml), the P.R.I.D.E. Act, with Rep. Brownlee ([verified] — [status](../../catalog/ohiohouse-136-hb327-status.md)).
-  Ranking member of [Children and Human Services](../committee/house-children-human-services-136th.yml),
-  the committee holding that bill ([verified] —
-  [roster](../../catalog/ohiohouse-136-cmte-children-human-services.md)).
+  A member of [Children and Human Services](../committee/house-children-human-services-136th.yml),
+  the committee holding that bill, but not its ranking member: Crystal Lett is ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-children-human-services.md),
+  [LIS roster](../../catalog/lis-136-house-children-human-services-members.md)).
 properties:
   chamber: house
   district: 22
@@ -23,5 +24,13 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-136-cmte-children-human-services
+  - target: ../committee/house-community-revitalization-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-community-revitalization-members
+  - target: ../committee/house-public-safety-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-public-safety-members
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -66,5 +66,9 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-135-hb68-votes
+  - target: ../committee/senate-health-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-senate-health-members
   - target: ../legislator.ont.yml
     relationship: instance-of

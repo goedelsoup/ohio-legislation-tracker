@@ -11,5 +11,9 @@ links:
     relationship: serves-in
     claim_tag: verified
     source: lis-136-sb71-api-record
+  - target: ../committee/senate-health-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-senate-health-members
   - target: ../legislator.ont.yml
     relationship: instance-of

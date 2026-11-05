@@ -2,6 +2,11 @@ class: legislator
 label: Rep. Crystal Lett
 description: |
   Democratic member of the Ohio House from the 11th District in the 136th General Assembly, and a primary sponsor of [HB 300](../bill/hb-300-136th.yml), the House conversion-therapy ban for minors ([verified] — [status](../../catalog/ohiohouse-136-hb300-status.md), [LIS record](../../catalog/lis-136-hb300-api-record.md)). She is also a primary sponsor, with Tristan Rader, of [HB 136](../bill/hb-136-136th.yml), the House Ohio Fairness Act ([verified] — [status](../../catalog/ohiohouse-136-hb136-status.md)).
+
+  She is ranking member of [Children and Human Services](../committee/house-children-human-services-136th.yml),
+  the committee holding HB 327 ([verified] —
+  [roster](../../catalog/ohiohouse-136-cmte-children-human-services.md),
+  [LIS roster](../../catalog/lis-136-house-children-human-services-members.md)).
 properties:
   chamber: house
   district: 11
@@ -11,5 +16,9 @@ links:
     relationship: serves-in
     claim_tag: verified
     source: lis-136-hb300-api-record
+  - target: ../committee/house-children-human-services-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-children-human-services-members
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -30,5 +30,13 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-135-hb68-votes
+  - target: ../committee/house-health-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-health-members
+  - target: ../committee/house-insurance-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-insurance-members
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -58,5 +58,9 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-135-hb8-votes
+  - target: ../committee/senate-government-oversight-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-senate-government-oversight-members
   - target: ../legislator.ont.yml
     relationship: instance-of

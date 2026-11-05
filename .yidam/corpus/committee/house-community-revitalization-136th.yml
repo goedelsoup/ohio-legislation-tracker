@@ -4,7 +4,9 @@ description: |
   The House standing committee that holds [HB 262](../bill/hb-262-136th.yml), the Natural
   Family Month bill. [Gary Click](../legislator/gary-click.yml), a cosponsor of the bill,
   chaired all four of its 2025 hearings ([verified] —
-  [meetings](../../catalog/lis-136-hb262-meetings.md)). The roster was not read.
+  [meetings](../../catalog/lis-136-hb262-meetings.md)). As of November 5, 2026 it has 12 members, 8 Republican and 4 Democratic: chair [Gary Click](../legislator/gary-click.yml), vice chair Diane Mullins, ranking member [Darnell Brewer](../legislator/darnell-brewer.yml) ([verified] —
+  [roster](../../catalog/lis-136-house-community-revitalization-members.md)). That is the current roster, not a
+  history of who sat when. [Fowler Arthur](../legislator/sarah-fowler-arthur.yml), [Newman](../legislator/johnathan-newman.yml) and [Brownlee](../legislator/karen-brownlee.yml) are also members.
 properties:
   chamber: house
   committee_type: standing

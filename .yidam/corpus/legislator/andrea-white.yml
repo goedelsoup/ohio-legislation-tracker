@@ -44,5 +44,13 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-136-cmte-finance
+  - target: ../committee/house-children-human-services-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-children-human-services-members
+  - target: ../committee/house-health-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-health-members
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -7,7 +7,9 @@ description: |
   meeting on the bill ([verified] — [meetings](../../catalog/lis-136-sb70-meetings.md)). It is
   the 136th-GA counterpart of
   [the 135th's Government Oversight committee](senate-government-oversight-135th.yml)
-  [inference]. The roster and chair were not read.
+  [inference]. As of November 5, 2026 it has 7 members, 5 Republican and 2 Democratic: chair Susan Manchester, vice chair [Andrew Brenner](../legislator/andrew-brenner.yml), ranking member Casey Weinstein ([verified] —
+  [roster](../../catalog/lis-136-senate-government-oversight-members.md)). That is the current roster, not a
+  history of who sat when. [Terry Johnson](../legislator/terry-johnson.yml) is a member. Weinstein cosponsors SB 70 ([verified] — [SB 70 text](../../catalog/lis-136-sb70-00-in.md)).
 properties:
   chamber: senate
   committee_type: standing

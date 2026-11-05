@@ -22,5 +22,13 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-136-cmte-children-human-services
+  - target: ../committee/house-community-revitalization-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-community-revitalization-members
+  - target: ../committee/house-health-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-health-members
   - target: ../legislator.ont.yml
     relationship: instance-of

@@ -39,5 +39,13 @@ links:
     relationship: member-of
     claim_tag: verified
     source: ohiohouse-136-cmte-education
+  - target: ../committee/house-children-human-services-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-children-human-services-members
+  - target: ../committee/house-community-revitalization-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-house-community-revitalization-members
   - target: ../legislator.ont.yml
     relationship: instance-of

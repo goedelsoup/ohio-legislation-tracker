@@ -21,12 +21,12 @@ Sorted by: kind, then alphabetically.
 | [oac-3701-59-06.yml](administrative-rule/oac-3701-59-06.yml) | administrative-rule | OAC 3701-59-06 — Hospital standards on gender reassignment surgery for minors | 4 | 5v / 2i / 0o | 2v / 1i / 0o | 45 |
 | [oac-3701-83-60.yml](administrative-rule/oac-3701-83-60.yml) | administrative-rule | OAC 3701-83-60 — Health-care-facility standards on gender reassignment surgery for minors | 4 | 3v / 0i / 0o | 2v / 1i / 0o | 36 |
 | [hb-136-136th.yml](bill/hb-136-136th.yml) | bill | HB 136 (136th GA) — prohibit sexual orientation and gender identity discrimination | 6 | 4v / 4i / 1o | 3v / 0i / 0o | 64 |
-| [hb-155-136th.yml](bill/hb-155-136th.yml) | bill | HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 6 | 2v / 1i / 0o | 3v / 0i / 0o | 46 |
+| [hb-155-136th.yml](bill/hb-155-136th.yml) | bill | HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 6 | 3v / 2i / 1o | 3v / 0i / 0o | 60 |
 | [hb-172-136th.yml](bill/hb-172-136th.yml) | bill | HB 172 (136th GA) — prohibit mental health services to minors without parental consent | 6 | 5v / 4i / 0o | 2v / 0i / 0o | 69 |
 | [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 4v / 3i / 0o | 2v / 0i / 0o | 66 |
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 2v / 0i / 0o | 59 |
 | [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 58 |
-| [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 2v / 1i / 0o | 67 |
+| [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 3v / 0i / 0o | 67 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
 | [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 55 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
@@ -42,13 +42,14 @@ Sorted by: kind, then alphabetically.
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 3v / 2i / 1o | 2v / 0i / 0o | 58 |
-| [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 3v / 1i / 0o | 3v / 0i / 0o | 48 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 4v / 2i / 1o | 2v / 0i / 0o | 62 |
+| [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 4v / 0i / 0o | 3v / 0i / 0o | 49 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
-| [sb-70-136th.yml](bill/sb-70-136th.yml) | bill | SB 70 (136th GA) — the Ohio Fairness Act | 5 | 3v / 1i / 0o | 2v / 0i / 0o | 43 |
-| [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 2v / 1i / 0o | 2v / 1i / 0o | 45 |
+| [sb-70-136th.yml](bill/sb-70-136th.yml) | bill | SB 70 (136th GA) — the Ohio Fairness Act | 5 | 4v / 0i / 0o | 2v / 0i / 0o | 44 |
+| [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 3v / 0i / 0o | 3v / 0i / 0o | 46 |
 | [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 17 |
+| [hb-155-as-introduced.yml](bill-version/hb-155-as-introduced.yml) | bill-version | HB 155 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
 | [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
@@ -80,9 +81,12 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | — | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | — | 19 |
 | [sb-113-as-introduced.yml](bill-version/sb-113-as-introduced.yml) | bill-version | SB 113 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 22 |
+| [sb-274-as-introduced.yml](bill-version/sb-274-as-introduced.yml) | bill-version | SB 274 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [sb-34-as-introduced.yml](bill-version/sb-34-as-introduced.yml) | bill-version | SB 34 (136th) — As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [sb-34-as-passed-by-senate.yml](bill-version/sb-34-as-passed-by-senate.yml) | bill-version | SB 34 (136th) — As Passed by the Senate (Sub.) | 2 | 2v / 0i / 0o | — | 16 |
 | [sb-461-as-introduced.yml](bill-version/sb-461-as-introduced.yml) | bill-version | SB 461 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 16 |
+| [sb-70-as-introduced.yml](bill-version/sb-70-as-introduced.yml) | bill-version | SB 70 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
+| [sb-71-as-introduced.yml](bill-version/sb-71-as-introduced.yml) | bill-version | SB 71 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [andrea-white-2026-hd36-general.yml](candidacy/andrea-white-2026-hd36-general.yml) | candidacy | Andrea White, 36th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [andrew-brenner-2026-hd61-primary.yml](candidacy/andrew-brenner-2026-hd61-primary.yml) | candidacy | Andrew Brenner, 61st House District Republican primary, 2026 | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [angela-king-2026-hd84-general.yml](candidacy/angela-king-2026-hd84-general.yml) | candidacy | Angela King, 84th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |

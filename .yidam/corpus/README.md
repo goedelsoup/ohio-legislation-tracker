@@ -249,7 +249,7 @@ Sorted by: kind, then alphabetically.
 | [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 5v / 1i / 0o | — | 37 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 7v / 0i / 1o | — | 35 |
 | [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
-| [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 41 |
+| [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 42 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 3v / 1i / 1o | — | 23 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 4v / 0i / 0o | — | 32 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 4v / 0i / 1o | — | 23 |

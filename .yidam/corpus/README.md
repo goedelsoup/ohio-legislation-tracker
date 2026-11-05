@@ -239,7 +239,7 @@ Sorted by: kind, then alphabetically.
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 4v / 2i / 1o | — | 46 |
-| [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 22 |
+| [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 26 |
 | [house-community-revitalization-136th.yml](committee/house-community-revitalization-136th.yml) | committee | House Community Revitalization Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
 | [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 35 |
 | [house-finance-136th.yml](committee/house-finance-136th.yml) | committee | House Finance Committee (136th GA) | 2 | 4v / 1i / 0o | — | 40 |
@@ -386,14 +386,14 @@ Sorted by: kind, then alphabetically.
 | [sb-71-introduced-2025-02-04.yml](legislative-action/sb-71-introduced-2025-02-04.yml) | legislative-action | SB 71 introduced in the Senate, 2025-02-04 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-71-senate-referral-2025-02-12.yml](legislative-action/sb-71-senate-referral-2025-02-12.yml) | legislative-action | SB 71 referred to Senate Health, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [adam-bird.yml](legislator/adam-bird.yml) | legislator | Rep. Adam Bird | 7 | 8v / 0i / 0o | 6v / 0i / 0o | 63 |
-| [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 7 | 6v / 0i / 1o | 6v / 0i / 0o | 56 |
+| [andrea-white.yml](legislator/andrea-white.yml) | legislator | Rep. Andrea White | 7 | 7v / 1i / 1o | 6v / 0i / 0o | 62 |
 | [andrew-brenner.yml](legislator/andrew-brenner.yml) | legislator | Sen. Andrew Brenner | 8 | 5v / 1i / 1o | 7v / 0i / 0o | 66 |
 | [angela-king.yml](legislator/angela-king.yml) | legislator | Rep. Angela N. King | 6 | 4v / 1i / 0o | 5v / 0i / 0o | 42 |
 | [beth-lear.yml](legislator/beth-lear.yml) | legislator | Rep. Beth Lear | 2 | 3v / 1i / 0o | 1v / 0i / 0o | 28 |
 | [beth-liston.yml](legislator/beth-liston.yml) | legislator | Sen. Beth Liston | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 19 |
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 8 | 5v / 0i / 0o | 7v / 0i / 0o | 49 |
-| [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 19 |
-| [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 6 | 2v / 0i / 0o | 5v / 0i / 0o | 35 |
+| [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 6 | 2v / 0i / 0o | 5v / 0i / 0o | 36 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 6 | 9v / 4i / 0o | 5v / 0i / 0o | 74 |
 | [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 7 | 8v / 2i / 0o | 6v / 0i / 0o | 64 |
 | [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 39 |

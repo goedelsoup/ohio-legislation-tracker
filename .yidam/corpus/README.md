@@ -241,22 +241,22 @@ Sorted by: kind, then alphabetically.
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 4v / 2i / 1o | — | 46 |
 | [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 22 |
 | [house-community-revitalization-136th.yml](committee/house-community-revitalization-136th.yml) | committee | House Community Revitalization Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
-| [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 2v / 0i / 0o | — | 31 |
-| [house-finance-136th.yml](committee/house-finance-136th.yml) | committee | House Finance Committee (136th GA) | 2 | 3v / 1i / 0o | — | 36 |
+| [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 35 |
+| [house-finance-136th.yml](committee/house-finance-136th.yml) | committee | House Finance Committee (136th GA) | 2 | 4v / 1i / 0o | — | 40 |
 | [house-health-136th.yml](committee/house-health-136th.yml) | committee | House Health Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
 | [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 5v / 1i / 1o | — | 33 |
 | [house-insurance-136th.yml](committee/house-insurance-136th.yml) | committee | House Insurance Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
-| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 4v / 1i / 0o | — | 33 |
+| [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 5v / 1i / 0o | — | 37 |
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 7v / 0i / 1o | — | 35 |
 | [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 41 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 3v / 1i / 1o | — | 23 |
-| [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 28 |
+| [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 4v / 0i / 0o | — | 32 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 4v / 0i / 1o | — | 23 |
 | [senate-government-oversight-136th.yml](committee/senate-government-oversight-136th.yml) | committee | Senate Government Oversight and Reform Committee (136th GA) | 2 | 4v / 1i / 0o | — | 20 |
 | [senate-health-136th.yml](committee/senate-health-136th.yml) | committee | Senate Health Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
-| [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 40 |
-| [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 2v / 1i / 0o | — | 27 |
+| [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 8v / 1i / 0o | — | 44 |
+| [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 6v / 4i / 2o | — | 39 |

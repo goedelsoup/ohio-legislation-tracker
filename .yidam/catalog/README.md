@@ -287,8 +287,8 @@ Sorted by: type, then slug.
 | [orc-3129-05.md](orc-3129-05.md) | statute | Enforcement — how HB 68's Chapter 3129 is enforced (135th GA). | yes | 1 | 4 | 0 |
 | [orc-3129-06.md](orc-3129-06.md) | statute | Medicaid coverage — HB 68's Medicaid exclusion (135th GA). | yes | 1 | 3 | 0 |
 | [orc-3313-473.md](orc-3313-473.md) | document | Ohio Revised Code 3313.473, effective April 9, 2025 (HB 8, 135th GA) — school districts' parental-involvement policy; parent notification of a student's request to identify as another gender; no sexuality content in K–3. | yes | 1 | 6 | 0 |
-| [orc-3313-475-not-found.md](orc-3313-475-not-found.md) | document | codes.ohio.gov, 2026-11-05: no Revised Code section 3313.475 exists; the section URL redirects to a number-not-found page. | yes | 1 | 0 | 0 |
-| [orc-3313-476.md](orc-3313-476.md) | document | codes.ohio.gov, RC 3313.476 (youth organizations' access to students), effective September 23, 2026, enacted by SB 19 (136th GA); read 2026-11-05. | yes | 1 | 0 | 0 |
+| [orc-3313-475-not-found.md](orc-3313-475-not-found.md) | document | codes.ohio.gov, 2026-11-05: no Revised Code section 3313.475 exists; the section URL redirects to a number-not-found page. | yes | 1 | 1 | 0 |
+| [orc-3313-476.md](orc-3313-476.md) | document | codes.ohio.gov, RC 3313.476 (youth organizations' access to students), effective September 23, 2026, enacted by SB 19 (136th GA); read 2026-11-05. | yes | 1 | 1 | 0 |
 | [orc-3313-5320.md](orc-3313-5320.md) | statute | Interscholastic single-sex teams — the school-sports provision enacted by HB 68 (135th GA). | yes | — | 5 | 0 |
 | [orc-3313-6025.md](orc-3313-6025.md) | document | RC 3313.6025 as now in force: success-sequence instruction, enacted by SB 276 of the 136th GA, effective October 6, 2026, the only version listed. | yes | 1 | 1 | 0 |
 | [orc-3319-90.md](orc-3319-90.md) | document | Ohio Revised Code 3319.90, effective February 25, 2025 (SB 104, 135th GA) — K–12 schools must designate multi-occupancy restrooms, locker rooms and overnight accommodations by biological sex. | yes | 1 | 5 | 0 |

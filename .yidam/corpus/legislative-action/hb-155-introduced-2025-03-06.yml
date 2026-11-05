@@ -13,5 +13,7 @@ links:
     relationship: taken-by
     claim_tag: verified
     source: ohiohouse-136-hb155-status
+  - target: ../bill-version/hb-155-as-introduced.yml
+    relationship: produced
   - target: ../legislative-action.ont.yml
     relationship: instance-of

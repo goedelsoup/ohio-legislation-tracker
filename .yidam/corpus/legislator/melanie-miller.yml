@@ -3,7 +3,8 @@ label: Rep. Melanie Miller
 description: |
   Republican member of the Ohio House from the 67th District in the 136th General Assembly,
   and primary sponsor of [HB 485](../bill/hb-485-136th.yml), the Baby Olivia Act
-  ([verified] — [LIS record](../../catalog/lis-136-hb485-api-record.md)).
+  ([verified] — [LIS record](../../catalog/lis-136-hb485-api-record.md)). She gave sponsor
+  testimony in Senate Education on March 10, 2026 ([verified] — [Senate committee tab](../../catalog/ohiosenate-136-hb485-committee.md)).
 properties:
   chamber: house
   district: 67

@@ -2,7 +2,13 @@ class: legislative-action
 label: HB 172 third hearing in House Health, 2025-11-19
 description: |
   The last meeting LIS lists for the bill ([verified] —
-  [meetings](../../catalog/lis-136-hb172-meetings.md)). Which testimony it took is [open].
+  [meetings](../../catalog/lis-136-hb172-meetings.md)). It took 54
+  opponents, 4 interested parties and no proponents ([verified] — [committee tab](../../catalog/ohiohouse-136-hb172-committee.md)). The opponents included
+  the Ohio Alliance to End Sexual Violence, the Ohio Domestic Violence Network, the Ohio
+  Psychological Association, NASW Ohio, the Ohio Children's Alliance and the Ohio School
+  Psychologists Association. Sexual-assault and domestic-violence services were heavily
+  represented, which fits the repeal of RC 5122.04's minor-consent counseling route
+  [inference].
   The committee has not voted to report the bill in the year since.
 properties:
   action_type: hearing

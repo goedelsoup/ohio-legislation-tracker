@@ -2,7 +2,9 @@ class: legislative-action
 label: HB 172 first hearing in House Health, 2025-05-21
 description: |
   The first of three House Health meetings LIS lists for the bill, chaired by Jean Schmidt
-  ([verified] — [meetings](../../catalog/lis-136-hb172-meetings.md)). No witness list was read.
+  ([verified] — [meetings](../../catalog/lis-136-hb172-meetings.md)). Sponsor Johnathan Newman
+  was the only witness ([verified] —
+  [committee tab](../../catalog/ohiohouse-136-hb172-committee.md)).
 properties:
   action_type: hearing
   action_date: 2025-05-21

@@ -30,7 +30,11 @@ description: |
   So SB 113 reprints 3314.03 as it stood before HB 8 and SB 104 amended it, and HB 155, filed
   nine days later, as it stood after [inference]. Under RC 1.52 a stale reprint would not by
   itself undo those later amendments, but the Senate bill would need a rebased substitute
-  before enactment [inference]. Why HB 155's base drops 3313.6025 is [open].
+  before enactment [inference]. The 3313.6025 now in force is a
+  success-sequence section that SB 276 of the 136th enacted effective October 6, 2026, its
+  only listed version ([verified] — [RC 3313.6025](../../catalog/orc-3313-6025.md)). So the
+  3313.6025 that SB 113 reprinted was an earlier section of that number, no longer in force
+  when HB 155 was drafted [inference]. Which act removed it is [open].
 properties:
   number: HB 155
   measure_type: bill

@@ -42,7 +42,7 @@ Sorted by: kind, then alphabetically.
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 4v / 2i / 1o | 2v / 0i / 0o | 62 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 5v / 2i / 1o | 2v / 0i / 0o | 66 |
 | [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 4v / 0i / 0o | 3v / 0i / 0o | 49 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
@@ -279,8 +279,8 @@ Sorted by: kind, then alphabetically.
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | — | 22 |
 | [hb-136-house-referral-2025-03-05.yml](legislative-action/hb-136-house-referral-2025-03-05.yml) | legislative-action | HB 136 referred to House Judiciary, 2025-03-05 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-136-introduced-2025-02-25.yml](legislative-action/hb-136-introduced-2025-02-25.yml) | legislative-action | HB 136 introduced in the House, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
-| [hb-155-house-hearing-2025-05-06.yml](legislative-action/hb-155-house-hearing-2025-05-06.yml) | legislative-action | HB 155 first hearing in House Education, 2025-05-06 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
-| [hb-155-house-hearing-2025-05-20.yml](legislative-action/hb-155-house-hearing-2025-05-20.yml) | legislative-action | HB 155 second hearing in House Education, 2025-05-20 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [hb-155-house-hearing-2025-05-06.yml](legislative-action/hb-155-house-hearing-2025-05-06.yml) | legislative-action | HB 155 first hearing in House Education, 2025-05-06 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-155-house-hearing-2025-05-20.yml](legislative-action/hb-155-house-hearing-2025-05-20.yml) | legislative-action | HB 155 second hearing in House Education, 2025-05-20 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-155-house-referral-2025-03-19.yml](legislative-action/hb-155-house-referral-2025-03-19.yml) | legislative-action | HB 155 referred to House Education, 2025-03-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-155-introduced-2025-03-06.yml](legislative-action/hb-155-introduced-2025-03-06.yml) | legislative-action | HB 155 introduced in the House, 2025-03-06 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-172-house-hearing-2025-05-21.yml](legislative-action/hb-172-house-hearing-2025-05-21.yml) | legislative-action | HB 172 first hearing in House Health, 2025-05-21 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
@@ -288,7 +288,7 @@ Sorted by: kind, then alphabetically.
 | [hb-172-house-hearing-2025-11-19.yml](legislative-action/hb-172-house-hearing-2025-11-19.yml) | legislative-action | HB 172 third hearing in House Health, 2025-11-19 | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 24 |
 | [hb-172-house-referral-2025-03-19.yml](legislative-action/hb-172-house-referral-2025-03-19.yml) | legislative-action | HB 172 referred to House Health, 2025-03-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-172-introduced-2025-03-12.yml](legislative-action/hb-172-introduced-2025-03-12.yml) | legislative-action | HB 172 introduced in the House, 2025-03-12 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
-| [hb-190-house-hearing-2025-04-29.yml](legislative-action/hb-190-house-hearing-2025-04-29.yml) | legislative-action | HB 190 first hearing in House Education, 2025-04-29 | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 19 |
+| [hb-190-house-hearing-2025-04-29.yml](legislative-action/hb-190-house-hearing-2025-04-29.yml) | legislative-action | HB 190 first hearing in House Education, 2025-04-29 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-190-house-referral-2025-03-26.yml](legislative-action/hb-190-house-referral-2025-03-26.yml) | legislative-action | HB 190 referred to House Education, 2025-03-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-190-introduced-2025-03-24.yml](legislative-action/hb-190-introduced-2025-03-24.yml) | legislative-action | HB 190 introduced in the House, 2025-03-24 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-249-house-passage-2026-03-25.yml](legislative-action/hb-249-house-passage-2026-03-25.yml) | legislative-action | HB 249 passed by the House, 2026-03-25 | 3 | 1v / 0i / 0o | — | 20 |
@@ -371,12 +371,12 @@ Sorted by: kind, then alphabetically.
 | [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 5 | 3v / 1i / 0o | 3v / 0i / 0o | 49 |
 | [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 12 | 3v / 0i / 0o | 9v / 0i / 0o | 67 |
 | [sb-113-introduced-2025-02-25.yml](legislative-action/sb-113-introduced-2025-02-25.yml) | legislative-action | SB 113 introduced in the Senate, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
-| [sb-113-senate-hearing-2025-03-04.yml](legislative-action/sb-113-senate-hearing-2025-03-04.yml) | legislative-action | SB 113 first hearing in Senate Education, 2025-03-04 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
-| [sb-113-senate-hearing-2025-03-25.yml](legislative-action/sb-113-senate-hearing-2025-03-25.yml) | legislative-action | SB 113 second hearing in Senate Education, 2025-03-25 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
-| [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [sb-113-senate-hearing-2025-03-04.yml](legislative-action/sb-113-senate-hearing-2025-03-04.yml) | legislative-action | SB 113 first hearing in Senate Education, 2025-03-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [sb-113-senate-hearing-2025-03-25.yml](legislative-action/sb-113-senate-hearing-2025-03-25.yml) | legislative-action | SB 113 second hearing in Senate Education, 2025-03-25 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-113-senate-referral-2025-02-26.yml](legislative-action/sb-113-senate-referral-2025-02-26.yml) | legislative-action | SB 113 referred to Senate Education, 2025-02-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
-| [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |

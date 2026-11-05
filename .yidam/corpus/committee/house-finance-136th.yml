@@ -26,6 +26,10 @@ description: |
   Other seeded members: [Adam Bird](../legislator/adam-bird.yml),
   [Jim Thomas](../legislator/jim-thomas.yml), [Josh Williams](../legislator/josh-williams.yml)
   and [Tom Young](../legislator/tom-young.yml).
+  The LIS roster as of November 5, 2026 lists 30 members, 20 Republican and 10 Democratic, with
+  Brian Stewart as chair and Bride Rose Sweeney as ranking member, and it agrees with every
+  member-of edge recorded here ([verified] —
+  [LIS roster](../../catalog/lis-136-house-finance-members.md)).
 properties:
   chamber: house
   committee_type: standing

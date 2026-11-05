@@ -18,6 +18,10 @@ description: |
   The SB 34 report vote split the same way: the four Republicans voting were yeas, and both
   Democrats nays. Cutrona is not recorded as voting ([verified] for the votes —
   [votes](../../catalog/ohiohouse-136-sb34-votes.md); party from the roster).
+  The LIS roster as of November 5, 2026 lists 7 members, 5 Republican and 2 Democratic, with
+  Andrew O. Brenner as chair and Catherine D. Ingram as ranking member, and it agrees with every
+  member-of edge recorded here ([verified] —
+  [LIS roster](../../catalog/lis-136-senate-education-members.md)).
 properties:
   chamber: senate
   committee_type: standing

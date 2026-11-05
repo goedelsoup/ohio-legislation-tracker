@@ -21,6 +21,10 @@ description: |
 
   A flattened rendering of the page puts each officer label beside the wrong name. This node
   follows the page markup, where each label comes after its member.
+  The LIS roster as of November 5, 2026 lists 13 members, 9 Republican and 4 Democratic, with
+  Sarah Fowler Arthur as chair and Sean P. Brennan as ranking member, and it agrees with every
+  member-of edge recorded here ([verified] —
+  [LIS roster](../../catalog/lis-136-house-education-members.md)).
 properties:
   chamber: house
   committee_type: standing

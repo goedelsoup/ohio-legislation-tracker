@@ -8,6 +8,12 @@ obtained: false
 location:
   - kind: url
     value: https://storage.courtlistener.com/recap/gov.uscourts.ohsd.309575/gov.uscourts.ohsd.309575.46.0.pdf
+artifacts:
+  - sha256: 53bef48a8bcc6482dfa49b6ed925d11c659ce1620099cf7acdf92a30744c3518
+    bytes: 17384910
+    media_type: application/pdf
+    retrieved: 2026-11-09
+    from: 0
 ---
 
 Draft. Not yet read.

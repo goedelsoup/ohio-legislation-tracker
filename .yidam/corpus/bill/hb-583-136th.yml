@@ -29,7 +29,11 @@ description: |
   [introduced](../legislative-action/hb-583-introduced-2025-11-10.yml) 11/10/2025 and
   [referred](../legislative-action/hb-583-house-referral-2025-11-12.yml) to [House Finance](../committee/house-finance-136th.yml)
   11/12/2025. A sponsor hearing followed in about March 2026 ([verified] that it was so
-  reported — [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)). Nothing since.
+  reported — [OCJ](../../catalog/hcp-2026-03-hb583-online-resources.md)). LIS dates that
+  hearing March 3, 2026, chaired by Brian Stewart, and records no other meeting as of
+  November 9, 2026 ([verified] — [LIS meetings](../../catalog/lis-136-hb583-meetings.md)).
+  The Buckeye Flame's lame-duck preview of the same day does not mention it ([verified] —
+  [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)).
   It has had one hearing in a year and would die with the General Assembly on December 31,
   2026 [inference].
 properties:
@@ -39,7 +43,7 @@ properties:
   short_title: Regards provision of online library databases by certain entities
   introduced: 2025-11-10
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-09
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

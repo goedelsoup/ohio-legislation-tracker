@@ -32,8 +32,28 @@ description: |
   SB 1 [inference]. To become law it needs Senate passage and DeWine's signature before
   December 31, 2026 [inference]. An override needs three-fifths of each house
   ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)), which is 60 of
-  the House's 99 [inference]. The House passed the bill with 63 [verified]. Whether the
-  Senate takes it up in the lame duck is [open].
+  the House's 99 [inference]. The House passed the bill with 63 [verified].
+
+  **The lame duck** (as of November 9, 2026):
+  - **No Senate hearing yet.** LIS records four House Judiciary meetings on the bill, the
+    last on March 25, 2026, and no Senate committee meeting ([verified] —
+    [LIS meetings](../../catalog/lis-136-hb249-meetings.md)).
+  - **The forecast.** The Buckeye Flame expects "Likely movement" and calls HB 249 the only
+    LGBTQ-related bill out of committee ([verified] that it so reports —
+    [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)).
+    That is an advocacy outlet's forecast, not a scheduled hearing.
+  - **The supermajorities hold to year's end.** Democrats broke the House supermajority at
+    the election, but Republicans keep both chambers' supermajorities until December 31
+    ([verified] — same). So the November election does not change the arithmetic of a
+    lame-duck override [inference].
+  - **The governor.** The bill would go to DeWine, not his successor, if the Senate passes it
+    in time ([verified] that the piece reports the push "to get bills to a Republican
+    governor before a Democratic governor takes office in January" — same).
+
+  The bill needs a Senate committee report, a Senate floor vote and, if amended, House
+  concurrence, all within seven weeks of floor sessions held "typically once a week"
+  ([verified] for the schedule — same). Whether the Senate passes it before December 31 is
+  [open].
 properties:
   number: HB 249
   measure_type: bill
@@ -41,7 +61,7 @@ properties:
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-09
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

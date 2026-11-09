@@ -24,12 +24,12 @@ Sorted by: kind, then alphabetically.
 | [hb-155-136th.yml](bill/hb-155-136th.yml) | bill | HB 155 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 6 | 4v / 3i / 1o | 3v / 0i / 0o | 64 |
 | [hb-172-136th.yml](bill/hb-172-136th.yml) | bill | HB 172 (136th GA) — prohibit mental health services to minors without parental consent | 6 | 5v / 4i / 0o | 2v / 0i / 0o | 69 |
 | [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 6v / 3i / 0o | 2v / 0i / 0o | 74 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 7v / 3i / 1o | 2v / 0i / 0o | 59 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 12v / 4i / 1o | 2v / 0i / 0o | 79 |
 | [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 58 |
 | [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 3v / 0i / 0o | 67 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
 | [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 6v / 3i / 0o | 1v / 0i / 0o | 67 |
-| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 8v / 1i / 1o | 4v / 0i / 0o | 67 |
+| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 9v / 1i / 1o | 4v / 0i / 0o | 71 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 65 |
 | [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 1v / 1i / 0o | 44 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | 6v / 0i / 0o | 107 |
@@ -98,9 +98,9 @@ Sorted by: kind, then alphabetically.
 | [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 26 |
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
-| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 8v / 3i / 1o | 3v / 0i / 0o | 52 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 21v / 11i / 3o | 6v / 0i / 0o | 180 |
-| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 4v / 2i / 1o | 2v / 1i / 0o | 53 |
+| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 9v / 5i / 1o | 3v / 0i / 0o | 62 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 21v / 12i / 3o | 6v / 0i / 0o | 185 |
+| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 6v / 3i / 1o | 2v / 1i / 0o | 64 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
 | [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [hb-136-introduced-amends-4112-05.yml](code-change/hb-136-introduced-amends-4112-05.yml) | code-change | HB 136 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |

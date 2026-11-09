@@ -250,15 +250,15 @@ Sorted by: kind, then alphabetically.
 | [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 35 |
 | [house-finance-136th.yml](committee/house-finance-136th.yml) | committee | House Finance Committee (136th GA) | 2 | 4v / 1i / 0o | — | 40 |
 | [house-health-136th.yml](committee/house-health-136th.yml) | committee | House Health Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
-| [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 5v / 1i / 1o | — | 33 |
+| [house-higher-education-135th.yml](committee/house-higher-education-135th.yml) | committee | House Higher Education Committee (135th GA) | 2 | 8v / 3i / 0o | — | 51 |
 | [house-insurance-136th.yml](committee/house-insurance-136th.yml) | committee | House Insurance Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
 | [house-judiciary-136th.yml](committee/house-judiciary-136th.yml) | committee | House Judiciary Committee (136th GA) | 2 | 5v / 1i / 0o | — | 37 |
-| [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 7v / 0i / 1o | — | 35 |
+| [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 10v / 3i / 1o | — | 55 |
 | [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 42 |
-| [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 3v / 1i / 1o | — | 23 |
+| [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 4v / 1i / 0o | — | 30 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 4v / 0i / 0o | — | 32 |
-| [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 4v / 0i / 1o | — | 23 |
+| [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 6v / 0i / 1o | — | 39 |
 | [senate-government-oversight-136th.yml](committee/senate-government-oversight-136th.yml) | committee | Senate Government Oversight and Reform Committee (136th GA) | 2 | 4v / 1i / 0o | — | 20 |
 | [senate-health-136th.yml](committee/senate-health-136th.yml) | committee | Senate Health Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 8v / 1i / 0o | — | 44 |
@@ -401,7 +401,7 @@ Sorted by: kind, then alphabetically.
 | [crystal-lett.yml](legislator/crystal-lett.yml) | legislator | Rep. Crystal Lett | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [darnell-brewer.yml](legislator/darnell-brewer.yml) | legislator | Rep. Darnell T. Brewer | 6 | 2v / 0i / 0o | 5v / 0i / 0o | 36 |
 | [gary-click.yml](legislator/gary-click.yml) | legislator | Rep. Gary Click | 6 | 9v / 4i / 0o | 5v / 0i / 0o | 74 |
-| [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 7 | 8v / 2i / 0o | 6v / 0i / 0o | 64 |
+| [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 7 | 9v / 2i / 0o | 6v / 0i / 0o | 67 |
 | [jane-timken.yml](legislator/jane-timken.yml) | legislator | Sen. Jane Timken | 5 | 3v / 1i / 0o | 4v / 0i / 0o | 39 |
 | [jena-powell.yml](legislator/jena-powell.yml) | legislator | Rep. Jena Powell | 2 | 7v / 1i / 0o | 1v / 0i / 0o | 35 |
 | [jerry-cirino.yml](legislator/jerry-cirino.yml) | legislator | Sen. Jerry Cirino | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 37 |

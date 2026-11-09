@@ -8,7 +8,7 @@ description: |
   The `filed` date is the day the House left item 67 pending, its first recorded action on
   the item [inference].
 
-  **How it stands** (as of November 4, 2026):
+  **How it stands** (as of November 9, 2026):
   - **House:** on July 21, 2025 it overrode item 66 only and left item 67 "pending"
     ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
   - **Speaker Huffman** then named the library item as one he was considering, and
@@ -26,8 +26,18 @@ description: |
     [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)).
 
   **Outlook.** The attempt has stalled for sixteen months, and it has to start in the House
-  and pass a Senate that tabled the item [inference]. Whether it is revived in the lame
-  duck is [open]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
+  and pass a Senate that tabled the item [inference].
+  - **The arithmetic holds until December 31.** Democrats broke the House supermajority in
+    the November election, but Republicans keep it in both chambers to the end of the year
+    ([verified] —
+    [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)).
+    So a lame-duck override is still possible in arithmetic. After that the votes are gone
+    in the House, and the item dies with the 136th General Assembly anyway [inference].
+  - **No sign of it yet.** That lame-duck preview lists what LGBTQ+ Ohioans should watch,
+    and the library override is not on the list ([verified] — same). That one preview is silent is weak evidence, not proof, that no revival is
+    planned [inference].
+
+  Whether it is revived before December 31 is [open]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
   override, sits in House Finance ([verified] — see that node). Calling it a successor
   would be [inference]; its sponsors did not say so.
 properties:

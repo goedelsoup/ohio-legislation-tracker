@@ -9,10 +9,17 @@ description: |
 
   [Andrew Brenner](../legislator/andrew-brenner.yml) submitted its reports that day,
   including on HB 206 ([verified] —
-  [Senate Journal](../../catalog/lis-135-journal-s-2024-12-18.md)). The Senate chair
-  conventionally submits a committee's report, so he chaired it [inference]; he chairs the
-  136th's committee too. The members voting were Brenner, O'Brien, Blessing, Stephen
-  Huffman, Reynolds, Ingram and Sykes [verified]. Whether that is the full roster is [open].
+  [Senate Journal](../../catalog/lis-135-journal-s-2024-12-18.md)). The members voting were
+  Brenner, O'Brien, Blessing, Stephen Huffman, Reynolds, Ingram and Sykes [verified].
+
+  **That was the whole committee.** On January 9, 2023 the President named seven members
+  ([verified] — [Senate Journal, Jan. 9, 2023](../../catalog/lis-135-journal-s-2023-01-09.md)):
+  - **Officers:** Brenner, Chair; O'Brien, Vice Chair; Ingram, Ranking Minority Member.
+  - **Members:** Blessing, Sykes, Huffman, S. and Reynolds.
+  These are the seven who voted. A text search of every Senate journal of the 135th found
+  no change to the committee's membership, permanent or temporary, in the two years between
+  [inference]. An earlier draft inferred from the report that Brenner chaired the committee.
+  The appointment states it. He chairs the 136th's committee too.
 properties:
   chamber: senate
   committee_type: standing

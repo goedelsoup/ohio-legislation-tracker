@@ -10,30 +10,41 @@ description: |
     protected speech and removed service work that had counted toward his faculty duties.
     Miami answered that it had made institutional decisions about what programs to keep
     ([verified] — [Duke tracker](../../catalog/duke-campus-speech-rice-v-schell.md)).
+  - **The parties.** The case is *Darryl B. Rice v. Mary Schell, et al.*, No. 1:26-cv-155.
+    Rice, pro se, sued the members of Miami's Board of Trustees in their official
+    capacities, and Mary Schell is the first-named of them ([verified] —
+    [the order, ECF 46](../../catalog/courtlistener-rice-v-schell-doc-46.md)).
   - **The court.** It was heard in the
     [Southern District of Ohio](../organization/us-district-court-southern-district-of-ohio.yml)
-    by Judge Matthew McFarland, who first denied a temporary restraining order ([verified] —
-    [The College Fix](../../catalog/collegefix-2026-07-08-judge-upholds-anti-dei-law.md)).
-  - **The result.** The claims were dismissed for want of a constitutional injury. Rice
+    by Judge Matthew W. McFarland, who denied a temporary restraining order on April 29,
+    2026 (Doc. 26) ([verified] — ECF 46).
+  - **The result.** On July 2, 2026 the court granted the trustees' motion to dismiss and
+    dismissed all claims without prejudice. It denied the preliminary-injunction motion as
+    moot and terminated the case ([verified] — ECF 46). The main ground was standing. Rice
     kept his post and duties, faced no discipline, and remained free to teach, research and
-    publish on DEI ([verified] — both sources). A July 2, 2026 opinion disposed of his
-    remaining motions and said "this matter is terminated from the court's docket"
-    ([verified] — The College Fix, quoting the opinion).
+    publish on DEI, so he showed no injury in fact. For a thorough record the court also
+    rejected his First Amendment theory on the merits. The Title VII claims fell for failure
+    to exhaust, and the state-law claim to the Eleventh Amendment ([verified] — ECF 46).
 
-  The Duke tracker dates the dismissal May 12, 2026, and The College Fix reports the July 2
-  opinion. Both may be true: a dismissal in May and a ruling on the motions that followed in
-  July [inference]. The docket would settle it, but Justia's docket and opinion pages refused
-  the fetch on 2026-11-04, so neither was read [open]. The case number is left unset until a
-  read source states it.
+  **The May 12 date was wrong.** An earlier draft took May 12, 2026 as the date of
+  dismissal, from the Duke tracker. The order itself shows only two rulings: the TRO denial
+  on April 29 and the dismissal on July 2 ([verified] — ECF 46). The tracker most likely
+  dated commentary on the TRO denial and read it as a dismissal [inference].
 
-  **What it decided about SB 1.** Nothing on the merits. The ruling turned on injury and on
-  a university's discretion over its own programs. The College Fix headline says the law was
-  "upheld", but the grounds it quotes do not support that reading [inference]. Who "Schell"
-  is, the case number, and whether Rice appealed are [open].
+  **What it decided about SB 1.** Nothing about the statute's validity. The ruling turned on
+  injury and on a university's discretion over its own programs. The College Fix headline
+  says the law was "upheld", but the order's grounds do not support that reading
+  [inference]. Because the dismissal was without prejudice, Rice could refile.
+
+  **Was there an appeal?** Under the federal rules, the time to appeal ran 30 days from
+  judgment, to about August 1, 2026 [inference]. Searches on 2026-11-09 found no report of a
+  Sixth Circuit appeal. That is not proof of absence, and the docket itself was not read, so
+  whether Rice appealed is still [open].
 properties:
   challenge_type: litigation
   filed: 2026-02-12
   forum: U.S. District Court for the Southern District of Ohio
+  case_number: 1:26-cv-155
   decided: 2026-07-02
   outcome: failed
 links:
@@ -44,10 +55,10 @@ links:
   - target: ../organization/miami-university.yml
     relationship: defended-by
     claim_tag: verified
-    source: duke-campus-speech-rice-v-schell
+    source: courtlistener-rice-v-schell-doc-46
   - target: ../organization/us-district-court-southern-district-of-ohio.yml
     relationship: heard-in
     claim_tag: verified
-    source: collegefix-2026-07-08-judge-upholds-anti-dei-law
+    source: courtlistener-rice-v-schell-doc-46
   - target: ../challenge.ont.yml
     relationship: instance-of

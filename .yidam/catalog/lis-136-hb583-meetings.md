@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 583 (136th GA)"
-description: Draft.
+description: "LIS committee-meeting list for HB 583, read 2026-11-09: one House Finance meeting, March 3, 2026, chaired by Brian Stewart."
 type: dataset
 retrieved: 2026-11-09
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb583/meetings/
@@ -16,4 +15,6 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 583 (136th GA), read 2026-11-09. It records one
+meeting: House Finance, March 3, 2026, chaired by Brian Stewart, not canceled. No later
+hearing is recorded.

@@ -1,10 +1,9 @@
 ---
 name: "ACLU — Moe v. Yost case page"
-description: Draft.
+description: "ACLU national case page for Moe v. Yost, read 2026-11-09: status Ongoing, last updated July 15, 2026; its latest entry is the April 29, 2025 stay."
 type: document
 retrieved: 2026-11-09
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://www.aclu.org/cases/moe-v-yost
@@ -16,4 +15,21 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+A case page kept by the families' counsel. Read on retrieval as HTML, with tags stripped.
+
+## What it establishes
+
+- **Status:** "Status: Ongoing" and "Last Update: July 15, 2026", read 2026-11-09.
+- **Latest entry:** the April 29, 2025 stay pending appeal. The newest filings listed are
+  the December 9, 2025 amicus briefs for the appellees.
+- **No decision:** the page reports no merits decision from the Supreme Court of Ohio.
+
+## What it does not establish
+
+- That no decision has issued. Counsel's page can lag the court, and the court's docket
+  was not read.
+- What changed on July 15, 2026.
+
+## Currency
+
+Current as of 2026-11-09.

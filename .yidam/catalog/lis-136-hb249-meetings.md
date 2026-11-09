@@ -1,10 +1,9 @@
 ---
 name: "LIS API committee meetings, H.B. 249 (136th GA)"
-description: Draft.
+description: "LIS committee-meeting list for HB 249, read 2026-11-09: four House Judiciary meetings (2025-05-28, 2025-10-29, 2026-03-18, 2026-03-25) chaired by Jim Thomas, and no Senate meeting."
 type: dataset
 retrieved: 2026-11-09
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb249/meetings/
@@ -16,4 +15,7 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API meetings list for H.B. 249 (136th GA), read 2026-11-09. It records four
+House Judiciary meetings, all chaired by Jim Thomas and none canceled: May 28, 2025,
+October 29, 2025, March 18, 2026 and March 25, 2026. It records no Senate committee
+meeting, so as of November 9, 2026 the bill has had no Senate hearing.

@@ -23,7 +23,8 @@ description: |
   - **Senate:** introduced 3/26/2026 and
     [referred to Judiciary](../legislative-action/hb-249-senate-referral-2026-04-15.yml)
     4/15/2026, chaired by [Gavarone](../legislator/theresa-gavarone.yml)
-    ([the committee](../committee/senate-judiciary-136th.yml)). Nothing since.
+    ([the committee](../committee/senate-judiciary-136th.yml)). Nothing more until the lame
+    duck (below).
   The hearings, per an advocacy guide ([verified] —
   [Buckeye Flame guide](../../catalog/buckeyeflame-2026-10-06-lgbtq-legislation-guide.md)):
   sponsor on 5/28/2025, proponents on 10/29/2025 and opponents on 3/18/2026.
@@ -34,10 +35,17 @@ description: |
   ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)), which is 60 of
   the House's 99 [inference]. The House passed the bill with 63 [verified].
 
-  **The lame duck** (as of November 9, 2026):
-  - **No Senate hearing yet.** LIS records four House Judiciary meetings on the bill, the
-    last on March 25, 2026, and no Senate committee meeting ([verified] —
-    [LIS meetings](../../catalog/lis-136-hb249-meetings.md)).
+  **The lame duck** (as of November 16, 2026):
+  - **Senate hearings are now scheduled.** On November 9, LIS recorded no Senate committee
+    meeting on the bill. By November 16 it listed two Senate Judiciary meetings chaired by
+    Gavarone: a 1st hearing on November 17 and a 2nd on November 18 ([verified] —
+    [LIS meetings](../../catalog/lis-136-hb249-meetings.md),
+    [Nov. 17 record](../../catalog/lis-136-hb249-meeting-s-judiciary-2026-11-17.md),
+    [Nov. 18 record](../../catalog/lis-136-hb249-meeting-s-judiciary-2026-11-18.md)).
+    They are the bill's first Senate hearings, seven months after referral. Holding two on
+    consecutive days, in the second week of the lame duck, fits an effort to report the bill
+    before December 31 [inference]. Whether the hearings were held, and what they heard, was
+    not yet known when this was written.
   - **The forecast.** The Buckeye Flame expects "Likely movement" and calls HB 249 the only
     LGBTQ-related bill out of committee ([verified] that it so reports —
     [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)).
@@ -50,10 +58,10 @@ description: |
     in time ([verified] that the piece reports the push "to get bills to a Republican
     governor before a Democratic governor takes office in January" — same).
 
-  The bill needs a Senate committee report, a Senate floor vote and, if amended, House
-  concurrence, all within seven weeks of floor sessions held "typically once a week"
-  ([verified] for the schedule — same). Whether the Senate passes it before December 31 is
-  [open].
+  After the hearings, the bill still needs a Senate committee report, a Senate floor vote
+  and, if amended, House concurrence. Floor sessions are held "typically once a week"
+  ([verified] for the schedule — [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)),
+  with about six weeks left. Whether the Senate passes it before December 31 is [open].
 properties:
   number: HB 249
   measure_type: bill
@@ -61,7 +69,7 @@ properties:
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-09
+  stage_as_of: 2026-11-16
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

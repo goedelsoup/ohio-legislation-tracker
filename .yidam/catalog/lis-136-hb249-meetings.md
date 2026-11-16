@@ -1,8 +1,8 @@
 ---
 name: "LIS API committee meetings, H.B. 249 (136th GA)"
-description: "LIS committee-meeting list for HB 249, read 2026-11-09: four House Judiciary meetings (2025-05-28, 2025-10-29, 2026-03-18, 2026-03-25) chaired by Jim Thomas, and no Senate meeting."
+description: "LIS committee-meeting list for HB 249, read 2026-11-16: four House Judiciary meetings chaired by Jim Thomas, then two Senate Judiciary meetings chaired by Theresa Gavarone, set for 2026-11-17 and 2026-11-18."
 type: dataset
-retrieved: 2026-11-09
+retrieved: 2026-11-16
 ttl_days: 30
 location:
   - kind: url
@@ -20,7 +20,16 @@ artifacts:
     from: 0
 ---
 
-The LIS API meetings list for H.B. 249 (136th GA), read 2026-11-09. It records four
-House Judiciary meetings, all chaired by Jim Thomas and none canceled: May 28, 2025,
-October 29, 2025, March 18, 2026 and March 25, 2026. It records no Senate committee
-meeting, so as of November 9, 2026 the bill has had no Senate hearing.
+The LIS API meetings list for H.B. 249 (136th GA), held in two versions.
+
+- **2026-11-09.** Four House Judiciary meetings, all chaired by Jim Thomas and none
+  canceled: May 28, 2025, October 29, 2025, March 18, 2026 and March 25, 2026. No Senate
+  committee meeting, so as of November 9, 2026 the bill had had no Senate hearing.
+- **2026-11-16.** The same four, plus two Senate Judiciary meetings chaired by Theresa
+  Gavarone, neither canceled: November 17, 2026 and November 18, 2026. The per-meeting
+  records list them as the 1st and 2nd hearings
+  ([Nov. 17](lis-136-hb249-meeting-s-judiciary-2026-11-17.md),
+  [Nov. 18](lis-136-hb249-meeting-s-judiciary-2026-11-18.md)).
+
+The list holds scheduled meetings, so a listed meeting is not proof that it was held or
+that the bill was taken up. It says nothing about testimony or votes.

@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-04
     from: 0
+  - sha256: ce9960ec273a51b74ffcceb17deb431dea50fe643c3474b9afca2515c8c57b3c
+    bytes: 509
+    media_type: application/json
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The LIS API meetings list for S.B. 71 (136th GA), read 2026-11-04. It is an empty list: no committee meeting is recorded for the bill.

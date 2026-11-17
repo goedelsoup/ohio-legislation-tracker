@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: f95f71bf6c3cd191e27cf107f3177c1c735549231019b46cbfe9985177b12ddd
+    bytes: 27867
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 ## What it establishes

@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: ab9a2b2bff86b4abfd90f22aaa1501e1a469874db67ba167bc4398b06adf73fa
+    bytes: 28907
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Ohio House status history for H.B. 262, read 2026-11-04:

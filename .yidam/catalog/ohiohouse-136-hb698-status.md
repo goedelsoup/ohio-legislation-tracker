@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: 92a735c58c30d362459d145223be34d90fd064f516586b22a91094b9b0e74cf8
+    bytes: 25741
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Status tab for House Bill 698 on ohiohouse.gov, archived 2026-11-04 as HTML (25,741

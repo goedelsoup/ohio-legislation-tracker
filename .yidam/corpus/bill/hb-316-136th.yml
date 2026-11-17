@@ -1,0 +1,178 @@
+class: bill
+label: HB 316 (136th GA) — Designate MSGT Norman Michael Kilbarger Memorial Highway
+description: |
+  House Bill 316 of the 136th General Assembly, "Designate MSGT Norman Michael Kilbarger
+  Memorial Highway". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 38 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 316
+  measure_type: bill
+  originating_chamber: house
+  short_title: Designate MSGT Norman Michael Kilbarger Memorial Highway
+  introduced: 2025-06-03
+  stage: in-second-chamber
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jeff-lare.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/cindy-abrams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/karen-brownlee.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/christine-cockley.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/kellie-deeter.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/steve-demetriou.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/michael-dovilla.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tex-fischer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/haraz-ghanbari.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/michele-grim.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/derrick-hall.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-hiner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/james-hoops.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/latyna-humphrey.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/dontavius-jarrells.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-lampton.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/meredith-lawson-rowe.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-lorenz.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-mathews.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/ty-mathews.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/lauren-mcnally.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/joseph-miller-iii.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/kevin-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/johnathan-newman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tracy-richardson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/monica-robb-blasdel.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/elgin-rogers-jr.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/allison-russo.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jean-schmidt.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-sigrist.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-stewart.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/cecil-thomas.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terrence-upchurch.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/andrea-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/erika-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

@@ -1,0 +1,26 @@
+class: bill
+label: "HB 109 (136th GA) — Regards local regulation, taxing of short-term rental properties"
+description: |
+  House Bill 109 of the 136th General Assembly, "Regards local regulation, taxing of
+  short-term rental properties". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 109
+  measure_type: bill
+  originating_chamber: house
+  short_title: "Regards local regulation, taxing of short-term rental properties"
+  introduced: 2025-02-18
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/justin-pizzulli.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

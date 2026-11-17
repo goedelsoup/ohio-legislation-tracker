@@ -1,0 +1,26 @@
+class: bill
+label: SB 361 (136th GA) — Prohibit the use of eminent domain for recreational trails
+description: |
+  Senate Bill 361 of the 136th General Assembly, "Prohibit the use of eminent domain for
+  recreational trails". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 361
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Prohibit the use of eminent domain for recreational trails
+  introduced: 2026-02-10
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/tim-schaffer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

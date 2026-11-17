@@ -1,0 +1,26 @@
+class: bill
+label: "SJR 7 (136th GA) — CA: Authorize land value taxes"
+description: |
+  Senate Joint Resolution 7 of the 136th General Assembly, "CA: Authorize land value taxes".
+  Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SJR 7
+  measure_type: joint-resolution
+  originating_chamber: senate
+  short_title: "CA: Authorize land value taxes"
+  introduced: 2025-10-21
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

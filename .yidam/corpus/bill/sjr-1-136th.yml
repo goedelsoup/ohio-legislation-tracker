@@ -1,0 +1,26 @@
+class: bill
+label: "SJR 1 (136th GA) — CA: Increase the membership of the General Assembly"
+description: |
+  Senate Joint Resolution 1 of the 136th General Assembly, "CA: Increase the membership of the
+  General Assembly". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SJR 1
+  measure_type: joint-resolution
+  originating_chamber: senate
+  short_title: "CA: Increase the membership of the General Assembly"
+  introduced: 2025-01-28
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

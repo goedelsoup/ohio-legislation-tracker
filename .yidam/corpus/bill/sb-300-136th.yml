@@ -1,0 +1,26 @@
+class: bill
+label: SB 300 (136th GA) — Regards the Treasurer of State
+description: |
+  Senate Bill 300 of the 136th General Assembly, "Regards the Treasurer of State". Generated
+  from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 300
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Regards the Treasurer of State
+  introduced: 2025-10-21
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/kristina-roegner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

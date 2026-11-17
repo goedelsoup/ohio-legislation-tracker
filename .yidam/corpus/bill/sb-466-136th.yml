@@ -1,0 +1,26 @@
+class: bill
+label: SB 466 (136th GA) — Increase sentence reduction credit a prisoner may receive
+description: |
+  Senate Bill 466 of the 136th General Assembly, "Increase sentence reduction credit a
+  prisoner may receive". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 466
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Increase sentence reduction credit a prisoner may receive
+  introduced: 2026-07-21
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

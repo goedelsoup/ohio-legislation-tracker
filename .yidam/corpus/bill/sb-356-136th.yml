@@ -1,0 +1,30 @@
+class: bill
+label: SB 356 (136th GA) — Temporarily increase the amount of the homestead exemptions
+description: |
+  Senate Bill 356 of the 136th General Assembly, "Temporarily increase the amount of the
+  homestead exemptions". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 1 cosponsor, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 356
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Temporarily increase the amount of the homestead exemptions
+  introduced: 2026-02-10
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/kyle-koehler.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tim-schaffer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

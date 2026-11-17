@@ -1,0 +1,26 @@
+class: bill
+label: "SB 420 (136th GA) — Regards JobsOhio public records, open meetings, performance audit"
+description: |
+  Senate Bill 420 of the 136th General Assembly, "Regards JobsOhio public records, open
+  meetings, performance audit". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 420
+  measure_type: bill
+  originating_chamber: senate
+  short_title: "Regards JobsOhio public records, open meetings, performance audit"
+  introduced: 2026-04-09
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/sandra-obrien.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

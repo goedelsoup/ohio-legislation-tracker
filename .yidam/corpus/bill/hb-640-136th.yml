@@ -1,0 +1,26 @@
+class: bill
+label: HB 640 (136th GA) — Revise the law governing household sewage treatment systems
+description: |
+  House Bill 640 of the 136th General Assembly, "Revise the law governing household sewage
+  treatment systems". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 640
+  measure_type: bill
+  originating_chamber: house
+  short_title: Revise the law governing household sewage treatment systems
+  introduced: 2026-01-12
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/justin-pizzulli.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

@@ -1,0 +1,30 @@
+class: bill
+label: HB 675 (136th GA) — Enact the Healthier Rural Hospitals Act
+description: |
+  House Bill 675 of the 136th General Assembly, "Enact the Healthier Rural Hospitals Act".
+  Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 675
+  measure_type: bill
+  originating_chamber: house
+  short_title: Enact the Healthier Rural Hospitals Act
+  introduced: 2026-02-03
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jason-stephens.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/kellie-deeter.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

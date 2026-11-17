@@ -1,0 +1,30 @@
+class: bill
+label: HB 605 (136th GA) — Codify the Spearin doctrine in public construction contracts
+description: |
+  House Bill 605 of the 136th General Assembly, "Codify the Spearin doctrine in public
+  construction contracts". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 1 cosponsor, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 605
+  measure_type: bill
+  originating_chamber: house
+  short_title: Codify the Spearin doctrine in public construction contracts
+  introduced: 2025-11-18
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/heidi-workman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thaddeus-claggett.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

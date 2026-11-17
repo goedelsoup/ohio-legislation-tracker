@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: b4d168e979b3863cb1afcafebe00285dcf45f171ae989cc39c1ec0eaf2c38afa
+    bytes: 25728
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Ohio House status history for H.B. 798, read 2026-11-04:

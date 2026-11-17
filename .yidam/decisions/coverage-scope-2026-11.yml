@@ -1,0 +1,87 @@
+id: coverage-scope-2026-11
+summary: Track every bill and joint resolution from the 136th GA onward; earlier assemblies enter selectively, for an actor's record on an issue
+context: |
+  The README calls this "a continuous tracker of Ohio legislation across its whole
+  lifecycle". By 2026-11-17 the corpus held 28 bills, seeded by theme: most are LGBTQ, DEI
+  and curriculum bills, plus four 135th GA bills (HB 6, HB 68, HB 8, SB 104) that hold
+  members' earlier positions. No decision said which of those two scopes was meant. No
+  catalog entry listed the full set of measures, so nothing could show what the corpus
+  lacked. `yidam due` measures what is already in the repository: catalog expiry, questions,
+  phases, superseded sources and the index. With no list to fall short of, a missing bill is
+  invisible to every clock.
+
+  Two cases on 2026-11-17 made the gap concrete:
+  - **SB 214** (suppressors removed from dangerous ordnance) passed the House 69–27 and
+    received Senate concurrence 21–9 on 2026-11-10. The tracker had never recorded it.
+  - **SB 71's** first hearing on 2026-11-10 went unnoticed. Its meetings list had been
+    filed empty with a 3650-day TTL, so its expiry clock would not come due for ten years.
+  Both were found by hand, not by any clock.
+
+  The LIS API lists 2,659 measures for the 136th GA as of 2026-11-17:
+  - 1,042 House Bills and 492 Senate Bills;
+  - 11 House and 10 Senate joint resolutions;
+  - 50 House and 22 Senate concurrent resolutions;
+  - 567 House and 465 Senate simple resolutions.
+
+  The elector decided on 2026-11-17: "it should be all bills for all assemblies moving
+  forward". Asked which measure types, they answered "Bills + joint resolutions". On the
+  start point, they said: "We may also want to retrospectively load some items to capture
+  sentiments on issues of actors though, so don't make it a hard 136th forward rule."
+decision: |
+  **Complete coverage.** Every bill (HB, SB) and every joint resolution (HJR, SJR) of the
+  136th General Assembly and of each later one has a `bill` node. That is 1,555 measures for
+  the 136th as of 2026-11-17. A node carries at least its number, measure type, originating
+  chamber, short title, introduction date, sponsors and a lifecycle `stage` with
+  `stage_as_of`.
+
+  **Depth is not coverage.** Complete coverage obliges a node and a current stage, not
+  analysis. `bill-version`, `code-change` and `impact` nodes remain driven by inquiry, as
+  they are now. A bill with no analysis is covered; a bill with no node is a gap.
+
+  **Concurrent and simple resolutions** are outside complete coverage. One enters when an
+  edge needs it, as any node does. The class already admits them (`measure_type`).
+
+  **Earlier assemblies (the 135th and before)** carry no completeness obligation, and there
+  is no hard floor. A measure from an earlier assembly enters when it records an actor's
+  position on an issue the corpus tracks: a sponsorship, a vote, testimony or a veto. The
+  135th's HB 6, HB 68, HB 8 and SB 104 are of this kind already.
+
+  **Measurement.** For each covered assembly, the LIS legislation list is a catalog entry.
+  The coverage gap is the set of bills and joint resolutions it lists that have no node.
+  - While an assembly sits, that entry and every status or meetings source for its measures
+    carry a TTL of at most 30 days, and the legislation list 7 days. An empty list is not a
+    settled fact while the assembly sits; it gets no longer TTL than a full one.
+  - Once an assembly adjourns sine die, its sources may take long TTLs.
+  - No `yidam due` clock measures coverage. Until one exists, the gap is reported by a
+    domain task in mise.toml, and a refresh that finds new measures is followed by
+    extraction.
+rationale: |
+  **All bills, not a theme.** A thematic tracker needs a triage rule and a record of every
+  bill judged out of scope; otherwise the same bill is re-triaged on every refresh, and
+  silence cannot be told from a decision. SB 214 shows the cost: under the thematic seeding
+  it was out of scope, but nothing recorded that judgment, so it could not be told from a
+  miss. Complete coverage replaces the triage rule with a list to compare against.
+
+  **Bills and joint resolutions, not every measure.** Bills change the Revised Code and
+  joint resolutions propose constitutional amendments. Those are the two kinds of measure
+  this corpus reads against the law as it stands. Simple and concurrent resolutions are
+  mostly commemorative or procedural. Covering them would add 1,104 nodes in the 136th
+  alone for little signal, and when one matters an edge can bring it in.
+
+  **The 136th, not the 137th.** The 136th is still sitting and passing bills in its lame
+  duck, as SB 214 shows. Starting coverage in January 2027 would leave the bills most
+  likely to become law unwatched during the weeks they move.
+
+  **No hard floor.** An actor's earlier votes and sponsorships are evidence of their
+  position, and this corpus already uses the 135th that way. A floor would forbid exactly
+  that. Completeness would also be the wrong obligation for an adjourned assembly: its
+  measures no longer move, and only those that say something about a current actor or issue
+  repay a node.
+
+  **Depth separate from coverage.** At about 1,500 measures per assembly, analyzing every
+  bill would stall coverage itself. Splitting the two keeps coverage cheap and complete while
+  analysis stays deliberate.
+
+  **Short TTLs while sitting.** Lists filed empty with 3650-day TTLs are why SB 71's
+  hearing was missed. A long TTL suits a fact that cannot change; a sitting assembly's
+  calendar is not such a fact.

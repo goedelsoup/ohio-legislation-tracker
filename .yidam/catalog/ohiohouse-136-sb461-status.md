@@ -2,7 +2,7 @@
 name: "Ohio House — SB 461 (136th GA) status"
 description: "Ohio legislature status table for SB 461 (136th GA)."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 30
 location:
   - kind: url
@@ -32,3 +32,5 @@ artifacts:
 ## Currency
 
 As of 2026-11-04.
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

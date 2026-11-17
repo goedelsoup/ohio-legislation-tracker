@@ -2,7 +2,7 @@
 name: Ohio House — HB 698 (136th GA) status page
 description: "HB 698 (136th GA) status page, read 2026-11-04: introduced February 12, 2026 by Rep. Tom Young; referred to Workforce and Higher Education on February 18, 2026; no later action listed."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 30
 location:
   - kind: url
@@ -43,3 +43,5 @@ bytes) and read in full after stripping tags.
 
 A live page that changes with each action. The 136th General Assembly ends on December 31,
 2026, and a bill not passed by then dies.
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

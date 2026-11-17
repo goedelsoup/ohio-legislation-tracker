@@ -2,7 +2,7 @@
 name: "Ohio House status, H.B. 796 (136th GA)"
 description: "Ohio House status page for HB 796: introduced 3/25/2026, referred to House Public Safety 5/13/2026, no later action."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 3650
 location:
   - kind: url
@@ -25,3 +25,5 @@ The Ohio House status history for H.B. 796, read 2026-11-04:
 - 5/13/2026: Referred to the Public Safety committee.
 
 No later action is listed. The primary sponsor is Josh Williams (District 44, R).
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

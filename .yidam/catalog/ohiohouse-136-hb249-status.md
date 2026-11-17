@@ -2,7 +2,7 @@
 name: "Ohio House — House Bill 249 status (136th General Assembly)"
 description: "Ohio House status page for HB 249 (136th GA): actions, sponsors and cosponsors."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 30
 location:
   - kind: url
@@ -34,3 +34,5 @@ It gives no vote tally and no hearing dates.
 ## Currency
 
 Read 2026-11-04. No action after 4/15/2026 as of that date.
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: fc35472a9daa667690efbba69e81f768708bb7ecfe404bed24609ef9e7571aaf
+    bytes: 27833
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Status tab for House Bill 693 on ohiohouse.gov, archived 2026-11-04 as HTML (27,833

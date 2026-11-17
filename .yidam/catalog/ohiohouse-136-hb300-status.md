@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: f4796a82bd9c22382d0e5068e6d43ce6f820a8d8a91f74efcae3d7254dd6334c
+    bytes: 27894
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Ohio House status history for H.B. 300, read 2026-11-04:

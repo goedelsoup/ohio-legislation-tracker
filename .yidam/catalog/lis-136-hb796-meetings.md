@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-04
     from: 0
+  - sha256: 8f780e714abfea8a9609f3963e89463385f0c48bcb0b5b3fa13cd50cc741cd2d
+    bytes: 520
+    media_type: application/json
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The LIS API meetings list for H.B. 796 (136th GA), read 2026-11-04. It is an empty list: no committee meeting is recorded for the bill.

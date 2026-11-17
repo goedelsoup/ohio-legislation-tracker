@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: a14f2e02d1735025e68b4881972cfbf5649919baa76c41224270020fdd121681
+    bytes: 25728
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Ohio House status history for H.B. 838, read 2026-11-04:

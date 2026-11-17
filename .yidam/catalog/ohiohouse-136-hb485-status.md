@@ -2,7 +2,7 @@
 name: Ohio House — HB 485 (136th GA) status
 description: "HB 485 (136th GA) status: passed the House 11/19/2025, referred to Senate Education 2/11/2026."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 30
 location:
   - kind: url
@@ -12,6 +12,11 @@ artifacts:
     bytes: 29648
     media_type: text/html
     retrieved: 2026-11-04
+    from: 0
+  - sha256: e58b490dcf568ad56609ad73da68137677be48c9aa57cff780d8ce9c36880e1e
+    bytes: 29648
+    media_type: text/html
+    retrieved: 2026-11-17
     from: 0
 ---
 
@@ -32,3 +37,5 @@ The primary sponsor is Melanie Miller (D67 R). The House cosponsors include Clic
 ## Currency
 
 Read 2026-11-04. No action after 2/11/2026 is listed.
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

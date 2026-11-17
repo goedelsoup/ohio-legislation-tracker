@@ -8,10 +8,12 @@ description: |
   [Senate Education](../committee/senate-education-136th.yml), which Brenner chairs, and
   heard on [March 4](../legislative-action/sb-113-senate-hearing-2025-03-04.yml) and
   [March 25, 2025](../legislative-action/sb-113-senate-hearing-2025-03-25.yml) and
-  [May 19, 2026](../legislative-action/sb-113-senate-hearing-2026-05-19.yml). No later action
-  is listed as of November 4, 2026 ([verified] —
-  [status](../../catalog/ohiosenate-136-sb113-status.md),
-  [meetings](../../catalog/lis-136-sb113-meetings.md)).
+  [May 19, 2026](../legislative-action/sb-113-senate-hearing-2026-05-19.yml). No status action
+  follows as of November 17, 2026 ([verified] —
+  [status](../../catalog/ohiosenate-136-sb113-status.md)). A 4th hearing is listed for that
+  afternoon, November 17, under Brenner, at the same meeting as HB 485's 3rd ([verified] —
+  [meetings](../../catalog/lis-136-sb113-meetings.md),
+  [Nov. 17 record](../../catalog/lis-136-sb113-meeting-s-education-2026-11-17.md)).
 
   **What it would do.** It carries SB 1's DEI ban down to K-12. A new RC 3313.475 would have
   every district, community school, STEM school and college-preparatory boarding school
@@ -32,7 +34,9 @@ description: |
   committee has run the full cycle of sponsor, proponent and opponent hearings; the May 2026
   opponent hearing drew 99 entries against it ([verified] —
   [committee tab](../../catalog/ohiosenate-136-sb113-committee.md)). So the bill is
-  procedurally ready for a vote it has not been given [inference]. The House twin,
+  procedurally ready for a vote it has not been given [inference]. A 4th hearing after that
+  cycle, in the lame duck, is the likeliest point for one, but the meeting record gives no
+  hearing type and does not announce a vote; whether Brenner calls it is [open]. The House twin,
   [HB 155](hb-155-136th.yml), has not moved since May 2025. Both sponsors leave in January
   2027: Brenner lost the HD 61 primary and HB 155's [Beth Lear](../legislator/beth-lear.yml) lost the SD 19 primary ([verified]
   — see [Brenner](../legislator/andrew-brenner.yml)). Both bills die on December 31, 2026
@@ -48,7 +52,7 @@ properties:
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

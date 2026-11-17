@@ -2,7 +2,7 @@
 name: Ohio House — HB 327 (136th GA) status
 description: "HB 327 (136th GA) status: introduced 6/3/2025 by Brownlee and Brewer with 20 Democratic cosponsors; referred to Children and Human Services 6/11/2025; no later action."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 30
 location:
   - kind: url
@@ -12,6 +12,11 @@ artifacts:
     bytes: 28553
     media_type: text/html
     retrieved: 2026-11-04
+    from: 0
+  - sha256: 0418f92429d3f85ced4dfef723ecec7b26eaf3ac570be32e5fda6a51a82967ae
+    bytes: 28553
+    media_type: text/html
+    retrieved: 2026-11-17
     from: 0
 ---
 
@@ -30,3 +35,5 @@ It does not explain why there has been no hearing.
 ## Currency
 
 Read 2026-11-04. Re-read before relying on "no action since referral".
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

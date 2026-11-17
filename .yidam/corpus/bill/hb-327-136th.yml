@@ -14,8 +14,15 @@ description: |
   It was [introduced](../legislative-action/hb-327-introduced-2025-06-03.yml) on June 3, 2025
   and [referred](../legislative-action/hb-327-house-referral-2025-06-11.yml) to
   [Children and Human Services](../committee/house-children-human-services-136th.yml) on June 11.
-  It has had no hearing in seventeen months ([verified] —
-  [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)).
+  It had no hearing in the seventeen months after referral ([verified] —
+  [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)). On November 17, 2026, the
+  lame duck's second week, LIS lists its 1st hearing in Children and Human Services, chaired
+  by [Andrea White](../legislator/andrea-white.yml) ([verified] —
+  [LIS meetings](../../catalog/lis-136-hb327-meetings.md),
+  [Nov. 17 record](../../catalog/lis-136-hb327-meeting-h-children-human-services-2026-11-17.md)).
+  The record was read the morning of the meeting, so whether it was held is not established
+  here. A 1st hearing six weeks before the General Assembly ends leaves no realistic path
+  through both chambers [inference].
 
   Its course is predictable [inference]: a minority-party repeal of a law that the same
   majority enacted over a veto, sent to a committee with a 7–4 Republican majority, on which
@@ -29,7 +36,7 @@ properties:
   short_title: Parents' Rights to Inclusion, Diversity, and Equity (P.R.I.D.E.) Act
   introduced: 2025-06-03
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

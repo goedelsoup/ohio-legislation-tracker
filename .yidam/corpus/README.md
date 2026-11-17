@@ -27,27 +27,27 @@ Sorted by: kind, then alphabetically.
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 12v / 5i / 1o | 2v / 0i / 0o | 87 |
 | [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 58 |
 | [hb-300-136th.yml](bill/hb-300-136th.yml) | bill | HB 300 (136th GA) — prohibit conversion therapy for minors | 7 | 2v / 4i / 0o | 3v / 0i / 0o | 67 |
-| [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 3v / 1i / 0o | 2v / 0i / 0o | 51 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 6v / 3i / 0o | 1v / 0i / 0o | 67 |
+| [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 4v / 2i / 0o | 2v / 0i / 0o | 58 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 7v / 4i / 1o | 1v / 0i / 0o | 73 |
 | [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 9v / 1i / 1o | 4v / 0i / 0o | 71 |
 | [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 65 |
 | [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 1v / 1i / 0o | 44 |
 | [hb-68-135th.yml](bill/hb-68-135th.yml) | bill | HB 68 (135th GA) — gender-transition care for minors and interscholastic single-sex teams | 10 | 13v / 1i / 0o | 6v / 0i / 0o | 107 |
 | [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 9v / 7i / 3o | 2v / 0i / 0o | 114 |
 | [hb-698-136th.yml](bill/hb-698-136th.yml) | bill | HB 698 (136th GA) — S.B. 1 Compliance Supplemental Appropriation Act | 4 | 8v / 5i / 1o | 1v / 0i / 0o | 81 |
-| [hb-796-136th.yml](bill/hb-796-136th.yml) | bill | HB 796 (136th GA) — house inmates and prisoners by biological sex | 5 | 4v / 2i / 2o | 1v / 0i / 0o | 55 |
+| [hb-796-136th.yml](bill/hb-796-136th.yml) | bill | HB 796 (136th GA) — house inmates and prisoners by biological sex | 5 | 5v / 2i / 2o | 1v / 0i / 0o | 58 |
 | [hb-798-136th.yml](bill/hb-798-136th.yml) | bill | HB 798 (136th GA) — Privacy Protection Act | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 59 |
 | [hb-8-135th.yml](bill/hb-8-135th.yml) | bill | HB 8 (135th GA) — Parents' Bill of Rights | 9 | 5v / 1i / 1o | 5v / 0i / 0o | 80 |
-| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 5v / 2i / 1o | 1v / 0i / 0o | 54 |
+| [hb-838-136th.yml](bill/hb-838-136th.yml) | bill | HB 838 (136th GA) — prohibit coverage for gender reassignment surgery | 4 | 6v / 2i / 1o | 1v / 0i / 0o | 56 |
 | [hb-96-136th.yml](bill/hb-96-136th.yml) | bill | HB 96 (136th GA) — operating appropriations for FY 2026–27 | 4 | 5v / 0i / 0o | 1v / 0i / 0o | 66 |
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 5v / 2i / 1o | 2v / 0i / 0o | 66 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 6v / 2i / 2o | 2v / 0i / 0o | 70 |
 | [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 4v / 0i / 0o | 3v / 0i / 0o | 49 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
-| [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 40 |
+| [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 45 |
 | [sb-70-136th.yml](bill/sb-70-136th.yml) | bill | SB 70 (136th GA) — the Ohio Fairness Act | 5 | 4v / 0i / 0o | 2v / 0i / 0o | 44 |
-| [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 3v / 0i / 0o | 3v / 0i / 0o | 46 |
+| [sb-71-136th.yml](bill/sb-71-136th.yml) | bill | SB 71 (136th GA) — prohibit conversion therapy for minors | 6 | 4v / 1i / 0o | 3v / 0i / 0o | 52 |
 | [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-155-as-introduced.yml](bill-version/hb-155-as-introduced.yml) | bill-version | HB 155 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |

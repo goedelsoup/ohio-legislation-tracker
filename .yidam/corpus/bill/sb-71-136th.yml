@@ -6,10 +6,16 @@ description: |
   [Nickie J. Antonio](../legislator/nickie-antonio.yml) and
   [Beth Liston](../legislator/beth-liston.yml), with six Democratic cosponsors. It was
   referred to [Senate Health](../committee/senate-health-136th.yml) on
-  [February 12, 2025](../legislative-action/sb-71-senate-referral-2025-02-12.yml). No hearing
-  or later action is listed as of November 4, 2026 ([verified] —
-  [status](../../catalog/ohiosenate-136-sb71-status.md),
-  [meetings](../../catalog/lis-136-sb71-meetings.md)).
+  [February 12, 2025](../legislative-action/sb-71-senate-referral-2025-02-12.yml). No status
+  action follows as of November 17, 2026 ([verified] —
+  [status](../../catalog/ohiosenate-136-sb71-status.md)). On November 4 the meetings list was
+  empty; by November 17 it listed a 1st hearing in Senate Health, chaired by Stephen Huffman,
+  on November 10 ([verified] — [meetings](../../catalog/lis-136-sb71-meetings.md),
+  [Nov. 10 record](../../catalog/lis-136-sb71-meeting-s-health-2026-11-10.md)). The record
+  does not establish that the hearing was held or who testified. A first hearing for a
+  minority-party bill in the lame duck, twenty-one months after referral, gives it no
+  realistic path to enactment [inference]; [HB 300](hb-300-136th.yml), its House twin, has
+  no meeting listed.
 
   Its long title is [HB 300](hb-300-136th.yml)'s word for word, except that the core section
   is numbered 4743.11 rather than 4743.12 ([verified] —
@@ -24,7 +30,7 @@ properties:
   short_title: Prohibit conversion therapy for minors by certain professionals
   introduced: 2025-02-04
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

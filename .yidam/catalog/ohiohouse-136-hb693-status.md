@@ -2,7 +2,7 @@
 name: Ohio House — HB 693 (136th GA) status page
 description: "HB 693 (136th GA) status page, read 2026-11-04: introduced February 10, 2026 by Reps. Gary Click and Josh Williams with 13 cosponsors; referred to House Judiciary on February 18, 2026; no later action listed."
 type: document
-retrieved: 2026-11-04
+retrieved: 2026-11-17
 ttl_days: 30
 location:
   - kind: url
@@ -12,6 +12,11 @@ artifacts:
     bytes: 27833
     media_type: text/html
     retrieved: 2026-11-04
+    from: 0
+  - sha256: fc35472a9daa667690efbba69e81f768708bb7ecfe404bed24609ef9e7571aaf
+    bytes: 27833
+    media_type: text/html
+    retrieved: 2026-11-17
     from: 0
 ---
 
@@ -39,3 +44,5 @@ bytes) and read in full after stripping tags.
 
 A live page that changes with each action. The 136th General Assembly ends on December 31,
 2026, and a bill not passed by then dies.
+
+**Re-read 2026-11-17.** The status history is row-for-row the same as at the previous read: no action has been added, removed or redated. Committee hearings are not status actions and do not appear here; the LIS meetings list is where they show.

@@ -34,7 +34,11 @@ description: |
     The House [passed it 59–27](../legislative-action/hb-485-house-passage-2025-11-19.yml)
     the next day.
   - **Senate:** introduced 11/25/2025, referred to Education on 2/11/2026, and heard on 3/10
-    and 3/24 under chair [Andrew Brenner](../legislator/andrew-brenner.yml). Nothing since.
+    and 3/24 under chair [Andrew Brenner](../legislator/andrew-brenner.yml). Nothing more until
+    the lame duck: on November 17, 2026 LIS lists a 3rd Senate Education hearing under
+    Brenner ([verified] — [Nov. 17 record](../../catalog/lis-136-hb485-meeting-s-education-2026-11-17.md)).
+    The record gives no hearing type and does not say a vote is planned; whether the
+    committee reports the bill is [open].
   Former Rep. [Jena Powell](../legislator/jena-powell.yml) testified as a proponent in House
   Education on 10/28/2025 ([verified] —
   [committee record](../../catalog/ohiohouse-136-hb485-committee.md)), and again in Senate
@@ -45,7 +49,9 @@ description: |
   [RC 3313.473](../code-section/rc-3313-473.yml), which already lets a parent excuse a child
   from instruction with sexuality content. HB 485 adds a mandatory curriculum to which that
   style of opt-out attaches, rather than a notice regime [inference]. Unless the Senate acts,
-  the bill dies with the General Assembly on December 31, 2026 [inference].
+  the bill dies with the General Assembly on December 31, 2026 [inference]. Having passed
+  the House, it needs only a Senate report and floor vote, and House concurrence if amended,
+  to reach DeWine; the November 17 hearing puts it back in motion for that [inference].
 properties:
   number: HB 485
   measure_type: bill
@@ -53,7 +59,7 @@ properties:
   short_title: Enact the Baby Olivia Act
   introduced: 2025-09-29
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

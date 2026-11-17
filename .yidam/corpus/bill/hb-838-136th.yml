@@ -6,10 +6,12 @@ description: |
   [Josh Williams](../legislator/josh-williams.yml), alone. It was referred to
   [House Insurance](../committee/house-insurance-136th.yml) on
   [May 13, 2026](../legislative-action/hb-838-house-referral-2026-05-13.yml), the same day
-  as his [HB 798](hb-798-136th.yml). No hearing or later action is listed as of November 4,
-  2026 ([verified] — [status](../../catalog/ohiohouse-136-hb838-status.md),
-  [LIS record](../../catalog/lis-136-hb838-api-record.md),
-  [meetings](../../catalog/lis-136-hb838-meetings.md)).
+  as his [HB 798](hb-798-136th.yml). No status action follows as of November 17, 2026
+  ([verified] — [status](../../catalog/ohiohouse-136-hb838-status.md),
+  [LIS record](../../catalog/lis-136-hb838-api-record.md)). Its 1st hearing is listed for
+  November 17, 2026 in Insurance, chaired by Brian Lampton; on November 4 the meetings list
+  was empty ([verified] — [meetings](../../catalog/lis-136-hb838-meetings.md),
+  [Nov. 17 record](../../catalog/lis-136-hb838-meeting-h-insurance-2026-11-17.md)).
 
   **What it would do** ([verified] — [introduced text](../../catalog/lis-136-hb838-00-in.md);
   see [the version](../bill-version/hb-838-as-introduced.yml)):
@@ -31,8 +33,8 @@ description: |
   [HB 796](hb-796-136th.yml), Williams's prison-housing bill, borrows 3129.01's "biological
   sex" the same way [verified].
 
-  As with HB 798, the bill has had no hearing in the five and a half months since referral.
-  It dies with the 136th General Assembly on December 31, 2026 unless it passes [inference].
+  Its first hearing is set six months after referral and six weeks before the General Assembly
+  ends, alongside HB 796's; HB 798 still has none listed [verified]. It dies with the 136th General Assembly on December 31, 2026 unless it passes [inference].
 properties:
   number: HB 838
   measure_type: bill
@@ -40,7 +42,7 @@ properties:
   short_title: Prohibit certain coverage for gender reassignment surgery
   introduced: 2026-04-30
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

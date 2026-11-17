@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: a21261fef514a978ebeb3e6b8c4f46d1649bbf6575987f98528e03d2d2cef64c
+    bytes: 27214
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Ohio House status history for H.B. 172, read 2026-11-04:

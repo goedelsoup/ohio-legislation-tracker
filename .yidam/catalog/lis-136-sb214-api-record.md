@@ -31,14 +31,17 @@ The LIS API record for S.B. 214 (136th GA), read 2026-11-17.
 - **Enrolled long title:** "To amend sections 1533.04, 2923.11, 2923.12, and 2923.17 of the
   Revised Code to remove firearm mufflers and suppressors and sawed-off firearms from the
   classification of dangerous ordnance."
+- **When the sawed-off change entered.** Versions 00 to 02 (through Senate passage) carry
+  the title "to amend sections 1533.04, 2923.11, and 2923.17 ... to remove firearm mufflers
+  and suppressors from the classification of dangerous ordnance." From 03, As Reported by the
+  House Public Safety Committee, 2923.12 is added and "and sawed-off firearms" follows
+  "suppressors". The House committee's substitute made the sawed-off change.
 - **Subjects:** Crimes, Corrections, and Law Enforcement (Crime and Punishment; Firearms) and
   Environment and Natural Resources (Hunting and Fishing).
 
 ## What it does not establish
 
 - **Governor's action.** The record has no signature, veto or effective date.
-- **When the sawed-off change entered.** Only the enrolled long title was read. Which version
-  first carried the sawed-off firearm change is not read here.
 
 ## Currency
 

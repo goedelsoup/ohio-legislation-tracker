@@ -13,6 +13,11 @@ artifacts:
     media_type: text/html
     retrieved: 2026-11-04
     from: 0
+  - sha256: 0eb352af120ea9658decbb82d52fa1b2d59639b5518fa4f8f3227d77ffe737eb
+    bytes: 25732
+    media_type: text/html
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The Ohio House status history for H.B. 796, read 2026-11-04:

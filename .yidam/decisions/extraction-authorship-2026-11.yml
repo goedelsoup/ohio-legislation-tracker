@@ -1,0 +1,115 @@
+id: extraction-authorship-2026-11
+summary: Bulk-extracted bill and sponsor nodes are generated, live beside authored ones in the same class, and become authored on the first hand edit
+context: |
+  [coverage-scope-2026-11](coverage-scope-2026-11.yml) obliges a `bill` node for every bill
+  and joint resolution of the 136th GA onward. On 2026-11-17, `mise run coverage` reported
+  1,555 listed, 25 covered and a gap of 1,530.
+
+  The prelude separates two kinds of node:
+  - **Authored:** written by deliberate reasoning about the domain, and not regenerable.
+    Its commits are epistemic.
+  - **Generated:** produced by a pipeline from a primary source, and regenerable by
+    re-running it. Its commits are operational (`extract:`).
+
+  A commit must not mix the two. All 25 bill nodes and all 28 legislator nodes now in the
+  corpus are authored. Each carries prose that a person or agent reasoned out, with
+  `[verified]` and `[inference]` tags. SB 214's node took a phase of reading to write.
+
+  The 1,530 missing nodes cannot be written that way, and should not pretend to have been.
+  Some facts already fix the shape of extraction:
+  - The [LIS list](../catalog/lis-136-legislation-list.md) gives number, chamber, short title,
+    primary sponsors and a latest-version label.
+  - The list does not give introduction dates, cosponsors or lifecycle stage. Those are in
+    each measure's own record and actions list.
+  - LIS member identifiers do not always split into a node's file name. Sarah Fowler
+    Arthur's is `rep_arthur_sarah_1`.
+decision: |
+  **Generated, not authored.** Bill and legislator nodes written by a bulk extraction are
+  generated nodes. They are created and refreshed only by `extract:` commits. An `extract:`
+  commit changes no authored node, and an authored change never rides in an `extract:`
+  commit.
+
+  **One class, one directory.** Generated bills live in `.yidam/corpus/bill/`, and generated
+  members in `.yidam/corpus/legislator/`, under the same class contracts as authored ones.
+  No new class, directory or property marks the difference. A query for `bill` must return
+  every covered bill, and provenance is not a kind of bill. They are not declared in
+  `.yidam/authorship.yml`, which is for material whose defects belong to someone else.
+  A broken edge in a generated node is this repository's to fix, in the extractor.
+
+  **Git says which is which.** A node is generated while the last commit that touched it is
+  an `extract:` commit. Otherwise it is authored. The extractor:
+  - creates nodes that do not exist;
+  - rewrites generated nodes from the current source;
+  - never writes an authored node. Where an authored node's stage or title disagrees with
+    the source, it reports the disagreement for a `revise:` by hand.
+
+  **The first hand edit makes a node authored, for good.** Any `establish:` or `revise:`
+  commit to a generated node adds prose, an issue area, actions or analysis, and from then
+  on the extractor leaves it alone. No step turns an authored node back into a generated
+  one.
+
+  **What a generated bill carries:**
+  - The properties coverage requires: number, measure_type, originating_chamber,
+    short_title, introduced, stage and stage_as_of.
+  - Edges: `introduced-in`; `sponsored-by` for primary sponsors and cosponsors; and
+    `instance-of`.
+  - A label, and a description of one fixed form naming its source.
+
+  It asserts only what its source states. Every empirical edge is `claim_tag: verified`,
+  and its `source` names a catalog entry whose artifact contains that fact. It carries no
+  `[inference]`, no `concerns` edge, and no prose a person would have to stand behind.
+  Assigning an issue area is a judgment, and judgments are authored.
+
+  **Stage is computed by a fixed rule from the actions list.** The rule lives in the
+  extractor. An action the rule does not recognize stops the extraction for that bill and
+  is reported, rather than guessed. A version label such as "As Enrolled" is never read as
+  a stage.
+
+  **Legislators are matched by LIS identifier, not by name.** The extractor keeps a
+  crosswalk from `member_lpid` to node file. It is seeded once from the 28 existing nodes
+  and checked by hand, because those are authored and name-matching has already failed
+  once. A sponsor with no entry gets a generated legislator node: chamber, district,
+  party and `serves-in`. An identifier that matches more than one node stops the
+  extraction.
+
+  **Sources.** The facts come from per-measure LIS records and actions. They are cataloged
+  per assembly as bulk artifacts, not as 3,000 per-bill entries. Whether that is one
+  dataset entry per refresh or a source pack under `.yidam/sources/` is the extraction
+  phase's call [open]. The constraint is fixed now: every generated edge's `source`
+  resolves to an entry whose stored artifact holds the fact.
+rationale: |
+  **Honesty of the record.** An `establish:` commit says that someone understood something.
+  Writing 1,530 nodes from a JSON list in one `establish:` would claim 1,530 acts of
+  understanding that never happened. It would also bury the 25 that did, since the log is
+  read as a knowledge record. The prelude's split exists for this case.
+
+  **The same class, because coverage is a property of the class.** A generated node in a
+  separate class or directory would leave `bill` incomplete by construction, and every
+  query and the coverage task would need to know two places. A generated SB 214 and an
+  authored one answer the same questions about where a bill is and who drives it. They
+  differ in how much more the authored one says, and in who stands behind it.
+
+  **Git, not a flag.** A property such as `provenance: extracted` would be a second
+  statement of what the history already records. It could disagree with the history:
+  someone edits the prose and forgets the flag, and the next extraction erases their work.
+  The last commit's verb cannot be forgotten, and this repository already reads its
+  history as the graph.
+
+  **One-way promotion.** If the extractor could reclaim an authored node, every hand edit
+  would be provisional. One-way promotion means depth can be added to any covered bill,
+  at any time, without coordinating with the pipeline. The cost is that authored nodes'
+  stages need hand revision. That is true of all 25 today, and the extractor's disagreement
+  report turns it into a list.
+
+  **No inference in generated nodes.** A pipeline cannot be accountable for an inference;
+  only a reasoner can. Keeping generated nodes to what the source states means any tagged
+  inference in the corpus was made by someone, and a reader can tell the two apart.
+
+  **Crosswalk, not names.** `rep_arthur_sarah_1` would have dropped Sarah Fowler Arthur
+  from SB 214's House roll call had the edges been generated by name. Across 1,530 bills
+  and their cosponsors, name-matching would mis-assign positions silently. An actor's
+  position is what the earlier-assembly rule in coverage-scope-2026-11 exists to capture.
+
+  **Expected scores.** `yidam score` over an extraction range will show a low `register`
+  (operational commits) and a low `landing` (bills nothing yet points at). That is the
+  correct reading of an extraction, not a defect. The practice declaration binds nobody.

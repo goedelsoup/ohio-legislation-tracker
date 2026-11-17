@@ -1,10 +1,9 @@
 ---
 name: "LIS legislation list, 136th General Assembly"
-description: Draft.
+description: "The LIS API list of every 136th GA measure, read 2026-11-17: 2,659 measures, of which 1,555 are bills and joint resolutions (1,042 HB, 492 SB, 11 HJR, 10 SJR), each with its number, short title, sponsors and latest version label."
 type: dataset
 retrieved: 2026-11-17
 ttl_days: 7
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/
@@ -16,4 +15,44 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API list endpoint for the 136th General Assembly, read 2026-11-17. It is one JSON
+array, not paginated. This is the universe that
+[coverage-scope-2026-11](../decisions/coverage-scope-2026-11.yml) measures complete coverage
+against. `mise run coverage` reads it.
+
+## What it establishes
+
+- **2,659 measures:**
+
+  | Type | Count |
+  |---|---|
+  | House Bills | 1,042 |
+  | Senate Bills | 492 |
+  | House joint resolutions | 11 |
+  | Senate joint resolutions | 10 |
+  | House concurrent resolutions | 50 |
+  | Senate concurrent resolutions | 22 |
+  | House resolutions | 567 |
+  | Senate resolutions | 465 |
+
+  Bills and joint resolutions together number 1,555.
+- **Per measure:** number (`hb1`), display name, chamber, short title, the label of its
+  latest version (for example "As Introduced" or "As Enrolled"), sponsors with LIS member
+  identifiers and party, and links to its record, meetings and amendments.
+- **Numbering:** Senate Bills run 1 to 492 without a gap. House Bills run to 1043 with one
+  number absent, HB 886 [verified]. Why it is absent is [open].
+- **Latest versions:** 63 bills and joint resolutions carry "As Enrolled" as their latest
+  version label.
+
+## What it does not establish
+
+- **Stage.** A version label is not a lifecycle stage. "As Enrolled" does not say whether
+  the governor signed, vetoed or has yet to act, and "As Introduced" does not say whether a
+  bill has been referred or heard. A covered bill's `stage` still needs its actions or status
+  [inference].
+- **Introduction dates, cosponsors or actions.** These are in each measure's own record.
+
+## Currency
+
+New measures are introduced weekly while the assembly sits. A 7-day TTL applies, per the
+coverage decision.

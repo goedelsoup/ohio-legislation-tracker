@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-04
     from: 0
+  - sha256: 182ee283ab8636744db8f01d1222904ca66385961c7e1e20c9577f3e64f573ce
+    bytes: 512
+    media_type: application/json
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The LIS API meetings list for H.B. 838 (136th GA), read 2026-11-04. It is an empty list: no committee meeting is recorded for the bill.

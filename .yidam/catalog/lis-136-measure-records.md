@@ -45,7 +45,7 @@ artifact, and every generated edge's `source` keeps resolving to this entry.
 - **Per action:** time occurred, chamber, an `action_code` whose family names the kind
   (`intro`, `refer`, `crpt`, `pass`, `concur`, `confer`, `govern`, ...), action text, result,
   and roll-call `yeas` and `nays` as member ids where a vote was taken.
-- **The action vocabulary is small and closed in practice.** 49 distinct (family, text,
+- **The action vocabulary is small and closed in practice.** 47 distinct (family, text,
   result) combinations occur across 4,746 actions. The extractor's stage rule names every
   one of them.
 - **Members.** 136 distinct LIS member ids sponsor or cosponsor at least one of these

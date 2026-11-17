@@ -225,7 +225,12 @@ def main(argv=None):
                 sys.exit("STOP: %s and %s both want legislator/%s; add one or both to the crosswalk" % (prev["lpid"], lpid, f))
             new_members[f] = info
             files.append(f)
-        bills[num] = {"prefix": prefix, "n": n, "short_title": v.get("short_title") or "",
+        # LIS blanks the short title on some later versions (SJR 5); take the latest one given.
+        titled = [r for r in d["record"] if (r.get("short_title") or "").strip()]
+        if not titled:
+            stopped.append((num, "no version record gives a short title"))
+            continue
+        bills[num] = {"prefix": prefix, "n": n, "short_title": latest_version(titled)["short_title"],
                       "introduced": res.introduced, "stage": res.stage, "as_of": a.as_of,
                       "primary": members(v, "sponsors"), "co": members(v, "cosponsors"), "files": files}
 

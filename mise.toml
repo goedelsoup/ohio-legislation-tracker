@@ -128,6 +128,71 @@ if [ ! -f crates/Cargo.toml ]; then echo "no crates/Cargo.toml yet — skipping"
 cargo fmt --all --manifest-path crates/Cargo.toml
 """
 
+# ── coverage (domain) ─────────────────────────────────────────────────────
+# The coverage gap that decision coverage-scope-2026-11 defines: bills and joint
+# resolutions on an assembly's LIS legislation list that have no `bill` node.
+# No `yidam due` clock measures this, which is how SB 214 passed both chambers
+# unrecorded. It reads the newest artifact of `lis-<ga>-legislation-list` from
+# the vault, compares it with the `number` of every bill node introduced in that
+# assembly, and prints the gap. It reports and never gates, so it is not in `ci`:
+# the gap is a worklist, not a defect. A stale list (past its 7-day TTL) shows in
+# `yidam due`. Refresh it with `yidam catalog-fetch lis-136-legislation-list`
+# before reading the gap.
+#
+#   mise run coverage                  summary for the 136th
+#   COVERAGE_LIST=1 mise run coverage  and every missing number
+#   COVERAGE_GA=137 mise run coverage  another assembly, once its list is cataloged
+
+[tasks.coverage]
+description = "Report bills and joint resolutions on the LIS list with no bill node (coverage-scope-2026-11). Reports, never gates."
+run = """
+set -eu
+ga="${COVERAGE_GA:-136}"
+entry=".yidam/catalog/lis-${ga}-legislation-list.md"
+if [ ! -f "$entry" ]; then echo "no catalog entry $entry — catalog the ${ga}th GA's LIS legislation list first"; exit 0; fi
+hash=$(grep -E '^  - sha256:' "$entry" | tail -1 | awk '{print $3}')
+if [ -z "$hash" ]; then echo "$entry has no artifact — run: yidam catalog-fetch lis-${ga}-legislation-list"; exit 0; fi
+if ! path=$(yidam vault path "$hash" 2>/dev/null); then echo "artifact $hash is not cached — run: yidam vault pull, or yidam catalog-fetch lis-${ga}-legislation-list"; exit 0; fi
+retrieved=$(grep -E '^    retrieved:' "$entry" | tail -1 | awk '{print $2}')
+python3 -I - "$path" ".yidam/corpus/bill" "$ga" "$retrieved" "${COVERAGE_LIST:-}" <<'PY'
+import json, os, re, sys
+path, bills, ga, retrieved, show = sys.argv[1:6]
+COVERED = {"hb": "HB", "sb": "SB", "hjr": "HJR", "sjr": "SJR"}
+listed = {}
+for m in json.load(open(path)):
+    k = re.fullmatch(r"([a-z]+)(\\d+)", m["number"])
+    if k and k.group(1) in COVERED:
+        listed[(k.group(1), int(k.group(2)))] = m.get("short_title") or ""
+ga_file = "%sth-general-assembly.yml" % ga
+have = set()
+for f in os.listdir(bills):
+    if not f.endswith(".yml"):
+        continue
+    t = open(os.path.join(bills, f), encoding="utf-8").read()
+    if not re.search(r"target: \\.\\./general-assembly/%s\\s+relationship: introduced-in" % re.escape(ga_file), t):
+        continue
+    n = re.search(r"^  number: *\\"?([A-Za-z]+) *(\\d+)", t, re.M)
+    if n:
+        have.add((n.group(1).lower(), int(n.group(2))))
+missing = sorted(set(listed) - have, key=lambda x: (list(COVERED).index(x[0]), x[1]))
+print("%sth GA coverage, against the LIS list retrieved %s" % (ga, retrieved))
+print("  %-4s %7s %7s %7s" % ("", "listed", "nodes", "gap"))
+for p, lab in COVERED.items():
+    l = sum(1 for k in listed if k[0] == p)
+    h = sum(1 for k in have if k[0] == p and k in listed)
+    print("  %-4s %7d %7d %7d" % (lab, l, h, l - h))
+print("  %-4s %7d %7d %7d" % ("all", len(listed), len(set(listed) & have), len(missing)))
+stray = sorted(have - set(listed))
+if stray:
+    print("  bill nodes not on the list: " + ", ".join("%s %d" % (COVERED.get(p, p.upper()), n) for p, n in stray))
+if show:
+    for p, n in missing:
+        print("  %s %d  %s" % (COVERED[p], n, listed[(p, n)]))
+elif missing:
+    print("  COVERAGE_LIST=1 for every missing number")
+PY
+"""
+
 # ── ci ────────────────────────────────────────────────────────────────────
 # The local equivalent of what .github/workflows/ci.yml runs, and "equivalent"
 # is checked rather than intended: `the_local_gate_runs_what_ci_gates_on` reads

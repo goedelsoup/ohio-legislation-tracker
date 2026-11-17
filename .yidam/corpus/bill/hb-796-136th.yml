@@ -7,10 +7,13 @@ description: |
   [House Public Safety](../committee/house-public-safety-136th.yml) on
   [May 13, 2026](../legislative-action/hb-796-house-referral-2026-05-13.yml). That was the
   same day his [HB 798](hb-798-136th.yml) and [HB 838](hb-838-136th.yml) were referred. No
-  hearing or later action is listed as of November 4, 2026 ([verified] —
+  status action follows as of November 17, 2026 ([verified] —
   [status](../../catalog/ohiohouse-136-hb796-status.md),
-  [LIS record](../../catalog/lis-136-hb796-api-record.md),
-  [meetings](../../catalog/lis-136-hb796-meetings.md)).
+  [LIS record](../../catalog/lis-136-hb796-api-record.md)). Its 1st hearing is listed for
+  November 17, 2026 in Public Safety, chaired by Cindy Abrams; on November 4 the meetings
+  list was empty ([verified] — [meetings](../../catalog/lis-136-hb796-meetings.md),
+  [Nov. 17 record](../../catalog/lis-136-hb796-meeting-h-public-safety-2026-11-17.md)).
+  HB 838 gets its 1st hearing the same morning; HB 798 has none listed [verified].
 
   **What it would do** ([verified] — [introduced text](../../catalog/lis-136-hb796-00-in.md);
   see [the version](../bill-version/hb-796-as-introduced.yml)):
@@ -39,7 +42,7 @@ properties:
   short_title: Ensure inmates, prisoners housed according to biological sex
   introduced: 2026-03-25
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

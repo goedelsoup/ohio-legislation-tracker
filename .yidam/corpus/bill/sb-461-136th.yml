@@ -17,8 +17,13 @@ description: |
   centers viable; the Ohio Conference AAUP says it makes universities fund the centers first
   ([verified] — [WOSU](../../catalog/wosu-2026-07-08-sb461-civics-centers.md)).
 
-  It has had no recorded hearing. It needs Senate and House passage and DeWine's
-  signature in the lame-duck session, or it dies on December 31, 2026 [inference].
+  It had no recorded hearing through November 17, 2026. Its 1st hearing is listed for
+  November 18 in Senate Higher Education, chaired by
+  [Jane Timken](../legislator/jane-timken.yml) ([verified] —
+  [LIS meetings](../../catalog/lis-136-sb461-meetings.md),
+  [Nov. 18 record](../../catalog/lis-136-sb461-meeting-s-higher-education-2026-11-18.md)).
+  It needs Senate and House passage and DeWine's signature in the lame-duck session, or it
+  dies on December 31, 2026 [inference].
 properties:
   number: SB 461
   measure_type: bill
@@ -26,7 +31,7 @@ properties:
   short_title: Strengthening Ohio Civics Act
   introduced: 2026-06-22
   stage: in-committee
-  stage_as_of: 2026-11-04
+  stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

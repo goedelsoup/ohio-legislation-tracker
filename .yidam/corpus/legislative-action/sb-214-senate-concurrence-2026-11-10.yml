@@ -1,0 +1,54 @@
+class: legislative-action
+label: SB 214 Senate concurrence in House amendments, 2026-11-10
+description: |
+  The Senate concurred in the House substitute 21–9 ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)).
+  Every nay was a Democrat [inference]. Party is not in the roll call. Names are surname
+  first. The text it
+  settled is [As Enrolled](../bill-version/sb-214-as-enrolled.yml) [inference].
+
+  - YES: Wilson Steve, Mccolley Robert, Huffman Stephen, Brenner Andrew, Roegner Kristina, Gavarone Theresa, Schaffer Tim, Johnson Terry, Blessing Louis, Lang George, Romanchuk Mark, Reineke Bill, Obrien Sandra, Landis Al, Wilkin Shane, Reynolds Michele, Chavez Brian, Cutrona Al, Koehler Kyle, Manchester Susan, Timken Jane.
+  - NO: Craig Hearcel, Antonio Nickie, Hicks Hudson Paula, Demora William, Smith Kent, Ingram Catherine, Blackshear Willis, Liston Beth, Weinstein Casey.
+properties:
+  action_type: concurred
+  action_date: 2026-11-10
+  yeas: 21
+  nays: 9
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../bill-version/sb-214-as-enrolled.yml
+    relationship: produced
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/kristina-roegner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/terry-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/kyle-koehler.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/jane-timken.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/nickie-antonio.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/beth-liston.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

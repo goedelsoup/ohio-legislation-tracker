@@ -1,0 +1,25 @@
+class: code-change
+label: SB 214 As Enrolled amends RC 2923.11
+description: |
+  SB 214 makes four strikes in RC 2923.11 ([verified] —
+  [enrolled text](../../catalog/lis-136-sb214-05-en.md), strikes recovered from the PDF,
+  checked against [current law](../../catalog/orc-2923-11.md)):
+  - division (F), the "sawed-off firearm" definition;
+  - "or sawed-off" from dangerous-ordnance item (1), which now reads "Any automatic firearm,
+    zip-gun, or ballistic knife";
+  - "or sawed-off" from the sporting-weapon exception;
+  - item (5), "Any firearm muffler or suppressor", with (6) renumbered.
+
+  Divisions (G) to (R) are relettered (F) to (Q). This is the change that takes suppressors and
+  short-barreled long guns out of 2923.17's possession offense [inference]. The sawed-off
+  strikes came in the House Public Safety substitute ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-214-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-2923-11.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

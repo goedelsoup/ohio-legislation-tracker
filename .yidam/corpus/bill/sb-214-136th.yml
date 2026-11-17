@@ -1,0 +1,135 @@
+class: bill
+label: SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance
+description: |
+  Senate Bill 214 of the 136th General Assembly, "Remove firearm mufflers, suppressors as
+  dangerous ordnance". [Kyle Koehler](../legislator/kyle-koehler.yml) is the sole primary
+  sponsor, with 70 cosponsors ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)). Edges record the cosponsors with
+  nodes here: Adam Bird, Andrew Brenner, Angela King, Beth Lear, Brian Stewart, Gary Click, Jane Timken, Jerry Cirino, Johnathan Newman, Josh Williams, Kevin Ritter, Kristina Roegner, Melanie Miller, Sarah Fowler Arthur, Terry Johnson, Theresa Gavarone, Tom Young.
+
+  **What it does** ([verified] — [enrolled text](../../catalog/lis-136-sb214-05-en.md)):
+  - removes firearm mufflers and suppressors from "dangerous ordnance"
+    ([RC 2923.11](../code-change/sb-214-enrolled-amends-2923-11.yml));
+  - removes sawed-off firearms, deleting the definition itself, from the same list;
+  - drops the state-and-NFA proviso on hunting with a suppressor
+    ([RC 1533.04](../code-change/sb-214-enrolled-amends-1533-04.yml));
+  - strikes the now-moot hunting-suppressor exemption from unlawful possession of dangerous
+    ordnance ([RC 2923.17](../code-change/sb-214-enrolled-amends-2923-17.yml));
+  - reletters cross-references in [RC 2923.12](../code-change/sb-214-enrolled-amends-2923-12.yml).
+
+  Possession of either item stops being a fifth-degree felony under 2923.17 by virtue of the
+  item alone [inference]. Federal National Firearms Act regulation is untouched [inference].
+
+  **The sawed-off change entered in the House.** Through Senate passage, the bill dealt with
+  suppressors only. The House Public Safety substitute added sawed-off firearms and 2923.12
+  ([verified] — version long titles, [LIS record](../../catalog/lis-136-sb214-api-record.md)).
+
+  **The vote moved with the bill.** The suppressor-only bill passed the Senate 31–1, with
+  only [Beth Liston](../legislator/beth-liston.yml) voting no. The concurrence vote on the
+  House substitute was 21–9: every nay a Democrat, every yea a Republican [inference]. Party is not in
+  the roll call. Seven Democrats, including
+  [Nickie Antonio](../legislator/nickie-antonio.yml), voted yes on passage and no on
+  concurrence ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). That the
+  sawed-off addition drove the switch is [inference]; no floor statement has been read.
+
+  Sequence ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)):
+  - Introduced in the Senate 2025-06-03 and referred 2025-06-04.
+  - Reported 5–0 by Senate Armed Services, Veterans Affairs and Public Safety on 2026-03-11.
+  - Passed the Senate 31–1 on 2026-03-25.
+  - Introduced in the House 2026-03-30 and referred 2026-05-13.
+  - Reported 9–2 by House Public Safety, as a substitute, on 2026-11-10.
+  - Passed the House 69–27 the same evening.
+  - The Senate concurred 21–9 the same night.
+
+  Which committee each chamber first referred it to is disputed between the LIS actions
+  list and the [status page](../../catalog/ohiohouse-136-sb214-status.md) [open].
+
+  No governor's action is recorded as of 2026-11-17. Whether it has been presented, and so
+  when the ten-day window closes, is [open].
+properties:
+  number: SB 214
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Remove firearm mufflers, suppressors as dangerous ordnance
+  introduced: 2025-06-03
+  stage: passed-both-chambers
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/kyle-koehler.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/adam-bird.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/angela-king.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/beth-lear.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/brian-stewart.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/gary-click.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/jane-timken.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/johnathan-newman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/kevin-ritter.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/kristina-roegner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/melanie-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../bill.ont.yml
+    relationship: instance-of

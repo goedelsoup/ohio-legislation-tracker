@@ -1,0 +1,18 @@
+class: code-change
+label: SB 214 As Enrolled amends RC 2923.12
+description: |
+  SB 214 reletters RC 2923.12's cross-references to 2923.11, from "(G) to (M)" to "(F) to (L)",
+  in the vehicle and home exceptions ([verified] —
+  [enrolled text](../../catalog/lis-136-sb214-05-en.md)). The relettered range still covers
+  zip-guns through the end of the dangerous-ordnance definitions. No substantive change was
+  found [inference]. The House substitute added this section ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-214-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-2923-12.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,17 @@
+class: committee
+label: Senate Armed Services, Veterans Affairs and Public Safety Committee (136th GA)
+description: |
+  The Senate standing committee that reported [SB 214](../bill/sb-214-136th.yml) 5–0 on
+  March 11, 2026, after meetings on 2025-06-11, 2025-06-25, 2026-02-18 and 2026-03-04
+  ([verified] — [actions](../../catalog/lis-136-sb214-actions.md),
+  [meetings](../../catalog/lis-136-sb214-meetings.md)). Terry Johnson chaired each of those
+  meetings ([verified] — meetings). The reporting yeas were Johnson, Wilson, Weinstein,
+  Patton and Schaffer. Whether that is the whole roster is [open]; no roster has been read.
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

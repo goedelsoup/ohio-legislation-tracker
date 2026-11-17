@@ -1,0 +1,22 @@
+class: code-section
+label: RC 2923.12 — Carrying concealed weapons
+description: |
+  The concealed-carry offense and its exceptions. The vehicle and home exceptions in
+  (C)(1)(c) and (d) exclude firearms described in divisions (G) to (M) of
+  [2923.11](rc-2923-11.yml) ([verified] — [RC 2923.12](../../catalog/orc-2923-12.md)).
+  Effective April 4, 2023 (SB 288, 134th GA).
+  [SB 214](../code-change/sb-214-enrolled-amends-2923-12.yml) reletters those references.
+properties:
+  section_number: "2923.12"
+  chapter: "2923"
+  heading: "Carrying concealed weapons"
+  current_as_of: 2023-04-04
+links:
+  - target: rc-2923-11.yml
+    relationship: cross-references
+    claim_tag: verified
+    source: orc-2923-12
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: legislator
+label: Sen. Kyle Koehler
+description: |
+  Republican member of the Ohio Senate from the 10th District in the 136th General
+  Assembly, and primary sponsor of [SB 214](../bill/sb-214-136th.yml), which removes
+  suppressors and sawed-off firearms from dangerous ordnance ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)). He voted yes on its Senate
+  passage and on concurrence ([verified] —
+  [actions](../../catalog/lis-136-sb214-actions.md)).
+properties:
+  chamber: senate
+  district: 10
+  party: republican
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: serves-in
+    claim_tag: verified
+    source: lis-136-sb214-api-record
+  - target: ../legislator.ont.yml
+    relationship: instance-of

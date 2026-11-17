@@ -1,0 +1,25 @@
+class: legislative-action
+label: SB 214 reported by Senate Armed Services, Veterans Affairs and Public Safety, 2026-03-11
+description: |
+  Reported, favorable passage, 5–0 ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The yeas were Terry Johnson, Steve Wilson,
+  Casey Weinstein, Thomas Patton and Tim Schaffer. It produced version 01, As Reported, which
+  is not seeded; its long title is unchanged from introduction ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)).
+properties:
+  action_type: reported
+  action_date: 2026-03-11
+  yeas: 5
+  nays: 0
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-armed-services-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/terry-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

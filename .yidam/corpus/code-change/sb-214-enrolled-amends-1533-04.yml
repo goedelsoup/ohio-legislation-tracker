@@ -1,0 +1,20 @@
+class: code-change
+label: SB 214 As Enrolled amends RC 1533.04
+description: |
+  SB 214 strikes the proviso from RC 1533.04's suppressor-hunting permission: "provided that
+  the person is authorized to possess the suppressor under state and federal laws and has
+  registered the suppressor in accordance with the 'National Firearms Act' ... as amended"
+  ([verified] — [enrolled text](../../catalog/lis-136-sb214-05-en.md), strike recovered from
+  the PDF, checked against [current law](../../catalog/orc-1533-04.md)). The state-law
+  condition was largely circular once suppressors leave dangerous ordnance [inference]. The
+  federal registration duty still binds under federal law; the state section stops restating
+  it [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-214-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-1533-04.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

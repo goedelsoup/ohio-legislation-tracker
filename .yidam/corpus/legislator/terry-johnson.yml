@@ -6,7 +6,10 @@ description: |
   [committee page](../../catalog/ohiohouse-136-sb34-committee.md)). He is SB 34's primary
   sponsor ([verified] — [status](../../catalog/ohiohouse-136-sb34-status.md)). His Senate page styles him
   "Senator Terry Johnson (R-McDermott)", a Republican ([verified] —
-  [member page](../../catalog/ohiosenate-member-terry-johnson.md)).
+  [member page](../../catalog/ohiosenate-member-terry-johnson.md)). He chaired each of the four
+  [Senate Armed Services, Veterans Affairs and Public Safety](../committee/senate-armed-services-136th.yml)
+  meetings on [SB 214](../bill/sb-214-136th.yml) ([verified] —
+  [meetings](../../catalog/lis-136-sb214-meetings.md)).
 properties:
   chamber: senate
   district: 14
@@ -28,5 +31,9 @@ links:
     relationship: member-of
     claim_tag: verified
     source: lis-136-senate-health-members
+  - target: ../committee/senate-armed-services-136th.yml
+    relationship: chairs
+    claim_tag: verified
+    source: lis-136-sb214-meetings
   - target: ../legislator.ont.yml
     relationship: instance-of

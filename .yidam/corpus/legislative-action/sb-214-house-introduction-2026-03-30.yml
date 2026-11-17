@@ -1,0 +1,14 @@
+class: legislative-action
+label: SB 214 introduced in the House, 2026-03-30
+description: |
+  Introduced in the House ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)).
+  The [status page](../../catalog/ohiohouse-136-sb214-status.md) dates it 3/31/2026. The
+  action date follows LIS, the source that carries a timestamp [inference].
+properties:
+  action_type: introduced
+  action_date: 2026-03-30
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

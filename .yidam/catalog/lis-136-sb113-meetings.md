@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-04
     from: 0
+  - sha256: 0f8fb6492c8d7ffa450ffad4f0725ec09897fb02844c757b9c1aafcc23e6dafc
+    bytes: 2097
+    media_type: application/json
+    retrieved: 2026-11-17
+    from: 0
 ---
 
 The LIS API meetings list for S.B. 113 (136th GA), read 2026-11-04. Senate Education, chair Andrew O. Brenner, none canceled: 2025-03-04; 2025-03-25; 2026-05-19. No later meeting is listed.

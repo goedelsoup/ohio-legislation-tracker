@@ -1,0 +1,62 @@
+class: bill
+label: "HJR 3 (136th GA) — Apply for Convention of the States re: term limits"
+description: |
+  House Joint Resolution 3 of the 136th General Assembly, "Apply for Convention of the States
+  re: term limits". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 9 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HJR 3
+  measure_type: joint-resolution
+  originating_chamber: house
+  short_title: "Apply for Convention of the States re: term limits"
+  introduced: 2025-02-24
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/heidi-workman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/rodney-creech.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jack-daniels.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/kellie-deeter.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/ron-ferguson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tex-fischer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thomas-hall.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/riordan-mcclain.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jodi-salvo.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

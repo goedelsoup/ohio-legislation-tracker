@@ -1,0 +1,34 @@
+class: bill
+label: SB 338 (136th GA) — Create the Digital Safety for Children Office
+description: |
+  Senate Bill 338 of the 136th General Assembly, "Create the Digital Safety for Children
+  Office". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 2 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 338
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Create the Digital Safety for Children Office
+  introduced: 2025-12-23
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/willis-blackshear-jr.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/william-demora.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/casey-weinstein.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

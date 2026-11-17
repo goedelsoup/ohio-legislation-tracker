@@ -1,0 +1,130 @@
+class: bill
+label: HB 667 (136th GA) — Enact the Reagan Tokes and Patrick Heringer Act
+description: |
+  House Bill 667 of the 136th General Assembly, "Enact the Reagan Tokes and Patrick Heringer
+  Act". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 26 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 667
+  measure_type: bill
+  originating_chamber: house
+  short_title: Enact the Reagan Tokes and Patrick Heringer Act
+  introduced: 2026-01-29
+  stage: in-second-chamber
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/cindy-abrams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-bird.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/rodney-creech.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jack-daniels.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tex-fischer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/haraz-ghanbari.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thomas-hall.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/marilyn-john.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jeff-lare.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-lorenz.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/gayle-manning.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-mathews.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/kevin-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mike-odioso.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sharon-ray.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tracy-richardson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/monica-robb-blasdel.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jean-schmidt.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-sigrist.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jason-stephens.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/cecil-thomas.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/andrea-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

@@ -1,0 +1,62 @@
+class: bill
+label: HB 493 (136th GA) — Sunset the sale of delinquent property tax certificates
+description: |
+  House Bill 493 of the 136th General Assembly, "Sunset the sale of delinquent property tax
+  certificates". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 8 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 493
+  measure_type: bill
+  originating_chamber: house
+  short_title: Sunset the sale of delinquent property tax certificates
+  introduced: 2025-10-01
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/david-thomas.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/daniel-troy.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/darnell-brewer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jack-daniels.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/chris-glassburn.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jennifer-gross.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thomas-hall.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/angela-king.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/crystal-lett.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

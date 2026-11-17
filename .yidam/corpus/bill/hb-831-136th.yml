@@ -1,0 +1,30 @@
+class: bill
+label: "HB 831 (136th GA) — Require health plan issuers, Medicaid to cover PANDAS, PANS"
+description: |
+  House Bill 831 of the 136th General Assembly, "Require health plan issuers, Medicaid to
+  cover PANDAS, PANS". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 1 cosponsor, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 831
+  measure_type: bill
+  originating_chamber: house
+  short_title: "Require health plan issuers, Medicaid to cover PANDAS, PANS"
+  introduced: 2026-04-21
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jack-daniels.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

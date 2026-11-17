@@ -1,0 +1,38 @@
+class: bill
+label: "SB 240 (136th GA) — Authorize county marijuana tax for art, culture, entertainment"
+description: |
+  Senate Bill 240 of the 136th General Assembly, "Authorize county marijuana tax for art,
+  culture, entertainment". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 3 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 240
+  measure_type: bill
+  originating_chamber: senate
+  short_title: "Authorize county marijuana tax for art, culture, entertainment"
+  introduced: 2025-07-30
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/kent-smith.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/nickie-antonio.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/hearcel-craig.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

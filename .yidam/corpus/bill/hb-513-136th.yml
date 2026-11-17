@@ -1,0 +1,30 @@
+class: bill
+label: HB 513 (136th GA) — Let certain entities apply Prevailing Wage to public projects
+description: |
+  House Bill 513 of the 136th General Assembly, "Let certain entities apply Prevailing Wage to
+  public projects". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 513
+  measure_type: bill
+  originating_chamber: house
+  short_title: Let certain entities apply Prevailing Wage to public projects
+  introduced: 2025-10-14
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/beth-lear.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/meredith-craig.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

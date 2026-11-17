@@ -1,0 +1,38 @@
+class: bill
+label: "HJR 8 (136th GA) — CA: Lower the voting age to sixteen years"
+description: |
+  House Joint Resolution 8 of the 136th General Assembly, "CA: Lower the voting age to sixteen
+  years". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 2 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HJR 8
+  measure_type: joint-resolution
+  originating_chamber: house
+  short_title: "CA: Lower the voting age to sixteen years"
+  introduced: 2026-05-12
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/chris-glassburn.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/beryl-piccolantonio.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terrence-upchurch.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

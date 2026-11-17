@@ -1,0 +1,34 @@
+# LIS member_lpid → legislator node file, for members whose node is authored.
+# Seeded 2026-11-17 from the 28 authored legislator nodes. Each line was checked by hand
+# against the node's chamber, district and party and LIS's sponsor record for the lpid.
+# A generated member needs no line: the extractor files it under its full name.
+# One lpid maps to one node; a node may carry several lpids (a member who changed chamber).
+# Jena Powell (House 80 in her node) sponsors nothing on the 136th GA bills and joint
+# resolutions, so she has no lpid here.
+rep_arthur_sarah_1	sarah-fowler-arthur.yml
+rep_bird_adam_1	adam-bird.yml
+rep_brewer_darnell_1	darnell-brewer.yml
+rep_brownlee_karen_1	karen-brownlee.yml
+rep_click_gary_1	gary-click.yml
+rep_king_angela_1	angela-king.yml
+rep_lear_beth_1	beth-lear.yml
+rep_lett_crystal_1	crystal-lett.yml
+rep_manning_gayle_1	gayle-manning.yml
+rep_miller_melanie_1	melanie-miller.yml
+rep_newman_johnathan_1	johnathan-newman.yml
+rep_rader_tristan_1	tristan-rader.yml
+rep_ritter_kevin_1	kevin-ritter.yml
+rep_stewart_brian_1	brian-stewart.yml
+rep_thomas_jim_1	jim-thomas.yml
+rep_white_andrea_1	andrea-white.yml
+rep_williams_josh_1	josh-williams.yml
+rep_young_tom_1	tom-young.yml
+sen_antonio_nickie_1	nickie-antonio.yml
+sen_brenner_andrew_1	andrew-brenner.yml
+sen_cirino_jerry_1	jerry-cirino.yml
+sen_gavarone_theresa_1	theresa-gavarone.yml
+sen_johnson_terry_1	terry-johnson.yml
+sen_koehler_kyle_1	kyle-koehler.yml
+sen_liston_beth_1	beth-liston.yml
+sen_roegner_kristina_1	kristina-roegner.yml
+sen_timken_jane_1	jane-timken.yml

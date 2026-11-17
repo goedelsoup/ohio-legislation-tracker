@@ -1,0 +1,30 @@
+class: bill
+label: "HJR 10 (136th GA) — CA: Partially exempt owner-occupied residences from taxation"
+description: |
+  House Joint Resolution 10 of the 136th General Assembly, "CA: Partially exempt
+  owner-occupied residences from taxation". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HJR 10
+  measure_type: joint-resolution
+  originating_chamber: house
+  short_title: "CA: Partially exempt owner-occupied residences from taxation"
+  introduced: 2026-09-08
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/jeff-lare.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/kevin-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

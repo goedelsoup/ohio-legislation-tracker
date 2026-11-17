@@ -1,0 +1,30 @@
+class: bill
+label: "HB 1036 (136th GA) — Authorize tax credit for biodiesel, renewable diesel production"
+description: |
+  House Bill 1036 of the 136th General Assembly, "Authorize tax credit for biodiesel,
+  renewable diesel production". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 1036
+  measure_type: bill
+  originating_chamber: house
+  short_title: "Authorize tax credit for biodiesel, renewable diesel production"
+  introduced: 2026-11-03
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/bob-peterson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/roy-klopfenstein.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

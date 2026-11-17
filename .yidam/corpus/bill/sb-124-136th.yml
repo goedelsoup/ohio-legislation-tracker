@@ -1,0 +1,30 @@
+class: bill
+label: SB 124 (136th GA) — Increase assault penalty if victim is a transit system operator
+description: |
+  Senate Bill 124 of the 136th General Assembly, "Increase assault penalty if victim is a
+  transit system operator". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: SB 124
+  measure_type: bill
+  originating_chamber: senate
+  short_title: Increase assault penalty if victim is a transit system operator
+  introduced: 2025-02-25
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/hearcel-craig.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thomas-patton.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

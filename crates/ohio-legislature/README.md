@@ -20,3 +20,9 @@ lifecycle stage. Aggregators are not substitutes.
 The connector is cached with a 1-day TTL during session and an offline mode backed by
 committed fixtures. It is the first crate to build: it unblocks the `bill-intake` skill and
 fills the version dates and LSC draft numbers the seed left [open].
+
+**Interim:** until this crate is built, bulk coverage runs through the Python connector in
+[packages/ohio-legislature-lis](../../packages/ohio-legislature-lis/README.md). It reads the
+LIS API, the data behind legislature.ohio.gov, and writes generated `bill` and `legislator`
+nodes. The stage rule and the member crosswalk there should move into this crate when it
+exists.

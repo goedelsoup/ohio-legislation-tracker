@@ -58,7 +58,7 @@ properties:
   originating_chamber: house
   short_title: Enact the Baby Olivia Act
   introduced: 2025-09-29
-  stage: in-committee
+  stage: in-second-chamber
   stage_as_of: 2026-11-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml

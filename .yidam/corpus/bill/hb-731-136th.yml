@@ -1,0 +1,26 @@
+class: bill
+label: HB 731 (136th GA) — Create the Land of U.S. Grant license plate
+description: |
+  House Bill 731 of the 136th General Assembly, "Create the Land of U.S. Grant license plate".
+  Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 731
+  measure_type: bill
+  originating_chamber: house
+  short_title: Create the Land of U.S. Grant license plate
+  introduced: 2026-03-02
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/adam-bird.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

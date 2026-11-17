@@ -1,0 +1,30 @@
+class: bill
+label: HB 715 (136th GA) — Regards chartered nonpublic school EdChoice scholarship reporting
+description: |
+  House Bill 715 of the 136th General Assembly, "Regards chartered nonpublic school EdChoice
+  scholarship reporting". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 715
+  measure_type: bill
+  originating_chamber: house
+  short_title: Regards chartered nonpublic school EdChoice scholarship reporting
+  introduced: 2026-02-24
+  stage: in-committee
+  stage_as_of: 2026-11-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/gayle-manning.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mike-odioso.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

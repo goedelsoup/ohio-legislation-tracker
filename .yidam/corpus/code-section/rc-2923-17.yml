@@ -1,0 +1,27 @@
+class: code-section
+label: RC 2923.17 — Unlawful possession of dangerous ordnance
+description: |
+  Bars knowingly acquiring, having, carrying or using dangerous ordnance, as defined in
+  [2923.11](rc-2923-11.yml); a violation is a fifth-degree felony. Among the (C) exemptions,
+  (5) covers NFA-registered owners and (8) covers suppressors used for hunting under
+  [1533.04](rc-1533-04.yml) ([verified] — [RC 2923.17](../../catalog/orc-2923-17.md)).
+  Effective March 23, 2015 (HB 234, 130th GA).
+  [SB 214](../code-change/sb-214-enrolled-amends-2923-17.yml) would strike (8).
+properties:
+  section_number: "2923.17"
+  chapter: "2923"
+  heading: "Unlawful possession of dangerous ordnance"
+  current_as_of: 2015-03-23
+links:
+  - target: rc-2923-11.yml
+    relationship: cross-references
+    claim_tag: verified
+    source: orc-2923-17
+  - target: rc-1533-04.yml
+    relationship: cross-references
+    claim_tag: verified
+    source: orc-2923-17
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

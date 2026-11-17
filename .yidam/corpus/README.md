@@ -43,6 +43,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-136th.yml](bill/sb-1-136th.yml) | bill | SB 1 (136th GA) — Advance Ohio Higher Education Act | 4 | 8v / 0i / 0o | 1v / 0i / 0o | 80 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 80 |
 | [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 6v / 2i / 2o | 2v / 0i / 0o | 70 |
+| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 5v / 4i / 2o | 18v / 0i / 0o | 135 |
 | [sb-274-136th.yml](bill/sb-274-136th.yml) | bill | SB 274 (136th GA) — prohibit minor mental health services without parental consent | 6 | 4v / 0i / 0o | 3v / 0i / 0o | 49 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 90 |
 | [sb-461-136th.yml](bill/sb-461-136th.yml) | bill | SB 461 (136th GA) — Strengthening Ohio Civics Act | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 45 |
@@ -81,6 +82,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | — | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | — | 19 |
 | [sb-113-as-introduced.yml](bill-version/sb-113-as-introduced.yml) | bill-version | SB 113 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 22 |
+| [sb-214-as-enrolled.yml](bill-version/sb-214-as-enrolled.yml) | bill-version | SB 214 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | — | 17 |
 | [sb-274-as-introduced.yml](bill-version/sb-274-as-introduced.yml) | bill-version | SB 274 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [sb-34-as-introduced.yml](bill-version/sb-34-as-introduced.yml) | bill-version | SB 34 (136th) — As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [sb-34-as-passed-by-senate.yml](bill-version/sb-34-as-passed-by-senate.yml) | bill-version | SB 34 (136th) — As Passed by the Senate (Sub.) | 2 | 2v / 0i / 0o | — | 16 |
@@ -181,14 +183,22 @@ Sorted by: kind, then alphabetically.
 | [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-104-house-passed-enacts-3319-90.yml](code-change/sb-104-house-passed-enacts-3319-90.yml) | code-change | SB 104 (135th) enacts RC 3319.90 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-104-house-passed-enacts-3345-90.yml](code-change/sb-104-house-passed-enacts-3345-90.yml) | code-change | SB 104 (135th) enacts RC 3345.90 | 3 | 1v / 0i / 0o | — | 15 |
+| [sb-214-enrolled-amends-1533-04.yml](code-change/sb-214-enrolled-amends-1533-04.yml) | code-change | SB 214 As Enrolled amends RC 1533.04 | 3 | 1v / 2i / 0o | — | 20 |
+| [sb-214-enrolled-amends-2923-11.yml](code-change/sb-214-enrolled-amends-2923-11.yml) | code-change | SB 214 As Enrolled amends RC 2923.11 | 3 | 2v / 1i / 0o | — | 25 |
+| [sb-214-enrolled-amends-2923-12.yml](code-change/sb-214-enrolled-amends-2923-12.yml) | code-change | SB 214 As Enrolled amends RC 2923.12 | 3 | 2v / 1i / 0o | — | 18 |
+| [sb-214-enrolled-amends-2923-17.yml](code-change/sb-214-enrolled-amends-2923-17.yml) | code-change | SB 214 As Enrolled amends RC 2923.17 | 3 | 1v / 1i / 0o | — | 18 |
 | [sb-34-introduced-enacts-3313-802.yml](code-change/sb-34-introduced-enacts-3313-802.yml) | code-change | SB 34 (136th) As Introduced enacts RC 3313.802 | 3 | 1v / 0i / 0o | — | 14 |
 | [sb-34-passed-senate-enacts-3313-802.yml](code-change/sb-34-passed-senate-enacts-3313-802.yml) | code-change | SB 34 (136th) As Passed by the Senate enacts RC 3313.802 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-461-introduced-amends-3345-382.yml](code-change/sb-461-introduced-amends-3345-382.yml) | code-change | SB 461 As Introduced amends RC 3345.382 (proposed) | 3 | 1v / 3i / 0o | — | 32 |
 | [sb-70-introduced-amends-4112-01.yml](code-change/sb-70-introduced-amends-4112-01.yml) | code-change | SB 70 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [sb-70-introduced-amends-4112-05.yml](code-change/sb-70-introduced-amends-4112-05.yml) | code-change | SB 70 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |
 | [rc-123-30.yml](code-section/rc-123-30.yml) | code-section | RC 123.30 — Flag display on state buildings and grounds | 2 | 5v / 1i / 1o | — | 31 |
+| [rc-1533-04.yml](code-section/rc-1533-04.yml) | code-section | RC 1533.04 — Use of suppressor while hunting | 2 | 1v / 0i / 0o | — | 19 |
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
 | [rc-2907-39.yml](code-section/rc-2907-39.yml) | code-section | RC 2907.39 — Adult entertainment establishments; juveniles | 2 | 3v / 0i / 0o | — | 23 |
+| [rc-2923-11.yml](code-section/rc-2923-11.yml) | code-section | RC 2923.11 — Weapons control definitions | 2 | 1v / 0i / 0o | — | 18 |
+| [rc-2923-12.yml](code-section/rc-2923-12.yml) | code-section | RC 2923.12 — Carrying concealed weapons | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
+| [rc-2923-17.yml](code-section/rc-2923-17.yml) | code-section | RC 2923.17 — Unlawful possession of dangerous ordnance | 4 | 1v / 0i / 0o | 2v / 0i / 0o | 27 |
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 30 |
 | [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 5v / 1i / 0o | — | 38 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 3v / 0i / 0o | — | 28 |
@@ -256,6 +266,7 @@ Sorted by: kind, then alphabetically.
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 10v / 3i / 1o | — | 55 |
 | [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 42 |
+| [senate-armed-services-136th.yml](committee/senate-armed-services-136th.yml) | committee | Senate Armed Services, Veterans Affairs and Public Safety Committee (136th GA) | 2 | 2v / 0i / 1o | — | 17 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 4v / 1i / 0o | — | 30 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 4v / 0i / 0o | — | 32 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 6v / 0i / 1o | — | 39 |
@@ -381,6 +392,15 @@ Sorted by: kind, then alphabetically.
 | [sb-113-senate-hearing-2025-03-25.yml](legislative-action/sb-113-senate-hearing-2025-03-25.yml) | legislative-action | SB 113 second hearing in Senate Education, 2025-03-25 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-113-senate-referral-2025-02-26.yml](legislative-action/sb-113-senate-referral-2025-02-26.yml) | legislative-action | SB 113 referred to Senate Education, 2025-02-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [sb-214-house-committee-report-2026-11-10.yml](legislative-action/sb-214-house-committee-report-2026-11-10.yml) | legislative-action | SB 214 reported as a substitute by House Public Safety, 2026-11-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
+| [sb-214-house-introduction-2026-03-30.yml](legislative-action/sb-214-house-introduction-2026-03-30.yml) | legislative-action | SB 214 introduced in the House, 2026-03-30 | 2 | 1v / 1i / 0o | — | 14 |
+| [sb-214-house-passage-2026-11-10.yml](legislative-action/sb-214-house-passage-2026-11-10.yml) | legislative-action | SB 214 passed by the House, 2026-11-10 | 19 | 1v / 0i / 0o | 17v / 0i / 0o | 87 |
+| [sb-214-house-referral-2026-05-13.yml](legislative-action/sb-214-house-referral-2026-05-13.yml) | legislative-action | SB 214 referred to committee in the House, 2026-05-13 | 2 | 2v / 0i / 1o | — | 15 |
+| [sb-214-introduced-2025-06-03.yml](legislative-action/sb-214-introduced-2025-06-03.yml) | legislative-action | SB 214 introduced in the Senate, 2025-06-03 | 2 | 1v / 0i / 0o | — | 12 |
+| [sb-214-senate-committee-report-2026-03-11.yml](legislative-action/sb-214-senate-committee-report-2026-03-11.yml) | legislative-action | SB 214 reported by Senate Armed Services, Veterans Affairs and Public Safety, 2026-03-11 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 25 |
+| [sb-214-senate-concurrence-2026-11-10.yml](legislative-action/sb-214-senate-concurrence-2026-11-10.yml) | legislative-action | SB 214 Senate concurrence in House amendments, 2026-11-10 | 11 | 1v / 2i / 0o | 8v / 0i / 0o | 54 |
+| [sb-214-senate-passage-2026-03-25.yml](legislative-action/sb-214-senate-passage-2026-03-25.yml) | legislative-action | SB 214 passed by the Senate, 2026-03-25 | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 54 |
+| [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 2 | 2v / 0i / 1o | — | 17 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
@@ -411,10 +431,11 @@ Sorted by: kind, then alphabetically.
 | [karen-brownlee.yml](legislator/karen-brownlee.yml) | legislator | Rep. Karen Brownlee | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 34 |
 | [kevin-ritter.yml](legislator/kevin-ritter.yml) | legislator | Rep. Kevin Ritter | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 33 |
 | [kristina-roegner.yml](legislator/kristina-roegner.yml) | legislator | Sen. Kristina Roegner | 7 | 11v / 3i / 1o | 6v / 0i / 0o | 74 |
+| [kyle-koehler.yml](legislator/kyle-koehler.yml) | legislator | Sen. Kyle Koehler | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [melanie-miller.yml](legislator/melanie-miller.yml) | legislator | Rep. Melanie Miller | 4 | 2v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [nickie-antonio.yml](legislator/nickie-antonio.yml) | legislator | Sen. Nickie J. Antonio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 15 |
 | [sarah-fowler-arthur.yml](legislator/sarah-fowler-arthur.yml) | legislator | Rep. Sarah Fowler Arthur | 7 | 5v / 1i / 1o | 6v / 0i / 0o | 51 |
-| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 5 | 3v / 0i / 0o | 4v / 0i / 0o | 32 |
+| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 6 | 4v / 0i / 0o | 5v / 0i / 0o | 39 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 7v / 0i / 0o | 66 |
 | [tristan-rader.yml](legislator/tristan-rader.yml) | legislator | Rep. Tristan Rader | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |

@@ -1,0 +1,28 @@
+class: legislative-action
+label: SB 214 reported as a substitute by House Public Safety, 2026-11-10
+description: |
+  Reported as a substitute, favorable passage, 9–2 ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The substitute added sawed-off
+  firearms and RC 2923.12 ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)). It produced version 03, which is
+  not seeded.
+
+  - YES: Abrams Cindy, Miller Kevin, Creech Rodney, Ghanbari Haraz, Hall Thomas, Kishman Matthew, Lare Jeff, Plummer Phil, Willis Bernard.
+  - NO: Thomas Cecil, Brewer Darnell.
+properties:
+  action_type: reported
+  action_date: 2026-11-10
+  yeas: 9
+  nays: 2
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-public-safety-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/darnell-brewer.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

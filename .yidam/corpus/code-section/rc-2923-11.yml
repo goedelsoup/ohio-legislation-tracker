@@ -1,0 +1,18 @@
+class: code-section
+label: RC 2923.11 — Weapons control definitions
+description: |
+  The definitions for RC 2923.11 to 2923.24. As it stands, "dangerous ordnance" includes any
+  automatic or sawed-off firearm and any firearm muffler or suppressor. "Sawed-off firearm" is
+  defined in (F) ([verified] — [RC 2923.11](../../catalog/orc-2923-11.md)). Effective March 28,
+  2019 (HB 86, 133rd GA). [SB 214](../code-change/sb-214-enrolled-amends-2923-11.yml) would take
+  both out of dangerous ordnance.
+properties:
+  section_number: "2923.11"
+  chapter: "2923"
+  heading: "Weapons control definitions"
+  current_as_of: 2019-03-28
+links:
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

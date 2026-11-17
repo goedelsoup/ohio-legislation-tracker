@@ -1,0 +1,18 @@
+class: code-change
+label: SB 214 As Enrolled amends RC 2923.17
+description: |
+  SB 214 strikes exemption (C)(8) from RC 2923.17: owners of a suppressor attached to a gun
+  authorized for hunting by 1533.16, and authorized by 1533.04. It also adjusts the
+  punctuation closing the list ([verified] —
+  [enrolled text](../../catalog/lis-136-sb214-05-en.md), checked against
+  [current law](../../catalog/orc-2923-17.md)). With suppressors no longer dangerous ordnance,
+  the exemption has nothing left to except [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-214-as-enrolled.yml
+    relationship: made-by
+  - target: ../code-section/rc-2923-17.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

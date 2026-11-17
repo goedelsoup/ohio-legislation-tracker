@@ -1,0 +1,12 @@
+class: legislative-action
+label: SB 214 introduced in the Senate, 2025-06-03
+description: |
+  Introduced in the Senate by Kyle Koehler ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)).
+properties:
+  action_type: introduced
+  action_date: 2025-06-03
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

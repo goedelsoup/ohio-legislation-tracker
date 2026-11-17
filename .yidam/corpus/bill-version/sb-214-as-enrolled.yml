@@ -1,0 +1,17 @@
+class: bill-version
+label: SB 214 (136th GA), As Enrolled
+description: |
+  The enrolled text of Substitute SB 214: the House Public Safety substitute, as passed by
+  the House and concurred in by the Senate on November 10, 2026 ([verified] —
+  [actions](../../catalog/lis-136-sb214-actions.md)). It amends RC 1533.04, 2923.11, 2923.12
+  and 2923.17 and repeals their existing versions. There is no emergency clause and no
+  uncodified section ([verified] — [text](../../catalog/lis-136-sb214-05-en.md)). The five
+  earlier versions (00 to 04) are not seeded.
+properties:
+  version_label: As Enrolled
+  version_date: 2026-11-10
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

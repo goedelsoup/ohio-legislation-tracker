@@ -1,0 +1,87 @@
+class: legislative-action
+label: SB 214 passed by the House, 2026-11-10
+description: |
+  The House passed the substitute 69–27 ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). Edges record the members with nodes here.
+  Names are as the roll call gives them, surname first. Sarah Fowler Arthur is listed as
+  "Arthur Sarah".
+
+  - YES: Abrams Cindy, Barhorst Tim, Bird Adam, Callender Jamie, Claggett Thaddeus, Click Gary, Craig Meredith, Creech Rodney, Daniels Jack, Dean Levi, Deeter Kellie, Demetriou Steve, Dovilla Mike, Ferguson Ron, Fischer Tex, Arthur Sarah, Ghanbari Haraz, Glassburn Chris, Gross Jennifer, Hall Derrick, Hall Thomas, Hiner Mark, Holmes Adam, Hoops James, Huffman Matt, John Marilyn, Johnson Mark, King Angela, Kishman Matthew, Klopfenstein Roy, Lampton Brian, Lare Jeff, Lear Beth, Mathews Adam, Mathews Ty, Mcclain Riordan, Miller Joe, Miller Kevin, Miller Melanie, Mullins Diane, Newman Johnathan, Odioso Mike, Oelslager Scott, Peterson Bob, Pizzulli Justin, Plummer Phil, Richardson Tracy, Ritter Kevin, Robb Blasdel Monica, Roemer Bill, Rogers Elgin, Salvo Jodi, Santucci Nick, Schmidt Jean, Sigrist Mark, Stephens Jason, Stewart Brian, Sweeney Bride Rose, Teska Michelle, Thomas David, Thomas Jim, White Andrea, Williams Josh, Willis Bernard, Workman Heidi, Young Tom, Moore Ty, Hutson Sean, Stidham Caleb.
+  - NO: Baker Rachel, Brennan Sean, Brent Juanita, Brewer Darnell, Brownlee Karen, Cockley Christine, Grim Michele, Humphrey Latyna, Isaacsohn Dani, Jarrells Dontavius, Lawson Rowe Meredith, Lett Crystal, Mcnally Lauren, Mohamed Ismail, Piccolantonio Beryl, Rader Tristan, Robinson Phil, Russo Allison, Sims Veronica, Somani Anita, Synenberg Eric, Thomas Cecil, Tims Desiree, Troy Daniel, Upchurch Terrence, White Erika, Bailey Ashley.
+properties:
+  action_type: passed
+  action_date: 2026-11-10
+  yeas: 69
+  nays: 27
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/gary-click.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/angela-king.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/beth-lear.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/melanie-miller.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/johnathan-newman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/kevin-ritter.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/brian-stewart.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/jim-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/andrea-white.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/josh-williams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/tom-young.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/darnell-brewer.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/karen-brownlee.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/crystal-lett.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/tristan-rader.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

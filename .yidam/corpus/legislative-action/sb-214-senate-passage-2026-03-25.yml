@@ -1,0 +1,54 @@
+class: legislative-action
+label: SB 214 passed by the Senate, 2026-03-25
+description: |
+  The Senate passed the suppressor-only bill 31–1 ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). Edges record the members with
+  nodes here. Names are surname first.
+
+  - YES: Wilson Steve, Mccolley Robert, Huffman Stephen, Manning Nathan, Craig Hearcel, Brenner Andrew, Antonio Nickie, Roegner Kristina, Gavarone Theresa, Schaffer Tim, Johnson Terry, Blessing Louis, Lang George, Cirino Jerry, Romanchuk Mark, Reineke Bill, Obrien Sandra, Hicks Hudson Paula, Landis Al, Demora William, Smith Kent, Wilkin Shane, Ingram Catherine, Reynolds Michele, Chavez Brian, Cutrona Al, Blackshear Willis, Koehler Kyle, Manchester Susan, Patton Thomas, Timken Jane.
+  - NO: Liston Beth.
+properties:
+  action_type: passed
+  action_date: 2026-03-25
+  yeas: 31
+  nays: 1
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/nickie-antonio.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/kristina-roegner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/terry-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/jerry-cirino.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/kyle-koehler.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/jane-timken.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislator/beth-liston.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

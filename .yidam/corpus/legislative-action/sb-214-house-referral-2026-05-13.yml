@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 214 referred to committee in the House, 2026-05-13
+description: |
+  Referred to committee. The LIS actions list names Veterans and Military Development
+  ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The status page names
+  Public Safety ([verified] — [status](../../catalog/ohiohouse-136-sb214-status.md)). All
+  three listed House meetings were in Public Safety. No committee edge is drawn [open].
+properties:
+  action_type: referred
+  action_date: 2026-05-13
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

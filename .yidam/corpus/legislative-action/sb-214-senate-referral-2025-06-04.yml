@@ -1,0 +1,17 @@
+class: legislative-action
+label: SB 214 referred to committee in the Senate, 2025-06-04
+description: |
+  Referred to committee. The LIS actions list names Government Oversight and Reform
+  ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The status page names Armed
+  Services, Veterans Affairs and Public Safety ([verified] —
+  [status](../../catalog/ohiohouse-136-sb214-status.md)). Every listed hearing was in Armed
+  Services. No committee edge is drawn until a journal settles which referral this was
+  [open].
+properties:
+  action_type: referred
+  action_date: 2025-06-04
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

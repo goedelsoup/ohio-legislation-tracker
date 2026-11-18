@@ -8,8 +8,10 @@ obtained: true
 location:
   - kind: url
     value: https://www.legislature.ohio.gov/download?key=27224
+    description: the legislature.ohio.gov download link, which refused the fetch on 2026-11-04
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb693/00_IN/attachments/analysis/
+    description: the LIS API attachment the stored artifact came from
 artifacts:
   - sha256: b89c36726d5a94e7a92ef0e2b484be98f2d9d5062d0ace05efdc3f04ae9aaa67
     bytes: 409979

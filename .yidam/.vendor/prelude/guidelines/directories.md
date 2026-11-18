@@ -23,6 +23,7 @@ After bootstrap, a derived repository has two tiers:
 - `.yidam/sources/` — source packs this repository wrote *(created on first use)*
 - `.yidam/corpus/` — the living knowledge graph
 - `.yidam/tonpa.toml` and `.yidam/tonpa/` — the corpora this one depends on, and where they land
+- `.yidam/asks/` — questions this repository put to those corpora *(created on first use)*
 - `.yidam/decisions/` — structured records of choices made during this repo's life
 - `.yidam/capabilities.toml` — what may run here, what it reads and what it writes
 - `.yidam/runs/` — one receipt per capability: what ran, against what, producing which bytes
@@ -240,6 +241,7 @@ artifacts:                     # optional; what was actually obtained
     media_type: application/pdf
     retrieved: 2026-08-22
     from: 0                    # which `location` it came from, or a URL
+    resource: eo_oh.csv        # optional; which file or query at that location
     vault: sources             # optional; overrides the route its kind takes. `none` = local only
     redistributable: false     # whether they may leave this machine at all
     readings:                  # optional; written by `yidam catalog-extract`
@@ -304,6 +306,9 @@ artifacts:                     # optional; what was actually obtained
     case-insensitive and a content-addressed store is not.
     `catalog-artifact-malformed` reports the rest: a digest of the wrong length or alphabet, or a
     `from:` index naming a location the entry does not declare.
+  - `resource` names **which file or query at that location** these bytes are, when it serves
+    several. A new digest supersedes only a record with the same `from:` and `resource:`.
+    [why](directories.evidence.md#resource-key)
   - `vault` says **where these bytes may be kept**, and is optional. Omitted, the artifact goes
     wherever the config routes its kind: a lone vault that declares no `holds` takes
     everything, and where there are several, the one whose `holds` lists `catalog` takes it.
@@ -433,6 +438,14 @@ and a `span:` is a claim about text no read-tool checks. `yidam lint` decides it
 **Whether `.yidam/tonpa/` should be committed is not settled here.** The gitignore template
 does not name it, and no derived repository has yet declared a dependency.
 [why](directories.evidence.md#tonpa-ignore-unsettled)
+
+---
+
+## `.yidam/asks/`
+
+Questions to the corpora this one depends on, one file each under `.yidam/asks/<package>/`.
+Authored, committed, never a corpus node. The format is in
+[agent-conduct.md](agent-conduct.md#when-you-have-a-question-for-a-corpus-you-depend-on).
 
 ---
 
@@ -736,6 +749,11 @@ link resolution, neither of which anything compared against `yidam`'s own, and e
 could disagree with `yidam graph` about the same corpus without any gate noticing.
 [why](directories.evidence.md#resolved-corpus-is-handed-over)
 
+**A list reaches a step item by item, and a list of records field by field.** Each item is a
+`prop` row keyed `<key>[<i>]`, and each field of a record — the shape `fields:` declares — is
+keyed `<key>[<i>].<field>` with its kind and value. Nesting deeper than that states its kind
+and no value, because the class contract gives it no shape to resolve.
+
 **It is sliced to what the step reads, and `exists` is not.** The file describes exactly the nodes
 the step's `reads` admit, so it grants no view the scratch tree does not already grant. But
 whether a link's target *is there in the repository* is answered against the whole input commit,
@@ -901,8 +919,13 @@ a provenance label. [why](directories.evidence.md#authorship-requires-an-address
 Only `excluded` produces silence, and it is named so that a reviewer meeting it in the manifest
 sees the escape hatch as one. The other two are still real defects — simply somebody else's.
 
-`.yidam/.vendor/` is built in as `imported` and is not declared here: it is yidam's claim about
-a directory yidam manages, not this repository's.
+Two regions are built in and are not declared here. Each is yidam's claim about a directory
+yidam manages, not this repository's:
+
+- `.yidam/.vendor/` is `imported`.
+- Each unpacked dependency under `.yidam/tonpa/` is `excluded`. That covers every subdirectory,
+  but not `tonpa.lock` beside them. Its relative links were written to resolve in the corpus it
+  was copied from. So none of them is a defect here, and none is a defect upstream.
 
 **A declaration that matches nothing is reported** — `authorship-region-stale` — because the
 entry that outlives its directory quietly excuses a path somebody later creates under the same
@@ -1042,6 +1065,10 @@ What makes such a report actionable, in rough order of value:
   not an issue.
 - **Whether you worked around it**, and where, so the workaround can be removed when the fix
   lands.
+
+**Cite the issue as `goedelsoup/yidam#<n>` in the commit that carries the workaround.**
+`phase settle` drafts a report when a phase adds files outside the directories above and cites
+none. `yidam cohort` counts citations.
 
 Do not send corpus content. A finding is about the template; the domain material that exposed it
 usually should not leave the repository, and often may not.

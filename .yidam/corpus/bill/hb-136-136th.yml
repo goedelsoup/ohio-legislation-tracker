@@ -37,6 +37,7 @@ description: |
   in twenty months. Both die on December 31, 2026 unless they pass [inference].
 properties:
   number: HB 136
+  lis_path: /api/v2/general_assembly_136/legislation/hb136/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit sexual orientation, gender identity discrimination

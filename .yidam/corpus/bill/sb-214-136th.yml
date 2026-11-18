@@ -48,6 +48,7 @@ description: |
   when the ten-day window closes, is [open].
 properties:
   number: SB 214
+  lis_path: /api/v2/general_assembly_136/legislation/sb214/
   measure_type: bill
   originating_chamber: senate
   short_title: Remove firearm mufflers, suppressors as dangerous ordnance

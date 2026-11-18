@@ -22,6 +22,7 @@ description: |
   ([verified] — [SB 113 record](../../catalog/lis-136-sb113-api-record.md)).
 properties:
   number: SB 274
+  lis_path: /api/v2/general_assembly_136/legislation/sb274/
   measure_type: bill
   originating_chamber: senate
   short_title: Prohibit minor mental health services without parental consent

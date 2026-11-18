@@ -38,6 +38,7 @@ description: |
   2026 [inference].
 properties:
   number: HB 583
+  lis_path: /api/v2/general_assembly_136/legislation/hb583/
   measure_type: bill
   originating_chamber: house
   short_title: Regards provision of online library databases by certain entities

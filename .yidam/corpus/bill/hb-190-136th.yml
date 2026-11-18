@@ -51,6 +51,7 @@ description: |
   General Assembly on December 31, 2026 unless it passes [inference].
 properties:
   number: HB 190
+  lis_path: /api/v2/general_assembly_136/legislation/hb190/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Given Name Act

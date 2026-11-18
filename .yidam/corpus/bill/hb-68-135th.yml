@@ -66,6 +66,7 @@ description: |
   [committee tab](../../catalog/ohiohouse-136-hb327-committee.md)).
 properties:
   number: HB 68
+  lis_path: /api/v2/general_assembly_135/legislation/hb68/
   introduced: 2023-02-27
   measure_type: bill
   originating_chamber: house

@@ -26,6 +26,7 @@ description: |
   dies on December 31, 2026 [inference].
 properties:
   number: SB 461
+  lis_path: /api/v2/general_assembly_136/legislation/sb461/
   measure_type: bill
   originating_chamber: senate
   short_title: Strengthening Ohio Civics Act

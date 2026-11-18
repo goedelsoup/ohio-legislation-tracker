@@ -37,6 +37,7 @@ description: |
   ends, alongside HB 796's; HB 798 still has none listed [verified]. It dies with the 136th General Assembly on December 31, 2026 unless it passes [inference].
 properties:
   number: HB 838
+  lis_path: /api/v2/general_assembly_136/legislation/hb838/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit certain coverage for gender reassignment surgery

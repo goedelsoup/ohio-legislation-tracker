@@ -35,6 +35,7 @@ description: |
   passes [inference].
 properties:
   number: HB 262
+  lis_path: /api/v2/general_assembly_136/legislation/hb262/
   measure_type: bill
   originating_chamber: house
   short_title: Designate Natural Family Month

@@ -21,6 +21,7 @@ description: |
   December 31, 2026 [inference].
 properties:
   number: HB 6
+  lis_path: /api/v2/general_assembly_136/legislation/hb6/
   measure_type: bill
   originating_chamber: house
   short_title: Enact Advance Ohio Higher Education Act

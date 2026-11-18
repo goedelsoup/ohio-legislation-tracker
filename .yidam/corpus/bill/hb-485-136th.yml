@@ -54,6 +54,7 @@ description: |
   to reach DeWine; the November 17 hearing puts it back in motion for that [inference].
 properties:
   number: HB 485
+  lis_path: /api/v2/general_assembly_136/legislation/hb485/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Baby Olivia Act

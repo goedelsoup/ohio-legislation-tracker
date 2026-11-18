@@ -62,6 +62,7 @@ description: |
   [inference].
 properties:
   number: HB 698
+  lis_path: /api/v2/general_assembly_136/legislation/hb698/
   measure_type: bill
   originating_chamber: house
   short_title: S.B. 1 Compliance Supplemental Appropriation Act

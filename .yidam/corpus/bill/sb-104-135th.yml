@@ -41,6 +41,7 @@ description: |
   GA.
 properties:
   number: SB 104
+  lis_path: /api/v2/general_assembly_135/legislation/sb104/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards the College Credit Plus Program

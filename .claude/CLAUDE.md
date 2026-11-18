@@ -3,8 +3,8 @@
 The domain is Ohio legislation: bills tracked through their whole lifecycle and read against the Ohio Revised Code they would change.
 
 This is a yidam-derived repository: a living knowledge artifact whose git history is the
-knowledge graph. It has already been bootstrapped — there is no bootstrap mode here, and
-`.yidam/.vendor/prelude/skills/bootstrap.md` is history, not an instruction.
+knowledge graph. It has already been bootstrapped — there is no bootstrap mode here. The
+prelude's bootstrap skill was dropped at template v0.16.0; it was history, not an instruction.
 
 Read [AGENTS.md](../AGENTS.md) before taking substantive action. It names the prelude files
 that govern conduct here and the gate that CI runs.

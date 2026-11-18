@@ -1,8 +1,9 @@
 # skills
 
-Domain-specific skills available to agents in this repository. Generic skills inherited
-from yidam live in [`.yidam/.vendor/prelude/skills/`](../.vendor/prelude/skills/); skills that require
-knowledge of this domain's corpus or toolkit live here.
+Domain-specific skills available to agents in this repository: procedures that require
+knowledge of this domain's corpus or toolkit. The prelude vendored at template v0.16.0 ships
+no generic skills; its bootstrap skill was dropped, and this repository was bootstrapped
+before that.
 
 No domain skills at genesis. Candidates, to be written only when the procedure has been performed by hand enough times to be repeatable:
 
@@ -29,9 +30,3 @@ Fields per skill: name, filename, status, description.
 -->
 _No domain-specific skills yet._
 <!-- /REGEN -->
-
-## Inherited from prelude
-
-| Skill | Purpose |
-|---|---|
-| [`bootstrap`](../.vendor/prelude/skills/bootstrap.md) | Repository initialization |

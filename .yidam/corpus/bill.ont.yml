@@ -31,7 +31,7 @@ properties:
     description: Date of introduction.
   - name: stage
     type: string
-    values: [introduced, in-committee, reported, passed-originating-chamber, in-second-chamber, passed-both-chambers, in-conference, sent-to-governor, enacted, vetoed, veto-overridden, failed, effective]
+    values: [introduced, in-committee, reported, passed-originating-chamber, in-second-chamber, awaiting-concurrence, passed-both-chambers, in-conference, sent-to-governor, enacted, vetoed, veto-overridden, failed, effective]
     description: Where the measure stands in its lifecycle as of stage_as_of.
   - name: stage_as_of
     type: date

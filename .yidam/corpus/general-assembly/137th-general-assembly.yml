@@ -20,8 +20,15 @@ description: |
   returns ([verified] —
   [Sandusky Register](../../catalog/sanduskyregister-2026-11-manning-wins-senate.md)). So
   Democrats fell one seat short, and Republicans keep at least 20 Senate seats. The House is
-  the only chamber where an override would need Democratic votes [inference]. A recount of
-  the 2,134-vote margin, or certification, could change that [open].
+  the only chamber where an override would need Democratic votes [inference].
+
+  An automatic recount is unlikely. RC 3515.011 orders one in a district election only when
+  the margin is under one-half of one percent of the total vote ([verified] —
+  [RC 3515.011](../../catalog/orc-3515-011.md)). The unofficial margin is 2,134 of 145,412,
+  or 1.47%, about three times the threshold [verified]. The official canvass would have to
+  move it by more than 1,400 votes to trigger a recount [inference]. A requested recount,
+  and the certified count itself, are still [open]; no certified result had been found on
+  2026-11-18.
 
   If those numbers hold:
   - An Acton veto of a party-line bill would stand unless some Democrats vote to override
@@ -30,8 +37,8 @@ description: |
 
   The [135th General Assembly](135th-general-assembly.yml) enacted
   [HB 68](../bill/hb-68-135th.yml) over DeWine's veto. A 137th could not do the same on
-  Republican votes alone [inference]. The final seat counts are [open] until recounts
-  and certification.
+  Republican votes alone [inference]. The final seat counts are [open] until
+  certification.
 properties:
   number: 137
 links:

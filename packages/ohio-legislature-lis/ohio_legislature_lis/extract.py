@@ -11,7 +11,7 @@ extraction-authorship-2026-11's:
   commit, and authored otherwise. A node with uncommitted changes counts as
   authored. The extractor creates missing nodes, rewrites generated ones, and
   never writes an authored one; where an authored bill's stage or short title
-  disagrees with the source, it reports the disagreement.
+  or `lis_path` disagrees with the source, it reports the disagreement.
 - Stage comes from `stage.py`'s fixed rule over the actions list. An action the
   rule does not know stops that bill, and the bill is reported, not written.
 - Sponsors are matched by LIS `member_lpid` through `crosswalk.tsv`, never by
@@ -107,6 +107,7 @@ def bill_yaml(ga, num, info, sponsor_files, source):
     out += ["  " + l for l in wrap(desc)]
     out += ["properties:",
             "  number: %s %s" % (short, n),
+            "  lis_path: %s" % info["lis_path"],
             "  measure_type: %s" % mtype,
             "  originating_chamber: %s" % chamber,
             "  short_title: %s" % yq(info["short_title"]),
@@ -231,6 +232,7 @@ def main(argv=None):
             stopped.append((num, "no version record gives a short title"))
             continue
         bills[num] = {"prefix": prefix, "n": n, "short_title": latest_version(titled)["short_title"],
+                      "lis_path": v["versions"],
                       "introduced": res.introduced, "stage": res.stage, "as_of": a.as_of,
                       "primary": members(v, "sponsors"), "co": members(v, "cosponsors"), "files": files}
 
@@ -274,6 +276,10 @@ def main(argv=None):
             title = title.group(1).strip().strip('"') if title else None
             if title != re.sub(r"\s+", " ", info["short_title"]).strip():
                 disagree.append((f, "short_title", title, info["short_title"]))
+            path = re.search(r"^  lis_path: *(\S+)", t, re.M)
+            path = path.group(1) if path else None
+            if path != info["lis_path"]:
+                disagree.append((f, "lis_path", path, info["lis_path"]))
             continue
         put(rel, bill_yaml(a.ga, num, info, info["files"], a.source), "bill")
 

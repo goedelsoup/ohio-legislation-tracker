@@ -5,7 +5,8 @@
 writes generated `bill` and `legislator` nodes under decision
 [extraction-authorship-2026-11](../../.yidam/decisions/extraction-authorship-2026-11.yml).
 It fills the coverage gap that [coverage-scope-2026-11](../../.yidam/decisions/coverage-scope-2026-11.yml)
-defines and `mise run coverage` measures.
+defines. The `yidam due` coverage clock measures that gap against the bundle `fetch.py`
+writes ([coverage-clock-2026-11](../../.yidam/decisions/coverage-clock-2026-11.yml)).
 
 **Why Python, and why here.** The planned Rust connector,
 [crates/ohio-legislature](../../crates/ohio-legislature/README.md), does not exist yet, and
@@ -36,7 +37,12 @@ python3 -I packages/ohio-legislature-lis/ohio_legislature_lis/extract.py \
     --bundle <bundle> --ga 136 --as-of <retrieved date> --source lis-136-measure-records         # dry run: read the report
 python3 -I packages/ohio-legislature-lis/ohio_legislature_lis/extract.py ... --write
 git add .yidam/corpus/bill .yidam/corpus/legislator && git commit -m "extract: ..."
+yidam due                                            # the coverage clock reads the new bundle
 ```
+
+The clock reads the newest artifact of `lis-136-measure-records`. Until `vault put` records
+a new bundle, it measures the old one. After the entry's 7-day TTL, it reports
+`unmeasurable` rather than an old gap.
 
 Commit the extractor's output and nothing else, in an `extract:` commit. That verb is what
 marks the nodes as generated. A hand edit in the same commit would turn them into authored

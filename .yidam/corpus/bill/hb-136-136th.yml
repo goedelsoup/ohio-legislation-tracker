@@ -40,7 +40,7 @@ properties:
   lis_path: /api/v2/general_assembly_136/legislation/hb136/
   measure_type: bill
   originating_chamber: house
-  short_title: Prohibit sexual orientation, gender identity discrimination
+  short_title: Prohibit sexual orientation or gender identity discrimination
   introduced: 2025-02-25
   stage: in-committee
   stage_as_of: 2026-11-17

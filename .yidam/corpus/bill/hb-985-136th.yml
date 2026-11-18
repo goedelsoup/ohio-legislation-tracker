@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 985
+  lis_path: /api/v2/general_assembly_136/legislation/hb985/
   measure_type: bill
   originating_chamber: house
   short_title: Modify local referenda and initiative signature requirements

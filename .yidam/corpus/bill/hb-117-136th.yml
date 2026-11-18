@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 117
+  lis_path: /api/v2/general_assembly_136/legislation/hb117/
   measure_type: bill
   originating_chamber: house
   short_title: Enact The Pledge of Allegiance Act

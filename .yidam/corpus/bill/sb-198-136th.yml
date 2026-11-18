@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 198
+  lis_path: /api/v2/general_assembly_136/legislation/sb198/
   measure_type: bill
   originating_chamber: senate
   short_title: "Prohibit certain actions re: reimbursing 340B covered entities"

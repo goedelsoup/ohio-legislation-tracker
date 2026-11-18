@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 163
+  lis_path: /api/v2/general_assembly_136/legislation/hb163/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Enhanced Cybersecurity for SNAP Act of 2025

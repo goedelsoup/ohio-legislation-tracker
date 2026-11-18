@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 133
+  lis_path: /api/v2/general_assembly_136/legislation/sb133/
   measure_type: bill
   originating_chamber: senate
   short_title: Abolish the death penalty; revise number of juror challenges

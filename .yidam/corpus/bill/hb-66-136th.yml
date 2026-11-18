@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 66
+  lis_path: /api/v2/general_assembly_136/legislation/hb66/
   measure_type: bill
   originating_chamber: house
   short_title: Repeal H.B. 6 - 133rd GA legacy generation resource provisions

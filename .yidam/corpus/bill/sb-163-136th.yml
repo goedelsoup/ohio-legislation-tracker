@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 163
+  lis_path: /api/v2/general_assembly_136/legislation/sb163/
   measure_type: bill
   originating_chamber: senate
   short_title: "Regards AI images, simulated child porn, replica identity fraud"

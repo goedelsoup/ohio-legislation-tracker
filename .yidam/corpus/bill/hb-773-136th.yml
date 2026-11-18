@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 773
+  lis_path: /api/v2/general_assembly_136/legislation/hb773/
   measure_type: bill
   originating_chamber: house
   short_title: Require E15 fuel at turnpike facilities; biodiesel fuel study

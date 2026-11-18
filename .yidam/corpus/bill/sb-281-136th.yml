@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 281
+  lis_path: /api/v2/general_assembly_136/legislation/sb281/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow county comm to award a franchise for public transit system

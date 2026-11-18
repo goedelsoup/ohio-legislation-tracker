@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 627
+  lis_path: /api/v2/general_assembly_136/legislation/hb627/
   measure_type: bill
   originating_chamber: house
   short_title: Allow county commissioners to disapprove scenic river designation

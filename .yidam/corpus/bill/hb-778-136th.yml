@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 778
+  lis_path: /api/v2/general_assembly_136/legislation/hb778/
   measure_type: bill
   originating_chamber: house
   short_title: Exclude certain fire and EMS levies from being reduced

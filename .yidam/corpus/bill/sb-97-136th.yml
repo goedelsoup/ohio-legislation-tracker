@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 97
+  lis_path: /api/v2/general_assembly_136/legislation/sb97/
   measure_type: bill
   originating_chamber: senate
   short_title: Double fines for failing to yield to a funeral procession

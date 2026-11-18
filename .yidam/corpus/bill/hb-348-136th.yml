@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 348
+  lis_path: /api/v2/general_assembly_136/legislation/hb348/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards duty to carry a concealed handgun license, notify police"

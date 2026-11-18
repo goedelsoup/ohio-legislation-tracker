@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 976
+  lis_path: /api/v2/general_assembly_136/legislation/hb976/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards filing false claims with the state, defrauding the state"

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 436
+  lis_path: /api/v2/general_assembly_136/legislation/sb436/
   measure_type: bill
   originating_chamber: senate
   short_title: Change the title of physician assistant to physician associate

@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 766
+  lis_path: /api/v2/general_assembly_136/legislation/hb766/
   measure_type: bill
   originating_chamber: house
   short_title: Designate Augmentative and Alternative Communication (AAC) Month

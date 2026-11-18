@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 91
+  lis_path: /api/v2/general_assembly_136/legislation/sb91/
   measure_type: bill
   originating_chamber: senate
   short_title: Authorize private vendor contract for specialty license plates

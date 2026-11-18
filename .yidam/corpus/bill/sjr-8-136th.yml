@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SJR 8
+  lis_path: /api/v2/general_assembly_136/legislation/sjr8/
   measure_type: joint-resolution
   originating_chamber: senate
   short_title: "CA: Establish constitutional right to hunt and fish"

@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HJR 4
+  lis_path: /api/v2/general_assembly_136/legislation/hjr4/
   measure_type: joint-resolution
   originating_chamber: house
   short_title: "CA:Reconcile same sex marriage law; right to interracial marriage"

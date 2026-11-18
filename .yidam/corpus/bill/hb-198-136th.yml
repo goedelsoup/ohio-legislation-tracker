@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 198
+  lis_path: /api/v2/general_assembly_136/legislation/hb198/
   measure_type: bill
   originating_chamber: house
   short_title: "Regulate manufacture, sale of inhalable, ingestible hemp products"

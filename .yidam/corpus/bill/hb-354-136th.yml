@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 354
+  lis_path: /api/v2/general_assembly_136/legislation/hb354/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Keeping Our Survivors Safe Act

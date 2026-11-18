@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 449
+  lis_path: /api/v2/general_assembly_136/legislation/sb449/
   measure_type: bill
   originating_chamber: senate
   short_title: Adopt the Midwest Interstate Passenger Rail Compact

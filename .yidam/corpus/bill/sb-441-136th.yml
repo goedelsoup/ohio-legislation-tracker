@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 441
+  lis_path: /api/v2/general_assembly_136/legislation/sb441/
   measure_type: bill
   originating_chamber: senate
   short_title: Designate Maternal and Neonatal Sepsis Awareness Week

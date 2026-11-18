@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 532
+  lis_path: /api/v2/general_assembly_136/legislation/hb532/
   measure_type: bill
   originating_chamber: house
   short_title: Regards custody of children who cannot be released to a parent

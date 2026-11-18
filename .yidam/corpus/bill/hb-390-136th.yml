@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 390
+  lis_path: /api/v2/general_assembly_136/legislation/hb390/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit health plans from requiring providers to collect copays

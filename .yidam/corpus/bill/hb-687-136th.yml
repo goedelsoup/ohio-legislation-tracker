@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 687
+  lis_path: /api/v2/general_assembly_136/legislation/hb687/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards staffing in athletic facilities with AED, CPR training"

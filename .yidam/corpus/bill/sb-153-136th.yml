@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 153
+  lis_path: /api/v2/general_assembly_136/legislation/sb153/
   measure_type: bill
   originating_chamber: senate
   short_title: Require citizenship verification before an elector may vote

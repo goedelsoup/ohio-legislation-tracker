@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 75
+  lis_path: /api/v2/general_assembly_136/legislation/sb75/
   measure_type: bill
   originating_chamber: senate
   short_title: Increase penalty for failure to report a lost or stolen firearm

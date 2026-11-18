@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 395
+  lis_path: /api/v2/general_assembly_136/legislation/sb395/
   measure_type: bill
   originating_chamber: senate
   short_title: "Implement top-three primary, consensus general election system"

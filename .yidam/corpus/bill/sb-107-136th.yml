@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 107
+  lis_path: /api/v2/general_assembly_136/legislation/sb107/
   measure_type: bill
   originating_chamber: senate
   short_title: "Include state, district school board members on partisan ballot"

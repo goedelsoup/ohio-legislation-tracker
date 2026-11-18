@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 323
+  lis_path: /api/v2/general_assembly_136/legislation/sb323/
   measure_type: bill
   originating_chamber: senate
   short_title: Provide for the natural organic reduction of remains

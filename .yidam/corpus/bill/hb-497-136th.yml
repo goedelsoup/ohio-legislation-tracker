@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 497
+  lis_path: /api/v2/general_assembly_136/legislation/hb497/
   measure_type: bill
   originating_chamber: house
   short_title: Designate PFC James Vincent PottKotter Memorial Highway

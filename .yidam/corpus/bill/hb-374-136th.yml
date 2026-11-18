@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 374
+  lis_path: /api/v2/general_assembly_136/legislation/hb374/
   measure_type: bill
   originating_chamber: house
   short_title: Regards prescription drug readers for visually impaired patients

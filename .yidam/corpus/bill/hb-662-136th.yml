@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 662
+  lis_path: /api/v2/general_assembly_136/legislation/hb662/
   measure_type: bill
   originating_chamber: house
   short_title: Increase penalty for disturbing a lawful meeting in certain cases

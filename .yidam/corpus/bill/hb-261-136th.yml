@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 261
+  lis_path: /api/v2/general_assembly_136/legislation/hb261/
   measure_type: bill
   originating_chamber: house
   short_title: Increase the amount of the standard homestead exemption

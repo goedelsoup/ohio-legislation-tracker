@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 455
+  lis_path: /api/v2/general_assembly_136/legislation/sb455/
   measure_type: bill
   originating_chamber: senate
   short_title: Designate Col. George A. Martin Memorial Highway

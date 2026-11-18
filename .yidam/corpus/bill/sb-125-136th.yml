@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 125
+  lis_path: /api/v2/general_assembly_136/legislation/sb125/
   measure_type: bill
   originating_chamber: senate
   short_title: Require licensure of commercial roofing contractors

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 1031
+  lis_path: /api/v2/general_assembly_136/legislation/hb1031/
   measure_type: bill
   originating_chamber: house
   short_title: Regards jurisdiction over delinquent children from ages 21 to 25

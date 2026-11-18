@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 465
+  lis_path: /api/v2/general_assembly_136/legislation/sb465/
   measure_type: bill
   originating_chamber: senate
   short_title: "Update the Ohio Coordinate System re: National Spatial References"

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 629
+  lis_path: /api/v2/general_assembly_136/legislation/hb629/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Pharmacist Prescribing Authority Act

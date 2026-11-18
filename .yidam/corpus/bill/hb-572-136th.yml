@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 572
+  lis_path: /api/v2/general_assembly_136/legislation/hb572/
   measure_type: bill
   originating_chamber: house
   short_title: Regards public water system use of certain treatment devices

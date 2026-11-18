@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 2
+  lis_path: /api/v2/general_assembly_136/legislation/sb2/
   measure_type: bill
   originating_chamber: senate
   short_title: Increase power generation; improve Ohio’s electric grid

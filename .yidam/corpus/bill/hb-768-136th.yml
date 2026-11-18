@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 768
+  lis_path: /api/v2/general_assembly_136/legislation/hb768/
   measure_type: bill
   originating_chamber: house
   short_title: Provide publicly funded child care to certain child care staff

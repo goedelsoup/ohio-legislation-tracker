@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 589
+  lis_path: /api/v2/general_assembly_136/legislation/hb589/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards contracts between health insurers, health care providers"

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 184
+  lis_path: /api/v2/general_assembly_136/legislation/sb184/
   measure_type: bill
   originating_chamber: senate
   short_title: "Create residential development districts, housing grant program"

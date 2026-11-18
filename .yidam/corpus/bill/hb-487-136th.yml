@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 487
+  lis_path: /api/v2/general_assembly_136/legislation/hb487/
   measure_type: bill
   originating_chamber: house
   short_title: Create a repeat drug offender specification

@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 24
+  lis_path: /api/v2/general_assembly_136/legislation/sb24/
   measure_type: bill
   originating_chamber: senate
   short_title: Adopt the 1905 Wright Flyer III as the state airplane

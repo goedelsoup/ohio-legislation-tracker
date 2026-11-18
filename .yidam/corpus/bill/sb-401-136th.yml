@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 401
+  lis_path: /api/v2/general_assembly_136/legislation/sb401/
   measure_type: bill
   originating_chamber: senate
   short_title: Designate General William Tecumseh Sherman Day

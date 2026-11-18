@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 752
+  lis_path: /api/v2/general_assembly_136/legislation/hb752/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit board of elections member from state central comm.

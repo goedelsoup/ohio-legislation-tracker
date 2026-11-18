@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 146
+  lis_path: /api/v2/general_assembly_136/legislation/hb146/
   measure_type: bill
   originating_chamber: house
   short_title: Revise civil service status of certain county probation positions

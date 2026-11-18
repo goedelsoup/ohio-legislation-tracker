@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 927
+  lis_path: /api/v2/general_assembly_136/legislation/hb927/
   measure_type: bill
   originating_chamber: house
   short_title: Expand the offenses of importuning and obstructing justice

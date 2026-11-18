@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 856
+  lis_path: /api/v2/general_assembly_136/legislation/hb856/
   measure_type: bill
   originating_chamber: house
   short_title: "Require health plans, Medicaid cover mental health well checks"

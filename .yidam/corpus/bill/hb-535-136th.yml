@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 535
+  lis_path: /api/v2/general_assembly_136/legislation/hb535/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards hospital-wide nursing care comm., nursing staffing plans"

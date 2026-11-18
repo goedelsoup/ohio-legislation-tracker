@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 16
+  lis_path: /api/v2/general_assembly_136/legislation/sb16/
   measure_type: bill
   originating_chamber: senate
   short_title: Establish road rules around distressed stationary vehicles

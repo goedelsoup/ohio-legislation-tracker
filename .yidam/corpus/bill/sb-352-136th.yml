@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 352
+  lis_path: /api/v2/general_assembly_136/legislation/sb352/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards behavioral health screenings in the perinatal period

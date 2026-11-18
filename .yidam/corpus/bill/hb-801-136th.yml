@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 801
+  lis_path: /api/v2/general_assembly_136/legislation/hb801/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Ohio Privacy Act

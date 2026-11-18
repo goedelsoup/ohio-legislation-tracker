@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 109
+  lis_path: /api/v2/general_assembly_136/legislation/hb109/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards local regulation, taxing of short-term rental properties"

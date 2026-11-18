@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 390
+  lis_path: /api/v2/general_assembly_136/legislation/sb390/
   measure_type: bill
   originating_chamber: senate
   short_title: Revise law governing nursing facilities in the Medicaid program

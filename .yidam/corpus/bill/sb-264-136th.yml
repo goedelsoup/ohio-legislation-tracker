@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 264
+  lis_path: /api/v2/general_assembly_136/legislation/sb264/
   measure_type: bill
   originating_chamber: senate
   short_title: "Enact Megan's Way Out Act"

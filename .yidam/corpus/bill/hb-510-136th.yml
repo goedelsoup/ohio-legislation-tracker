@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 510
+  lis_path: /api/v2/general_assembly_136/legislation/hb510/
   measure_type: bill
   originating_chamber: house
   short_title: "Prohibit requiring employees to join, pay dues to employee org."

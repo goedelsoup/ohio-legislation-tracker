@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 351
+  lis_path: /api/v2/general_assembly_136/legislation/sb351/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow deployed service member to attend public meetings virtually

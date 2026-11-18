@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 31
+  lis_path: /api/v2/general_assembly_136/legislation/sb31/
   measure_type: bill
   originating_chamber: senate
   short_title: Replace interstate construction requirement with a traffic study

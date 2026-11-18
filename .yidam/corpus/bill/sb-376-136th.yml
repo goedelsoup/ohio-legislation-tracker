@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 376
+  lis_path: /api/v2/general_assembly_136/legislation/sb376/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards certain water and sewer practices of municipalities

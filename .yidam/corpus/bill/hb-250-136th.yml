@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 250
+  lis_path: /api/v2/general_assembly_136/legislation/hb250/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Ohio Anti-Corruption Act

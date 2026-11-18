@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 1024
+  lis_path: /api/v2/general_assembly_136/legislation/hb1024/
   measure_type: bill
   originating_chamber: house
   short_title: "Revise the Common Sense Initiative Office, admin. rule processes"

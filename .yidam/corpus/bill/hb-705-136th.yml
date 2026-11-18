@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 705
+  lis_path: /api/v2/general_assembly_136/legislation/hb705/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Alford Plea Fairness Act

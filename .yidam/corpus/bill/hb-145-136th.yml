@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 145
+  lis_path: /api/v2/general_assembly_136/legislation/hb145/
   measure_type: bill
   originating_chamber: house
   short_title: Regards the minimum number of hours in a school year

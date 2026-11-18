@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 266
+  lis_path: /api/v2/general_assembly_136/legislation/sb266/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards the sale and testing of intoxicating hemp products

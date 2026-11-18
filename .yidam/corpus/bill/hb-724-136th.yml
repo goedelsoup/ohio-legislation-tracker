@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 724
+  lis_path: /api/v2/general_assembly_136/legislation/hb724/
   measure_type: bill
   originating_chamber: house
   short_title: Require health benefit plans cover behavioral health well checks

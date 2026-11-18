@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 20
+  lis_path: /api/v2/general_assembly_136/legislation/sb20/
   measure_type: bill
   originating_chamber: senate
   short_title: Designate Ohio Stroke Awareness Week

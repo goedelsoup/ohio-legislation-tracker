@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 199
+  lis_path: /api/v2/general_assembly_136/legislation/hb199/
   measure_type: bill
   originating_chamber: house
   short_title: "Revise law governing all-purpose vehicles, other utility vehicles"

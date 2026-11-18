@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 349
+  lis_path: /api/v2/general_assembly_136/legislation/sb349/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow advertising devices closer to highway system interchanges

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 384
+  lis_path: /api/v2/general_assembly_136/legislation/hb384/
   measure_type: bill
   originating_chamber: house
   short_title: "Designate Staff Sergeant Melvin Trushel, Sr. Memorial Highway"

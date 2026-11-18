@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 367
+  lis_path: /api/v2/general_assembly_136/legislation/sb367/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow a sales and use tax exemption for certain projects

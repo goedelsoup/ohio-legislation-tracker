@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 767
+  lis_path: /api/v2/general_assembly_136/legislation/hb767/
   measure_type: bill
   originating_chamber: house
   short_title: "Enact Menopause, Perimenopause, and Hormone Therapy Coverage Act"

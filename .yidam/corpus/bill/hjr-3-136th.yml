@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HJR 3
+  lis_path: /api/v2/general_assembly_136/legislation/hjr3/
   measure_type: joint-resolution
   originating_chamber: house
   short_title: "Apply for Convention of the States re: term limits"

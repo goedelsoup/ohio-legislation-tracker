@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 540
+  lis_path: /api/v2/general_assembly_136/legislation/hb540/
   measure_type: bill
   originating_chamber: house
   short_title: Require payments in lieu of taxes from certain conservation orgs

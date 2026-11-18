@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 29
+  lis_path: /api/v2/general_assembly_136/legislation/sb29/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow municipalities create joint economic development district

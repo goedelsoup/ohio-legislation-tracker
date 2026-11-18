@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 707
+  lis_path: /api/v2/general_assembly_136/legislation/hb707/
   measure_type: bill
   originating_chamber: house
   short_title: "Enact Kei'Mani's Law"

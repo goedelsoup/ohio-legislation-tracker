@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HJR 11
+  lis_path: /api/v2/general_assembly_136/legislation/hjr11/
   measure_type: joint-resolution
   originating_chamber: house
   short_title: "CA: Decrease the number of votes required for a veto override"

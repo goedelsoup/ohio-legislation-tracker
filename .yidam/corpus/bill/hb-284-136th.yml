@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 284
+  lis_path: /api/v2/general_assembly_136/legislation/hb284/
   measure_type: bill
   originating_chamber: house
   short_title: "Require US-produced iron, steel be used on state-funded projects"

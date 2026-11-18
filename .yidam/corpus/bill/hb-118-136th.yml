@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 118
+  lis_path: /api/v2/general_assembly_136/legislation/hb118/
   measure_type: bill
   originating_chamber: house
   short_title: "Revise the lead testing, certification, and tax credit law"

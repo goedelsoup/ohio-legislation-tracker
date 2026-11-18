@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 920
+  lis_path: /api/v2/general_assembly_136/legislation/hb920/
   measure_type: bill
   originating_chamber: house
   short_title: Provide for a do-not-intubate order separate from a DNR order

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 884
+  lis_path: /api/v2/general_assembly_136/legislation/hb884/
   measure_type: bill
   originating_chamber: house
   short_title: Regards cost calculation of and GA intent for school financing

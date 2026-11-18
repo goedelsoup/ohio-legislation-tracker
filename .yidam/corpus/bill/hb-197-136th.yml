@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 197
+  lis_path: /api/v2/general_assembly_136/legislation/hb197/
   measure_type: bill
   originating_chamber: house
   short_title: Specify day of the presidential primary election

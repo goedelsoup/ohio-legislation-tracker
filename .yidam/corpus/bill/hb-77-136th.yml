@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 77
+  lis_path: /api/v2/general_assembly_136/legislation/hb77/
   measure_type: bill
   originating_chamber: house
   short_title: Require DOH develop type 1 diabetes information for parents

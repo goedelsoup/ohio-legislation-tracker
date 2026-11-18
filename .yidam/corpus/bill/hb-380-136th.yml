@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 380
+  lis_path: /api/v2/general_assembly_136/legislation/hb380/
   measure_type: bill
   originating_chamber: house
   short_title: Designate Migraine and Headache Awareness Month

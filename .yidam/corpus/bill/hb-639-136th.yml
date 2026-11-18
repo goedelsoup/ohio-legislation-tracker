@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 639
+  lis_path: /api/v2/general_assembly_136/legislation/hb639/
   measure_type: bill
   originating_chamber: house
   short_title: "Create defense to nuisance claims re: racing facilities"

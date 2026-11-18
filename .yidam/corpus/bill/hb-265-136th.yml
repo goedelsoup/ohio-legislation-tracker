@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 265
+  lis_path: /api/v2/general_assembly_136/legislation/hb265/
   measure_type: bill
   originating_chamber: house
   short_title: Regulate resellers of public utility services as public utilities

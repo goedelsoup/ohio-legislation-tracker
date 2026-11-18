@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 1007
+  lis_path: /api/v2/general_assembly_136/legislation/hb1007/
   measure_type: bill
   originating_chamber: house
   short_title: Prevent Public Record Law release of clerk of court personal info

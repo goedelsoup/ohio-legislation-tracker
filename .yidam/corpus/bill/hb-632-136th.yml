@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 632
+  lis_path: /api/v2/general_assembly_136/legislation/hb632/
   measure_type: bill
   originating_chamber: house
   short_title: "Allow driver's license or ID card to show Gold Star Family status"

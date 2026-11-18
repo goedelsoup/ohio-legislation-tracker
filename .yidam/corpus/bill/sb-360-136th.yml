@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 360
+  lis_path: /api/v2/general_assembly_136/legislation/sb360/
   measure_type: bill
   originating_chamber: senate
   short_title: "Allow treble damages for theft, fraud victims in an emergency"

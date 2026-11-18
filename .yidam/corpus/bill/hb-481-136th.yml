@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 481
+  lis_path: /api/v2/general_assembly_136/legislation/hb481/
   measure_type: bill
   originating_chamber: house
   short_title: Allow public body executive session for employee performance

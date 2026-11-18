@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 958
+  lis_path: /api/v2/general_assembly_136/legislation/hb958/
   measure_type: bill
   originating_chamber: house
   short_title: Regards disclosure of info on chemicals used in oil and gas wells

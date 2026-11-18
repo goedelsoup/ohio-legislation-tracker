@@ -67,6 +67,7 @@ property = "lis_path"
 # is not honoured, and `due` says so rather than going quiet.
 [due.declined]
 index = "due-clocks-2026-11"
+asks  = "asks-clock-2026-11"
 
 [catalog]
 # Days a catalog entry may stand before it is worth looking at again, where the entry does

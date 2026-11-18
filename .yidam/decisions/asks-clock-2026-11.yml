@@ -1,0 +1,31 @@
+id: asks-clock-2026-11
+summary: Decline the asks clock while this corpus depends on no other corpus
+context: |
+  `yidam due` reports the asks clock as having no interval, so it can never come due. An ask
+  is a question this repository puts to a corpus it depends on, one that
+  `.yidam/tonpa.toml` declares. The clock counts days from the re-pin of that dependency,
+  because nothing here could see an answer before the pin moved.
+
+  On 2026-11-18 this repository has no `.yidam/tonpa.toml` and no `tonpa.lock`. No node
+  carries a `cites:` block. An ask written now would fail `lint` as `ask-unresolved`, since
+  it could name no declared corpus. [organization/ACTIONS.md](../corpus/organization/ACTIONS.md)
+  anticipates one dependency, `ohio-campaign-finance` via tonpa, for contributions. It is
+  not declared.
+
+  [due-clocks-2026-11](due-clocks-2026-11.yml) set the question, phase and superseded clocks
+  and declined the index clock. It said nothing of asks, because the clock did not exist
+  in the cli it was written against.
+decision: |
+  [due.declined] in .yidam/config.toml gains
+    asks = "asks-clock-2026-11"
+
+  **Revisit when `.yidam/tonpa.toml` declares a dependency.** The first `[[dependency]]`
+  makes an ask possible, and then this record is superseded with an interval in days.
+rationale: |
+  **A clock over an empty set is noise.** Leaving the interval undeclared keeps a line in
+  every `yidam due` report asking for one. Declaring an interval would claim a cadence for
+  asks that cannot exist. Declining, against a record, says why the clock is off and what
+  turns it on.
+
+  **Not an interval chosen in advance.** The right interval depends on how often the far
+  side's pin moves. That is a fact about a dependency nobody has declared yet.

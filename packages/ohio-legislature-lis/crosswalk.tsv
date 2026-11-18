@@ -5,6 +5,8 @@
 # One lpid maps to one node; a node may carry several lpids (a member who changed chamber).
 # Jena Powell (House 80 in her node) sponsors nothing on the 136th GA bills and joint
 # resolutions, so she has no lpid here.
+# Five senators were added 2026-11-18, when member-of edges to Senate Armed Services made their
+# generated nodes authored; each was checked against the LIS committee roster.
 rep_arthur_sarah_1	sarah-fowler-arthur.yml
 rep_bird_adam_1	adam-bird.yml
 rep_brewer_darnell_1	darnell-brewer.yml
@@ -26,9 +28,14 @@ rep_young_tom_1	tom-young.yml
 sen_antonio_nickie_1	nickie-antonio.yml
 sen_brenner_andrew_1	andrew-brenner.yml
 sen_cirino_jerry_1	jerry-cirino.yml
+sen_craig_hearcel_1	hearcel-craig.yml
 sen_gavarone_theresa_1	theresa-gavarone.yml
 sen_johnson_terry_1	terry-johnson.yml
 sen_koehler_kyle_1	kyle-koehler.yml
 sen_liston_beth_1	beth-liston.yml
+sen_patton_thomas_1	thomas-patton.yml
 sen_roegner_kristina_1	kristina-roegner.yml
+sen_schaffer_tim_1	tim-schaffer.yml
 sen_timken_jane_1	jane-timken.yml
+sen_weinstein_casey_1	casey-weinstein.yml
+sen_wilson_steve_1	steve-wilson.yml

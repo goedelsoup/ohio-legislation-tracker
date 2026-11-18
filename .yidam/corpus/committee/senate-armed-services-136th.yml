@@ -5,8 +5,19 @@ description: |
   March 11, 2026, after meetings on 2025-06-11, 2025-06-25, 2026-02-18 and 2026-03-04
   ([verified] — [actions](../../catalog/lis-136-sb214-actions.md),
   [meetings](../../catalog/lis-136-sb214-meetings.md)). Terry Johnson chaired each of those
-  meetings ([verified] — meetings). The reporting yeas were Johnson, Wilson, Weinstein,
-  Patton and Schaffer. Whether that is the whole roster is [open]; no roster has been read.
+  meetings ([verified] — meetings).
+
+  It has six members ([verified] —
+  [LIS roster](../../catalog/lis-136-cmte-s-armed-services-members.md), read 2026-11-18):
+  Johnson (chair), [Steve Wilson](../legislator/steve-wilson.yml) (vice chair),
+  [Casey Weinstein](../legislator/casey-weinstein.yml) (ranking member),
+  [Thomas Patton](../legislator/thomas-patton.yml),
+  [Tim Schaffer](../legislator/tim-schaffer.yml) and
+  [Hearcel Craig](../legislator/hearcel-craig.yml). The 5–0 report on SB 214 carried every
+  member but Craig, who is not recorded as voting ([verified] —
+  [actions](../../catalog/lis-136-sb214-actions.md)). Whether he was absent or present and
+  not voting is [open]; the roster carries no attendance and no appointment dates, so that
+  the six sat for all four SB 214 meetings is [inference].
 properties:
   chamber: senate
   committee_type: standing

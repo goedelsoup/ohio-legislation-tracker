@@ -54,7 +54,9 @@ nodes the next run cannot refresh.
   `RULES` in `stage.py` when an action is genuinely new. A bill the rule cannot place stays a gap
   until the rule or the node is authored.
 - **Authored disagreements.** An authored bill whose stage or short title differs from the
-  source. Revise the node by hand (`revise:`). The extractor never will.
+  source. Revise the node by hand (`revise:`). The extractor never will. A node carrying an
+  act's popular name agrees with an LIS title of "Enact [the] <name>", since the bill class
+  allows either; any other difference is reported.
 - **A STOP on a legislator.** An lpid with no crosswalk line wants a file that is authored,
   or two lpids want one file. Decide who is who, and add the line.
 

@@ -70,6 +70,20 @@ def last_verbs(root, dirs):
     return last
 
 
+def title_compatible(node, source):
+    """Whether an authored node's short_title agrees with LIS's.
+
+    The bill class allows a short title or a popular name. LIS often gives an act's popular
+    name as "Enact [the] <name>", so a node carrying <name> agrees with it. Any other
+    difference, even of punctuation, is still reported.
+    """
+    source = re.sub(r"\s+", " ", source).strip()
+    if node == source:
+        return True
+    m = re.match(r"Enact (?:the )?(.+)$", source)
+    return bool(m and node == m.group(1))
+
+
 def latest_version(record):
     return max(record, key=lambda r: (r.get("formatted_version") or "", r.get("revno") or 0))
 
@@ -274,7 +288,7 @@ def main(argv=None):
                 disagree.append((f, "stage", have, info["stage"]))
             title = re.search(r"^  short_title: *(.+)$", t, re.M)
             title = title.group(1).strip().strip('"') if title else None
-            if title != re.sub(r"\s+", " ", info["short_title"]).strip():
+            if not title_compatible(title, info["short_title"]):
                 disagree.append((f, "short_title", title, info["short_title"]))
             path = re.search(r"^  lis_path: *(\S+)", t, re.M)
             path = path.group(1) if path else None

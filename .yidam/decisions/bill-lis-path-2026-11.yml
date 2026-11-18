@@ -1,0 +1,56 @@
+id: bill-lis-path-2026-11
+summary: Bills carry `lis_path`, their LIS resource path, and the coverage clock matches on it, so one assembly's measures cannot cover another's
+supersedes: coverage-clock-2026-11
+context: |
+  [coverage-clock-2026-11](coverage-clock-2026-11.yml) declared the coverage clock on
+  `bill.number`. It left one question open: the clock asks whether any `bill` has a number,
+  not whether a bill of that assembly has it [verified]. Ohio restarts numbering in every
+  General Assembly, so when a 137th table is declared, the 137th's HB 1 would count as
+  covered by the 136th's HB 1. The record named two ways out: make the identifier unique
+  across assemblies, or get a scope for the clock upstream.
+
+  The clock's matching is fixed. It lowercases, keeps only letters and digits, and compares
+  what the selector reads from the artifact with the property's value, unchanged. A
+  selector cannot transform or join values, so the property has to hold a string the
+  artifact already carries.
+
+  Every LIS version record carries a `versions` path. On 2026-11-18 this was checked
+  across the [136th bundle](../catalog/lis-136-measure-records.md) [verified]:
+  - it is present on every record of all 1,555 measures;
+  - it is the same on every record of a measure;
+  - it is unique across measures;
+  - it has the form `/api/v2/general_assembly_136/legislation/hb3/`.
+  It names one measure in one assembly.
+decision: |
+  **A new optional `bill` property, `lis_path`:** the measure's LIS resource path, written as
+  LIS writes it. `number` is unchanged and stays the human designation ("HB 3").
+
+  **Who writes it.** The extractor writes `lis_path` on every generated bill. Authored
+  bills get it by hand, in a `revise:` commit. That includes the 135th GA nodes
+  (HB 6, HB 68, HB 8, SB 104), which take the `general_assembly_135` form; they are outside
+  any clock today and gain it for uniformity.
+
+  **The clock matches on it.** The 136th's `[[due.coverage]]` table reads
+  `$.*.record[0].versions` and matches `bill.lis_path`. Each later assembly adds its own
+  table against its own measure-records entry. No upstream change is needed.
+
+  This supersedes coverage-clock-2026-11's selector and property, and closes its open
+  question. The rest of that record stands.
+rationale: |
+  **The identifier the source already has.** A local identifier such as "136-hb3" or
+  "HB 3 (136th)" cannot be matched, because the selector cannot build it from the artifact.
+  The LIS path needs no construction, and it is the address the extractor already reads
+  from.
+
+  **Not a qualified `number`.** Rewriting `number` as "HB 3 (136th)" would break the
+  designation every reader and every authored prose link uses. That is a large change to
+  fix a matching problem.
+
+  **Not waiting on upstream.** A clock scoped by an edge (`introduced-in`) would be the
+  general answer, and it may still come. This property costs one line per node, makes the
+  137th table correct when it is declared, and can stay if a scope arrives.
+
+  **The cost.** The path belongs to LIS's API, version 2. If LIS moves to a v3 path, every
+  `lis_path` changes in one extraction for generated nodes. Authored nodes need a hand
+  revision, and the clock reports them as gaps until then. That would be loud, not
+  silent.

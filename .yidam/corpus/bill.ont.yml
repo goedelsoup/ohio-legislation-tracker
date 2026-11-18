@@ -14,6 +14,12 @@ properties:
     required: true
     retrievable: true
     description: The measure's designation as the legislature writes it (HB 96, SB 1, HJR 2).
+  - name: lis_path
+    type: string
+    description: |
+      The measure's resource path in the Ohio Legislative Information System API, as LIS writes
+      it (/api/v2/general_assembly_136/legislation/hb3/). Unlike `number`, it names one measure in
+      one General Assembly, which is what the `yidam due` coverage clock matches on.
   - name: measure_type
     type: string
     values: [bill, joint-resolution, concurrent-resolution, resolution]

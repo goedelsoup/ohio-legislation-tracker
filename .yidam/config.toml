@@ -49,12 +49,13 @@ superseded_after = 14
 # everything but letters and digits, so "SB 214" covers "sb214". A gap is always due. A stale
 # or empty artifact makes the clock unmeasurable rather than ok. Decision
 # coverage-clock-2026-11 says why the source is the measure-records bundle and not the
-# legislation list.
+# legislation list; bill-lis-path-2026-11 says why it matches `lis_path` and not `number`.
+# One table per covered assembly.
 [[due.coverage]]
 source   = "lis-136-measure-records"
-select   = "$.*.record[0].number"
+select   = "$.*.record[0].versions"
 class    = "bill"
-property = "number"
+property = "lis_path"
 
 # Clocks this corpus examined and does not want, each naming the record that argues it.
 # Unset and declined are different states and only one of them was a choice: without this,

@@ -1,0 +1,75 @@
+id: coverage-clock-2026-11
+summary: Measure bill coverage with the `yidam due` coverage clock, read against the LIS measure-records bundle, and retire the domain task that stood in for it
+supersedes: coverage-scope-2026-11
+context: |
+  [coverage-scope-2026-11](coverage-scope-2026-11.yml) said, in its Measurement clause, that
+  "no `yidam due` clock measures coverage. Until one exists, the gap is reported by a domain
+  task in mise.toml". The task was `mise run coverage`. It read the LIS legislation list
+  from the vault, kept the HB, SB, HJR and SJR entries, and compared them with the `number`
+  of every `bill` node introduced in that assembly.
+
+  That clause was filed upstream as yidam#1491. It was answered by PR #1492 and released in
+  cli 0.26.0, which this repository vendored at template v0.16.0 on 2026-11-17. The new
+  clock is declared in `.yidam/config.toml` as a `[[due.coverage]]` table. The table gives:
+  - a catalog entry, read from its newest artifact;
+  - a selector, which is a small JSON-path subset (`$`, `.key`, `['key']`, `[n]`, `[*]`, `.*`)
+    or a CSV column;
+  - a class, and the property that carries the identifier.
+  Identifiers match with case ignored and only letters and digits compared. The clock
+  reports a gap as `due`, and a stale or empty artifact as `unmeasurable`, not `ok`. It
+  never gates.
+
+  The selector has no filter, and that rules out the legislation list as the source. The
+  list is one top-level array of all 2,659 measures of the 136th GA. Selecting
+  `$[*].number` would count the 1,104 concurrent and simple resolutions that
+  coverage-scope-2026-11 put outside complete coverage, and report every one as a gap.
+  The [measure-records bundle](../catalog/lis-136-measure-records.md) has only bills and
+  joint resolutions, because the fetcher filters them out of the list. It holds 1,555
+  measures, keyed by measure, and every record carries its `number`.
+decision: |
+  **The clock replaces the task.** Coverage is measured by one `[[due.coverage]]` table per
+  covered assembly. Its source is that assembly's `lis-<ga>-measure-records` entry, its
+  selector `$.*.record[0].number`, and its class and property `bill.number`. The 136th's
+  table is declared. `mise run coverage` is removed, and so is the clause of
+  coverage-scope-2026-11 that called for it.
+
+  **The universe is the bundle, not the list.** The bundle is what extraction reads, so the
+  clock and the extractor work from the same set of measures. A measure introduced after
+  the bundle was fetched is outside the clock until the next fetch. The bundle's 7-day TTL
+  makes a missed fetch visible: once the TTL passes, the clock reads `unmeasurable` rather
+  than reporting an old gap as current. A refresh is therefore `fetch.py`, then
+  `vault put`, then extraction, and the clock reads the result.
+
+  **Everything else in coverage-scope-2026-11 stands.** That covers scope, depth, the
+  earlier-assembly rule, and the TTLs for sitting assemblies. This record supersedes only
+  its last Measurement bullet. The record is superseded by id because a decision file is
+  never edited.
+
+  **The clock is class-wide, not per assembly [verified].** It asks whether any `bill` has
+  the number, not whether a bill introduced in the 136th does. Today that changes nothing.
+  The four 135th GA nodes (HB 6, HB 68, HB 8, SB 104) share numbers with 136th bills, and
+  each of those has its own node. The 137th will need more than this. Its HB 1 would count
+  as covered by the 136th's HB 1, and a `[[due.coverage]]` table has no way to scope a
+  class by an edge such as `introduced-in` [open]. Before a 137th table is declared, either
+  `number` becomes unique across assemblies, or the clock gains a scope upstream.
+rationale: |
+  **One measure, not two.** While the task and the clock both stood, two counts of the same
+  gap could disagree, and nothing would say which to believe. The clock is the one `yidam
+  due` reports, beside the other clocks. The task also had no TTL check: it read whatever
+  artifact was newest, however old, and printed it as the gap. Retiring the task removes the
+  local workaround that the upstream guideline warns about.
+
+  **The bundle over the list.** Declaring the list with no filter would bury HB 3 among
+  1,104 resolutions nobody owes a node. Asking upstream for a filter grammar first would
+  leave the clock undeclared, for a set the fetcher already filters. The cost is one step
+  of indirection: the universe is now what the fetcher took from the list, not the list
+  itself. The fetcher's filter is four prefixes, and its README states them.
+
+  **Class-wide is accepted for one assembly.** Scoping the clock would mean a new
+  `ga`-qualified property, or a qualified `number` such as "HB 1 (136th)". Either is a
+  change to the bill class, and it is not needed while only one assembly is covered. The
+  open question above holds it, with the trigger that makes it due.
+
+  **What it caught on the first run.** The clock reported 1,554 of 1,555 covered, with HB 3
+  missing. That is the same gap the extraction phase found by hand: HB 3 is stopped in a
+  concurrence-pending state the `bill` class has no stage for.

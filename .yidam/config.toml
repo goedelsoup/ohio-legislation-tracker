@@ -43,6 +43,19 @@ phases_after = 14
 # discharges it.
 superseded_after = 14
 
+# The universe this corpus is meant to cover, read against the class that should cover it
+# (yidam#1491, cli 0.26.0). Each table names a catalog entry whose newest artifact enumerates
+# identifiers, the class, and the property carrying the identifier; matching ignores case and
+# everything but letters and digits, so "SB 214" covers "sb214". A gap is always due. A stale
+# or empty artifact makes the clock unmeasurable rather than ok. Decision
+# coverage-clock-2026-11 says why the source is the measure-records bundle and not the
+# legislation list.
+[[due.coverage]]
+source   = "lis-136-measure-records"
+select   = "$.*.record[0].number"
+class    = "bill"
+property = "number"
+
 # Clocks this corpus examined and does not want, each naming the record that argues it.
 # Unset and declined are different states and only one of them was a choice: without this,
 # a corpus that considered a vector index and chose against it reports identically to one

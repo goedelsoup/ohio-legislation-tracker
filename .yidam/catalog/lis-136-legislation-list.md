@@ -18,7 +18,10 @@ artifacts:
 The LIS API list endpoint for the 136th General Assembly, read 2026-11-17. It is one JSON
 array, not paginated. This is the universe that
 [coverage-scope-2026-11](../decisions/coverage-scope-2026-11.yml) measures complete coverage
-against. `mise run coverage` reads it.
+against. The fetcher reads it and keeps the bills and joint resolutions; the
+[measure-records bundle](lis-136-measure-records.md) it writes is what the `yidam due`
+coverage clock reads. That clock reads the bundle and not this list
+([coverage-clock-2026-11](../decisions/coverage-clock-2026-11.yml)).
 
 ## What it establishes
 

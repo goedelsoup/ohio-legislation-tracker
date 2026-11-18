@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 141
+  lis_path: /api/v2/general_assembly_136/legislation/hb141/
   measure_type: bill
   originating_chamber: house
   short_title: Regards prescribed pediatric extended care centers

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 860
+  lis_path: /api/v2/general_assembly_136/legislation/hb860/
   measure_type: bill
   originating_chamber: house
   short_title: Adopt the Zebra Swallowtail as the state butterfly

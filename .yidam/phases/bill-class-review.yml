@@ -1,0 +1,9 @@
+format_version: 1
+phase: bill-class-review
+type: Synthesis
+input:
+  commit: 1a39394fd3c0dc0f0427a0b15762373aed88df01
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 89bb00503e197c071f790bdce95201d0d1e7363aef5ad768fd218f6fbf3fc89b
+  kuten: inquiry
+  kuten_revision: 2

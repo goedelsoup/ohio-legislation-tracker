@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 232
+  lis_path: /api/v2/general_assembly_136/legislation/sb232/
   measure_type: bill
   originating_chamber: senate
   short_title: Revise the law governing high volume dog breeders

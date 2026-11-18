@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 544
+  lis_path: /api/v2/general_assembly_136/legislation/hb544/
   measure_type: bill
   originating_chamber: house
   short_title: Expand the offense of obstructing justice

@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 95
+  lis_path: /api/v2/general_assembly_136/legislation/sb95/
   measure_type: bill
   originating_chamber: senate
   short_title: Designate Chief of Police James G. Jackson Memorial Highway

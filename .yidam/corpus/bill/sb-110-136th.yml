@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 110
+  lis_path: /api/v2/general_assembly_136/legislation/sb110/
   measure_type: bill
   originating_chamber: senate
   short_title: Modify tax credits under the rural business growth program

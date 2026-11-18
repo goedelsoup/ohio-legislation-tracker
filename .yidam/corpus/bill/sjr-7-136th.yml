@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SJR 7
+  lis_path: /api/v2/general_assembly_136/legislation/sjr7/
   measure_type: joint-resolution
   originating_chamber: senate
   short_title: "CA: Authorize land value taxes"

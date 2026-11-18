@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 226
+  lis_path: /api/v2/general_assembly_136/legislation/sb226/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards use of light-based medical devices for hair removal

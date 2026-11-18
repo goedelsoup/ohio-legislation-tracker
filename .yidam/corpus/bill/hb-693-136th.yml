@@ -89,6 +89,7 @@ description: |
   to override it [inference].
 properties:
   number: HB 693
+  lis_path: /api/v2/general_assembly_136/legislation/hb693/
   measure_type: bill
   originating_chamber: house
   short_title: Affirming Families First Act

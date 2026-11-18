@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 870
+  lis_path: /api/v2/general_assembly_136/legislation/hb870/
   measure_type: bill
   originating_chamber: house
   short_title: "Enact Mental Health Systems Coord., Crisis Prevention Comm. Act"

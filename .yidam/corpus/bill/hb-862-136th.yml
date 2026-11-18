@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 862
+  lis_path: /api/v2/general_assembly_136/legislation/hb862/
   measure_type: bill
   originating_chamber: house
   short_title: Permit electric distribution utility to operate nuclear facility

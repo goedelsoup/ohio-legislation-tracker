@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 364
+  lis_path: /api/v2/general_assembly_136/legislation/hb364/
   measure_type: bill
   originating_chamber: house
   short_title: Require food service operation note certain allergens on the menu

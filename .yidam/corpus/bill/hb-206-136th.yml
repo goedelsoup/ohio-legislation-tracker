@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 206
+  lis_path: /api/v2/general_assembly_136/legislation/hb206/
   measure_type: bill
   originating_chamber: house
   short_title: Establish a transactional currency based on gold and silver

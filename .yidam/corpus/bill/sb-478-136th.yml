@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 478
+  lis_path: /api/v2/general_assembly_136/legislation/sb478/
   measure_type: bill
   originating_chamber: senate
   short_title: "Prohibit levy of certain sales, use taxes without voter approval"

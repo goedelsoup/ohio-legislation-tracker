@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 602
+  lis_path: /api/v2/general_assembly_136/legislation/hb602/
   measure_type: bill
   originating_chamber: house
   short_title: Limit the types of flags that a state agency may display

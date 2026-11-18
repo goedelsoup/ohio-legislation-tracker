@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 154
+  lis_path: /api/v2/general_assembly_136/legislation/sb154/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards long-term care facility resident’s room monitoring

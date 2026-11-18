@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 208
+  lis_path: /api/v2/general_assembly_136/legislation/hb208/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Courtroom Employee Protection Act

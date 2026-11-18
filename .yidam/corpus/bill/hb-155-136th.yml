@@ -37,6 +37,7 @@ description: |
   when HB 155 was drafted [inference]. Which act removed it is [open].
 properties:
   number: HB 155
+  lis_path: /api/v2/general_assembly_136/legislation/hb155/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit diversity, equity, and inclusion in public schools

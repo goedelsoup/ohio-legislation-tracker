@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 946
+  lis_path: /api/v2/general_assembly_136/legislation/hb946/
   measure_type: bill
   originating_chamber: house
   short_title: Enact law regarding charitable bail organizations

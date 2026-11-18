@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 404
+  lis_path: /api/v2/general_assembly_136/legislation/hb404/
   measure_type: bill
   originating_chamber: house
   short_title: Authorize sales tax credit for trade-in value of certain goods

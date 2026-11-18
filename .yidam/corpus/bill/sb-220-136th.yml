@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 220
+  lis_path: /api/v2/general_assembly_136/legislation/sb220/
   measure_type: bill
   originating_chamber: senate
   short_title: Establish paramedicine programs; require insurance coverage

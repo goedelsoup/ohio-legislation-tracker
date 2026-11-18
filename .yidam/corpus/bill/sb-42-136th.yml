@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 42
+  lis_path: /api/v2/general_assembly_136/legislation/sb42/
   measure_type: bill
   originating_chamber: senate
   short_title: Authorize residential stability zones with property tax exemption

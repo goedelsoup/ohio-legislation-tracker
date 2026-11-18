@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 33
+  lis_path: /api/v2/general_assembly_136/legislation/sb33/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow employers to post certain labor law notices on the internet

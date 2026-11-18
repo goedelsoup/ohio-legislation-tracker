@@ -50,9 +50,8 @@ nodes the next run cannot refresh.
 
 ## What the report asks of a person
 
-- **Stopped bills.** These bills have an action the stage rule does not know, or end in a
-  state the `bill` class has no value for (a concurrence still pending). Extend `RULES` in
-  `stage.py` when an action is genuinely new. A bill the rule cannot place stays a gap
+- **Stopped bills.** These bills have an action the stage rule does not know. Extend
+  `RULES` in `stage.py` when an action is genuinely new. A bill the rule cannot place stays a gap
   until the rule or the node is authored.
 - **Authored disagreements.** An authored bill whose stage or short title differs from the
   source. Revise the node by hand (`revise:`). The extractor never will.
@@ -62,9 +61,9 @@ nodes the next run cannot refresh.
 ## Offline mode
 
 `fixtures/lis-136-sample.json` holds a few real measures from the 2026-11-17 bundle. It
-covers an introduction-only bill, a bill passed and enacted, a bill whose concurrence is
-pending, and a joint resolution. Run the extractor against it to check a change to the
-rule without the network:
+covers an introduction-only bill, a bill passed and enacted, a bill awaiting concurrence
+(HB 3), and a joint resolution. Run the extractor against it to check a change to the rule
+without the network:
 
 ```sh
 python3 -I packages/ohio-legislature-lis/ohio_legislature_lis/extract.py \

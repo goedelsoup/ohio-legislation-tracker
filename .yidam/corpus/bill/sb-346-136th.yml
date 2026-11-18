@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 346
+  lis_path: /api/v2/general_assembly_136/legislation/sb346/
   measure_type: bill
   originating_chamber: senate
   short_title: Create the 1905 Wright Flyer III license plate

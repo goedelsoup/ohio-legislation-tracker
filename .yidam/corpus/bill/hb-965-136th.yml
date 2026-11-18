@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 965
+  lis_path: /api/v2/general_assembly_136/legislation/hb965/
   measure_type: bill
   originating_chamber: house
   short_title: Ban requiring public employees to pay employee org. dues or fees

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 551
+  lis_path: /api/v2/general_assembly_136/legislation/hb551/
   measure_type: bill
   originating_chamber: house
   short_title: Designate the Dale McCauley Memorial Intersection

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 67
+  lis_path: /api/v2/general_assembly_136/legislation/sb67/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards support payments under the Ohio Works First program

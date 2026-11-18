@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 474
+  lis_path: /api/v2/general_assembly_136/legislation/sb474/
   measure_type: bill
   originating_chamber: senate
   short_title: Reduce excise tax rates on beer manufactured in the United States

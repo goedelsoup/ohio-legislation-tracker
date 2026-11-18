@@ -47,6 +47,7 @@ description: |
     See the veto node for what survives.
 properties:
   number: HB 96
+  lis_path: /api/v2/general_assembly_136/legislation/hb96/
   introduced: 2025-02-11
   measure_type: bill
   originating_chamber: house

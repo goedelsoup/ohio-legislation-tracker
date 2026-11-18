@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 252
+  lis_path: /api/v2/general_assembly_136/legislation/hb252/
   measure_type: bill
   originating_chamber: house
   short_title: "Modify offenses of burglary, breaking and entering, and trespass"

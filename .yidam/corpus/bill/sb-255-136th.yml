@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 255
+  lis_path: /api/v2/general_assembly_136/legislation/sb255/
   measure_type: bill
   originating_chamber: senate
   short_title: "Provide grants for mortgage, property tax, and utility bill help"

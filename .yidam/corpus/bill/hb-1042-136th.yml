@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 1042
+  lis_path: /api/v2/general_assembly_136/legislation/hb1042/
   measure_type: bill
   originating_chamber: house
   short_title: Enact Withholding Illegal Revenue Entering Drug Markets Act

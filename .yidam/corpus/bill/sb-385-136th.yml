@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 385
+  lis_path: /api/v2/general_assembly_136/legislation/sb385/
   measure_type: bill
   originating_chamber: senate
   short_title: License and regulate the practice of naturopathic medicine

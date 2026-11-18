@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: SB 331
+  lis_path: /api/v2/general_assembly_136/legislation/sb331/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow certain public hospitality employees to accept gratuities

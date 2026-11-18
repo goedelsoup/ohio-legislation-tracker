@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 270
+  lis_path: /api/v2/general_assembly_136/legislation/hb270/
   measure_type: bill
   originating_chamber: house
   short_title: Adopt Superman as the official superhero of the state

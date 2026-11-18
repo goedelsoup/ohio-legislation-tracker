@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 974
+  lis_path: /api/v2/general_assembly_136/legislation/hb974/
   measure_type: bill
   originating_chamber: house
   short_title: Designate LCpl Richard O. Fisher Memorial Highway

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 89
+  lis_path: /api/v2/general_assembly_136/legislation/sb89/
   measure_type: bill
   originating_chamber: senate
   short_title: "Authorize tax deduction for gym membership, personal training"

@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 661
+  lis_path: /api/v2/general_assembly_136/legislation/hb661/
   measure_type: bill
   originating_chamber: house
   short_title: Bar middle or high school athlete from earning NIL compensation

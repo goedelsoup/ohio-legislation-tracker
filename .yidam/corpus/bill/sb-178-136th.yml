@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 178
+  lis_path: /api/v2/general_assembly_136/legislation/sb178/
   measure_type: bill
   originating_chamber: senate
   short_title: "Form Missing Women-Black, Indigenous, People of Color task force"

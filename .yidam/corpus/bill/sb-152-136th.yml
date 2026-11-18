@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 152
+  lis_path: /api/v2/general_assembly_136/legislation/sb152/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow wild animal rehab facility to get euthanasia drug permit

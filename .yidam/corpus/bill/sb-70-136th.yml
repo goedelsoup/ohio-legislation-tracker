@@ -21,6 +21,7 @@ description: |
   [guide](../../catalog/buckeyeflame-2026-10-06-lgbtq-legislation-guide.md)).
 properties:
   number: SB 70
+  lis_path: /api/v2/general_assembly_136/legislation/sb70/
   measure_type: bill
   originating_chamber: senate
   short_title: Enact the Ohio Fairness Act

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 366
+  lis_path: /api/v2/general_assembly_136/legislation/hb366/
   measure_type: bill
   originating_chamber: house
   short_title: Regards disposal of self-service storage property and liability

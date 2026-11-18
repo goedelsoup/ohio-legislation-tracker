@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 262
+  lis_path: /api/v2/general_assembly_136/legislation/sb262/
   measure_type: bill
   originating_chamber: senate
   short_title: Require construction contracts note variation from standard form

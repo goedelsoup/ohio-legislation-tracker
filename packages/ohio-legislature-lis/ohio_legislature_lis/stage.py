@@ -16,9 +16,9 @@ Whether the first chamber owes a concurrence is read from the action texts, not 
 the actions' `amended` flag, which LIS leaves false on substitutes the first chamber
 then concurred in (HB 227). The second chamber changed the measure if it reported
 it "Substitute" or "Amended", or passed it "Passed - Amended". After a changed
-second-chamber passage the state is `concurrence-pending`. The class has no value
-for that, so a bill left there is reported, not written. A conference is
-`in-conference` until both chambers agree to the report.
+second-chamber passage the state is `awaiting-concurrence` (decision
+stage-awaiting-concurrence-2026-11) until the first chamber concurs or refuses. A
+conference is `in-conference` until both chambers agree to the report.
 
 A veto receipt makes the bill `vetoed`, and no signature date then overrides it.
 A line-item veto receipt or an item override changes nothing: the bill was
@@ -58,7 +58,7 @@ RULES = [
 ]
 
 ORDER = ["introduced", "in-committee", "reported", "passed-originating-chamber",
-         "in-second-chamber", "concurrence-pending", "in-conference", "passed-both-chambers",
+         "in-second-chamber", "awaiting-concurrence", "in-conference", "passed-both-chambers",
          "sent-to-governor", "enacted", "vetoed", "veto-overridden", "effective"]
 
 
@@ -111,7 +111,7 @@ def compute(actions, record, origin, as_of):
                 stage = "passed-originating-chamber"
             else:
                 changed = changed or "Amended" in text
-                stage = "concurrence-pending" if changed else "passed-both-chambers"
+                stage = "awaiting-concurrence" if changed else "passed-both-chambers"
         elif tr == "concur":
             if not first:
                 return Result(None, None, "concurrence recorded in the second chamber on %s" % day)
@@ -133,8 +133,6 @@ def compute(actions, record, origin, as_of):
         effective = [r["effective_date"][:10] for r in record if r.get("effective_date")]
         if effective and min(effective) <= as_of:
             stage = "effective"
-    if stage == "concurrence-pending":
-        return Result(None, None, "passed the second chamber changed; concurrence pending, and the class has no stage for that")
     return Result(stage, introduced, None)
 
 

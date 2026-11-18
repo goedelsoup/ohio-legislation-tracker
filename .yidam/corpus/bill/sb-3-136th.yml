@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 3
+  lis_path: /api/v2/general_assembly_136/legislation/sb3/
   measure_type: bill
   originating_chamber: senate
   short_title: "Phase-down the state income tax to a flat rate of 2.75%"

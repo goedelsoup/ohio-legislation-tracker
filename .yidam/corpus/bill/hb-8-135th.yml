@@ -43,6 +43,7 @@ description: |
   **Repeal.** [HB 327](hb-327-136th.yml) in the 136th GA would repeal 3313.473.
 properties:
   number: HB 8
+  lis_path: /api/v2/general_assembly_135/legislation/hb8/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the Parents' Bill of Rights

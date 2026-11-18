@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HJR 6
+  lis_path: /api/v2/general_assembly_136/legislation/hjr6/
   measure_type: joint-resolution
   originating_chamber: house
   short_title: "CA: Limit property taxes to specified percentage of value"

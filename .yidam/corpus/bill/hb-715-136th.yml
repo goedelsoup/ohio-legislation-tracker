@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 715
+  lis_path: /api/v2/general_assembly_136/legislation/hb715/
   measure_type: bill
   originating_chamber: house
   short_title: Regards chartered nonpublic school EdChoice scholarship reporting

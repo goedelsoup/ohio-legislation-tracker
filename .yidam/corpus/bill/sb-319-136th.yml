@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 319
+  lis_path: /api/v2/general_assembly_136/legislation/sb319/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards adult protective services provided by county JFS

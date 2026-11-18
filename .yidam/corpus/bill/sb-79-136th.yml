@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 79
+  lis_path: /api/v2/general_assembly_136/legislation/sb79/
   measure_type: bill
   originating_chamber: senate
   short_title: Regulate the use of pricing algorithms

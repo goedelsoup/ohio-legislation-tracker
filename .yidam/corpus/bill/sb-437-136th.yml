@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 437
+  lis_path: /api/v2/general_assembly_136/legislation/sb437/
   measure_type: bill
   originating_chamber: senate
   short_title: Withhold state funding for noncooperation with homeland security

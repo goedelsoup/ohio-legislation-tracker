@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HJR 5
+  lis_path: /api/v2/general_assembly_136/legislation/hjr5/
   measure_type: joint-resolution
   originating_chamber: house
   short_title: "CA: Prohibit slavery, involuntary servitude as criminal penalty"

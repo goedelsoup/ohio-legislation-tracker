@@ -31,6 +31,7 @@ description: |
   [HB 693](hb-693-136th.yml), which would extend Chapter 3129 rather than repeal it.
 properties:
   number: HB 327
+  lis_path: /api/v2/general_assembly_136/legislation/hb327/
   measure_type: bill
   originating_chamber: house
   short_title: Parents' Rights to Inclusion, Diversity, and Equity (P.R.I.D.E.) Act

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 642
+  lis_path: /api/v2/general_assembly_136/legislation/hb642/
   measure_type: bill
   originating_chamber: house
   short_title: Remove limit on certain tax net operating loss carry-forwards

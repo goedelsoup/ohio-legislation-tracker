@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 883
+  lis_path: /api/v2/general_assembly_136/legislation/hb883/
   measure_type: bill
   originating_chamber: house
   short_title: Regards Medicaid coverage for treatment in place provided by EMS

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 936
+  lis_path: /api/v2/general_assembly_136/legislation/hb936/
   measure_type: bill
   originating_chamber: house
   short_title: "Authorize sales and use tax exemption for medical items, services"

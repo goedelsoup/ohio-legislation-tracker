@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 485
+  lis_path: /api/v2/general_assembly_136/legislation/sb485/
   measure_type: bill
   originating_chamber: senate
   short_title: Provide Medigap policies for certain Medicare-eligible persons

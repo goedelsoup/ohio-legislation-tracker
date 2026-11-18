@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 229
+  lis_path: /api/v2/general_assembly_136/legislation/sb229/
   measure_type: bill
   originating_chamber: senate
   short_title: Create the Law Enforcement Purple Heart license plate

@@ -47,6 +47,7 @@ description: |
   [HB 155](hb-155-136th.yml)).
 properties:
   number: SB 113
+  lis_path: /api/v2/general_assembly_136/legislation/sb113/
   measure_type: bill
   originating_chamber: senate
   short_title: Prohibit diversity, equity, and inclusion in public schools

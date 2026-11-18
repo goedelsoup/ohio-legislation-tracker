@@ -61,6 +61,7 @@ description: |
   - repeal 3345.456
 properties:
   number: SB 1
+  lis_path: /api/v2/general_assembly_136/legislation/sb1/
   introduced: 2025-01-22
   measure_type: bill
   originating_chamber: senate

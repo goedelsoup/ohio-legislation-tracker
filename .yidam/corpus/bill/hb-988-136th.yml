@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 988
+  lis_path: /api/v2/general_assembly_136/legislation/hb988/
   measure_type: bill
   originating_chamber: house
   short_title: Regards funding of the Program for Medically Handicapped Children

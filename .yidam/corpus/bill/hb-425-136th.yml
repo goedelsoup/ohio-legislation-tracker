@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 425
+  lis_path: /api/v2/general_assembly_136/legislation/hb425/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit trespass and unauthorized recording by drones

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 876
+  lis_path: /api/v2/general_assembly_136/legislation/hb876/
   measure_type: bill
   originating_chamber: house
   short_title: Regards shared bathrooms under the assisted living program

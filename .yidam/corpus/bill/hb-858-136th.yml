@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 858
+  lis_path: /api/v2/general_assembly_136/legislation/hb858/
   measure_type: bill
   originating_chamber: house
   short_title: Designate Foster Youth Bill of Rights Awareness Day

@@ -1,0 +1,47 @@
+id: stage-awaiting-concurrence-2026-11
+summary: Add `awaiting-concurrence` to the bill stages, for a measure the second chamber passed changed and the first chamber has not yet voted to accept
+context: |
+  Under Ohio's procedure, when the second chamber passes a measure in a form different from
+  the one the first chamber passed, the measure goes back to the first chamber. There it
+  either concurs in the changes or refuses, and a refusal leads to a conference committee.
+  Until that vote the measure has passed neither in one text nor in conference.
+
+  The `bill` class had no stage for this. `in-second-chamber` is over, because the second
+  chamber has voted. `passed-both-chambers` is not yet true, because the chambers have not
+  passed the same text. `in-conference` has not happened, and may never happen.
+
+  The `lis-136-extraction` phase found one such measure in the 136th GA,
+  HB 3, the School Bus Safety Act [verified, lis-136-measure-records]:
+  - the House passed it on 2025-06-11;
+  - the Senate reported a substitute and passed it on 2026-06-10;
+  - the House has recorded no concurrence vote since.
+  The extractor's stage rule names the state `concurrence-pending` internally. Because the
+  class had no value for it, the extractor stopped the bill rather than guess. So HB 3 is
+  the one measure the [coverage clock](coverage-clock-2026-11.yml) reports missing, and is
+  the only gap in [coverage-scope-2026-11](coverage-scope-2026-11.yml)'s complete coverage.
+decision: |
+  **A new stage value, `awaiting-concurrence`,** ordered after `in-second-chamber` and
+  before `passed-both-chambers`. A bill is `awaiting-concurrence` from the second chamber's
+  passage of a changed text until the first chamber concurs (`passed-both-chambers`) or
+  refuses (`in-conference`).
+
+  **The extractor's rule maps to it unchanged.** "Changed" stays what `stage.py` already
+  reads: the second chamber reported a substitute or an amended text, or passed it
+  "Passed - Amended". The rule's internal name becomes the class's name, so there is one
+  word for the state.
+
+  **No time limit makes it something else.** A measure that stays here until the assembly
+  adjourns sine die dies there. Whether the class should say `failed` at adjournment is a
+  separate question for every non-terminal stage, not this one [open].
+rationale: |
+  **A stage, not a stop.** Every lifecycle state a measure can rest in for months needs a
+  name, or coverage cannot be complete. HB 3 has rested here for five months. The pending
+  concurrence is also exactly what a reader of an unfinished bill needs: the next vote
+  belongs to the first chamber, on the other chamber's text.
+
+  **Not `passed-both-chambers` with a caveat in prose.** Generated nodes carry no prose a
+  person would stand behind ([extraction-authorship-2026-11](extraction-authorship-2026-11.yml)).
+  A stage that overstates passage would be a false fact in 1,555-node queries.
+
+  **The name says whose move it is.** `awaiting-concurrence` names what has not happened.
+  A name like `passed-second-chamber-amended` names only what has.

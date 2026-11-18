@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 652
+  lis_path: /api/v2/general_assembly_136/legislation/hb652/
   measure_type: bill
   originating_chamber: house
   short_title: Regards time frames for insurance policy nonrenewal notifications

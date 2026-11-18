@@ -44,6 +44,7 @@ description: |
   [inference].
 properties:
   number: HB 172
+  lis_path: /api/v2/general_assembly_136/legislation/hb172/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit mental health service to minors without parental consent

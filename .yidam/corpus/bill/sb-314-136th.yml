@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 314
+  lis_path: /api/v2/general_assembly_136/legislation/sb314/
   measure_type: bill
   originating_chamber: senate
   short_title: Enact the Ohio Dementia Care Training Act for Nurse Aides

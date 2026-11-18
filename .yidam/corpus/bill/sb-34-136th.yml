@@ -71,6 +71,7 @@ description: |
   challenge, are both [open].
 properties:
   number: SB 34
+  lis_path: /api/v2/general_assembly_136/legislation/sb34/
   measure_type: bill
   originating_chamber: senate
   short_title: Enact the Historical Educational Displays Act

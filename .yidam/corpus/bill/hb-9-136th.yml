@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 9
+  lis_path: /api/v2/general_assembly_136/legislation/hb9/
   measure_type: bill
   originating_chamber: house
   short_title: Replace interstate construction requirement with a traffic study

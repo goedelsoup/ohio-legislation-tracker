@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 113
+  lis_path: /api/v2/general_assembly_136/legislation/hb113/
   measure_type: bill
   originating_chamber: house
   short_title: "Regards annexation and financial disclosure forms, tax exemptions"

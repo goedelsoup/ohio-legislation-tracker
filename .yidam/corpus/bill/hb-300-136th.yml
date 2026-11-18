@@ -38,6 +38,7 @@ description: |
   136th General Assembly on December 31, 2026 unless they pass [inference].
 properties:
   number: HB 300
+  lis_path: /api/v2/general_assembly_136/legislation/hb300/
   measure_type: bill
   originating_chamber: house
   short_title: Prohibit conversion therapy for minors by certain professionals

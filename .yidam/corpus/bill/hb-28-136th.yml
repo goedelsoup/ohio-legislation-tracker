@@ -9,6 +9,7 @@ description: |
   hand edit makes this node authored.
 properties:
   number: HB 28
+  lis_path: /api/v2/general_assembly_136/legislation/hb28/
   measure_type: bill
   originating_chamber: house
   short_title: Eliminate the authority to levy replacement property tax levies

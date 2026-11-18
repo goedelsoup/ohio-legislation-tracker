@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 344
+  lis_path: /api/v2/general_assembly_136/legislation/sb344/
   measure_type: bill
   originating_chamber: senate
   short_title: Regards health care facilities and infection prevention textiles

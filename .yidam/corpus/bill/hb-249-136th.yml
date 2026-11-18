@@ -64,6 +64,7 @@ description: |
   with about six weeks left. Whether the Senate passes it before December 31 is [open].
 properties:
   number: HB 249
+  lis_path: /api/v2/general_assembly_136/legislation/hb249/
   measure_type: bill
   originating_chamber: house
   short_title: Indecent Exposure Modernization Act

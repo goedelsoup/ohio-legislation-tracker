@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 729
+  lis_path: /api/v2/general_assembly_136/legislation/hb729/
   measure_type: bill
   originating_chamber: house
   short_title: Designate Patrolman Earnest E. Cole Memorial Highway

@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 161
+  lis_path: /api/v2/general_assembly_136/legislation/hb161/
   measure_type: bill
   originating_chamber: house
   short_title: "Extend sales, use and local lodging taxes to short-term rentals"

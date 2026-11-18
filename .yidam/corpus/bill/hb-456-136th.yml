@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 456
+  lis_path: /api/v2/general_assembly_136/legislation/hb456/
   measure_type: bill
   originating_chamber: house
   short_title: Regards amending a pre-1994 community reinvestment area

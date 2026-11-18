@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 408
+  lis_path: /api/v2/general_assembly_136/legislation/hb408/
   measure_type: bill
   originating_chamber: house
   short_title: Limit the locations at which a person has no duty to retreat

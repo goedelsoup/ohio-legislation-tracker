@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 431
+  lis_path: /api/v2/general_assembly_136/legislation/sb431/
   measure_type: bill
   originating_chamber: senate
   short_title: Enact the Rental Home Marketplace Guarantees Act

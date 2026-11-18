@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 323
+  lis_path: /api/v2/general_assembly_136/legislation/hb323/
   measure_type: bill
   originating_chamber: house
   short_title: "Require employers to report sexual assault re: minor employees"

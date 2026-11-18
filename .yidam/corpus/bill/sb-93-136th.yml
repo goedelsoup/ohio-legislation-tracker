@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 93
+  lis_path: /api/v2/general_assembly_136/legislation/sb93/
   measure_type: bill
   originating_chamber: senate
   short_title: "Create new school financing system with state property, sales tax"

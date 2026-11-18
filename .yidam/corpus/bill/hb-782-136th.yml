@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 782
+  lis_path: /api/v2/general_assembly_136/legislation/hb782/
   measure_type: bill
   originating_chamber: house
   short_title: Enact the At-Home Infant Care Program Act

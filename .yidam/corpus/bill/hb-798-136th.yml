@@ -40,6 +40,7 @@ description: |
   not read here [open].
 properties:
   number: HB 798
+  lis_path: /api/v2/general_assembly_136/legislation/hb798/
   measure_type: bill
   originating_chamber: house
   short_title: Privacy Protection Act

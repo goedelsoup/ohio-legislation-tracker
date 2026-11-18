@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 249
+  lis_path: /api/v2/general_assembly_136/legislation/sb249/
   measure_type: bill
   originating_chamber: senate
   short_title: Authorize dispensing of ivermectin without a prescription

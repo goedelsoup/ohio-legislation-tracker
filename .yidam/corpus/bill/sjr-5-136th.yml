@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SJR 5
+  lis_path: /api/v2/general_assembly_136/legislation/sjr5/
   measure_type: joint-resolution
   originating_chamber: senate
   short_title: Confirm the appointment of James Tressel as Lieutenant Governor

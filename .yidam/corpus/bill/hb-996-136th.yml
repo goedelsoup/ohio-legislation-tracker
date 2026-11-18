@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 996
+  lis_path: /api/v2/general_assembly_136/legislation/hb996/
   measure_type: bill
   originating_chamber: house
   short_title: Create United States Military Academy West Point license plate

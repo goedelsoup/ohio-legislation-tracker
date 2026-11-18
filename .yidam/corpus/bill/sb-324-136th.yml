@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 324
+  lis_path: /api/v2/general_assembly_136/legislation/sb324/
   measure_type: bill
   originating_chamber: senate
   short_title: Revise X-ray machine operator and radiation technician law

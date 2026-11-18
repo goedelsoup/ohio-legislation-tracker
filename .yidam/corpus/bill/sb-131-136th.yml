@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 131
+  lis_path: /api/v2/general_assembly_136/legislation/sb131/
   measure_type: bill
   originating_chamber: senate
   short_title: Clarify compensatory damages for damaged vehicles

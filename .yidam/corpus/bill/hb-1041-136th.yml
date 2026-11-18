@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 1041
+  lis_path: /api/v2/general_assembly_136/legislation/hb1041/
   measure_type: bill
   originating_chamber: house
   short_title: Regards settlements to close electric generating facilities

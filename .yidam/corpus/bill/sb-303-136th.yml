@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 303
+  lis_path: /api/v2/general_assembly_136/legislation/sb303/
   measure_type: bill
   originating_chamber: senate
   short_title: Allow 18-21 year olds to purchase a handgun from a federal dealer

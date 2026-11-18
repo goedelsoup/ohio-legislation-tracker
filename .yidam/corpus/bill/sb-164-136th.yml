@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: SB 164
+  lis_path: /api/v2/general_assembly_136/legislation/sb164/
   measure_type: bill
   originating_chamber: senate
   short_title: Regulate the use of artificial intelligence by health insurers

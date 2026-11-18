@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 897
+  lis_path: /api/v2/general_assembly_136/legislation/hb897/
   measure_type: bill
   originating_chamber: house
   short_title: Require trauma-informed care training for guardians ad litem

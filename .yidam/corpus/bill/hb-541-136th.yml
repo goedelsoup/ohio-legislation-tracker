@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 541
+  lis_path: /api/v2/general_assembly_136/legislation/hb541/
   measure_type: bill
   originating_chamber: house
   short_title: "Designate Deputy Daniel \"Weston\" Sherrer Memorial Highway"

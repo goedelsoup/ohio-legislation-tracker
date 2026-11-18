@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 121
+  lis_path: /api/v2/general_assembly_136/legislation/hb121/
   measure_type: bill
   originating_chamber: house
   short_title: Declare certain natural gas producers are not public utilities

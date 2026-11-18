@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 286
+  lis_path: /api/v2/general_assembly_136/legislation/hb286/
   measure_type: bill
   originating_chamber: house
   short_title: Limit purposes for which internet gaming tax revenue may be used

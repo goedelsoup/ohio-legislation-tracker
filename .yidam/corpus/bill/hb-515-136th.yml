@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 515
+  lis_path: /api/v2/general_assembly_136/legislation/hb515/
   measure_type: bill
   originating_chamber: house
   short_title: Regards ADAMH boards and board contracts

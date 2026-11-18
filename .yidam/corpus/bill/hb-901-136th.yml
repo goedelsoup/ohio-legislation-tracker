@@ -9,6 +9,7 @@ description: |
   edit makes this node authored.
 properties:
   number: HB 901
+  lis_path: /api/v2/general_assembly_136/legislation/hb901/
   measure_type: bill
   originating_chamber: house
   short_title: "Enact Amya's Law for Child Access Prevention"

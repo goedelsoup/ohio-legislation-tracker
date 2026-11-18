@@ -28,10 +28,10 @@ The LIS API meetings list for S.B. 214 (136th GA), read 2026-11-17.
 
 - **Hearing numbers, testimony or who testified.** Each meeting's agenda and testimony are
   separate records, not read into this entry.
-- **Any hearing before the Senate Government Oversight and Reform or House Veterans and
-  Military Development committees,** the referral committees in the
-  [actions list](lis-136-sb214-actions.md). That no such meeting is listed is weak evidence
-  that the bill was re-referred before it was heard [inference].
+- **Anything about the Senate Government Oversight and Reform or House Veterans and
+  Military Development committees.** An earlier reading took them for referral committees
+  from the `cmte_name` field of the [actions list](lis-136-sb214-actions.md). That field does
+  not name the acting committee; the referral committees are the two listed above.
 
 ## Currency
 

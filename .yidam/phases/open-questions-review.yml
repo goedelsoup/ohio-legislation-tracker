@@ -1,0 +1,9 @@
+format_version: 1
+phase: open-questions-review
+type: Assessment
+input:
+  commit: d64edbc33733a92e51b63d5c26178a590082227a
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 898f8827c8dae9f2b133c91732d6d84eef42c8df71b6ae54d7900102736025d9
+  kuten: inquiry
+  kuten_revision: 2

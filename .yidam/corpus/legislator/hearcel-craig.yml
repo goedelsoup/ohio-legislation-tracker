@@ -15,5 +15,9 @@ links:
     relationship: serves-in
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../committee/senate-armed-services-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-cmte-s-armed-services-members
   - target: ../legislator.ont.yml
     relationship: instance-of

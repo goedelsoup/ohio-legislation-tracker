@@ -1,15 +1,22 @@
 class: legislative-action
 label: SB 214 referred to committee in the House, 2026-05-13
 description: |
-  Referred to committee. The LIS actions list names Veterans and Military Development
-  ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The status page names
-  Public Safety ([verified] — [status](../../catalog/ohiohouse-136-sb214-status.md)). All
-  three listed House meetings were in Public Safety. No committee edge is drawn [open].
+  Referred to House Public Safety. The LIS action's `committee` field and its committee
+  identifier, `cmte_h_pub_safety_1`, both name it ([verified] —
+  [actions](../../catalog/lis-136-sb214-actions.md)). So does the
+  [status page](../../catalog/ohiohouse-136-sb214-status.md) [verified], and all three listed
+  House meetings were held there. This node once recorded a dispute with "Veterans and Military
+  Development". That reading came from the action's `cmte_name` field, which does not name
+  the acting committee.
 properties:
   action_type: referred
   action_date: 2026-05-13
 links:
   - target: ../bill/sb-214-136th.yml
     relationship: acts-on
+  - target: ../committee/house-public-safety-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb214-actions
   - target: ../legislative-action.ont.yml
     relationship: instance-of

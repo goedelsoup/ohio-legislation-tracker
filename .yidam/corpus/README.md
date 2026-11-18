@@ -725,7 +725,7 @@ Sorted by: kind, then alphabetically.
 | [hb-690-136th.yml](bill/hb-690-136th.yml) | bill | HB 690 (136th GA) — Establish penalties for failing to obey a school crossing guard | 5 | — | 3v / 0i / 0o | 35 |
 | [hb-691-136th.yml](bill/hb-691-136th.yml) | bill | HB 691 (136th GA) — Enact the Community and Police Protection Act | 26 | — | 24v / 0i / 0o | 119 |
 | [hb-692-136th.yml](bill/hb-692-136th.yml) | bill | HB 692 (136th GA) — Revise the household sewage treatment system law | 30 | — | 28v / 0i / 0o | 135 |
-| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 9v / 7i / 3o | 2v / 0i / 0o | 115 |
+| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 10v / 5i / 3o | 2v / 0i / 0o | 119 |
 | [hb-694-136th.yml](bill/hb-694-136th.yml) | bill | HB 694 (136th GA) — Regards liens, conservatorships - state universities and colleges | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-695-136th.yml](bill/hb-695-136th.yml) | bill | HB 695 (136th GA) — Prohibit nondisclosure agreements for certain local officials | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-696-136th.yml](bill/hb-696-136th.yml) | bill | HB 696 (136th GA) — Modify jurisdiction of the Erie County prosecuting attorney | 3 | — | 1v / 0i / 0o | 27 |
@@ -1205,7 +1205,7 @@ Sorted by: kind, then alphabetically.
 | [sb-211-136th.yml](bill/sb-211-136th.yml) | bill | SB 211 (136th GA) — Designate Love Makes a Family Week | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-212-136th.yml](bill/sb-212-136th.yml) | bill | SB 212 (136th GA) — Create Play Golf Ohio license plate | 16 | — | 14v / 0i / 0o | 79 |
 | [sb-213-136th.yml](bill/sb-213-136th.yml) | bill | SB 213 (136th GA) — License traffic law photo-monitoring device companies; levy a tax | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 5v / 4i / 2o | 18v / 0i / 0o | 136 |
+| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 5v / 4i / 1o | 18v / 0i / 0o | 134 |
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
@@ -1796,7 +1796,7 @@ Sorted by: kind, then alphabetically.
 | [house-public-health-policy-135th.yml](committee/house-public-health-policy-135th.yml) | committee | House Public Health Policy Committee (135th GA) | 2 | 10v / 3i / 1o | — | 55 |
 | [house-public-safety-136th.yml](committee/house-public-safety-136th.yml) | committee | House Public Safety Committee (136th GA) | 2 | 3v / 0i / 0o | — | 17 |
 | [house-workforce-higher-education-136th.yml](committee/house-workforce-higher-education-136th.yml) | committee | House Workforce and Higher Education Committee (136th GA) | 2 | 7v / 1i / 0o | — | 42 |
-| [senate-armed-services-136th.yml](committee/senate-armed-services-136th.yml) | committee | Senate Armed Services, Veterans Affairs and Public Safety Committee (136th GA) | 2 | 2v / 0i / 1o | — | 17 |
+| [senate-armed-services-136th.yml](committee/senate-armed-services-136th.yml) | committee | Senate Armed Services, Veterans Affairs and Public Safety Committee (136th GA) | 2 | 4v / 1i / 0o | — | 28 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 4v / 1i / 0o | — | 30 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 4v / 0i / 0o | — | 32 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 6v / 0i / 1o | — | 39 |
@@ -1806,7 +1806,7 @@ Sorted by: kind, then alphabetically.
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
-| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 6v / 4i / 2o | — | 39 |
+| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 8v / 5i / 2o | — | 46 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
 | [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 6v / 1i / 1o | 0v / 1i / 0o | 54 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 4v / 4i / 0o | 0v / 1i / 0o | 48 |
@@ -1925,12 +1925,12 @@ Sorted by: kind, then alphabetically.
 | [sb-214-house-committee-report-2026-11-10.yml](legislative-action/sb-214-house-committee-report-2026-11-10.yml) | legislative-action | SB 214 reported as a substitute by House Public Safety, 2026-11-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [sb-214-house-introduction-2026-03-30.yml](legislative-action/sb-214-house-introduction-2026-03-30.yml) | legislative-action | SB 214 introduced in the House, 2026-03-30 | 2 | 1v / 1i / 0o | — | 14 |
 | [sb-214-house-passage-2026-11-10.yml](legislative-action/sb-214-house-passage-2026-11-10.yml) | legislative-action | SB 214 passed by the House, 2026-11-10 | 19 | 1v / 0i / 0o | 17v / 0i / 0o | 87 |
-| [sb-214-house-referral-2026-05-13.yml](legislative-action/sb-214-house-referral-2026-05-13.yml) | legislative-action | SB 214 referred to committee in the House, 2026-05-13 | 2 | 2v / 0i / 1o | — | 15 |
+| [sb-214-house-referral-2026-05-13.yml](legislative-action/sb-214-house-referral-2026-05-13.yml) | legislative-action | SB 214 referred to committee in the House, 2026-05-13 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-214-introduced-2025-06-03.yml](legislative-action/sb-214-introduced-2025-06-03.yml) | legislative-action | SB 214 introduced in the Senate, 2025-06-03 | 2 | 1v / 0i / 0o | — | 12 |
 | [sb-214-senate-committee-report-2026-03-11.yml](legislative-action/sb-214-senate-committee-report-2026-03-11.yml) | legislative-action | SB 214 reported by Senate Armed Services, Veterans Affairs and Public Safety, 2026-03-11 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 25 |
 | [sb-214-senate-concurrence-2026-11-10.yml](legislative-action/sb-214-senate-concurrence-2026-11-10.yml) | legislative-action | SB 214 Senate concurrence in House amendments, 2026-11-10 | 11 | 1v / 2i / 0o | 8v / 0i / 0o | 54 |
 | [sb-214-senate-passage-2026-03-25.yml](legislative-action/sb-214-senate-passage-2026-03-25.yml) | legislative-action | SB 214 passed by the Senate, 2026-03-25 | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 54 |
-| [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 2 | 2v / 0i / 1o | — | 17 |
+| [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
@@ -1965,7 +1965,7 @@ Sorted by: kind, then alphabetically.
 | [brian-stewart.yml](legislator/brian-stewart.yml) | legislator | Rep. Brian Stewart | 8 | 5v / 0i / 0o | 7v / 0i / 0o | 49 |
 | [bride-rose-sweeney.yml](legislator/bride-rose-sweeney.yml) | legislator | Rep. Bride Rose Sweeney | 2 | — | 1v / 0i / 0o | 19 |
 | [caleb-stidham.yml](legislator/caleb-stidham.yml) | legislator | Rep. Caleb Stidham | 2 | — | 1v / 0i / 0o | 19 |
-| [casey-weinstein.yml](legislator/casey-weinstein.yml) | legislator | Sen. Casey Weinstein | 2 | — | 1v / 0i / 0o | 19 |
+| [casey-weinstein.yml](legislator/casey-weinstein.yml) | legislator | Sen. Casey Weinstein | 3 | — | 2v / 0i / 0o | 23 |
 | [catherine-ingram.yml](legislator/catherine-ingram.yml) | legislator | Sen. Catherine Ingram | 2 | — | 1v / 0i / 0o | 19 |
 | [cecil-thomas.yml](legislator/cecil-thomas.yml) | legislator | Rep. Cecil Thomas | 2 | — | 1v / 0i / 0o | 19 |
 | [chris-glassburn.yml](legislator/chris-glassburn.yml) | legislator | Rep. Chris Glassburn | 2 | — | 1v / 0i / 0o | 19 |
@@ -1988,7 +1988,7 @@ Sorted by: kind, then alphabetically.
 | [gayle-manning.yml](legislator/gayle-manning.yml) | legislator | Rep. Gayle Manning | 7 | 9v / 2i / 0o | 6v / 0i / 0o | 67 |
 | [george-lang.yml](legislator/george-lang.yml) | legislator | Sen. George Lang | 2 | — | 1v / 0i / 0o | 19 |
 | [haraz-ghanbari.yml](legislator/haraz-ghanbari.yml) | legislator | Rep. Haraz Ghanbari | 2 | — | 1v / 0i / 0o | 19 |
-| [hearcel-craig.yml](legislator/hearcel-craig.yml) | legislator | Sen. Hearcel Craig | 2 | — | 1v / 0i / 0o | 19 |
+| [hearcel-craig.yml](legislator/hearcel-craig.yml) | legislator | Sen. Hearcel Craig | 3 | — | 2v / 0i / 0o | 23 |
 | [heidi-workman.yml](legislator/heidi-workman.yml) | legislator | Rep. Heidi Workman | 2 | — | 1v / 0i / 0o | 19 |
 | [ismail-mohamed.yml](legislator/ismail-mohamed.yml) | legislator | Rep. Ismail Mohamed | 2 | — | 1v / 0i / 0o | 19 |
 | [jack-daniels.yml](legislator/jack-daniels.yml) | legislator | Rep. Jack Daniels | 2 | — | 1v / 0i / 0o | 19 |
@@ -2058,18 +2058,18 @@ Sorted by: kind, then alphabetically.
 | [sharon-ray.yml](legislator/sharon-ray.yml) | legislator | Rep. Sharon Ray | 2 | — | 1v / 0i / 0o | 19 |
 | [stephen-huffman.yml](legislator/stephen-huffman.yml) | legislator | Sen. Stephen Huffman | 2 | — | 1v / 0i / 0o | 19 |
 | [steve-demetriou.yml](legislator/steve-demetriou.yml) | legislator | Rep. Steve Demetriou | 2 | — | 1v / 0i / 0o | 19 |
-| [steve-wilson.yml](legislator/steve-wilson.yml) | legislator | Sen. Steve Wilson | 2 | — | 1v / 0i / 0o | 19 |
+| [steve-wilson.yml](legislator/steve-wilson.yml) | legislator | Sen. Steve Wilson | 3 | — | 2v / 0i / 0o | 23 |
 | [susan-manchester.yml](legislator/susan-manchester.yml) | legislator | Sen. Susan Manchester | 2 | — | 1v / 0i / 0o | 19 |
 | [swearingen.yml](legislator/swearingen.yml) | legislator | Rep. Swearingen | 2 | — | 1v / 0i / 0o | 19 |
 | [terrence-upchurch.yml](legislator/terrence-upchurch.yml) | legislator | Rep. Terrence Upchurch | 2 | — | 1v / 0i / 0o | 19 |
-| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 6 | 4v / 0i / 0o | 5v / 0i / 0o | 39 |
+| [terry-johnson.yml](legislator/terry-johnson.yml) | legislator | Sen. Terry Johnson | 7 | 4v / 0i / 0o | 6v / 0i / 0o | 43 |
 | [tex-fischer.yml](legislator/tex-fischer.yml) | legislator | Rep. Tex Fischer | 2 | — | 1v / 0i / 0o | 19 |
 | [thaddeus-claggett.yml](legislator/thaddeus-claggett.yml) | legislator | Rep. Thaddeus Claggett | 2 | — | 1v / 0i / 0o | 19 |
 | [theresa-gavarone.yml](legislator/theresa-gavarone.yml) | legislator | Sen. Theresa Gavarone | 5 | 2v / 0i / 0o | 4v / 0i / 0o | 32 |
 | [thomas-hall.yml](legislator/thomas-hall.yml) | legislator | Rep. Thomas Hall | 2 | — | 1v / 0i / 0o | 19 |
-| [thomas-patton.yml](legislator/thomas-patton.yml) | legislator | Sen. Thomas Patton | 2 | — | 1v / 0i / 0o | 19 |
+| [thomas-patton.yml](legislator/thomas-patton.yml) | legislator | Sen. Thomas Patton | 3 | — | 2v / 0i / 0o | 23 |
 | [tim-barhorst.yml](legislator/tim-barhorst.yml) | legislator | Rep. Tim Barhorst | 2 | — | 1v / 0i / 0o | 19 |
-| [tim-schaffer.yml](legislator/tim-schaffer.yml) | legislator | Sen. Tim Schaffer | 2 | — | 1v / 0i / 0o | 19 |
+| [tim-schaffer.yml](legislator/tim-schaffer.yml) | legislator | Sen. Tim Schaffer | 3 | — | 2v / 0i / 0o | 23 |
 | [tom-young.yml](legislator/tom-young.yml) | legislator | Rep. Tom Young | 8 | 7v / 1i / 0o | 7v / 0i / 0o | 66 |
 | [tracy-richardson.yml](legislator/tracy-richardson.yml) | legislator | Rep. Tracy Richardson | 2 | — | 1v / 0i / 0o | 19 |
 | [tristan-rader.yml](legislator/tristan-rader.yml) | legislator | Rep. Tristan Rader | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |

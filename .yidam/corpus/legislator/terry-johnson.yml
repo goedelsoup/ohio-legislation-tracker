@@ -35,5 +35,9 @@ links:
     relationship: chairs
     claim_tag: verified
     source: lis-136-sb214-meetings
+  - target: ../committee/senate-armed-services-136th.yml
+    relationship: member-of
+    claim_tag: verified
+    source: lis-136-cmte-s-armed-services-members
   - target: ../legislator.ont.yml
     relationship: instance-of

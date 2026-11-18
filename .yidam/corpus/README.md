@@ -725,7 +725,7 @@ Sorted by: kind, then alphabetically.
 | [hb-690-136th.yml](bill/hb-690-136th.yml) | bill | HB 690 (136th GA) — Establish penalties for failing to obey a school crossing guard | 5 | — | 3v / 0i / 0o | 35 |
 | [hb-691-136th.yml](bill/hb-691-136th.yml) | bill | HB 691 (136th GA) — Enact the Community and Police Protection Act | 26 | — | 24v / 0i / 0o | 119 |
 | [hb-692-136th.yml](bill/hb-692-136th.yml) | bill | HB 692 (136th GA) — Revise the household sewage treatment system law | 30 | — | 28v / 0i / 0o | 135 |
-| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 10v / 5i / 3o | 2v / 0i / 0o | 120 |
+| [hb-693-136th.yml](bill/hb-693-136th.yml) | bill | HB 693 (136th GA) — Affirming Families First Act | 6 | 10v / 5i / 3o | 2v / 0i / 0o | 119 |
 | [hb-694-136th.yml](bill/hb-694-136th.yml) | bill | HB 694 (136th GA) — Regards liens, conservatorships - state universities and colleges | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-695-136th.yml](bill/hb-695-136th.yml) | bill | HB 695 (136th GA) — Prohibit nondisclosure agreements for certain local officials | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-696-136th.yml](bill/hb-696-136th.yml) | bill | HB 696 (136th GA) — Modify jurisdiction of the Erie County prosecuting attorney | 3 | — | 1v / 0i / 0o | 27 |

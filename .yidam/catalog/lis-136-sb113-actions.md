@@ -1,10 +1,9 @@
 ---
 name: "LIS API actions, S.B. 113 (136th GA)"
-description: Draft.
+description: "The LIS actions list for SB 113, read 2026-11-19: four actions, from introduction on 2025-02-25 to Senate passage as amended, 21–10, on 2026-11-18, with the roll call for each vote."
 type: dataset
 retrieved: 2026-11-19
 ttl_days: 30
-obtained: false
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/actions/
@@ -16,4 +15,36 @@ artifacts:
     from: 0
 ---
 
-Draft. Not yet read.
+The LIS API actions list for S.B. 113 (136th GA), read 2026-11-19.
+
+## What it establishes
+
+| Date | Chamber | Action | Committee | Result |
+|---|---|---|---|---|
+| 2025-02-25 | Senate | Introduced | | |
+| 2025-02-26 | Senate | Refer to Committee | Education | |
+| 2026-11-18 | Senate | Reported – Substitute | Education | 5–2 |
+| 2026-11-18 | Senate | Passed – Amended | | 21–10 |
+
+- **The committee vote** (recorded 19:10 EST): yeas Brenner, Blessing, Cutrona, Huffman
+  (Stephen) and Koehler; nays Ingram and Smith (Kent).
+- **The floor vote** (recorded 22:10 EST, session day `day190_s_20261118`): 21 yeas, all
+  Republicans. The 10 nays are eight Democrats (Antonio, Blackshear, Craig, DeMora, Ingram,
+  Liston, Smith, Weinstein) and two Republicans, Blessing and Patton.
+
+Each vote carries yea and nay lists of member identifiers (`sen_brenner_andrew_1`). These
+are the roll calls the `legislative-action` nodes cite. The floor action carries
+`amended: true`, and the version records name an As Passed by the Senate text.
+
+## What it does not establish
+
+- **Hearings.** The actions list records no hearing. The four hearings are in the meetings
+  record.
+- **House action.** Nothing after Senate passage. No House introduction is recorded yet.
+- **Who is absent.** Thirty-one of the Senate's 33 members voted. The list does not say
+  who did not.
+
+## Currency
+
+A 30-day TTL applies while the 136th sits. House introduction and referral are the next
+events.

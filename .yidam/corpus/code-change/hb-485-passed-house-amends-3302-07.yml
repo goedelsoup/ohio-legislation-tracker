@@ -1,0 +1,20 @@
+class: code-change
+label: HB 485 (136th) As Passed by the House amends RC 3302.07
+description: |
+  Inserts "section 3313.6034," into (A)'s list of requirements an innovative education pilot
+  program may not waive, after 3302.41 and 3302.42 ([verified] — underlined in
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md); the list as in force is in
+  [RC 3302.07](../../catalog/orc-3302-07.md)). The intent is that no district could opt out
+  of the Baby Olivia curriculum through a pilot waiver [inference]. Read against current
+  law, the number names [academic intervention services](../code-section/rc-3313-6034.yml),
+  so as written it would make tutoring for struggling students non-waivable instead
+  [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-485-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-3302-07.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

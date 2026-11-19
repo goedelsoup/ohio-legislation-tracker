@@ -14,6 +14,11 @@ description: |
   HB 190 and HB 798 for their own 3313.475 ([verified] —
   [HB 190](../../catalog/lis-136-hb190-00-in.md),
   [HB 798](../../catalog/lis-136-hb798-00-in.md)).
+
+  The list already names 3313.6034, [academic intervention services](rc-3313-6034.yml)
+  [verified]. [HB 485](../code-change/hb-485-passed-house-amends-3326-11.yml) would insert
+  the same number for its own, different 3313.6034 ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)).
 properties:
   section_number: "3326.11"
   chapter: "3326"
@@ -21,6 +26,10 @@ properties:
   current_as_of: 2026-10-09
 links:
   - target: rc-3313-473.yml
+    relationship: cross-references
+    claim_tag: verified
+    source: orc-3326-11
+  - target: rc-3313-6034.yml
     relationship: cross-references
     claim_tag: verified
     source: orc-3326-11

@@ -1,0 +1,23 @@
+class: code-section
+label: RC 3302.07 — Innovative education pilot program waivers
+description: |
+  A district board, ESC governing board or chartered nonpublic school may apply for
+  exemptions from Title 33 for an innovative education pilot program. It is effective
+  October 9, 2026, and the latest legislation is SB 19 and HB 455 of the 136th General
+  Assembly ([verified] — [RC 3302.07](../../catalog/orc-3302-07.md)). (A) lists what an
+  application may not waive: Chapters 3307 and 3309, sections 3302.41 and 3302.42,
+  sections 3319.07 to 3319.21, and Chapter 3323 [verified].
+
+  [HB 485](../code-change/hb-485-passed-house-amends-3302-07.yml) would add "section
+  3313.6034" to that list ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)).
+properties:
+  section_number: "3302.07"
+  chapter: "3302"
+  heading: Application proposing innovative education pilot program
+  current_as_of: 2026-10-09
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

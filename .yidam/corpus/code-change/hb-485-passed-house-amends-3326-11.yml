@@ -1,0 +1,21 @@
+class: code-change
+label: HB 485 (136th) As Passed by the House amends RC 3326.11
+description: |
+  The only change to 3326.11 is to insert "3313.6034," into the STEM-school compliance list,
+  after 3313.6031 ([verified] — underlined in
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). STEM schools would then be
+  bound by the Baby Olivia curriculum [inference].
+
+  As with [3314.03](hb-485-passed-house-amends-3314-03.yml), the list as in force already
+  names 3313.6034, [academic intervention services](../code-section/rc-3313-6034.yml), after
+  3313.6032 ([verified] — [RC 3326.11](../../catalog/orc-3326-11.md)). The insertion adds
+  nothing to current law until the number is corrected [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-485-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-3326-11.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

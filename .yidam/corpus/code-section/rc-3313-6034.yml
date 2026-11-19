@@ -1,0 +1,37 @@
+class: code-section
+label: RC 3313.6034 — Academic intervention services
+description: |
+  The section in force under this number provides academic intervention services. It is
+  effective September 23, 2026, and the latest legislation is SB 19 of the 136th General
+  Assembly ([verified] — [RC 3313.6034](../../catalog/orc-3313-6034.md)). (B) requires each
+  district, community school and STEM school to give free, evidence-based intervention to
+  each "qualifying student", one who shows a limited level of skill in mathematics or English
+  language arts on a diagnostic or state assessment. Tutoring is high-dosage: at least three
+  days a week, or fifty hours over thirty-six weeks [verified].
+
+  **A number collision.** [HB 485](../bill/hb-485-136th.yml), as the House passed it on
+  November 19, 2025, would enact a *different* section 3313.6034: the Baby Olivia Act's human
+  growth and development curriculum ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md);
+  [code-change](../code-change/hb-485-passed-house-enacts-3313-6034.yml)). The House passed it
+  before the academic-intervention section, effective ten months later, took the number
+  [verified]. So the bill's text no longer fits the code it would edit [inference]:
+  - Its enactment of 3313.6034 would collide with this section. If HB 485 became law
+    unchanged, the codifier would have to renumber one of the two [inference].
+  - Its amendments refer to "section 3313.6034" by number. In
+    [3302.07](rc-3302-07.yml) and [3301.0718](rc-3301-0718.yml), read against current law,
+    that reference names this section, not the Baby Olivia curriculum [inference].
+  - [3314.03](rc-3314-03.yml) and [3326.11](rc-3326-11.yml) already list 3313.6034, this
+    section [verified]. HB 485's insertion of the same number there adds nothing on the
+    face of the text [inference].
+  Whether the Senate will renumber HB 485's section before acting on it is [open].
+properties:
+  section_number: "3313.6034"
+  chapter: "3313"
+  heading: Academic intervention services
+  current_as_of: 2026-09-23
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

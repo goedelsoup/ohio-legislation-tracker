@@ -1,0 +1,25 @@
+class: code-section
+label: RC 3301.0718 — Health education standards and curricula
+description: |
+  The Department of Education and Workforce may not adopt or revise health standards or
+  curriculum unless both houses of the General Assembly approve them by concurrent
+  resolution, after a public hearing in each chamber's education committee. It is effective
+  October 3, 2023, and the latest legislation is HB 33 of the 135th General Assembly
+  ([verified] — [RC 3301.0718](../../catalog/orc-3301-0718.md)). The section is one
+  undivided paragraph [verified].
+
+  [HB 485](../code-change/hb-485-passed-house-amends-3301-0718.yml) would letter it (A) and
+  add a (B) that bars a model human growth and development curriculum conflicting with the
+  curriculum in 3313.6034 ([verified] —
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). That number now belongs to
+  [academic intervention services](rc-3313-6034.yml) [verified].
+properties:
+  section_number: "3301.0718"
+  chapter: "3301"
+  heading: Standards and curricula for health education
+  current_as_of: 2023-10-03
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

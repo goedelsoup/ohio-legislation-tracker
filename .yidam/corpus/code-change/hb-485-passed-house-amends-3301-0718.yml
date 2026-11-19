@@ -1,0 +1,20 @@
+class: code-change
+label: HB 485 (136th) As Passed by the House amends RC 3301.0718
+description: |
+  Letters the existing paragraph (A), unchanged, and adds a (B): "The department shall not
+  adopt a model curriculum regarding instruction in human growth and development that
+  conflicts with the curriculum in section 3313.6034" ([verified] — the insertions are
+  underlined in [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). The
+  department could then not soften the Baby Olivia curriculum through a model curriculum
+  [inference]. Read against current law, the cross-reference names
+  [academic intervention services](../code-section/rc-3313-6034.yml), a section with no
+  curriculum in it, so (B) would bind nothing until the number is corrected [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-485-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-3301-0718.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

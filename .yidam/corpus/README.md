@@ -493,7 +493,7 @@ Sorted by: kind, then alphabetically.
 | [hb-482-136th.yml](bill/hb-482-136th.yml) | bill | HB 482 (136th GA) — Designate Bill Powell Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-483-136th.yml](bill/hb-483-136th.yml) | bill | HB 483 (136th GA) — Allow partial property tax deferral for eligible homeowners | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-484-136th.yml](bill/hb-484-136th.yml) | bill | HB 484 (136th GA) — Create Workforce Investment Now (WIN) Child Care pilot program | 14 | — | 12v / 0i / 0o | 71 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 78 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 9v / 7i / 2o | 1v / 0i / 0o | 92 |
 | [hb-486-136th.yml](bill/hb-486-136th.yml) | bill | HB 486 (136th GA) — Enact the Charlie Kirk American Heritage Act | 38 | — | 36v / 0i / 0o | 167 |
 | [hb-487-136th.yml](bill/hb-487-136th.yml) | bill | HB 487 (136th GA) — Create a repeat drug offender specification | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-488-136th.yml](bill/hb-488-136th.yml) | bill | HB 488 (136th GA) — Require amusement parks provide real-time ride operation status | 5 | — | 3v / 0i / 0o | 35 |
@@ -1591,7 +1591,7 @@ Sorted by: kind, then alphabetically.
 | [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
 | [hb-485-as-introduced.yml](bill-version/hb-485-as-introduced.yml) | bill-version | HB 485 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 12 |
-| [hb-485-as-passed-by-house.yml](bill-version/hb-485-as-passed-by-house.yml) | bill-version | HB 485 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 12 |
+| [hb-485-as-passed-by-house.yml](bill-version/hb-485-as-passed-by-house.yml) | bill-version | HB 485 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 27 |
 | [hb-485-as-reported-by-house-committee.yml](bill-version/hb-485-as-reported-by-house-committee.yml) | bill-version | HB 485 (136th GA) As Reported by the House Education Committee | 2 | 1v / 0i / 0o | — | 12 |
 | [hb-583-as-introduced.yml](bill-version/hb-583-as-introduced.yml) | bill-version | HB 583 (136th) — As Introduced | 2 | 2v / 2i / 0o | — | 23 |
 | [hb-68-as-enrolled.yml](bill-version/hb-68-as-enrolled.yml) | bill-version | Sub. HB 68 (135th GA), As Enrolled | 3 | 2v / 0i / 0o | — | 20 |
@@ -1660,6 +1660,11 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-repeals-3319-90.yml](code-change/hb-327-introduced-repeals-3319-90.yml) | code-change | HB 327 As Introduced repeals RC 3319.90 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
 | [hb-327-introduced-repeals-3345-562.yml](code-change/hb-327-introduced-repeals-3345-562.yml) | code-change | HB 327 As Introduced repeals RC 3345.562 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
 | [hb-327-introduced-repeals-3345-90.yml](code-change/hb-327-introduced-repeals-3345-90.yml) | code-change | HB 327 As Introduced repeals RC 3345.90 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
+| [hb-485-passed-house-amends-3301-0718.yml](code-change/hb-485-passed-house-amends-3301-0718.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3301.0718 | 3 | 1v / 2i / 0o | — | 20 |
+| [hb-485-passed-house-amends-3302-07.yml](code-change/hb-485-passed-house-amends-3302-07.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3302.07 | 3 | 1v / 2i / 0o | — | 20 |
+| [hb-485-passed-house-amends-3314-03.yml](code-change/hb-485-passed-house-amends-3314-03.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3314.03 | 3 | 3v / 2i / 0o | — | 23 |
+| [hb-485-passed-house-amends-3326-11.yml](code-change/hb-485-passed-house-amends-3326-11.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3326.11 | 3 | 2v / 2i / 0o | — | 21 |
+| [hb-485-passed-house-enacts-3313-6034.yml](code-change/hb-485-passed-house-enacts-3313-6034.yml) | code-change | HB 485 (136th) As Passed by the House enacts RC 3313.6034 (Baby Olivia Act) | 3 | 2v / 0i / 0o | — | 33 |
 | [hb-583-introduced-enacts-3329-11.yml](code-change/hb-583-introduced-enacts-3329-11.yml) | code-change | HB 583 (136th) As Introduced enacts RC 3329.11 | 3 | 2v / 0i / 0o | — | 15 |
 | [hb-583-introduced-enacts-3375-03.yml](code-change/hb-583-introduced-enacts-3375-03.yml) | code-change | HB 583 (136th) As Introduced enacts RC 3375.03 | 3 | 2v / 0i / 0o | — | 15 |
 | [hb-68-enrolled-enacts-3109-054.yml](code-change/hb-68-enrolled-enacts-3109-054.yml) | code-change | Sub. HB 68 As Enrolled enacts RC 3109.054 | 3 | 3v / 0i / 0o | — | 17 |
@@ -1748,13 +1753,16 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
+| [rc-3301-0718.yml](code-section/rc-3301-0718.yml) | code-section | RC 3301.0718 — Health education standards and curricula | 2 | 4v / 0i / 0o | — | 25 |
+| [rc-3302-07.yml](code-section/rc-3302-07.yml) | code-section | RC 3302.07 — Innovative education pilot program waivers | 2 | 3v / 0i / 0o | — | 23 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 6v / 2i / 0o | — | 46 |
 | [rc-3313-475.yml](code-section/rc-3313-475.yml) | code-section | RC 3313.475 — District DEI-prohibition policy (proposed by SB 113; not in force) | 2 | 2v / 1i / 0o | — | 38 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | — | 35 |
+| [rc-3313-6034.yml](code-section/rc-3313-6034.yml) | code-section | RC 3313.6034 — Academic intervention services | 2 | 5v / 4i / 1o | — | 37 |
 | [rc-3313-802.yml](code-section/rc-3313-802.yml) | code-section | RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force) | 2 | 2v / 1i / 0o | — | 23 |
-| [rc-3314-03.yml](code-section/rc-3314-03.yml) | code-section | RC 3314.03 — Community school sponsor contracts | 3 | 4v / 1i / 0o | 1v / 0i / 0o | 33 |
+| [rc-3314-03.yml](code-section/rc-3314-03.yml) | code-section | RC 3314.03 — Community school sponsor contracts | 4 | 6v / 1i / 0o | 2v / 0i / 0o | 42 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | — | 25 |
-| [rc-3326-11.yml](code-section/rc-3326-11.yml) | code-section | RC 3326.11 — STEM school statutory compliance | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
+| [rc-3326-11.yml](code-section/rc-3326-11.yml) | code-section | RC 3326.11 — STEM school statutory compliance | 4 | 5v / 1i / 0o | 2v / 0i / 0o | 39 |
 | [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | — | 26 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | — | 15 |
@@ -1822,6 +1830,7 @@ Sorted by: kind, then alphabetically.
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 8v / 5i / 3o | — | 47 |
+| [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
 | [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 6v / 1i / 1o | 0v / 1i / 0o | 54 |
 | [minors-gender-transition-care-ended.yml](impact/minors-gender-transition-care-ended.yml) | impact | Ohio minors lose access to new gender-transition medical treatment | 3 | 4v / 4i / 0o | 0v / 1i / 0o | 48 |

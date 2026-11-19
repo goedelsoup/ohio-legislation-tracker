@@ -9,8 +9,9 @@ description: |
     college-preparatory boarding schools.
   - **Uncodified:** Section 3 states the RC 1.52 composites.
 
-  None of the sections it touches is seeded, so it has no code-change node. Its new section
-  number, 3313.475, is the one [HB 190](../bill/hb-190-136th.yml) and
+  Its [enactment of 3313.475](../code-change/sb-113-introduced-enacts-3313-475.yml) is
+  recorded. Its amendments to 3314.03, 3326.11 and 3328.24 are not, because only the current
+  version's list amendments are kept. Its new section number, 3313.475, is the one [HB 190](../bill/hb-190-136th.yml) and
   [HB 798](../bill/hb-798-136th.yml) also claim ([verified] — see HB 190).
 properties:
   version_label: As Introduced

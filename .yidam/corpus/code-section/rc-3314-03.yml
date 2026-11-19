@@ -1,0 +1,33 @@
+class: code-section
+label: RC 3314.03 — Community school sponsor contracts
+description: |
+  The contract between a community school's sponsor and its governing authority. It is
+  effective September 23, 2026, and the latest legislation is SB 19 of the 136th General
+  Assembly ([verified] — [RC 3314.03](../../catalog/orc-3314-03.md)).
+
+  Its role in this corpus is division (A)(11)(d). The contract must commit the school to
+  comply with a long list of sections and chapters "as if it were a school district"
+  [verified]. That list is how a duty laid on district boards reaches community
+  schools. A bill that creates a new district duty in Chapter 3313 extends it to community
+  schools by adding the new section to the list [inference]. The 3313.47x run currently
+  reads 3313.472, 3313.473, 3313.474 [verified]. It includes [RC 3313.473](rc-3313-473.yml),
+  HB 8's parental-involvement policy.
+
+  [SB 113](../code-change/sb-113-passed-senate-amends-3314-03.yml) would add 3313.475. HB 190
+  and HB 798 would also amend this section to add their own 3313.475 ([verified] —
+  [HB 190](../../catalog/lis-136-hb190-00-in.md),
+  [HB 798](../../catalog/lis-136-hb798-00-in.md)). No code-change nodes are kept for those two.
+properties:
+  section_number: "3314.03"
+  chapter: "3314"
+  heading: Specifications of contract between sponsor and governing authority - specifications of comprehensive plan
+  current_as_of: 2026-09-23
+links:
+  - target: rc-3313-473.yml
+    relationship: cross-references
+    claim_tag: verified
+    source: orc-3314-03
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

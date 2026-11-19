@@ -1,0 +1,16 @@
+class: code-change
+label: SB 113 (136th) As Reported by Senate Education enacts RC 3313.475 (proposed)
+description: |
+  The committee substitute's 3313.475 is the [introduced](sb-113-introduced-enacts-3313-475.yml)
+  text word for word ([verified] — [As Reported](../../catalog/lis-136-sb113-01-rs.md)). The
+  substitute changed only what reaches other school types: it dropped the 3328.24 amendment,
+  so college-preparatory boarding schools are no longer expressly bound.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-as-reported-by-senate-committee.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-475.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,38 @@
+class: code-section
+label: RC 3313.475 — District DEI-prohibition policy (proposed by SB 113; not in force)
+description: |
+  A section that does not exist in the Revised Code: codes.ohio.gov reports no section by
+  that number ([verified] — [number not found](../../catalog/orc-3313-475-not-found.md)).
+  Three pending 136th GA bills each would enact a different section under it
+  ([verified] — [SB 113](../../catalog/lis-136-sb113-02-ps.md),
+  [HB 190](../../catalog/lis-136-hb190-00-in.md),
+  [HB 798](../../catalog/lis-136-hb798-00-in.md)):
+  - [SB 113](../bill/sb-113-136th.yml), which passed the Senate on November 18, 2026: a
+    district policy barring DEI training, offices, job-description language, certain
+    consultants and renamed substitutes, with a complaint and hearing process.
+  - [HB 190](../bill/hb-190-136th.yml), in House committee: limits on staff use of names and
+    pronouns that differ from the birth certificate and biological sex.
+  - [HB 798](../bill/hb-798-136th.yml), in House committee: a narrower names-and-pronouns rule
+    reaching chartered nonpublic schools and ESCs.
+
+  This node describes the number, and its heading follows SB 113, the only one of the three
+  to have passed a chamber. The three texts cannot all hold the number. If more than one were
+  enacted, the codifier would renumber rather than harmonize, since they are different
+  sections and not amendments to one [inference]. The collision is recorded as
+  `conflicts-with` edges from
+  [HB 190's](../code-change/hb-190-introduced-enacts-3313-475.yml) and
+  [HB 798's](../code-change/hb-798-introduced-enacts-3313-475.yml) enactments to
+  [SB 113's](../code-change/sb-113-passed-senate-enacts-3313-475.yml).
+
+  In SB 113's text, (C) cites Chapter 3323 (special education) and 3301.0731 (English
+  learners). Neither is seeded here.
+properties:
+  section_number: "3313.475"
+  chapter: "3313"
+  heading: "DEI-prohibition policy (proposed by SB 113; not in force)"
+  current_as_of: 2026-11-05
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

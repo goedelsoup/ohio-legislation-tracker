@@ -11,6 +11,15 @@ description: |
   for English learners as defined in 3301.0731, "or any other services required under
   federal law" ([verified] — same). It also adds cosponsors Gavarone, Huffman, Johnson,
   Roegner and Romanchuk. Who offered the amendment and on what vote is not established.
+
+  It makes three code-changes:
+  - [enacts 3313.475](../code-change/sb-113-passed-senate-enacts-3313-475.yml);
+  - [amends 3314.03](../code-change/sb-113-passed-senate-amends-3314-03.yml), adding 3313.475
+    to the community-school compliance list;
+  - [amends 3326.11](../code-change/sb-113-passed-senate-amends-3326-11.yml), adding it to the
+    STEM-school list.
+  What it would do for districts is
+  [an impact](../impact/sb-113-k12-dei-offices-and-training-ended.yml) [inference].
 properties:
   version_label: As Passed by the Senate
   version_date: 2026-11-18

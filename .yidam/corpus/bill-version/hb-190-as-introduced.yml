@@ -26,8 +26,10 @@ description: |
   - (G) gives a parent an action for an injunction and fees for a knowing violation of (B).
 
   Its definition of biological sex predates RC [9.05](../code-section/rc-9-05.yml), which HB 96
-  enacted three months later, and does not cite it [inference]. A code-change node is kept only
-  for the one seeded section it amends, 3313.473. The text extraction runs struck and inserted
+  enacted three months later, and does not cite it [inference]. Code-change nodes are kept for
+  its [amendment of 3313.473](../code-change/hb-190-introduced-amends-3313-473.yml) and its
+  [enactment of 3313.475](../code-change/hb-190-introduced-enacts-3313-475.yml), a number SB 113
+  and HB 798 also claim. Its list amendments to 3314.03 and 3326.11 are not recorded. The text extraction runs struck and inserted
   words together, so which words are new is read from context [inference].
 properties:
   version_label: As Introduced

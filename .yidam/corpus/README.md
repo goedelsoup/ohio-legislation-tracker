@@ -1585,7 +1585,7 @@ Sorted by: kind, then alphabetically.
 | [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-155-as-introduced.yml](bill-version/hb-155-as-introduced.yml) | bill-version | HB 155 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
-| [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 39 |
+| [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 41 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-262-as-introduced.yml](bill-version/hb-262-as-introduced.yml) | bill-version | HB 262 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
@@ -1603,7 +1603,7 @@ Sorted by: kind, then alphabetically.
 | [hb-693-as-introduced.yml](bill-version/hb-693-as-introduced.yml) | bill-version | HB 693 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
 | [hb-698-as-introduced.yml](bill-version/hb-698-as-introduced.yml) | bill-version | HB 698 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 20 |
 | [hb-796-as-introduced.yml](bill-version/hb-796-as-introduced.yml) | bill-version | HB 796 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 17 |
-| [hb-798-as-introduced.yml](bill-version/hb-798-as-introduced.yml) | bill-version | HB 798 (136th GA), As Introduced | 2 | 1v / 1i / 0o | — | 23 |
+| [hb-798-as-introduced.yml](bill-version/hb-798-as-introduced.yml) | bill-version | HB 798 (136th GA), As Introduced | 2 | 1v / 1i / 0o | — | 25 |
 | [hb-8-as-enrolled.yml](bill-version/hb-8-as-enrolled.yml) | bill-version | Sub. HB 8 (135th) — As Enrolled | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-838-as-introduced.yml](bill-version/hb-838-as-introduced.yml) | bill-version | HB 838 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 23 |
 | [hb-96-as-enrolled.yml](bill-version/hb-96-as-enrolled.yml) | bill-version | HB 96 (136th GA), As Enrolled | 2 | 3v / 0i / 0o | — | 20 |
@@ -1614,9 +1614,9 @@ Sorted by: kind, then alphabetically.
 | [sb-1-as-reported-house-committee.yml](bill-version/sb-1-as-reported-house-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by House Workforce and Higher Education | 3 | 1v / 0i / 0o | — | 21 |
 | [sb-1-as-reported-senate-committee.yml](bill-version/sb-1-as-reported-senate-committee.yml) | bill-version | Sub. SB 1 (136th GA), As Reported by Senate Higher Education | 3 | 1v / 0i / 0o | — | 23 |
 | [sb-104-as-passed-by-house.yml](bill-version/sb-104-as-passed-by-house.yml) | bill-version | Am. Sub. SB 104 (135th GA) As Passed by the House | 2 | 2v / 1i / 0o | — | 19 |
-| [sb-113-as-introduced.yml](bill-version/sb-113-as-introduced.yml) | bill-version | SB 113 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 22 |
-| [sb-113-as-passed-by-senate.yml](bill-version/sb-113-as-passed-by-senate.yml) | bill-version | SB 113 (136th GA), As Passed by the Senate (Sub.) | 2 | 2v / 0i / 0o | — | 21 |
-| [sb-113-as-reported-by-senate-committee.yml](bill-version/sb-113-as-reported-by-senate-committee.yml) | bill-version | SB 113 (136th GA), As Reported by the Senate Education Committee (Sub.) | 2 | 1v / 0i / 0o | — | 21 |
+| [sb-113-as-introduced.yml](bill-version/sb-113-as-introduced.yml) | bill-version | SB 113 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 23 |
+| [sb-113-as-passed-by-senate.yml](bill-version/sb-113-as-passed-by-senate.yml) | bill-version | SB 113 (136th GA), As Passed by the Senate (Sub.) | 2 | 2v / 1i / 0o | — | 30 |
+| [sb-113-as-reported-by-senate-committee.yml](bill-version/sb-113-as-reported-by-senate-committee.yml) | bill-version | SB 113 (136th GA), As Reported by the Senate Education Committee (Sub.) | 2 | 1v / 0i / 0o | — | 23 |
 | [sb-214-as-enrolled.yml](bill-version/sb-214-as-enrolled.yml) | bill-version | SB 214 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | — | 17 |
 | [sb-274-as-introduced.yml](bill-version/sb-274-as-introduced.yml) | bill-version | SB 274 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [sb-34-as-introduced.yml](bill-version/sb-34-as-introduced.yml) | bill-version | SB 34 (136th) — As Introduced | 2 | 1v / 0i / 0o | — | 15 |
@@ -1645,6 +1645,7 @@ Sorted by: kind, then alphabetically.
 | [hb-172-introduced-amends-3313-473.yml](code-change/hb-172-introduced-amends-3313-473.yml) | code-change | HB 172 As Introduced amends RC 3313.473 (proposed) | 3 | 2v / 3i / 0o | — | 23 |
 | [hb-172-introduced-repeals-5122-04.yml](code-change/hb-172-introduced-repeals-5122-04.yml) | code-change | HB 172 As Introduced repeals RC 5122.04 (proposed) | 3 | 1v / 2i / 0o | — | 17 |
 | [hb-190-introduced-amends-3313-473.yml](code-change/hb-190-introduced-amends-3313-473.yml) | code-change | HB 190 As Introduced amends RC 3313.473 (proposed) | 3 | 2v / 1i / 0o | — | 24 |
+| [hb-190-introduced-enacts-3313-475.yml](code-change/hb-190-introduced-enacts-3313-475.yml) | code-change | HB 190 (136th) As Introduced enacts RC 3313.475 (proposed) | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 30 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | — | 26 |
 | [hb-249-passed-house-amends-2907-39.yml](code-change/hb-249-passed-house-amends-2907-39.yml) | code-change | HB 249 As Passed by the House amends RC 2907.39 (proposed) | 3 | 0v / 1i / 1o | — | 32 |
 | [hb-327-introduced-repeals-3109-054.yml](code-change/hb-327-introduced-repeals-3109-054.yml) | code-change | HB 327 As Introduced repeals RC 3109.054 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
@@ -1677,6 +1678,7 @@ Sorted by: kind, then alphabetically.
 | [hb-698-introduced-repeals-3345-456.yml](code-change/hb-698-introduced-repeals-3345-456.yml) | code-change | HB 698 As Introduced repeals RC 3345.456 (proposed) | 3 | 1v / 1i / 0o | — | 19 |
 | [hb-798-introduced-amends-3319-90.yml](code-change/hb-798-introduced-amends-3319-90.yml) | code-change | HB 798 As Introduced amends RC 3319.90 (proposed) | 3 | 1v / 3i / 0o | — | 31 |
 | [hb-798-introduced-amends-3345-90.yml](code-change/hb-798-introduced-amends-3345-90.yml) | code-change | HB 798 As Introduced amends RC 3345.90 (proposed) | 3 | 1v / 1i / 0o | — | 24 |
+| [hb-798-introduced-enacts-3313-475.yml](code-change/hb-798-introduced-enacts-3313-475.yml) | code-change | HB 798 (136th) As Introduced enacts RC 3313.475 (proposed) | 5 | 4v / 0i / 0o | 2v / 0i / 0o | 33 |
 | [hb-8-enrolled-enacts-3313-473.yml](code-change/hb-8-enrolled-enacts-3313-473.yml) | code-change | HB 8 (135th) enacts RC 3313.473 | 3 | 8v / 2i / 0o | — | 31 |
 | [hb-96-enrolled-amends-3345-382.yml](code-change/hb-96-enrolled-amends-3345-382.yml) | code-change | HB 96 As Enrolled amends RC 3345.382 | 3 | 2v / 1i / 0o | — | 25 |
 | [hb-96-enrolled-amends-3345-591.yml](code-change/hb-96-enrolled-amends-3345-591.yml) | code-change | HB 96 As Enrolled amends RC 3345.591 | 3 | 0v / 1i / 0o | — | 19 |
@@ -1718,6 +1720,11 @@ Sorted by: kind, then alphabetically.
 | [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-104-house-passed-enacts-3319-90.yml](code-change/sb-104-house-passed-enacts-3319-90.yml) | code-change | SB 104 (135th) enacts RC 3319.90 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-104-house-passed-enacts-3345-90.yml](code-change/sb-104-house-passed-enacts-3345-90.yml) | code-change | SB 104 (135th) enacts RC 3345.90 | 3 | 1v / 0i / 0o | — | 15 |
+| [sb-113-introduced-enacts-3313-475.yml](code-change/sb-113-introduced-enacts-3313-475.yml) | code-change | SB 113 (136th) As Introduced enacts RC 3313.475 (proposed) | 3 | 1v / 0i / 0o | — | 23 |
+| [sb-113-passed-senate-amends-3314-03.yml](code-change/sb-113-passed-senate-amends-3314-03.yml) | code-change | SB 113 (136th) As Passed by the Senate amends RC 3314.03 (proposed) | 3 | 1v / 1i / 0o | — | 18 |
+| [sb-113-passed-senate-amends-3326-11.yml](code-change/sb-113-passed-senate-amends-3326-11.yml) | code-change | SB 113 (136th) As Passed by the Senate amends RC 3326.11 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
+| [sb-113-passed-senate-enacts-3313-475.yml](code-change/sb-113-passed-senate-enacts-3313-475.yml) | code-change | SB 113 (136th) As Passed by the Senate enacts RC 3313.475 (proposed) | 3 | 4v / 1i / 0o | — | 39 |
+| [sb-113-reported-senate-enacts-3313-475.yml](code-change/sb-113-reported-senate-enacts-3313-475.yml) | code-change | SB 113 (136th) As Reported by Senate Education enacts RC 3313.475 (proposed) | 3 | 1v / 0i / 0o | — | 16 |
 | [sb-214-enrolled-amends-1533-04.yml](code-change/sb-214-enrolled-amends-1533-04.yml) | code-change | SB 214 As Enrolled amends RC 1533.04 | 3 | 1v / 2i / 0o | — | 20 |
 | [sb-214-enrolled-amends-2923-11.yml](code-change/sb-214-enrolled-amends-2923-11.yml) | code-change | SB 214 As Enrolled amends RC 2923.11 | 3 | 2v / 1i / 0o | — | 25 |
 | [sb-214-enrolled-amends-2923-12.yml](code-change/sb-214-enrolled-amends-2923-12.yml) | code-change | SB 214 As Enrolled amends RC 2923.12 | 3 | 2v / 1i / 0o | — | 18 |
@@ -1742,9 +1749,12 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 6v / 2i / 0o | — | 46 |
+| [rc-3313-475.yml](code-section/rc-3313-475.yml) | code-section | RC 3313.475 — District DEI-prohibition policy (proposed by SB 113; not in force) | 2 | 2v / 1i / 0o | — | 38 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | — | 35 |
 | [rc-3313-802.yml](code-section/rc-3313-802.yml) | code-section | RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force) | 2 | 2v / 1i / 0o | — | 23 |
+| [rc-3314-03.yml](code-section/rc-3314-03.yml) | code-section | RC 3314.03 — Community school sponsor contracts | 3 | 4v / 1i / 0o | 1v / 0i / 0o | 33 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | — | 25 |
+| [rc-3326-11.yml](code-section/rc-3326-11.yml) | code-section | RC 3326.11 — STEM school statutory compliance | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
 | [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | — | 26 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [rc-3335-02.yml](code-section/rc-3335-02.yml) | code-section | RC 3335.02 — Appointment of trustees - term | 2 | 1v / 0i / 0o | — | 15 |
@@ -1822,6 +1832,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 7v / 2i / 1o | 2v / 0i / 0o | 49 |
 | [sb-1-public-course-syllabi.yml](impact/sb-1-public-course-syllabi.yml) | impact | Students and the public can read every undergraduate syllabus at Ohio's public colleges before enrolling | 3 | 6v / 3i / 2o | 1v / 0i / 0o | 59 |
 | [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 9v / 4i / 3o | 2v / 0i / 0o | 67 |
+| [sb-113-k12-dei-offices-and-training-ended.yml](impact/sb-113-k12-dei-offices-and-training-ended.yml) | impact | Ohio school districts, community schools and STEM schools would end DEI training and offices under SB 113 | 5 | 5v / 6i / 1o | 0v / 3i / 0o | 59 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 0v / 1i / 0o | 39 |
 | [civil-rights.yml](issue-area/civil-rights.yml) | issue-area | Civil Rights and State Recognition | 3 | 2v / 1i / 0o | — | 18 |
 | [criminal-law.yml](issue-area/criminal-law.yml) | issue-area | Criminal Law | 3 | 1v / 1i / 0o | — | 16 |

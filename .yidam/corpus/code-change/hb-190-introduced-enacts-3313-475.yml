@@ -1,0 +1,30 @@
+class: code-change
+label: HB 190 (136th) As Introduced enacts RC 3313.475 (proposed)
+description: |
+  The Given Name Act's 3313.475 ([verified] —
+  [As Introduced](../../catalog/lis-136-hb190-00-in.md)). Public-school staff may not address
+  an unemancipated minor student by a name other than the birth-certificate name, or by a
+  pronoun inconsistent with biological sex, without a parent's written permission. A
+  student's request for a gender-affirming accommodation goes to an administrator and then to
+  the parent. Enforcement runs through ODEW complaints, a 10% withholding of foundation aid,
+  and a parent's suit; see [the version](../bill-version/hb-190-as-introduced.yml). HB 190 is
+  in House committee.
+
+  It is a different section from
+  [SB 113's 3313.475](sb-113-passed-senate-enacts-3313-475.yml) under the same number
+  [verified]. Its own [3313.473 amendment](hb-190-introduced-amends-3313-473.yml) points at
+  "3313.475" and its (G). If SB 113 were enacted first and took the number, that reference
+  would land on the DEI policy unless HB 190 were renumbered [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-190-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-475.yml
+    relationship: modifies
+  - target: sb-113-passed-senate-enacts-3313-475.yml
+    relationship: conflicts-with
+    claim_tag: verified
+    source: lis-136-hb190-00-in
+  - target: ../code-change.ont.yml
+    relationship: instance-of

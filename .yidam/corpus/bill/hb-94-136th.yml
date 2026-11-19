@@ -5,7 +5,7 @@ description: |
   notices on the internet". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 2 primary sponsors and 19 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first
+  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 94
@@ -15,7 +15,7 @@ properties:
   short_title: Allow employers to post certain labor law notices on the internet
   introduced: 2025-02-11
   stage: in-second-chamber
-  stage_as_of: 2026-11-17
+  stage_as_of: 2026-11-19
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

@@ -13,11 +13,16 @@ description: |
   [status](../../catalog/ohiohouse-136-hb155-status.md),
   [meetings](../../catalog/lis-136-hb155-meetings.md)).
 
-  It is the House twin of [SB 113](sb-113-136th.yml): the long titles match word for word
+  It is the House twin of [SB 113](sb-113-136th.yml): the long titles of the introduced
+  bills match word for word
   ([verified] — [HB 155 record](../../catalog/lis-136-hb155-api-record.md),
   [SB 113 record](../../catalog/lis-136-sb113-api-record.md)). Its new 3313.475 is SB 113's word
   for word ([verified] — [introduced text](../../catalog/lis-136-hb155-00-in.md); see [the version](../bill-version/hb-155-as-introduced.yml)). The analysis
-  is carried on SB 113.
+  is carried on SB 113. The twins have since diverged. The Senate passed SB 113 on
+  November 18, 2026 as a substitute that drops 3328.24 and adds a federal-services carve-out
+  in 3313.475(C) ([verified] — see
+  [SB 113 as passed](../bill-version/sb-113-as-passed-by-senate.yml)). HB 155 still carries
+  the introduced text.
 
   **It was drafted on a later base text.** The two bills differ only in the existing law they
   reprint (same source):
@@ -30,7 +35,9 @@ description: |
   So SB 113 reprints 3314.03 as it stood before HB 8 and SB 104 amended it, and HB 155, filed
   nine days later, as it stood after [inference]. Under RC 1.52 a stale reprint would not by
   itself undo those later amendments, but the Senate bill would need a rebased substitute
-  before enactment [inference]. The 3313.6025 now in force is a
+  before enactment [inference]. The Senate Education substitute supplied one: it restates
+  the reprints against current law ([verified] —
+  [As Reported](../../catalog/lis-136-sb113-01-rs.md)). The 3313.6025 now in force is a
   success-sequence section that SB 276 of the 136th enacted effective October 6, 2026, its
   only listed version ([verified] — [RC 3313.6025](../../catalog/orc-3313-6025.md)). So the
   3313.6025 that SB 113 reprinted was an earlier section of that number, no longer in force

@@ -4,8 +4,8 @@ description: |
   House Bill 312 of the 136th General Assembly, "Designate the walleye as the official fish of
   the state". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 48 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 49 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 312
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Designate the walleye as the official fish of the state
   introduced: 2025-05-28
-  stage: in-committee
-  stage_as_of: 2026-11-17
+  stage: reported
+  stage_as_of: 2026-11-19
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -204,6 +204,10 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/eric-synenberg.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/david-thomas.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

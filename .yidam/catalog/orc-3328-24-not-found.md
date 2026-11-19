@@ -7,6 +7,12 @@ ttl_days: 90
 location:
   - kind: url
     value: https://codes.ohio.gov/ohio-revised-code/number-not-found/section-3328.24
+artifacts:
+  - sha256: 66b82fd427bc2be0aac18dc836a83cda54df82bec1d97ffc10ef51b63fe44993
+    bytes: 12082
+    media_type: text/html
+    retrieved: 2026-11-19
+    from: 0
 ---
 
 ## What it establishes

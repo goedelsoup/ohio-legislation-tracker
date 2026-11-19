@@ -8,14 +8,16 @@ description: |
   [Senate Education](../committee/senate-education-136th.yml), which Brenner chairs, and
   heard on [March 4](../legislative-action/sb-113-senate-hearing-2025-03-04.yml) and
   [March 25, 2025](../legislative-action/sb-113-senate-hearing-2025-03-25.yml) and
-  [May 19, 2026](../legislative-action/sb-113-senate-hearing-2026-05-19.yml). No status action
-  follows as of November 17, 2026 ([verified] —
-  [status](../../catalog/ohiosenate-136-sb113-status.md)). A 4th hearing is listed for that
-  afternoon, November 17, under Brenner, at the same meeting as HB 485's 3rd ([verified] —
-  [meetings](../../catalog/lis-136-sb113-meetings.md),
-  [Nov. 17 record](../../catalog/lis-136-sb113-meeting-s-education-2026-11-17.md)).
+  [May 19, 2026](../legislative-action/sb-113-senate-hearing-2026-05-19.yml). After a 4th
+  hearing listed for November 17, 2026 ([verified] —
+  [meetings](../../catalog/lis-136-sb113-meetings.md)), the committee
+  [reported a substitute 5–2](../legislative-action/sb-113-senate-committee-report-2026-11-18.yml)
+  on November 18, and the Senate
+  [passed it as amended, 21–10](../legislative-action/sb-113-senate-passage-2026-11-18.yml),
+  that evening ([verified] — [actions](../../catalog/lis-136-sb113-actions.md)). No House
+  action is recorded as of November 19.
 
-  **What it would do.** It carries SB 1's DEI ban down to K-12. A new RC 3313.475 would have
+  **What it would do.** It carries SB 1's DEI ban down to K-12. As introduced, a new RC 3313.475 would have
   every district, community school, STEM school and college-preparatory boarding school
   adopt, within ninety days, a policy barring DEI training, DEI offices old and new, DEI in
   job descriptions, consultants who promote admissions or hiring on the basis of race, sex,
@@ -24,27 +26,40 @@ description: |
   [introduced text](../../catalog/lis-136-sb113-00-in.md); see
   [the version](../bill-version/sb-113-as-introduced.yml)).
 
+  **What changed in the Senate.** The
+  [committee substitute](../bill-version/sb-113-as-reported-by-senate-committee.yml) keeps
+  3313.475 word for word but drops the 3328.24 amendment, so college-preparatory boarding
+  schools are no longer expressly bound. The
+  [version the Senate passed](../bill-version/sb-113-as-passed-by-senate.yml) adds
+  3313.475(C): the section does not require a policy that prohibits services for students
+  with disabilities, for English learners, or other services federal law requires
+  ([verified] — [As Passed](../../catalog/lis-136-sb113-02-ps.md)).
+
   The anti-renaming clause in (A)(6) mirrors RC
   [3345.0217](../code-section/rc-3345-0217.yml)(B)(1) for universities, which led them to close
   [24 identity centers and offices](../impact/sb-1-dei-offices-closed.yml) [inference]. Unlike
   SB 1, it ties no state money to compliance and gives no private action [verified].
 
-  **Why it has not moved.** Brenner chairs the committee that holds it, and in twenty months
-  he has not called a vote on his own bill. That is read off the record, and why is [open]. The
-  committee has run the full cycle of sponsor, proponent and opponent hearings; the May 2026
-  opponent hearing drew 99 entries against it ([verified] —
-  [committee tab](../../catalog/ohiosenate-136-sb113-committee.md)). So the bill is
-  procedurally ready for a vote it has not been given [inference]. A 4th hearing after that
-  cycle, in the lame duck, is the likeliest point for one, but the meeting record gives no
-  hearing type and does not announce a vote; whether Brenner calls it is [open]. The House twin,
-  [HB 155](hb-155-136th.yml), has not moved since May 2025. Both sponsors leave in January
-  2027: Brenner lost the HD 61 primary and HB 155's [Beth Lear](../legislator/beth-lear.yml) lost the SD 19 primary ([verified]
-  — see [Brenner](../legislator/andrew-brenner.yml)). Both bills die on December 31, 2026
-  unless they pass [inference].
+  **Why it moved when it did.** For twenty months Brenner, who chairs the committee, did not
+  call a vote on his own bill, after the full cycle of sponsor, proponent and opponent
+  hearings; the May 2026 opponent hearing drew 99 entries against it ([verified] —
+  [committee tab](../../catalog/ohiosenate-136-sb113-committee.md)). He called it in the lame
+  duck, after losing the HD 61 primary ([verified] — see
+  [Brenner](../legislator/andrew-brenner.yml)), and the Senate passed it the same day. Why
+  he held it until then is still not on the record; timing it to the last weeks of his
+  term and of the General Assembly is [inference].
 
-  Its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
+  **What is left.** The House has until December 31, 2026 to pass it unchanged, or the bill
+  dies with the 136th General Assembly [inference]. Its House twin,
+  [HB 155](hb-155-136th.yml), has not moved since May 2025, and its sponsor
+  [Beth Lear](../legislator/beth-lear.yml) lost the SD 19 primary ([verified] — see
+  [Brenner](../legislator/andrew-brenner.yml)). A House amendment would send it back for
+  Senate concurrence. Whether the House takes it up before December 31 is [open].
+
+  As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
-  [HB 155](hb-155-136th.yml)).
+  [HB 155](hb-155-136th.yml)). The committee substitute restates the reprints against current
+  law ([verified] — [As Reported](../../catalog/lis-136-sb113-01-rs.md)).
 properties:
   number: SB 113
   lis_path: /api/v2/general_assembly_136/legislation/sb113/
@@ -52,8 +67,8 @@ properties:
   originating_chamber: senate
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
-  stage: in-committee
-  stage_as_of: 2026-11-17
+  stage: passed-originating-chamber
+  stage_as_of: 2026-11-19
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

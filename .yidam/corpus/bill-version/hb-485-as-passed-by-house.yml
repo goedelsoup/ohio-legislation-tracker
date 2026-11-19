@@ -2,6 +2,21 @@ class: bill-version
 label: HB 485 (136th GA) As Passed by the House
 description: |
   The current version, passed November 19, 2025 ([verified] — [source](../../catalog/lis-136-hb485-02-ph.md)).
+
+  It makes five code-changes mapped here:
+  - [enacts 3313.6034](../code-change/hb-485-passed-house-enacts-3313-6034.yml), the Baby
+    Olivia curriculum, under a number [academic intervention services](../code-section/rc-3313-6034.yml)
+    has held since September 23, 2026;
+  - [amends 3301.0718](../code-change/hb-485-passed-house-amends-3301-0718.yml), adding a bar
+    on a conflicting model curriculum;
+  - [amends 3302.07](../code-change/hb-485-passed-house-amends-3302-07.yml), making 3313.6034
+    non-waivable in pilot programs;
+  - [amends 3314.03](../code-change/hb-485-passed-house-amends-3314-03.yml) and
+    [3326.11](../code-change/hb-485-passed-house-amends-3326-11.yml), adding 3313.6034 to the
+    community- and STEM-school compliance lists.
+  It also amends 3328.24, which no longer exists ([verified] —
+  [number not found](../../catalog/orc-3328-24-not-found.md)); no node is kept for it. The
+  earlier versions' texts were not read for this mapping.
 properties:
   version_label: As Passed by the House
   version_date: 2025-11-19

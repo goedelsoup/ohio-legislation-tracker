@@ -10,8 +10,22 @@ description: |
   Workforce must audit each district every year and publish its findings within 120 days.
   It also amends 3301.0718, 3302.07, 3314.03, 3326.11 and 3328.24, carrying the duty to
   community, STEM and college-preparatory boarding schools ([verified] —
-  [LIS record](../../catalog/lis-136-hb485-api-record.md)); none of those sections is
-  seeded.
+  [LIS record](../../catalog/lis-136-hb485-api-record.md)). The changes to the first four are
+  mapped as code-changes of [the House-passed version](../bill-version/hb-485-as-passed-by-house.yml),
+  and the impact is [recorded](../impact/hb-485-grade-5-12-fetal-development-instruction.yml).
+
+  **The text has fallen out of step with the code.** The House passed it before two later
+  changes to current law ([verified] — [RC 3313.6034](../../catalog/orc-3313-6034.md),
+  [RC 3328.24](../../catalog/orc-3328-24-not-found.md)):
+  - **3313.6034 is taken.** Since September 23, 2026 the number has belonged to SB 19's
+    [academic intervention services](../code-section/rc-3313-6034.yml), which the 3314.03
+    and 3326.11 lists already name. The bill's cross-references in 3301.0718(B) and 3302.07
+    would, read against current law, point at that section [inference].
+  - **3328.24 is gone.** No section by that number exists, and Chapter 3328 now holds only
+    3328.40. So the bill amends a section that has since been repealed [inference]; which
+    act repealed it is [open].
+  If the Senate acts, it would need to renumber the new section and rebase the amended
+  sections on current law [inference].
 
   Two amendments lock the curriculum in ([verified] —
   [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)):

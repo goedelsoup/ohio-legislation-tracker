@@ -1,0 +1,23 @@
+class: code-change
+label: HB 485 (136th) As Passed by the House amends RC 3314.03
+description: |
+  The only change to 3314.03 is to insert "3313.6034," into (A)(11)(d)'s compliance list,
+  after 3313.6031 ([verified] — underlined in
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). Community schools would
+  then teach the Baby Olivia curriculum "as if it were a school district" [inference].
+
+  The text it amends is out of date. The list as in force already reads 3313.6031, 3313.6032,
+  3313.6034, the last being [academic intervention services](../code-section/rc-3313-6034.yml)
+  ([verified] — [RC 3314.03](../../catalog/orc-3314-03.md)). The bill's list lacks 3313.6032
+  and other entries enacted since November 2025 [verified]. So the insertion adds nothing to
+  current law, and the bill's version of the section would have to be reconciled with the
+  later amendments before enactment [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-485-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-3314-03.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

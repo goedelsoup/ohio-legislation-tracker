@@ -1,0 +1,33 @@
+class: code-change
+label: HB 485 (136th) As Passed by the House enacts RC 3313.6034 (Baby Olivia Act)
+description: |
+  Enacts a new section 3313.6034 ([verified] — the whole section is underlined in
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)):
+  - **(A)** Every city, local, exempted village and joint vocational district, and every
+    other public school as defined in 3301.0711, must include human growth and development
+    instruction in grades five through twelve. At a minimum it includes a high-definition
+    ultrasound video, at least three minutes long, of early fetal development of the brain,
+    heart, sex organs and other vital organs. It also includes "the meet baby Olivia video
+    developed by live action", its successor's, or a substantially similar video of each
+    stage of development from fertilization to birth. The Department of Education and
+    Workforce publishes a list of appropriate materials.
+  - **(B)** Parents may see the materials on request. A student is excused on a parent's
+    written request.
+  - **(C)** At the start of each school year the department audits every district and
+    school for compliance. It publishes the findings within 120 days and posts them
+    prominently on its website.
+
+  The number is already taken. Since September 23, 2026 it has belonged to SB 19's
+  [academic intervention services](../code-section/rc-3313-6034.yml)
+  ([verified] — [RC 3313.6034](../../catalog/orc-3313-6034.md)). No code-change node is kept
+  for SB 19's enactment, so the collision is recorded on the section rather than as a
+  `conflicts-with` edge. Pending in the Senate Education Committee.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-485-as-passed-by-house.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-6034.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -42,7 +42,9 @@ description: |
   - Passed the House 69–27 the same evening.
   - The Senate concurred 21–9 the same night.
 
-  No governor's action is recorded as of 2026-11-17. Whether it has been presented, and so
+  No governor's action is recorded as of 2026-11-19: the actions list re-fetched that day
+  was byte for byte the one read on 2026-11-17 ([verified] —
+  [actions](../../catalog/lis-136-sb214-actions.md)). Whether it has been presented, and so
   when the ten-day window closes, is [open].
 properties:
   number: SB 214

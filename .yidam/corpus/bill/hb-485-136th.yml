@@ -37,8 +37,12 @@ description: |
     and 3/24 under chair [Andrew Brenner](../legislator/andrew-brenner.yml). Nothing more until
     the lame duck: on November 17, 2026 LIS lists a 3rd Senate Education hearing under
     Brenner ([verified] — [Nov. 17 record](../../catalog/lis-136-hb485-meeting-s-education-2026-11-17.md)).
-    The record gives no hearing type and does not say a vote is planned; whether the
-    committee reports the bill is [open].
+    The record gives no hearing type and does not say a vote is planned. On November 19 the
+    meetings list and the November 17 record were re-fetched byte for byte unchanged. LIS
+    still records no Senate report, though the same committee reported
+    [SB 113](sb-113-136th.yml), heard at that same meeting, the next day ([verified] —
+    [SB 113 actions](../../catalog/lis-136-sb113-actions.md)). Whether the committee reports
+    HB 485 is [open].
   Former Rep. [Jena Powell](../legislator/jena-powell.yml) testified as a proponent in House
   Education on 10/28/2025 ([verified] —
   [committee record](../../catalog/ohiohouse-136-hb485-committee.md)), and again in Senate

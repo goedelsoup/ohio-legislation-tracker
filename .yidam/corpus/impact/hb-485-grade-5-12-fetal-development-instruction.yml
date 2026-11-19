@@ -1,0 +1,58 @@
+class: impact
+label: Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485
+description: |
+  If HB 485 were enacted as the House passed it, every public district and public school would
+  have to teach human growth and development in grades five through twelve, including a
+  three-minute fetal ultrasound video and the "Meet Baby Olivia" video or a similar one
+  ([verified] that the text requires this —
+  [3313.6034](../code-change/hb-485-passed-house-enacts-3313-6034.yml);
+  [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). Community and STEM schools
+  are named through their compliance lists [verified]. Chartered nonpublic schools are not
+  covered [inference].
+
+  **Who bears it.** Students would receive the instruction unless a parent excuses them in
+  writing [verified]. So the default runs toward exposure, and an opt-out takes a parent's
+  action [inference]. Districts take on the curriculum, the parent review on request, and an
+  annual department audit with published findings [verified]. The material is contested:
+  in House committee, opponents outnumbered proponents 44 to 17, and all 11 Senate witnesses
+  on March 24, 2026 were proponents, as recorded on [the bill](../bill/hb-485-136th.yml).
+  Whether students and families gain or lose by it depends on that dispute, which this
+  corpus does not settle. The direction is recorded as mixed [inference].
+
+  **Lock-in.** [3301.0718(B)](../code-change/hb-485-passed-house-amends-3301-0718.yml) and
+  [3302.07](../code-change/hb-485-passed-house-amends-3302-07.yml) would keep the
+  department and districts from softening or waiving the curriculum [inference]. But as
+  written, both cross-references point at a number that
+  [academic intervention services](../code-section/rc-3313-6034.yml) now holds. The
+  lock-in works only once the Senate renumbers the section and corrects the references
+  [inference].
+
+  Unknowns, each [open]:
+  - Whether the Senate Education Committee reports the bill, and in what form, before the
+    136th General Assembly ends on December 31, 2026. Until then, nothing here takes effect.
+  - How many districts already show such videos, and so how much the mandate changes
+    classroom practice. Nothing in the corpus counts them.
+properties:
+  affected: Ohio public school students in grades 5 through 12 and their parents, and the districts, community schools and STEM schools that must teach and be audited
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-485-passed-house-enacts-3313-6034.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/hb-485-passed-house-amends-3314-03.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/hb-485-passed-house-amends-3326-11.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/hb-485-passed-house-amends-3301-0718.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/hb-485-passed-house-amends-3302-07.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

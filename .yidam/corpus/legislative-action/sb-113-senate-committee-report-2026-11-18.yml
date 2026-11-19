@@ -1,0 +1,55 @@
+class: legislative-action
+label: SB 113 reported by Senate Education, 2026-11-18
+description: |
+  Twenty-one months after referral, Senate Education reported SB 113 as a substitute, 5–2.
+  The yeas were Brenner, Blessing, Cutrona, Huffman and Koehler; the nays Ingram and Kent
+  Smith ([verified] — [actions](../../catalog/lis-136-sb113-actions.md)). The vote came the
+  day after the bill's listed 4th hearing; the substitute dropped 3328.24
+  ([verified] — [As Reported](../../catalog/lis-136-sb113-01-rs.md)). The Senate passed it
+  [that evening](sb-113-senate-passage-2026-11-18.yml).
+properties:
+  action_type: reported
+  action_date: 2026-11-18
+  yeas: 5
+  nays: 2
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../bill-version/sb-113-as-reported-by-senate-committee.yml
+    relationship: produced
+    claim_tag: verified
+    source: lis-136-sb113-01-rs
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislator/al-cutrona.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislator/stephen-huffman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislator/kyle-koehler.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislator/catherine-ingram.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislator/kent-smith.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

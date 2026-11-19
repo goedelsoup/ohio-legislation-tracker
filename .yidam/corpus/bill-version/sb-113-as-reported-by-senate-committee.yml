@@ -1,0 +1,21 @@
+class: bill-version
+label: SB 113 (136th GA), As Reported by the Senate Education Committee (Sub.)
+description: |
+  The substitute Senate Education reported 5–2 on November 18, 2026 ([verified] —
+  [text](../../catalog/lis-136-sb113-01-rs.md);
+  [actions](../../catalog/lis-136-sb113-actions.md)).
+  - **Enacts:** 3313.475, word for word as [introduced](sb-113-as-introduced.yml).
+  - **Amends:** 3314.03 and 3326.11 only. The amendment to 3328.24 is dropped, so
+    college-preparatory boarding schools are no longer expressly bound.
+  - **Uncodified:** Section 3's composites are restated against current law.
+
+  Why the committee dropped 3328.24 is not stated in the text; no LSC comparison was read.
+  None of the sections it touches is seeded, so it has no code-change node.
+properties:
+  version_label: As Reported by the Senate Education Committee
+  version_date: 2026-11-18
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

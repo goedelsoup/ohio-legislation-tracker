@@ -1,0 +1,21 @@
+class: bill-version
+label: SB 113 (136th GA), As Passed by the Senate (Sub.)
+description: |
+  The text the Senate passed 21–10 on November 18, 2026, the
+  [committee substitute](sb-113-as-reported-by-senate-committee.yml) as amended on the floor
+  ([verified] — [text](../../catalog/lis-136-sb113-02-ps.md);
+  [actions](../../catalog/lis-136-sb113-actions.md)). This is the current version.
+
+  The floor amendment adds a new 3313.475(C): nothing in the section requires a board to
+  adopt a policy that prohibits services for students with disabilities under Chapter 3323,
+  for English learners as defined in 3301.0731, "or any other services required under
+  federal law" ([verified] — same). It also adds cosponsors Gavarone, Huffman, Johnson,
+  Roegner and Romanchuk. Who offered the amendment and on what vote is not established.
+properties:
+  version_label: As Passed by the Senate
+  version_date: 2026-11-18
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

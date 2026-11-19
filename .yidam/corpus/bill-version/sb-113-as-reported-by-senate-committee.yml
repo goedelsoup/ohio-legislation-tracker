@@ -10,7 +10,9 @@ description: |
   - **Uncodified:** Section 3's composites are restated against current law.
 
   Why the committee dropped 3328.24 is not stated in the text; no LSC comparison was read.
-  None of the sections it touches is seeded, so it has no code-change node.
+  Its [enactment of 3313.475](../code-change/sb-113-reported-senate-enacts-3313-475.yml) is
+  recorded. Its list amendments to 3314.03 and 3326.11 are recorded only on the current
+  version.
 properties:
   version_label: As Reported by the Senate Education Committee
   version_date: 2026-11-18

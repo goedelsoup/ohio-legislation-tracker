@@ -18,8 +18,11 @@ description: |
   This node describes the number, and its heading follows SB 113, the only one of the three
   to have passed a chamber. The three texts cannot all hold the number. If more than one were
   enacted, the codifier would renumber rather than harmonize, since they are different
-  sections and not amendments to one [inference]. SB 113's
-  [enactment](../code-change/sb-113-passed-senate-enacts-3313-475.yml) is the current one.
+  sections and not amendments to one [inference]. The collision is recorded as
+  `conflicts-with` edges from
+  [HB 190's](../code-change/hb-190-introduced-enacts-3313-475.yml) and
+  [HB 798's](../code-change/hb-798-introduced-enacts-3313-475.yml) enactments to
+  [SB 113's](../code-change/sb-113-passed-senate-enacts-3313-475.yml).
 
   In SB 113's text, (C) cites Chapter 3323 (special education) and 3301.0731 (English
   learners). Neither is seeded here.

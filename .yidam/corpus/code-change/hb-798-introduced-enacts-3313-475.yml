@@ -1,0 +1,33 @@
+class: code-change
+label: HB 798 (136th) As Introduced enacts RC 3313.475 (proposed)
+description: |
+  The Privacy Protection Act's 3313.475 ([verified] —
+  [As Introduced](../../catalog/lis-136-hb798-00-in.md)). It takes "sex" from
+  [RC 9.05](../code-section/rc-9-05.yml). It reaches districts, community schools, STEM
+  schools, chartered nonpublic schools and ESCs by its own definition of "school". An employee
+  may not knowingly address an unemancipated minor student by a non-legal name, or a pronoun
+  inconsistent with sex, without a parent's written permission. Employees may not be
+  disciplined for declining to state pronouns or to use them, and students may not be
+  disciplined for the same [verified]. It has no funding penalty or private action of its
+  own in this section [verified]. HB 798 is in House committee.
+
+  It covers ground close to [HB 190's](hb-190-introduced-enacts-3313-475.yml) in narrower
+  terms, and is a third section under the number
+  [SB 113](sb-113-passed-senate-enacts-3313-475.yml) would take [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-798-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-475.yml
+    relationship: modifies
+  - target: sb-113-passed-senate-enacts-3313-475.yml
+    relationship: conflicts-with
+    claim_tag: verified
+    source: lis-136-hb798-00-in
+  - target: hb-190-introduced-enacts-3313-475.yml
+    relationship: conflicts-with
+    claim_tag: verified
+    source: lis-136-hb798-00-in
+  - target: ../code-change.ont.yml
+    relationship: instance-of

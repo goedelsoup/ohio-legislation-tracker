@@ -9,8 +9,10 @@ description: |
   - **Enacts:** 9.071, 3313.475, 3345.561, 3755.01 to 3755.03, and 4113.90.
   - **Uncodified:** Section 3 names it the Privacy Protection Act.
 
-  Code-change nodes are kept only for the two seeded sections it would change, 3319.90 and
-  3345.90. The other sections it touches are not in the corpus. The text extraction runs struck
+  Code-change nodes are kept for 3319.90, 3345.90 and its
+  [enactment of 3313.475](../code-change/hb-798-introduced-enacts-3313-475.yml), a number SB 113
+  and HB 190 also claim. Its list amendments to 3314.03 and 3326.11 are not recorded. The other
+  sections it touches are not in the corpus. The text extraction runs struck
   and inserted words together, so which words are old and which are new is read from context
   [inference].
 properties:

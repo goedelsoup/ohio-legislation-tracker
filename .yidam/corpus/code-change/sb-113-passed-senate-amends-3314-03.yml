@@ -1,0 +1,18 @@
+class: code-change
+label: SB 113 (136th) As Passed by the Senate amends RC 3314.03 (proposed)
+description: |
+  The only change the bill makes to 3314.03 is to insert "3313.475," into (A)(11)(d)'s
+  compliance list, after 3313.474 ([verified] — the insertion is underlined in
+  [As Passed](../../catalog/lis-136-sb113-02-ps.md); the list as in force is in
+  [RC 3314.03](../../catalog/orc-3314-03.md)). Every community school's sponsor contract must
+  then commit the school to the DEI-prohibition policy "as if it were a school district"
+  [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-113-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3314-03.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

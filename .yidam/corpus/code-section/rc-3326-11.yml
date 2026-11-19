@@ -1,0 +1,30 @@
+class: code-section
+label: RC 3326.11 — STEM school statutory compliance
+description: |
+  The list of sections and chapters that each STEM school and its governing body must comply
+  with. It is effective October 9, 2026, and the latest legislation is SB 19 and HB 455 of the
+  136th General Assembly ([verified] — [RC 3326.11](../../catalog/orc-3326-11.md)).
+
+  It is the STEM-school counterpart of [3314.03](rc-3314-03.yml)(A)(11)(d). A new district
+  duty in Chapter 3313 reaches STEM schools only if this list names it [inference]. The
+  3313.47x run currently reads 3313.472, 3313.473, 3313.474 [verified]. It includes
+  [RC 3313.473](rc-3313-473.yml).
+
+  [SB 113](../code-change/sb-113-passed-senate-amends-3326-11.yml) would add 3313.475, as would
+  HB 190 and HB 798 for their own 3313.475 ([verified] —
+  [HB 190](../../catalog/lis-136-hb190-00-in.md),
+  [HB 798](../../catalog/lis-136-hb798-00-in.md)).
+properties:
+  section_number: "3326.11"
+  chapter: "3326"
+  heading: Statutory compliance requirements
+  current_as_of: 2026-10-09
+links:
+  - target: rc-3313-473.yml
+    relationship: cross-references
+    claim_tag: verified
+    source: orc-3326-11
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

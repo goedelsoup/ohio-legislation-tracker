@@ -1,0 +1,23 @@
+class: code-change
+label: SB 113 (136th) As Introduced enacts RC 3313.475 (proposed)
+description: |
+  The first form of the district DEI-prohibition policy ([verified] —
+  [As Introduced](../../catalog/lis-136-sb113-00-in.md)):
+  - Within ninety days, each city, local, exempted village and joint vocational district board
+    must adopt and enforce a policy barring DEI orientation or training, existing and new DEI
+    offices, DEI in job descriptions, consultants promoting admissions, hiring or promotion on
+    the basis of protected traits, and renamed substitutes ((A)(1)–(6)).
+  - (B) sets up a complaint process for students, parents and employees, with an
+    investigation and a hearing.
+  The same version amended 3314.03, 3326.11 and 3328.24 to reach community, STEM and
+  college-preparatory boarding schools. Those amendments are not recorded as code-changes for
+  this version; see [the version](../bill-version/sb-113-as-introduced.yml).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-as-introduced.yml
+    relationship: made-by
+  - target: ../code-section/rc-3313-475.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

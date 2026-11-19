@@ -1,0 +1,59 @@
+class: impact
+label: Ohio school districts, community schools and STEM schools would end DEI training and offices under SB 113
+description: |
+  If SB 113 is enacted as the Senate passed it, every city, local, exempted village and joint
+  vocational district would have ninety days to adopt a policy ending DEI orientation and
+  training, closing DEI offices and departments, and removing DEI from job descriptions
+  ([verified] that the text requires this —
+  [3313.475](../code-change/sb-113-passed-senate-enacts-3313-475.yml);
+  [As Passed](../../catalog/lis-136-sb113-02-ps.md)). The anti-renaming clause bars moving the
+  same work under another title [verified]. Community and STEM schools would be bound through
+  their compliance lists [verified]. Chartered nonpublic schools and college-preparatory
+  boarding schools would not be [inference].
+
+  **Who bears it.** Staff in DEI-designated positions, and the students and families those
+  offices and trainings serve, would lose them [inference]. Districts would also take on
+  writing the policy and running a complaint-and-hearing process [inference]. Proponents frame
+  the change as equal treatment; that framing is the sponsor's, recorded on
+  [the bill](../bill/sb-113-136th.yml). For the users of the closed offices the effect is a
+  burden [inference].
+
+  **The model, and where it breaks.** The policy list copies SB 1's for universities,
+  and under SB 1 universities closed
+  [24 identity centers and offices](sb-1-dei-offices-closed.yml) within weeks [verified]. That
+  K-12 compliance would follow the same path is [inference]. The bill differs from SB 1 in
+  two ways that could weaken it [inference]:
+  - No state funding depends on compliance.
+  - No private action is available. A complaint goes only to the board that wrote the policy.
+
+  **What the floor amendment protects.** (C) keeps special-education services, English-learner
+  services and other federally required services outside the policy [verified]. So
+  federally mandated programs that a district might otherwise call equity work stay open
+  [inference].
+
+  Unknowns, each [open]:
+  - How many Ohio districts, community schools and STEM schools have DEI offices,
+    DEI-designated positions or DEI training today, and so what the bill would close.
+    Nothing in the corpus counts them.
+  - What "diversity, equity, and inclusion" covers. The section does not define it, and the
+    Director's complaint standards would shape it.
+  - Whether the House passes the bill before the 136th General Assembly ends on
+    December 31, 2026. Until it does, nothing here takes effect.
+properties:
+  affected: staff in DEI-designated roles at Ohio's public school districts, community schools and STEM schools, and the students those offices and trainings serve
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-passed-senate-enacts-3313-475.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-passed-senate-amends-3314-03.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-passed-senate-amends-3326-11.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

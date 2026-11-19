@@ -4,8 +4,8 @@ description: |
   House Bill 687 of the 136th General Assembly, "Regards staffing in athletic facilities with
   AED, CPR training". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 1 cosponsor, and a stage computed by
-  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 2 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: HB 687
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: "Regards staffing in athletic facilities with AED, CPR training"
   introduced: 2026-02-10
-  stage: in-committee
-  stage_as_of: 2026-11-17
+  stage: reported
+  stage_as_of: 2026-11-19
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -24,6 +24,10 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/haraz-ghanbari.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terrence-upchurch.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

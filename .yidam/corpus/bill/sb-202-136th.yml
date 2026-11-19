@@ -4,8 +4,8 @@ description: |
   Senate Bill 202 of the 136th General Assembly, "Enact the Chief Steven DiSario Act".
   Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 16 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-17. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 17 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 202
@@ -15,11 +15,15 @@ properties:
   short_title: Enact the Chief Steven DiSario Act
   introduced: 2025-05-14
   stage: in-second-chamber
-  stage_as_of: 2026-11-17
+  stage_as_of: 2026-11-19
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
   - target: ../legislator/tim-schaffer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jennifer-gross.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

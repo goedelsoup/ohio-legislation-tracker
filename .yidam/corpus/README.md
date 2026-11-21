@@ -1636,7 +1636,7 @@ Sorted by: kind, then alphabetically.
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 5i / 1o | 3v / 0i / 0o | 66 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 7 | 21v / 12i / 3o | 6v / 0i / 0o | 185 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 207 |
 | [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 6v / 3i / 1o | 2v / 1i / 0o | 64 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
 | [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |

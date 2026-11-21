@@ -14,6 +14,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-21
     from: 0
+    readings:
+      - sha256: daab445ccb1f0207d3b97872bc6a210f5306428979751f9afdb4ba2a97a4d53c
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 Draft. Not yet read.

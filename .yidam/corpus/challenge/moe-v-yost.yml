@@ -68,6 +68,17 @@ description: |
     same day by the American Academy of Pediatrics and others
     ([inference] — [State Court Report tracker](../../catalog/statecourtreport-moe-v-yost-tracker.md),
     a secondary index of filings).
+  - **January 13, 2026:** the families filed Wyoming v. Johnson, 2026 WY 1, as supplemental
+    authority. It reads Wyoming's health-care-freedom amendment by its plain words, though
+    it was adopted against the Affordable Care Act
+    ([verified] — [notice](../../catalog/scoohio-2025-0472-2026-01-13-appellees-supplemental-authority.md)).
+  - **March 10 and 17, 2026:** the State withdrew a federal district-court citation it had
+    made in error. It then filed E.N. v. Kehoe, 726 S.W.3d 679 (Mo. 2026), which upheld
+    Missouri's like law against a substantive-due-process challenge
+    ([verified] — [withdrawal](../../catalog/scoohio-2025-0472-2026-03-10-appellants-withdrawn-authority.md),
+    [notice](../../catalog/scoohio-2025-0472-2026-03-17-appellants-supplemental-authority.md)).
+    Each side's last authority answers one of the Tenth District's two holdings: Wyoming
+    the HCFA, Missouri due course of law [inference].
   - **March 24, 2026:** oral argument
     ([verified] — scheduled per the [Court News Ohio preview](../../catalog/courtnewsohio-2026-0324-moe-v-yost-preview.md);
     held per [The Buckeye Flame](../../catalog/buckeyeflame-2026-03-30-moe-v-yost-argument.md)).
@@ -77,19 +88,20 @@ description: |
   An earlier draft of this node said the court accepted and stayed the case together in
   April 2025. The stay was April 29 and the acceptance July 22, three months later.
 
-  As of 2026-11-04 no merits decision is found. The State Court Report tracker lists the
-  case as "Pending" ([verified] — [tracker](../../catalog/statecourtreport-moe-v-yost-tracker.md)),
-  but a tracker can lag the court, and the court's public docket renders by script and
-  could not be read. The latest dated report is from June 30, 2026: the ban "remains in place
-  as an appeal is currently being held in the Ohio Supreme Court" ([verified] —
-  [The Buckeye Flame](../../catalog/buckeyeflame-2026-06-30-scotus-trans-sports-reaction.md)).
-  On 2026-11-09 the ACLU's own case page still read "Status: Ongoing", last updated
-  July 15, 2026, and reported no decision ([verified] —
-  [ACLU case page](../../catalog/aclu-moe-v-yost-case-page.md)). A web search the same
-  day found no report of a ruling. Counsel's page can lag too, and the docket is still
-  unread. So whether the court has ruled is still [open], though a ruling more than seven
-  months after argument would very likely have been reported [inference]. The stay keeps RC
-  3129.02(A)(2) enforceable meanwhile.
+  **As of 2026-11-21 the court has not ruled.** The public docket, read that day, shows
+  "Case is Open". None of the twelve entries on its Decisions tab disposes of the case, and
+  the last is a February 9, 2026 order on amicus counsel. Since argument the only filings
+  are three amicus counsel notices, the latest October 28, 2026 ([verified] —
+  [docket](../../catalog/scoohio-docket-2025-0472.md)). The case has waited eight months
+  since argument. The stay keeps RC 3129.02(A)(2) enforceable meanwhile. Earlier drafts
+  left the question open, because only trackers and counsel's pages had been read: the
+  State Court Report tracker
+  ([tracker](../../catalog/statecourtreport-moe-v-yost-tracker.md)), The Buckeye Flame on
+  June 30, 2026 ([report](../../catalog/buckeyeflame-2026-06-30-scotus-trans-sports-reaction.md))
+  and the ACLU page on November 9 ([ACLU case page](../../catalog/aclu-moe-v-yost-case-page.md)).
+  Each said the same, and the docket confirms them. When the court will rule is not
+  something the docket shows. The question to ask now is whether it rules before January
+  2027 (below).
 
   **The election could change both the court and the lawyer.** On November 3, 2026 two
   seats were on the ballot ([verified] — [WYSO](../../catalog/wyso-2026-11-04-kulewicz-wins-ag.md)):
@@ -137,14 +149,20 @@ description: |
   analogy has two limits:
   - Mirabelli protected a right to be informed and to take part in decisions, not a right to
     obtain a treatment the State has barred [inference].
-  - It came after the March 2026 argument here. Whether either side has drawn it to the
-    court's attention is [open].
+  - It came three weeks before the March 2026 argument here. Neither side has filed it as
+    authority. The families' only notice predates it. The State's notice of March 17,
+    fifteen days after Mirabelli, cites a Missouri case instead. Nothing has been filed
+    since ([verified] — [docket](../../catalog/scoohio-docket-2025-0472.md),
+    [notice](../../catalog/scoohio-2025-0472-2026-03-17-appellants-supplemental-authority.md)).
+    Counsel may still have raised it at argument, which this corpus has not watched. If they
+    did not, the court would meet it only on its own reading [inference].
 
   Attorney General Yost resigned, and Andy Wilson took office on June 8, 2026 ([verified] —
   [AG release, June 8, 2026](../../catalog/ohioag-2026-06-wilson-begins-tenure.md)). The suit
-  names Yost as Attorney General. If that is in his official capacity, his successor is
-  substituted automatically under the rules for public officers [inference]. The court's
-  docket has not been read to confirm any change of caption [open].
+  names Yost as Attorney General. The court's docket now captions the case "Dave Yost
+  [D. Andrew Wilson]", so Wilson is substituted as the defending officer ([verified] —
+  [docket](../../catalog/scoohio-docket-2025-0472.md)). An earlier draft inferred the
+  substitution and could not confirm it.
 
   The suit contests the
   enactment of RC 3129.02 specifically, so it carries a `contests` edge to that
@@ -173,6 +191,10 @@ links:
     relationship: defended-by
     claim_tag: verified
     source: moe-v-yost-2025-ohio-914
+  - target: ../official/andy-wilson.yml
+    relationship: defended-by
+    claim_tag: verified
+    source: scoohio-docket-2025-0472
   - target: ../organization/state-medical-board-of-ohio.yml
     relationship: defended-by
     claim_tag: verified

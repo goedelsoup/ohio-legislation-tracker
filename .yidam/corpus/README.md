@@ -231,7 +231,7 @@ Sorted by: kind, then alphabetically.
 | [hb-246-136th.yml](bill/hb-246-136th.yml) | bill | HB 246 (136th GA) — Require certain construction industry employers to use E-verify | 73 | — | 71v / 0i / 0o | 307 |
 | [hb-247-136th.yml](bill/hb-247-136th.yml) | bill | HB 247 (136th GA) — Revise dog law, including dangerous and vicious dogs | 98 | — | 96v / 0i / 0o | 407 |
 | [hb-248-136th.yml](bill/hb-248-136th.yml) | bill | HB 248 (136th GA) — Revise the Auditor of State law | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 12v / 5i / 1o | 2v / 0i / 0o | 90 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 15v / 6i / 2o | 2v / 0i / 0o | 104 |
 | [hb-25-136th.yml](bill/hb-25-136th.yml) | bill | HB 25 (136th GA) — Establish the Foster-to-College Scholarship Program | 65 | — | 63v / 0i / 0o | 275 |
 | [hb-250-136th.yml](bill/hb-250-136th.yml) | bill | HB 250 (136th GA) — Enact the Ohio Anti-Corruption Act | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 143 |
@@ -602,7 +602,7 @@ Sorted by: kind, then alphabetically.
 | [hb-580-136th.yml](bill/hb-580-136th.yml) | bill | HB 580 (136th GA) — Designate PFC Francis Guillozet Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-581-136th.yml](bill/hb-581-136th.yml) | bill | HB 581 (136th GA) — Regards specified Medicaid disability, Ohio WorkAbility Programs | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-582-136th.yml](bill/hb-582-136th.yml) | bill | HB 582 (136th GA) — Regards embalmers, funeral directors, and crematories | 25 | — | 23v / 0i / 0o | 115 |
-| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 9v / 1i / 1o | 4v / 0i / 0o | 72 |
+| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 9v / 1i / 1o | 4v / 0i / 0o | 73 |
 | [hb-584-136th.yml](bill/hb-584-136th.yml) | bill | HB 584 (136th GA) — Regards athletic scholarship limits for foreign students | 6 | — | 4v / 0i / 0o | 39 |
 | [hb-585-136th.yml](bill/hb-585-136th.yml) | bill | HB 585 (136th GA) — Regards DoDD authority re: community capital assistance funds | 31 | — | 29v / 0i / 0o | 139 |
 | [hb-586-136th.yml](bill/hb-586-136th.yml) | bill | HB 586 (136th GA) — Prohibit mailing out unsolicited absentee ballot request forms | 4 | — | 2v / 0i / 0o | 31 |
@@ -1635,10 +1635,10 @@ Sorted by: kind, then alphabetically.
 | [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 26 |
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
-| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 5i / 1o | 3v / 0i / 0o | 66 |
+| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 5i / 1o | 3v / 0i / 0o | 68 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 207 |
-| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026) | 4 | 6v / 3i / 1o | 2v / 1i / 0o | 64 |
-| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 40 |
+| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 7v / 3i / 1o | 3v / 1i / 0o | 73 |
+| [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 42 |
 | [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [hb-136-introduced-amends-4112-05.yml](code-change/hb-136-introduced-amends-4112-05.yml) | code-change | HB 136 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |
 | [hb-172-introduced-amends-3129-03.yml](code-change/hb-172-introduced-amends-3129-03.yml) | code-change | HB 172 As Introduced amends RC 3129.03 (proposed) | 3 | 1v / 2i / 0o | — | 20 |
@@ -2118,7 +2118,8 @@ Sorted by: kind, then alphabetically.
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 26 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 0v / 2i / 0o | 27 |
 | [supreme-court-of-ohio.yml](organization/supreme-court-of-ohio.yml) | organization | Supreme Court of Ohio | 1 | 2v / 0i / 0o | — | 14 |
-| [us-district-court-southern-district-of-ohio.yml](organization/us-district-court-southern-district-of-ohio.yml) | organization | U.S. District Court for the Southern District of Ohio | 1 | 1v / 1i / 0o | — | 13 |
+| [us-court-of-appeals-sixth-circuit.yml](organization/us-court-of-appeals-sixth-circuit.yml) | organization | U.S. Court of Appeals for the Sixth Circuit | 1 | 1v / 0i / 0o | — | 12 |
+| [us-district-court-southern-district-of-ohio.yml](organization/us-district-court-southern-district-of-ohio.yml) | organization | U.S. District Court for the Southern District of Ohio | 1 | 2v / 0i / 0o | — | 15 |
 <!-- /REGEN -->
 
 ## Semantic index status

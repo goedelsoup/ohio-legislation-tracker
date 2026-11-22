@@ -1,0 +1,12 @@
+class: organization
+label: U.S. Court of Appeals for the Sixth Circuit
+description: |
+  The federal appeals court for Ohio, Michigan, Kentucky and Tennessee. Appeals from the
+  [Southern District of Ohio](us-district-court-southern-district-of-ohio.yml) go to it.
+  [Rice v. Schell](../challenge/rice-v-schell.yml) is pending there as No. 26-3621
+  ([verified] — [pending-cases report, Nov. 20, 2026](../../catalog/ca6-pending-ohs-2026-11-20.md)).
+properties:
+  org_type: court
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

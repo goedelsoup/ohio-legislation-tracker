@@ -1,5 +1,5 @@
 class: challenge
-label: Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026)
+label: Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal)
 description: |
   The first lawsuit over SB 1 found by this corpus. It contests an institution's
   implementation of SB 1, not the statute on its face.
@@ -10,7 +10,7 @@ description: |
     protected speech and removed service work that had counted toward his faculty duties.
     Miami answered that it had made institutional decisions about what programs to keep
     ([verified] — [Duke tracker](../../catalog/duke-campus-speech-rice-v-schell.md)).
-  - **The parties.** The case is *Darryl B. Rice v. Mary Schell, et al.*, No. 1:26-cv-155.
+  - **The parties.** The case is *Darryl B. Rice v. Mary Schell, et al.*, No. 1:26-cv-155 in the district court.
     Rice, pro se, sued the members of Miami's Board of Trustees in their official
     capacities, and Mary Schell is the first-named of them ([verified] —
     [the order, ECF 46](../../catalog/courtlistener-rice-v-schell-doc-46.md)).
@@ -36,17 +36,22 @@ description: |
   says the law was "upheld", but the order's grounds do not support that reading
   [inference]. Because the dismissal was without prejudice, Rice could refile.
 
-  **Was there an appeal?** Under the federal rules, the time to appeal ran 30 days from
-  judgment, to about August 1, 2026 [inference]. Searches on 2026-11-09 found no report of a
-  Sixth Circuit appeal. That is not proof of absence, and the docket itself was not read, so
-  whether Rice appealed is still [open].
+  **The appeal** (as of November 22, 2026). Rice appealed. The Sixth Circuit's own
+  pending-cases report for the Southern District of Ohio, dated November 20, 2026, lists
+  No. 26-3621, *Darryl Rice v. Mary Schell, et al.*, under Judge McFarland, with status
+  `awsub`, "awaiting submission to a panel" ([verified] —
+  [the report](../../catalog/ca6-pending-ohs-2026-11-20.md)). So the case is pending in the
+  [Sixth Circuit](../organization/us-court-of-appeals-sixth-circuit.yml), and the case is
+  not over. The report lists `awsub` after `bbr`, being briefed, which suggests
+  briefing is complete [inference]. The report gives no dates. When the notice of appeal was
+  filed, whether it was timely, and what Rice argues are [open]. The searches of 2026-11-09
+  found no report of an appeal. That gap was in the reporting, not in the record.
 properties:
   challenge_type: litigation
   filed: 2026-02-12
-  forum: U.S. District Court for the Southern District of Ohio
-  case_number: 1:26-cv-155
-  decided: 2026-07-02
-  outcome: failed
+  forum: U.S. Court of Appeals for the Sixth Circuit
+  case_number: 26-3621
+  outcome: pending
 links:
   - target: ../bill/sb-1-136th.yml
     relationship: contests
@@ -60,5 +65,9 @@ links:
     relationship: heard-in
     claim_tag: verified
     source: courtlistener-rice-v-schell-doc-46
+  - target: ../organization/us-court-of-appeals-sixth-circuit.yml
+    relationship: heard-in
+    claim_tag: verified
+    source: ca6-pending-ohs-2026-11-20
   - target: ../challenge.ont.yml
     relationship: instance-of

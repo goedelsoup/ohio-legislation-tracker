@@ -35,7 +35,7 @@ description: |
   ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)), which is 60 of
   the House's 99 [inference]. The House passed the bill with 63 [verified].
 
-  **The lame duck** (as of November 16, 2026):
+  **The lame duck** (as of November 22, 2026):
   - **Senate hearings are now scheduled.** On November 9, LIS recorded no Senate committee
     meeting on the bill. By November 16 it listed two Senate Judiciary meetings chaired by
     Gavarone: a 1st hearing on November 17 and a 2nd on November 18 ([verified] —
@@ -44,10 +44,24 @@ description: |
     [Nov. 18 record](../../catalog/lis-136-hb249-meeting-s-judiciary-2026-11-18.md)).
     They are the bill's first Senate hearings, seven months after referral. Holding two on
     consecutive days, in the second week of the lame duck, fits an effort to report the bill
-    before December 31 [inference]. On November 19 the meetings list and both records were
-    re-fetched byte for byte unchanged: they still list the meetings and say nothing of what
-    happened at them. Whether the hearings were held, and what they heard, is not
-    established.
+    before December 31 [inference]. On November 19 and again on November 22 the meetings
+    list and both records were re-fetched byte for byte unchanged. They list the meetings and
+    say nothing of what happened at them.
+  - **Both hearings were held.** The Buckeye Flame reports the bill "received two hearings
+    this week" ([verified] that it so reports —
+    [Buckeye Flame, Nov. 18](../../catalog/buckeyeflame-2026-11-18-drag-ban-senate-hearings.md)).
+    The piece gives no dates, so taking them as the November 17 and 18 meetings rests on LIS
+    [inference]. King gave sponsor testimony at the first. Williams again said the bill
+    would keep transgender Ohioans out of gendered locker rooms, citing the Xenia YMCA case.
+    Proponents testified at the second, among them Celina council president Jason King, the
+    sponsor's brother. The piece names no opponent at either ([verified] that it so
+    reports — same).
+  - **Not yet reported.** The LIS actions list ends at the Senate referral of April 15
+    ([verified] for the November 19 bundle —
+    [LIS measure records](../../catalog/lis-136-measure-records.md)). A live read of the
+    actions endpoint on November 22 showed nothing later. Only the bundle is catalogued,
+    so that read is not stored. No substitute bill, committee vote or report is recorded or
+    reported. Whether the committee reports it before December 31 is [open].
   - **The forecast.** The Buckeye Flame expects "Likely movement" and calls HB 249 the only
     LGBTQ-related bill out of committee ([verified] that it so reports —
     [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)).
@@ -72,7 +86,7 @@ properties:
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-17
+  stage_as_of: 2026-11-22
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

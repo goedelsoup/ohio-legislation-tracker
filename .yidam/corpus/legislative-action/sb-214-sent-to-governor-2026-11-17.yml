@@ -1,0 +1,24 @@
+class: legislative-action
+label: SB 214 sent to the Governor, 2026-11-17
+description: |
+  Sent to the Governor seven days after the Senate concurred
+  ([concurrence](sb-214-senate-concurrence-2026-11-10.yml)). LIS gives the enrolled version
+  a to-governor date of 2026-11-17 ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md), read 2026-11-23). The record
+  read on 2026-11-17 had no such field, so LIS added the date later.
+
+  Article II, Section 16 gives the governor ten days, Sundays excepted, to return the bill.
+  If it is not returned, it becomes law without signature unless adjournment prevents its
+  return ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). Counting
+  from November 18 and skipping only Sunday, November 22, the tenth day is Saturday,
+  November 28, 2026 [inference]. That count rests on two assumptions. One is that the
+  presentment day itself is not counted. The other is that Thanksgiving, November 26, is
+  not excepted, since the section excepts only Sundays.
+properties:
+  action_type: sent-to-governor
+  action_date: 2026-11-17
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

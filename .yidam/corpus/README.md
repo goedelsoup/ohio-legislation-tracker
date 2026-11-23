@@ -231,7 +231,7 @@ Sorted by: kind, then alphabetically.
 | [hb-246-136th.yml](bill/hb-246-136th.yml) | bill | HB 246 (136th GA) — Require certain construction industry employers to use E-verify | 73 | — | 71v / 0i / 0o | 307 |
 | [hb-247-136th.yml](bill/hb-247-136th.yml) | bill | HB 247 (136th GA) — Revise dog law, including dangerous and vicious dogs | 98 | — | 96v / 0i / 0o | 407 |
 | [hb-248-136th.yml](bill/hb-248-136th.yml) | bill | HB 248 (136th GA) — Revise the Auditor of State law | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 15v / 6i / 2o | 2v / 0i / 0o | 104 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 15v / 6i / 2o | 2v / 0i / 0o | 105 |
 | [hb-25-136th.yml](bill/hb-25-136th.yml) | bill | HB 25 (136th GA) — Establish the Foster-to-College Scholarship Program | 65 | — | 63v / 0i / 0o | 275 |
 | [hb-250-136th.yml](bill/hb-250-136th.yml) | bill | HB 250 (136th GA) — Enact the Ohio Anti-Corruption Act | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 143 |
@@ -493,7 +493,7 @@ Sorted by: kind, then alphabetically.
 | [hb-482-136th.yml](bill/hb-482-136th.yml) | bill | HB 482 (136th GA) — Designate Bill Powell Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-483-136th.yml](bill/hb-483-136th.yml) | bill | HB 483 (136th GA) — Allow partial property tax deferral for eligible homeowners | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-484-136th.yml](bill/hb-484-136th.yml) | bill | HB 484 (136th GA) — Create Workforce Investment Now (WIN) Child Care pilot program | 14 | — | 12v / 0i / 0o | 71 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 9v / 7i / 2o | 1v / 0i / 0o | 92 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 9v / 7i / 2o | 1v / 0i / 0o | 95 |
 | [hb-486-136th.yml](bill/hb-486-136th.yml) | bill | HB 486 (136th GA) — Enact the Charlie Kirk American Heritage Act | 38 | — | 36v / 0i / 0o | 167 |
 | [hb-487-136th.yml](bill/hb-487-136th.yml) | bill | HB 487 (136th GA) — Create a repeat drug offender specification | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-488-136th.yml](bill/hb-488-136th.yml) | bill | HB 488 (136th GA) — Require amusement parks provide real-time ride operation status | 5 | — | 3v / 0i / 0o | 35 |
@@ -1094,7 +1094,7 @@ Sorted by: kind, then alphabetically.
 | [sb-110-136th.yml](bill/sb-110-136th.yml) | bill | SB 110 (136th GA) — Modify tax credits under the rural business growth program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 24 | — | 22v / 0i / 0o | 111 |
 | [sb-112-136th.yml](bill/sb-112-136th.yml) | bill | SB 112 (136th GA) — Establish appointment procedures for constitutional convention | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 9v / 3i / 1o | 2v / 0i / 0o | 86 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 10v / 3i / 1o | 2v / 0i / 0o | 89 |
 | [sb-114-136th.yml](bill/sb-114-136th.yml) | bill | SB 114 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 100 | — | 98v / 0i / 0o | 415 |
 | [sb-115-136th.yml](bill/sb-115-136th.yml) | bill | SB 115 (136th GA) — Revise the Securities Law | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-116-136th.yml](bill/sb-116-136th.yml) | bill | SB 116 (136th GA) — Reduce tangible personal property tax for pipe-line companies | 3 | — | 1v / 0i / 0o | 27 |
@@ -1206,7 +1206,7 @@ Sorted by: kind, then alphabetically.
 | [sb-211-136th.yml](bill/sb-211-136th.yml) | bill | SB 211 (136th GA) — Designate Love Makes a Family Week | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-212-136th.yml](bill/sb-212-136th.yml) | bill | SB 212 (136th GA) — Create Play Golf Ohio license plate | 16 | — | 14v / 0i / 0o | 79 |
 | [sb-213-136th.yml](bill/sb-213-136th.yml) | bill | SB 213 (136th GA) — License traffic law photo-monitoring device companies; levy a tax | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 6v / 4i / 1o | 18v / 0i / 0o | 136 |
+| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 8v / 5i / 1o | 18v / 0i / 0o | 148 |
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
@@ -1958,6 +1958,7 @@ Sorted by: kind, then alphabetically.
 | [sb-214-senate-concurrence-2026-11-10.yml](legislative-action/sb-214-senate-concurrence-2026-11-10.yml) | legislative-action | SB 214 Senate concurrence in House amendments, 2026-11-10 | 11 | 1v / 2i / 0o | 8v / 0i / 0o | 54 |
 | [sb-214-senate-passage-2026-03-25.yml](legislative-action/sb-214-senate-passage-2026-03-25.yml) | legislative-action | SB 214 passed by the Senate, 2026-03-25 | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 54 |
 | [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
+| [sb-214-sent-to-governor-2026-11-17.yml](legislative-action/sb-214-sent-to-governor-2026-11-17.yml) | legislative-action | SB 214 sent to the Governor, 2026-11-17 | 2 | 2v / 1i / 0o | — | 24 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |

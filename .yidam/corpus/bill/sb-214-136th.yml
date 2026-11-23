@@ -42,10 +42,22 @@ description: |
   - Passed the House 69–27 the same evening.
   - The Senate concurred 21–9 the same night.
 
-  No governor's action is recorded as of 2026-11-19: the actions list re-fetched that day
-  was byte for byte the one read on 2026-11-17 ([verified] —
-  [actions](../../catalog/lis-136-sb214-actions.md)). Whether it has been presented, and so
-  when the ten-day window closes, is [open].
+  - [Sent to the Governor](../legislative-action/sb-214-sent-to-governor-2026-11-17.yml)
+    on 2026-11-17 ([verified] — [LIS record](../../catalog/lis-136-sb214-api-record.md),
+    read 2026-11-23).
+
+  The actions list does not carry the presentment. As read on 2026-11-23 it still ends at
+  concurrence ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The date
+  is on the enrolled version in the LIS record, added after the 2026-11-17 read.
+
+  The governor's ten days, Sundays excepted, end on Saturday, November 28, 2026
+  [inference] (the count is on the
+  [presentment action](../legislative-action/sb-214-sent-to-governor-2026-11-17.yml)).
+  Unless it is returned by then, it becomes law without signature
+  ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). As of 2026-11-23,
+  LIS records no signature, veto or effective date. LIS posted the presentment date late,
+  so it may be late with a signature too. Whether Governor DeWine signs it, vetoes it, or
+  lets it become law without signature is [open].
 properties:
   number: SB 214
   lis_path: /api/v2/general_assembly_136/legislation/sb214/
@@ -53,8 +65,8 @@ properties:
   originating_chamber: senate
   short_title: Remove firearm mufflers, suppressors as dangerous ordnance
   introduced: 2025-06-03
-  stage: passed-both-chambers
-  stage_as_of: 2026-11-17
+  stage: sent-to-governor
+  stage_as_of: 2026-11-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

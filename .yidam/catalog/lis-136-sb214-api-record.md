@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-17
     from: 0
+  - sha256: bd0f3542aebfd9eec9b6259e74fe70ddb84ca5461e0864d600bce043a3f5b261
+    bytes: 47328
+    media_type: application/json
+    retrieved: 2026-11-23
+    from: 0
 ---
 
 The LIS API record for S.B. 214 (136th GA), read 2026-11-17.

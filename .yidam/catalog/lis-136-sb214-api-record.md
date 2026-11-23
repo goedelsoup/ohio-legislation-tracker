@@ -1,6 +1,6 @@
 ---
 name: "LIS API record, S.B. 214 (136th GA)"
-description: "The LIS JSON record for SB 214 (136th GA), read 2026-11-17: six versions from As Introduced to As Enrolled, sponsor Kyle Koehler (SD10, R), 70 cosponsors; the enrolled long title amends RC 1533.04, 2923.11, 2923.12 and 2923.17."
+description: "The LIS JSON record for SB 214 (136th GA), read 2026-11-17 and again 2026-11-23: six versions from As Introduced to As Enrolled, sponsor Kyle Koehler (SD10, R), 70 cosponsors; the enrolled long title amends RC 1533.04, 2923.11, 2923.12 and 2923.17. The 2026-11-23 read gives the enrolled version a to-governor date of 2026-11-17 and no signature."
 type: dataset
 retrieved: 2026-11-17
 ttl_days: 30
@@ -20,7 +20,7 @@ artifacts:
     from: 0
 ---
 
-The LIS API record for S.B. 214 (136th GA), read 2026-11-17.
+The LIS API record for S.B. 214 (136th GA), read 2026-11-17 and re-read 2026-11-23.
 
 ## What it establishes
 
@@ -43,10 +43,18 @@ The LIS API record for S.B. 214 (136th GA), read 2026-11-17.
   "suppressors". The House committee's substitute made the sawed-off change.
 - **Subjects:** Crimes, Corrections, and Law Enforcement (Crime and Punishment; Firearms) and
   Environment and Natural Resources (Hunting and Fishing).
+- **Sent to the governor 2026-11-17 (the 2026-11-23 read).** The As Enrolled version carries
+  `to_governor_date: 2026-11-17`. `governor_signed_date` and `effective_date` are both null.
+  Compared field by field with the 2026-11-17 read, only two things changed on that version:
+  `to_governor_date` went from absent to 2026-11-17, and `revno` went from 1372795 to
+  1385814. LIS wrote the date after the first read, and it names the day of that read.
 
 ## What it does not establish
 
-- **Governor's action.** The record has no signature, veto or effective date.
+- **Governor's action.** Neither read has a signature, veto or effective date. A null
+  `governor_signed_date` on 2026-11-23 shows only that LIS had recorded no signature by then.
+  It does not show that none was made: the presentment date itself reached LIS days late.
+- **How presentment was made.** The record gives a date and nothing else.
 
 ## Currency
 

@@ -44,8 +44,9 @@ description: |
     [Nov. 18 record](../../catalog/lis-136-hb249-meeting-s-judiciary-2026-11-18.md)).
     They are the bill's first Senate hearings, seven months after referral. Holding two on
     consecutive days, in the second week of the lame duck, fits an effort to report the bill
-    before December 31 [inference]. On November 19 and again on November 22 the meetings
-    list and both records were re-fetched byte for byte unchanged. They list the meetings and
+    before December 31 [inference]. On November 19, November 22 and November 23 the meetings
+    list was re-fetched byte for byte unchanged, and both records were too on the first two
+    of those days. No third Senate hearing is listed. They list the meetings and
     say nothing of what happened at them.
   - **Both hearings were held.** The Buckeye Flame reports the bill "received two hearings
     this week" ([verified] that it so reports —
@@ -59,8 +60,8 @@ description: |
   - **Not yet reported.** The LIS actions list ends at the Senate referral of April 15
     ([verified] for the November 19 bundle —
     [LIS measure records](../../catalog/lis-136-measure-records.md)). A live read of the
-    actions endpoint on November 22 showed nothing later. Only the bundle is catalogued,
-    so that read is not stored. No substitute bill, committee vote or report is recorded or
+    actions endpoint on November 22 and again on November 23 showed nothing later. Only the
+    bundle is catalogued, so those reads are not stored. No substitute bill, committee vote or report is recorded or
     reported. Whether the committee reports it before December 31 is [open].
   - **The forecast.** The Buckeye Flame expects "Likely movement" and calls HB 249 the only
     LGBTQ-related bill out of committee ([verified] that it so reports —
@@ -86,7 +87,7 @@ properties:
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-22
+  stage_as_of: 2026-11-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

@@ -52,7 +52,10 @@ description: |
     the lame duck: on November 17, 2026 LIS lists a 3rd Senate Education hearing under
     Brenner ([verified] — [Nov. 17 record](../../catalog/lis-136-hb485-meeting-s-education-2026-11-17.md)).
     The record gives no hearing type and does not say a vote is planned. On November 19 the
-    meetings list and the November 17 record were re-fetched byte for byte unchanged. LIS
+    meetings list and the November 17 record were re-fetched byte for byte unchanged, and the
+    meetings list again on November 23, with no later hearing listed. A live read of the
+    actions endpoint on November 23 still ends at the Senate referral of February 11, 2026.
+    That read is not stored. LIS
     still records no Senate report, though the same committee reported
     [SB 113](sb-113-136th.yml), heard at that same meeting, the next day ([verified] —
     [SB 113 actions](../../catalog/lis-136-sb113-actions.md)). Whether the committee reports
@@ -78,7 +81,7 @@ properties:
   short_title: Enact the Baby Olivia Act
   introduced: 2025-09-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-17
+  stage_as_of: 2026-11-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

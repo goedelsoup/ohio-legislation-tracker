@@ -17,6 +17,11 @@ artifacts:
       - sha256: 52c1af5c0e24307c3bf3cd332c2096577159d056b00f222a807ada1c50c8859b
         media_type: text/plain
         by: pdf-extract 0.12.1
+  - sha256: 5571ff235cd1a80e2d8a8bac501172d3c78efde6d6060fa38a8edf5e541cafa7
+    bytes: 118438
+    media_type: application/pdf
+    retrieved: 2026-11-24
+    from: 0
 ---
 
 The court of appeals' own report, a primary source. Fetched 2026-11-22 as a PDF and read

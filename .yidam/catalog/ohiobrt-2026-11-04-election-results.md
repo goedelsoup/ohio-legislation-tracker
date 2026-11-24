@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://www.ohiobrt.com/post/ohio-2026-general-election-results
+artifacts:
+  - sha256: 6d64416db874185271443cd5ccc870da76618cce8fae9e3cada2c84101e67d85
+    bytes: 826984
+    media_type: text/html
+    retrieved: 2026-11-24
+    from: 0
 ---
 
 ## What it establishes

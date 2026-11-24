@@ -13,23 +13,49 @@ description: |
   which would leave Republicans below 60 in the House ([verified] —
   [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)).
 
+  **The House recounts** (as of November 24, 2026):
+  - **The tally.** One unofficial tally put the House at 56 Republicans to 43 Democrats. It
+    named four races inside the automatic-recount margin, Districts 29, 37, 44 and 75, and
+    projected Republicans at 53 to 57 ([verified] that it so reports —
+    [Ohio Business Roundtable](../../catalog/ohiobrt-2026-11-04-election-results.md)).
+    Even the top of that range is three short of 60 [inference].
+  - **HD 75 is settled.** Wood County's recount on November 23 left Rettig (D) ahead of
+    Ghanbari (R), 23,722 to 23,528, a 194-vote margin. That is unchanged from the count the
+    board certified the week before ([verified] —
+    [BG Independent](../../catalog/bgindependent-2026-11-23-hd75-recount.md)). A contest
+    could still be filed within ten days (same). Ghanbari led on election night
+    ([verified] — [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)),
+    so this is a Democratic seat the unofficial tallies may have counted Republican
+    [inference].
+  - **HD 44 goes to a recount.** Lucas and Wood counties certified on November 23, and
+    Ottawa the week before. The margin sends the race to an automatic recount ([verified] —
+    [13abc](../../catalog/13abc-2026-11-23-hd44-recount.md)). Who leads is [open]. The page
+    names Schimmel (R), one of its two URLs says Fournier (D), and Statehouse News called it
+    for Fournier on election night.
+  - **HD 29 and HD 37.** No source read here reports a certified count or a recount for
+    either [open].
+
   **The Senate.** Statehouse News reported that Democrats needed three more Senate seats to
   end the supermajority. They took two: Reynolds lost, and Demetriou lost in a Republican
   district. The third turned on the 13th District [verified]. Republican
   [Gayle Manning](../legislator/gayle-manning.yml) won it 73,773 to 71,639 in unofficial
   returns ([verified] —
   [Sandusky Register](../../catalog/sanduskyregister-2026-11-manning-wins-senate.md)). So
-  Democrats fell one seat short, and Republicans keep at least 20 Senate seats. The House is
-  the only chamber where an override would need Democratic votes [inference].
+  Democrats fell one seat short, and Republicans keep at least 20 Senate seats. An unofficial
+  tally puts the Senate at 22 Republicans to 11 Democrats, down from 24 ([verified] that it so
+  reports — [Ohio Business Roundtable](../../catalog/ohiobrt-2026-11-04-election-results.md)).
+  The House is the only chamber where an override would need Democratic votes [inference].
 
   An automatic recount is unlikely. RC 3515.011 orders one in a district election only when
   the margin is under one-half of one percent of the total vote ([verified] —
   [RC 3515.011](../../catalog/orc-3515-011.md)). The unofficial margin is 2,134 of 145,412,
   or 1.47%, about three times the threshold [verified]. The official canvass would have to
   move it by more than 1,400 votes to trigger a recount [inference]. A requested recount,
-  and the certified count itself, are still [open]; no certified result had been found on
-  2026-11-19. Certification follows the county canvasses, whose deadline no held source
-  gives; the Secretary of State's notice of it refused the fetch [open].
+  and the certified count itself, are still [open]. No certified result had been found on
+  2026-11-19, nor on 2026-11-24: Lorain County still posts only its unofficial summary.
+  Search summaries put the county certification deadline at November 24, under a Secretary
+  of State directive that refused the fetch, so the deadline is still [open]. That several
+  counties certified on November 23 fits a deadline near then [inference].
 
   If those numbers hold:
   - An Acton veto of a party-line bill would stand unless some Democrats vote to override

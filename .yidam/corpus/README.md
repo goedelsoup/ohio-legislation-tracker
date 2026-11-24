@@ -1829,7 +1829,7 @@ Sorted by: kind, then alphabetically.
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
-| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 8v / 5i / 3o | — | 47 |
+| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 13v / 8i / 5o | — | 73 |
 | [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
 | [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 6v / 1i / 1o | 0v / 1i / 0o | 54 |

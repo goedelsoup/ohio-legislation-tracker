@@ -22,6 +22,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-24
     from: 0
+    readings:
+      - sha256: a61bd90c3a2ac8ade0d788aa078539fba16c3450bfe304424ed44276f1a55ebc
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 The court of appeals' own report, a primary source. Fetched 2026-11-22 as a PDF and read

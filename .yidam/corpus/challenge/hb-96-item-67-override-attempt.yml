@@ -8,7 +8,7 @@ description: |
   The `filed` date is the day the House left item 67 pending, its first recorded action on
   the item [inference].
 
-  **How it stands** (as of November 22, 2026):
+  **How it stands** (as of November 24, 2026):
   - **House:** on July 21, 2025 it overrode item 66 only and left item 67 "pending"
     ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
   - **Speaker Huffman** then named the library item as one he was considering, and
@@ -37,11 +37,11 @@ description: |
     and the library override is not on the list ([verified] — same). That one preview is silent is weak evidence, not proof, that no revival is
     planned [inference].
 
-  - **Still nothing on November 22.** HB 96's last LIS action is still the Senate's
+  - **Still nothing on November 24.** HB 96's last LIS action is still the Senate's
     October 1, 2025 override vote ([verified] —
-    [measure records](../../catalog/lis-136-measure-records.md)). A live read of HB 96's
-    actions list on November 22 showed the same last action. That read is not stored, and
-    a search of statehouse reporting that day found no revival.
+    [measure records](../../catalog/lis-136-measure-records.md)). Live reads of HB 96's
+    actions list on November 22 and November 24 showed the same last action. Those reads
+    are not stored. A search of statehouse reporting on each day found no revival.
 
   Whether it is revived before December 31 is [open]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
   override, sits in House Finance ([verified] — see that node). Calling it a successor

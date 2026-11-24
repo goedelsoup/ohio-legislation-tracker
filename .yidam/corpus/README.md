@@ -602,7 +602,7 @@ Sorted by: kind, then alphabetically.
 | [hb-580-136th.yml](bill/hb-580-136th.yml) | bill | HB 580 (136th GA) — Designate PFC Francis Guillozet Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-581-136th.yml](bill/hb-581-136th.yml) | bill | HB 581 (136th GA) — Regards specified Medicaid disability, Ohio WorkAbility Programs | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-582-136th.yml](bill/hb-582-136th.yml) | bill | HB 582 (136th GA) — Regards embalmers, funeral directors, and crematories | 25 | — | 23v / 0i / 0o | 115 |
-| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 9v / 1i / 1o | 4v / 0i / 0o | 73 |
+| [hb-583-136th.yml](bill/hb-583-136th.yml) | bill | HB 583 (136th GA) — online library database filtering | 8 | 9v / 1i / 1o | 4v / 0i / 0o | 75 |
 | [hb-584-136th.yml](bill/hb-584-136th.yml) | bill | HB 584 (136th GA) — Regards athletic scholarship limits for foreign students | 6 | — | 4v / 0i / 0o | 39 |
 | [hb-585-136th.yml](bill/hb-585-136th.yml) | bill | HB 585 (136th GA) — Regards DoDD authority re: community capital assistance funds | 31 | — | 29v / 0i / 0o | 139 |
 | [hb-586-136th.yml](bill/hb-586-136th.yml) | bill | HB 586 (136th GA) — Prohibit mailing out unsolicited absentee ballot request forms | 4 | — | 2v / 0i / 0o | 31 |
@@ -1637,7 +1637,7 @@ Sorted by: kind, then alphabetically.
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 5i / 1o | 3v / 0i / 0o | 68 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 207 |
-| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 7v / 3i / 1o | 3v / 1i / 0o | 73 |
+| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 8v / 3i / 1o | 3v / 1i / 0o | 75 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 42 |
 | [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [hb-136-introduced-amends-4112-05.yml](code-change/hb-136-introduced-amends-4112-05.yml) | code-change | HB 136 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |

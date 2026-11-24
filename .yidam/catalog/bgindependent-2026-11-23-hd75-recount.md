@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://bgindependentmedia.org/rettig-victory-over-ghanbari-for-ohio-house-seat-is-solid-after-automatic-vote-recount/
+artifacts:
+  - sha256: aea8027ace340d57b2186e502910c58902aa181d38b7d391d2a12f084124a02a
+    bytes: 93265
+    media_type: text/html
+    retrieved: 2026-11-24
+    from: 0
 ---
 
 ## What it establishes

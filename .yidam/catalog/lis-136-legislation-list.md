@@ -1,8 +1,8 @@
 ---
 name: "LIS legislation list, 136th General Assembly"
-description: "The LIS API list of every 136th GA measure, read 2026-11-17: 2,659 measures, of which 1,555 are bills and joint resolutions (1,042 HB, 492 SB, 11 HJR, 10 SJR), each with its number, short title, sponsors and latest version label."
+description: "The LIS API list of every 136th GA measure, read 2026-11-26: 2,688 measures, of which 1,558 are bills and joint resolutions (1,043 HB, 494 SB, 11 HJR, 10 SJR), each with its number, short title, sponsors and latest version label."
 type: dataset
-retrieved: 2026-11-17
+retrieved: 2026-11-26
 ttl_days: 7
 location:
   - kind: url
@@ -25,7 +25,7 @@ artifacts:
     from: 0
 ---
 
-The LIS API list endpoint for the 136th General Assembly, read 2026-11-17. It is one JSON
+The LIS API list endpoint for the 136th General Assembly, read 2026-11-26. It is one JSON
 array, not paginated. This is the universe that
 [coverage-scope-2026-11](../decisions/coverage-scope-2026-11.yml) measures complete coverage
 against. The fetcher reads it and keeps the bills and joint resolutions; the
@@ -35,24 +35,25 @@ coverage clock reads. That clock reads the bundle and not this list
 
 ## What it establishes
 
-- **2,659 measures:**
+- **2,688 measures:**
 
   | Type | Count |
   |---|---|
-  | House Bills | 1,042 |
-  | Senate Bills | 492 |
+  | House Bills | 1,043 |
+  | Senate Bills | 494 |
   | House joint resolutions | 11 |
   | Senate joint resolutions | 10 |
   | House concurrent resolutions | 50 |
   | Senate concurrent resolutions | 22 |
-  | House resolutions | 567 |
-  | Senate resolutions | 465 |
+  | House resolutions | 580 |
+  | Senate resolutions | 478 |
 
-  Bills and joint resolutions together number 1,555.
+  Bills and joint resolutions together number 1,558. The first read, on 2026-11-17, counted
+  2,659 measures and 1,555 bills and joint resolutions.
 - **Per measure:** number (`hb1`), display name, chamber, short title, the label of its
   latest version (for example "As Introduced" or "As Enrolled"), sponsors with LIS member
   identifiers and party, and links to its record, meetings and amendments.
-- **Numbering:** Senate Bills run 1 to 492 without a gap. House Bills run to 1043 with one
+- **Numbering:** Senate Bills run 1 to 494 without a gap. House Bills run to 1044 with one
   number absent, HB 886 [verified]. Why it is absent is [open].
 - **Latest versions:** 63 bills and joint resolutions carry "As Enrolled" as their latest
   version label.

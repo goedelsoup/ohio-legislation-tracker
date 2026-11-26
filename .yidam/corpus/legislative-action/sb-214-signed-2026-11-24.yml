@@ -1,0 +1,28 @@
+class: legislative-action
+label: SB 214 signed by the Governor, 2026-11-24
+description: |
+  Governor Mike DeWine signed SB 214 on Tuesday, November 24, 2026, seven days after it was
+  [sent to him](sb-214-sent-to-governor-2026-11-17.yml) and four days inside the ten-day
+  window ([verified] — two independent reports:
+  [Daily Caller](../../catalog/dailycaller-2026-11-24-sb214-signed.md), from firearms-group
+  posts, and [Ashland County Pictures](../../catalog/ashlandcountypictures-2026-11-25-sb214-signed.md),
+  from a Richland County Sheriff's release). Neither is a governor's release, and the
+  governor's news page could not be read on 2026-11-26.
+
+  LIS does not yet carry the signature. The record re-read on 2026-11-26 was byte for byte
+  the 2026-11-23 read, with no signed date and no effective date ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)). LIS posted the presentment late
+  too.
+
+  The sheriff's release says the act takes effect in 90 days. Article II, Section 1c sets
+  that default for a law not passed as an emergency [inference]. Counting from filing with
+  the Secretary of State, which neither report dates, puts it in late February 2027
+  [inference].
+properties:
+  action_type: signed
+  action_date: 2026-11-24
+links:
+  - target: ../bill/sb-214-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

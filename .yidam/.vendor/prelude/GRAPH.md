@@ -75,6 +75,11 @@ this sentence is unsettled — and it says nothing about what the node is. The t
 is unsettled; the `?` says the node **is** the question.
 [why](GRAPH.evidence.md#question-node-versus-open-claim)
 
+**An open claim the record cannot answer says why.** Write
+`[open — unanswerable: superseded]`, with one of three reasons: `not in the public record`,
+`out of scope` or `superseded`. The claim stays open and listed. The questions clock stops
+counting a node once every open claim on it is marked.
+
 ## Edges
 
 An edge is a `links:` entry: a `target:` relative to the node's file, and a
@@ -351,6 +356,7 @@ existed — nothing changes for them.
 | Reads the declared set | What changes |
 |---|---|
 | `node-too-long` | counts every declared prose field; the finding says `lines of prose`, not of `description` |
+| `node-too-many-passages` | measures the text `yidam embed` composes, so a flagged field adds to a node's passage count |
 | `missing-description` | reports a node with prose in **no** declared field. A node carrying a `summary` and no `description` has said something |
 | `yidam embed` | embeds all the prose. A node whose substance is in `summary` was retrievable by its title and by nothing it says |
 
@@ -452,8 +458,22 @@ refuses:
 prose no longer holds. An argument citing that paragraph must answer the refusal
 ([`agent-conduct.md`](guidelines/agent-conduct.md#when-claims-leave-the-repository)).
 
-**Neither field is prose.** A span found only in `refuses:` is the node's declaration, not its
-words.
+**A paragraph ruled not to refuse says so under `not_refusals:`:**
+
+```yaml
+not_refusals:
+  - span: The publisher does not label the motions; the Journal does.
+```
+
+**A ruling is per paragraph.** `refusal-span-drift` fails a span on either list that crosses a
+blank line, and a paragraph holding a span from each.
+
+**Opt in to be asked.** With `refusals: propose: true` in `universal.yml`, `refusal-undeclared`
+names, at Info, each paragraph that reads like a refusal and that neither list rules on.
+[why](GRAPH.evidence.md#refusal-undeclared)
+
+**Neither list is prose.** A span found only in `refuses:` or `not_refusals:` is the node's
+declaration, not its words.
 
 ### Published, not only enforced
 

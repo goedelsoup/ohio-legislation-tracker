@@ -233,8 +233,6 @@ location:
     description: publisher's copy   # required only when there are several locations
   - kind: identifier         # scheme:local-id
     value: doi:10.1167/tvst.8.5.14
-used-by:
-  - ../corpus/concept/confounding.yml
 artifacts:                     # optional; what was actually obtained
   - sha256: 9f2c8e…            # 64 lowercase hex — the content address
     bytes: 4194304
@@ -257,6 +255,10 @@ artifacts:                     # optional; what was actually obtained
 - **`kind: identifier`** takes `scheme:local-id`, such as `pmc:PMC6753881`, and the source pack
   declaring that scheme fetches it. `yidam migrate locations` rewrites an older `kind: doi` or
   `kind: pmc`.
+- **A `file` location with `commit:` is a pinned read of code**: `value` at that commit, a path
+  from the repository's top level, and a directory pins a tree. Write all 40 digits. `repo:`
+  names a `.yidam/tonpa.toml` dependency and is absent for this repository. `symbol:`, such as
+  `game::Defaults::load`, must occur at `commit` by its last segment. `lint` resolves every pin.
 
 - **`obtained: false`** declares a source registered ahead of the extraction that will use it.
   It exempts the entry from `catalog-uncited` — which is the honest reason for a source nothing
@@ -279,16 +281,7 @@ artifacts:                     # optional; what was actually obtained
   lint` says which of the two it used, every time. **Expiry is reported, never enforced**, and it
   does not claim the source changed: it claims nobody has looked.
   [why](directories.evidence.md#ttl-days-days-not-commits)
-- **`used-by`** is optional and hand-maintained, so it can drift; the citations cannot. Both are
-  kept so the disagreement is visible rather than averaged away (`catalog-used-by-drift`).
-  Declaring a list asserts it is current.
-
-  **Omitting the key and writing `used-by: []` are different declarations.** No key at all says
-  nothing about what cites the entry, and nothing checks it — that is the honest state for an
-  entry whose list you do not intend to maintain. An empty sequence says *nothing cites this*,
-  which is a claim, and it is checked like any other: once a node cites the entry, the claim is
-  false and `catalog-used-by-drift` reports it. `catalog-reconcile` repairs an empty list for
-  the same reason it repairs a wrong one, and still leaves an absent key alone.
+- **An entry does not list what cites it**; `yidam catalog-audit` reports that from the citations.
 
 - **`artifacts`** is what makes `obtained: true` *demonstrable*: the flag says a source was
   fetched, and a digest is what makes the claim checkable.
@@ -340,6 +333,17 @@ rather than embedding a full citation.
 `links:` target. Naming the slug in a sentence is not one, and the checks agree with that.
 [why](directories.evidence.md#a-citation-is-a-link)
 
+**A table the corpus draws on is declared by a `dataset` entry.** The entry's one `file`
+location names a tracked `.tsv` or `.csv`. Its `columns:` list each column's `name` and `type`
+(`string`, `number`, `date` or `ref`), with `required`, `unit` and `values` as a list property's
+`fields:` take them. Its `key:` names the columns a row is cited by, as
+`sos-receipts.md#row=OH-2025-88412,3`. `table-declaration-invalid` reports a declaration that
+cannot be held to, `table-shape` a file that departs from it, and `table-ref-unresolved` a `ref`
+cell naming no node. `yidam run` refuses a step that reads or writes such a file, and the kit's
+`table()` reads one with the declared types. Records alike enough to template are rows of one
+table, not a node each. A figure computed over a table reaches prose as a signal a calculator
+wrote.
+
 ---
 
 ## `.yidam/corpus/`
@@ -370,6 +374,12 @@ from here* or *does this corpus cover that*. See [Reading the corpus](reading-th
   question about its class — a statutory obligation quoting the text it arises from is not the
   length of a person — so the class is where the number lives, if a corpus wants one.
   [why](directories.evidence.md#max-lines-measures-prose)
+- An artifact about an entity is a node of its own. A plan, a brief or a decision log goes in a
+  class of its own and links to the entity it concerns. The entity node states what is true of
+  it, and the artifact node states what was done about it. An account that has grown to argue
+  several claims is several claim nodes, each linked from the one that cites it. Either kind of
+  growth makes the outlier `node-too-many-passages` reports, at every class, whatever its
+  `max_lines:`.
 - A class may name the type that implements it, with `implemented_by:` in its `.ont.yml`.
   `unimplemented-class` then **gates** when the tree defines no `struct` or `enum` of that
   name: the class stated a fact about `crates/`, and a missing type contradicts it rather than
@@ -742,6 +752,10 @@ and `$YIDAM_INPUT_COMMIT` — and, when its `reads` admit any corpus node, a fif
 names a file holding the corpus as `yidam` itself parsed it. Node classes, labels and properties,
 and every link with its target already resolved to a repository-relative path.
 
+`$YIDAM_INPUT_COMMIT` is for a step that reads history or names what it measured. Do not write it
+into an output: the receipt already records it, and an output that carries it is new at every run,
+so a re-run can never show that the answer held.
+
 **A step that is handed bytes parses them, and a second parser is a second answer.** The reason
 this is in the contract rather than left to each calculator is that the alternative is not
 hypothetical: `travel-tier` used to carry a regex over node YAML and an awk re-implementation of
@@ -872,6 +886,22 @@ is not a signal about the node as it stands.
 calculators both emitting `tier` is one name meaning two things, and a reader that picked a
 winner would make the other silently absent. `yidam doctor` reports the collision and names both
 files. [why](directories.evidence.md#computed-signal-names-are-repository-wide)
+
+**Prose that quotes a signal holds it in a block, not a copy.** A copied figure still reads as
+current after a recompute moves it. In a node file the block names a signal from that node's own
+row. Anywhere else it names the node first:
+
+```yaml
+description: |
+  Travels as <!-- REGEN: yidam signal travels_as -->open<!-- /REGEN --> below the impoundment.
+```
+
+`yidam run` refreshes every block in its `compute:` commit, and `yidam regen --check` reports a
+stale one.
+
+**A run refuses a table a later reader would refuse.** `yidam run` reads each output before it
+lands, so a misindented block or a row keyed on a missing node is never committed. The kit in
+`.vendor/prelude/kit/` writes a table that passes, from Python or from Rust.
 
 **Nothing creates this directory.** A repository declaring no calculator has nothing to put in
 it, and a run is the only thing that writes here. `yidam doctor` asks what is in it and whether

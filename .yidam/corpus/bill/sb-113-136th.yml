@@ -54,10 +54,11 @@ description: |
   [HB 155](hb-155-136th.yml), has not moved since May 2025, and its sponsor
   [Beth Lear](../legislator/beth-lear.yml) lost the SD 19 primary ([verified] — see
   [Brenner](../legislator/andrew-brenner.yml)). A House amendment would send it back for
-  Senate concurrence. As of November 23 the House has not received it on the record. The
-  LIS actions list, re-fetched that day byte for byte unchanged, still ends at Senate
-  passage on November 18 ([verified] — [SB 113 actions](../../catalog/lis-136-sb113-actions.md)).
-  Whether the House takes it up before December 31 is [open].
+  Senate concurrence. The House received it on November 24, when it was
+  [introduced there](../legislative-action/sb-113-house-introduction-2026-11-24.yml)
+  ([verified] — [SB 113 actions](../../catalog/lis-136-sb113-actions.md), read 2026-11-26).
+  That read shows no House committee referral yet. Whether the House refers, hears, reports
+  and passes it before December 31, and whether the Senate must then concur, is [open].
 
   As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
@@ -70,8 +71,8 @@ properties:
   originating_chamber: senate
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
-  stage: passed-originating-chamber
-  stage_as_of: 2026-11-23
+  stage: in-second-chamber
+  stage_as_of: 2026-11-26
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

@@ -13,7 +13,7 @@ description: |
   which would leave Republicans below 60 in the House ([verified] —
   [Statehouse News](../../catalog/statenews-2026-11-04-house-supermajority.md)).
 
-  **The House recounts** (as of November 24, 2026):
+  **The House recounts** (as of November 26, 2026):
   - **The tally.** One unofficial tally put the House at 56 Republicans to 43 Democrats. It
     named four races inside the automatic-recount margin, Districts 29, 37, 44 and 75, and
     projected Republicans at 53 to 57 ([verified] that it so reports —
@@ -29,9 +29,29 @@ description: |
     [inference].
   - **HD 44 goes to a recount.** Lucas and Wood counties certified on November 23, and
     Ottawa the week before. The margin sends the race to an automatic recount ([verified] —
-    [13abc](../../catalog/13abc-2026-11-23-hd44-recount.md)). Who leads is [open]. The page
-    names Schimmel (R), one of its two URLs says Fournier (D), and Statehouse News called it
-    for Fournier on election night.
+    [13abc](../../catalog/13abc-2026-11-23-hd44-recount.md)).
+    - **Who leads.** Schimmel (R) leads Fournier (D) 26,895 to 26,855, by 40 votes, in the
+      certified totals ([verified] that it so reports —
+      [Wisevoter](../../catalog/wisevoter-2026-11-26-hd44-recount.md), relaying The
+      News-Messenger). The updated 13abc page also names Schimmel as the winner. One of its
+      URLs still says Fournier, and Statehouse News called the race for Fournier on election
+      night, so the count moved toward Schimmel after election night [inference]. A
+      board-of-elections or Secretary of State count has not been read here [open].
+    - **The recount.** Wood County begins its part on December 1 ([verified] —
+      [13abc](../../catalog/13abc-2026-11-23-hd44-recount.md) and
+      [Wisevoter](../../catalog/wisevoter-2026-11-26-hd44-recount.md)). Lucas and Ottawa had
+      set no dates as of November 25 (Wisevoter).
+    - **The ballot case.** Schimmel asked the Supreme Court of Ohio to keep Lucas County from
+      counting provisional ballots cast at precincts by voters who had moved from another
+      county without updating their registration. On November 19 the court ordered any such
+      envelopes still sealed to stay sealed and uncounted until it ruled ([verified] —
+      [2026-Ohio-4598](../../catalog/scoh-2026-ohio-4598-schimmel-order.md)). On November 24 it
+      dismissed the case 5–1 for lack of subject-matter jurisdiction, without reaching the
+      merits. Fischer dissented, and Hawkins did not take part ([verified] —
+      [2026-Ohio-4667](../../catalog/scoh-2026-ohio-4667-schimmel.md)).
+    - **What that leaves.** Lucas certified on November 23, while the sealing order still
+      stood, so the 40-vote certified count may not include those envelopes [inference].
+      Whether they are counted now, and which way they would move the margin, is [open].
   - **HD 29 and HD 37.** No source read here reports a certified count or a recount for
     either [open].
 

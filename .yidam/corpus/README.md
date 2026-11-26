@@ -1635,7 +1635,7 @@ Sorted by: kind, then alphabetically.
 | [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 26 |
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
-| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 5i / 1o | 3v / 0i / 0o | 68 |
+| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 6i / 1o | 3v / 0i / 0o | 69 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 207 |
 | [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 8v / 3i / 1o | 3v / 1i / 0o | 75 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 42 |
@@ -1829,7 +1829,7 @@ Sorted by: kind, then alphabetically.
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 34 |
-| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 13v / 8i / 5o | — | 73 |
+| [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 16v / 10i / 5o | — | 93 |
 | [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
 | [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 6v / 1i / 1o | 0v / 1i / 0o | 54 |

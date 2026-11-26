@@ -1094,7 +1094,7 @@ Sorted by: kind, then alphabetically.
 | [sb-110-136th.yml](bill/sb-110-136th.yml) | bill | SB 110 (136th GA) — Modify tax credits under the rural business growth program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 24 | — | 22v / 0i / 0o | 111 |
 | [sb-112-136th.yml](bill/sb-112-136th.yml) | bill | SB 112 (136th GA) — Establish appointment procedures for constitutional convention | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 10v / 3i / 1o | 2v / 0i / 0o | 89 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 10v / 3i / 1o | 2v / 0i / 0o | 90 |
 | [sb-114-136th.yml](bill/sb-114-136th.yml) | bill | SB 114 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 100 | — | 98v / 0i / 0o | 415 |
 | [sb-115-136th.yml](bill/sb-115-136th.yml) | bill | SB 115 (136th GA) — Revise the Securities Law | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-116-136th.yml](bill/sb-116-136th.yml) | bill | SB 116 (136th GA) — Reduce tangible personal property tax for pipe-line companies | 3 | — | 1v / 0i / 0o | 27 |
@@ -1206,7 +1206,7 @@ Sorted by: kind, then alphabetically.
 | [sb-211-136th.yml](bill/sb-211-136th.yml) | bill | SB 211 (136th GA) — Designate Love Makes a Family Week | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-212-136th.yml](bill/sb-212-136th.yml) | bill | SB 212 (136th GA) — Create Play Golf Ohio license plate | 16 | — | 14v / 0i / 0o | 79 |
 | [sb-213-136th.yml](bill/sb-213-136th.yml) | bill | SB 213 (136th GA) — License traffic law photo-monitoring device companies; levy a tax | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 8v / 5i / 1o | 18v / 0i / 0o | 148 |
+| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 9v / 6i / 0o | 18v / 0i / 0o | 152 |
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
@@ -1942,6 +1942,7 @@ Sorted by: kind, then alphabetically.
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
 | [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 5 | 3v / 1i / 0o | 3v / 0i / 0o | 49 |
 | [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 12 | 3v / 0i / 0o | 9v / 0i / 0o | 67 |
+| [sb-113-house-introduction-2026-11-24.yml](legislative-action/sb-113-house-introduction-2026-11-24.yml) | legislative-action | SB 113 introduced in the House, 2026-11-24 | 2 | 1v / 0i / 0o | — | 15 |
 | [sb-113-introduced-2025-02-25.yml](legislative-action/sb-113-introduced-2025-02-25.yml) | legislative-action | SB 113 introduced in the Senate, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-senate-committee-report-2026-11-18.yml](legislative-action/sb-113-senate-committee-report-2026-11-18.yml) | legislative-action | SB 113 reported by Senate Education, 2026-11-18 | 11 | 2v / 0i / 0o | 9v / 0i / 0o | 55 |
 | [sb-113-senate-hearing-2025-03-04.yml](legislative-action/sb-113-senate-hearing-2025-03-04.yml) | legislative-action | SB 113 first hearing in Senate Education, 2025-03-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 18 |
@@ -1959,6 +1960,7 @@ Sorted by: kind, then alphabetically.
 | [sb-214-senate-passage-2026-03-25.yml](legislative-action/sb-214-senate-passage-2026-03-25.yml) | legislative-action | SB 214 passed by the Senate, 2026-03-25 | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 54 |
 | [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-214-sent-to-governor-2026-11-17.yml](legislative-action/sb-214-sent-to-governor-2026-11-17.yml) | legislative-action | SB 214 sent to the Governor, 2026-11-17 | 2 | 2v / 1i / 0o | — | 24 |
+| [sb-214-signed-2026-11-24.yml](legislative-action/sb-214-signed-2026-11-24.yml) | legislative-action | SB 214 signed by the Governor, 2026-11-24 | 2 | 2v / 2i / 0o | — | 28 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |

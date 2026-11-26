@@ -1,0 +1,15 @@
+class: legislative-action
+label: SB 113 introduced in the House, 2026-11-24
+description: |
+  Introduced in the House on November 24, 2026, six days after
+  [Senate passage](sb-113-senate-passage-2026-11-18.yml) ([verified] —
+  [actions](../../catalog/lis-136-sb113-actions.md), read 2026-11-26). The House journal
+  entry is for session day 179. As of that read, LIS shows no House committee referral.
+properties:
+  action_type: introduced
+  action_date: 2026-11-24
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

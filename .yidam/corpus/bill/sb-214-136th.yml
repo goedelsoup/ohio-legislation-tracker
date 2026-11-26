@@ -50,14 +50,18 @@ description: |
   concurrence ([verified] — [actions](../../catalog/lis-136-sb214-actions.md)). The date
   is on the enrolled version in the LIS record, added after the 2026-11-17 read.
 
-  The governor's ten days, Sundays excepted, end on Saturday, November 28, 2026
-  [inference] (the count is on the
-  [presentment action](../legislative-action/sb-214-sent-to-governor-2026-11-17.yml)).
-  Unless it is returned by then, it becomes law without signature
-  ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). As of 2026-11-23,
-  LIS records no signature, veto or effective date. LIS posted the presentment date late,
-  so it may be late with a signature too. Whether Governor DeWine signs it, vetoes it, or
-  lets it become law without signature is [open].
+  - [Signed by the Governor](../legislative-action/sb-214-signed-2026-11-24.yml) on
+    2026-11-24 ([verified] — [Daily Caller](../../catalog/dailycaller-2026-11-24-sb214-signed.md)
+    and [Ashland County Pictures](../../catalog/ashlandcountypictures-2026-11-25-sb214-signed.md),
+    independently sourced).
+
+  The governor signed it four days before his ten-day window closed on November 28
+  [inference]. The question this node carried, whether he would sign, veto or let it become
+  law without signature, is settled. The signature rests on news reports, not a governor's
+  release. As re-read on 2026-11-26, LIS still records no signature or effective date
+  ([verified] — [LIS record](../../catalog/lis-136-sb214-api-record.md)). The sheriff's
+  release puts the effective date 90 days out, in late February 2027 [inference]. Until
+  then, the code changes it makes have not taken effect [inference].
 properties:
   number: SB 214
   lis_path: /api/v2/general_assembly_136/legislation/sb214/
@@ -65,8 +69,8 @@ properties:
   originating_chamber: senate
   short_title: Remove firearm mufflers, suppressors as dangerous ordnance
   introduced: 2025-06-03
-  stage: sent-to-governor
-  stage_as_of: 2026-11-23
+  stage: enacted
+  stage_as_of: 2026-11-26
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

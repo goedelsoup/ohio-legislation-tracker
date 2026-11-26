@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://ashlandcountypictures.com/governor-dewine-signs-senate-bill-214-into-law-ohio-sheriffs-association-supports-second-amendment-legislation/
+artifacts:
+  - sha256: 1c9710c2d72b7754119a2243dd14916f71f6fc72b12d2fea460a2134e5e3f44a
+    bytes: 450841
+    media_type: text/html
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 ## What it establishes

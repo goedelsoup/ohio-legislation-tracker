@@ -18,6 +18,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-19
     from: 0
+  - sha256: 860557f9ae3c16c0df5abef68fc3a7e60285034be00bd34471283ae76a8a41db
+    bytes: 6168897
+    media_type: application/json
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 The LIS API list endpoint for the 136th General Assembly, read 2026-11-17. It is one JSON

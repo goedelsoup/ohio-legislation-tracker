@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://dailycaller.com/2026/11/24/ohio-governor-signs-law-ending-red-tape-on-suppressors/
+artifacts:
+  - sha256: 5211480dda4e4f27520bae3dd7d9aad5b3f6f141bfffc763f26ecaaadf21843e
+    bytes: 356999
+    media_type: text/html
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 ## What it establishes

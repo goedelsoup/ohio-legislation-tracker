@@ -7,6 +7,12 @@ ttl_days: 14
 location:
   - kind: url
     value: https://wisevoter.com/world/us/oh/2026/11/26/ohio-44th-house-district-automatic-recount
+artifacts:
+  - sha256: 52e4961a5f1b10d89b96cb69d0d9a2f30b041720c1eb4f7f0c1a18a422890f75
+    bytes: 147936
+    media_type: text/html
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 An unsigned aggregator page that names The News-Messenger as its source. It is secondhand, so it

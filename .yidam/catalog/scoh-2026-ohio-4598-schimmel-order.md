@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-Ohio-4598.pdf
+artifacts:
+  - sha256: 9bddf4fd00940e290555f81a02d060ccbf582e01107c29835a83d18e1ce3a576
+    bytes: 117224
+    media_type: application/pdf
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 ## What it establishes

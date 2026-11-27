@@ -1,0 +1,25 @@
+# The Ohio Secretary of State: election results, candidate guides, campaign finance limit
+# charts and business filings, under www.ohiosos.gov.
+#
+# `oh-sos` is one file under www.ohiosos.gov, by its path: `globalassets/candidates/limitchart2024.pdf`.
+# The site answers an automated client with a 403 and a block page, and its Wayback captures
+# from 2024 on are that block page too. So the pack is blocked: fetch the file by hand in a
+# browser, and record the download as a `kind: file` location. The scheme still names the
+# file, so an entry can say which one it is.
+#
+# No path segment starts with a dot, so `..` cannot leave the host's root.
+[pack]
+name        = "us-oh-sos"
+version     = "0.1.0"
+description = "Files of the Ohio Secretary of State, named by path. Blocked: the site refuses automated clients."
+
+[scheme.oh-sos]
+pattern = '^[A-Za-z0-9_-][A-Za-z0-9._-]*(?:/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$'
+type    = "document"
+resolve = { template = "https://www.ohiosos.gov/{id}" }
+
+[transport]
+blocked = "www.ohiosos.gov answers automated clients with a 403 block page, and its Wayback captures from 2024 on are that page. Fetch the file in a browser and record it as a kind: file location"
+
+[defaults]
+ttl_days = 365

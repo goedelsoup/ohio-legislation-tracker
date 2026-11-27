@@ -1,0 +1,55 @@
+# Ohio law: bills of the General Assembly, sections of the Revised Code, and opinions of the
+# Supreme Court of Ohio.
+#
+# `oh-bill` is one version of a bill's text, as the Legislative Information System serves it,
+# by `<general assembly>/<bill>/<version>`: `136/hb96/07_EN` is the enrolled text of HB 96 in
+# the 136th General Assembly. The bill is its chamber and kind in lower case (`hb`, `sb`,
+# `hjr`, `sjr`, `hcr`, `scr`, `hr`, `sr`) and its number. The version is LIS's own code: a
+# sequence number and a stage, such as `01_IN` as introduced or `07_EN` as enrolled. LIS
+# serves each version as a PDF, which is what is read. A version never changes once filed.
+#
+# `oh-legislation` is one bill's record, by `<general assembly>/<bill>`: its title, sponsors,
+# versions and actions, as LIS's JSON. The record changes until the bill is enrolled or dies,
+# so a fetch reads it again when the entry's ttl_days runs out.
+#
+# `orc` is one section of the Ohio Revised Code, as codes.ohio.gov serves it today: `1.14`,
+# or `5747.01`. The page is the section's current text and its effective date. An earlier
+# version is not a scheme; read it from the bill that amended it.
+#
+# `oh-supreme` is one opinion of the Supreme Court of Ohio, by its web citation:
+# `2013-Ohio-3867`. Appellate opinions share the citation form but not the path, since each
+# district has its own; they are not yet a scheme.
+#
+# None of the three publishers needs a key. The Secretary of State is not here: it refuses
+# automated clients, and is `us-oh-sos`, which is blocked.
+[pack]
+name        = "us-oh"
+version     = "0.1.0"
+description = "Ohio bill versions and records from the Legislative Information System, Revised Code sections, and Supreme Court of Ohio opinions."
+
+[scheme.oh-bill]
+pattern = '^(?P<ga>\d{3})/(?P<bill>(?:hb|sb|hjr|sjr|hcr|scr|hr|sr)\d+)/(?P<version>\d{2}_[A-Z]{2})$'
+type    = "document"
+resolve = { template = "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{ga}/legislation/{bill}/{version}/pdf/", media = "application/pdf" }
+
+[scheme.oh-legislation]
+pattern = '^(?P<ga>\d{3})/(?P<bill>(?:hb|sb|hjr|sjr|hcr|scr|hr|sr)\d+)$'
+type    = "document"
+resolve = { template = "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{ga}/legislation/{bill}/", media = "application/json" }
+
+[scheme.orc]
+pattern = '^\d+[A-Z]?(?:\.\d+[A-Z]?)?$'
+type    = "statute"
+resolve = { template = "https://codes.ohio.gov/ohio-revised-code/section-{id}", media = "text/html" }
+
+[scheme.oh-supreme]
+pattern = '^(?P<year>\d{4})-Ohio-(?P<num>\d+)$'
+type    = "document"
+resolve = { template = "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/{year}/{year}-Ohio-{num}.pdf", media = "application/pdf" }
+
+[transport]
+contact      = "optional"
+min_interval = "1s"
+
+[defaults]
+ttl_days = 180

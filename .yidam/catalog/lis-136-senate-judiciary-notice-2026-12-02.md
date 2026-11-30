@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_s_judiciary_1/meetings/cmte_s_judiciary_1_2026-12-02-0945_1538/pdf
+artifacts:
+  - sha256: a9ee781d32a1714bee554489b915f9aa1e03337df09309a552791b42e7d84806
+    bytes: 126013
+    media_type: application/pdf
+    retrieved: 2026-11-30
+    from: 0
 ---
 
 The notice Chair Theresa Gavarone sent Senate Judiciary members for the committee's

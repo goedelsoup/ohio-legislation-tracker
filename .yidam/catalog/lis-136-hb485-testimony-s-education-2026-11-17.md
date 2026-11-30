@@ -1,0 +1,30 @@
+---
+name: "LIS API testimony list, Senate Education, 2026-11-17, H.B. 485 (136th GA)"
+description: "LIS testimony list for HB 485 at the November 17, 2026 Senate Education meeting, read 2026-11-30: 35 witnesses — 31 opponents, 2 proponents and 2 interested parties; 29 written-only."
+type: dataset
+retrieved: 2026-11-30
+ttl_days: 30
+location:
+  - kind: url
+    value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/meetings/cmte_s_education_1_2026-11-17-0300_1531/testimony/
+---
+
+The LIS API list of testimony filed on H.B. 485 for the Senate Education meeting of
+November 17, 2026, read 2026-11-30.
+
+## What it establishes
+
+- **35 witnesses:** 31 marked Opponent, 2 Proponent and 2 Interested Party.
+- **Written or in person:** 29 are flagged written-only; 6 are not.
+- **The first entry:** Matina Bliss of Honesty for Ohio Education, an opponent, not
+  written-only, submitted November 16, 2026.
+
+## What it does not establish
+
+- **That the six witnesses spoke.** The flag says their testimony was not filed as
+  written-only, not that they appeared.
+- **Minutes, questions or votes.** The list holds filings only.
+
+## Currency
+
+Late filings can be added. A 30-day TTL applies.

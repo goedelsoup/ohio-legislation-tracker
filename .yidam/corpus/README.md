@@ -1206,7 +1206,7 @@ Sorted by: kind, then alphabetically.
 | [sb-211-136th.yml](bill/sb-211-136th.yml) | bill | SB 211 (136th GA) — Designate Love Makes a Family Week | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-212-136th.yml](bill/sb-212-136th.yml) | bill | SB 212 (136th GA) — Create Play Golf Ohio license plate | 16 | — | 14v / 0i / 0o | 79 |
 | [sb-213-136th.yml](bill/sb-213-136th.yml) | bill | SB 213 (136th GA) — License traffic law photo-monitoring device companies; levy a tax | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 9v / 6i / 0o | 18v / 0i / 0o | 152 |
+| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 9v / 6i / 0o | 18v / 0i / 0o | 154 |
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
@@ -1636,7 +1636,7 @@ Sorted by: kind, then alphabetically.
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 6i / 1o | 3v / 0i / 0o | 69 |
-| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 207 |
+| [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 208 |
 | [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 8v / 3i / 1o | 3v / 1i / 0o | 75 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 42 |
 | [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
@@ -1961,7 +1961,7 @@ Sorted by: kind, then alphabetically.
 | [sb-214-senate-passage-2026-03-25.yml](legislative-action/sb-214-senate-passage-2026-03-25.yml) | legislative-action | SB 214 passed by the Senate, 2026-03-25 | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 54 |
 | [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-214-sent-to-governor-2026-11-17.yml](legislative-action/sb-214-sent-to-governor-2026-11-17.yml) | legislative-action | SB 214 sent to the Governor, 2026-11-17 | 2 | 2v / 1i / 0o | — | 24 |
-| [sb-214-signed-2026-11-24.yml](legislative-action/sb-214-signed-2026-11-24.yml) | legislative-action | SB 214 signed by the Governor, 2026-11-24 | 2 | 2v / 2i / 0o | — | 28 |
+| [sb-214-signed-2026-11-24.yml](legislative-action/sb-214-signed-2026-11-24.yml) | legislative-action | SB 214 signed by the Governor, 2026-11-24 | 2 | 2v / 2i / 0o | — | 30 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |

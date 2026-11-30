@@ -36,7 +36,7 @@ description: |
   says the law was "upheld", but the order's grounds do not support that reading
   [inference]. Because the dismissal was without prejudice, Rice could refile.
 
-  **The appeal** (as of November 24, 2026). Rice appealed. The Sixth Circuit's own
+  **The appeal** (as of November 30, 2026). Rice appealed. The Sixth Circuit's own
   pending-cases report for the Southern District of Ohio, dated November 20, 2026, lists
   No. 26-3621, *Darryl Rice v. Mary Schell, et al.*, under Judge McFarland, with status
   `awsub`, "awaiting submission to a panel" ([verified] —
@@ -44,8 +44,8 @@ description: |
   [Sixth Circuit](../organization/us-court-of-appeals-sixth-circuit.yml), and the case is
   not over. The report lists `awsub` after `bbr`, being briefed, which suggests
   briefing is complete [inference]. The court regenerated the report on November 23,
-  and the row reads the same there ([verified] — same entry, second artifact). A search of
-  November 24 found no briefing report, argument date or decision. The report gives no dates. When the notice of appeal was
+  and again on November 29, and the row reads the same in both ([verified] — same entry,
+  second and third artifacts). Searches of November 24 and November 30 found no briefing report, argument date or decision. The report gives no dates. When the notice of appeal was
   filed, whether it was timely, and what Rice argues are [open]. The searches of 2026-11-09
   found no report of an appeal. That gap was in the reporting, not in the record.
 properties:

@@ -1,8 +1,8 @@
 ---
 name: "Supreme Court of Ohio public docket, No. 2025-0472 (Moe v. Yost)"
-description: "The Supreme Court of Ohio's public docket for Moe v. Yost, No. 2025-0472, read 2026-11-21: Case is Open, no decision since argument on March 24, 2026, and the caption names D. Andrew Wilson for Yost."
+description: "The Supreme Court of Ohio's public docket for Moe v. Yost, No. 2025-0472, read 2026-11-21 and again 2026-11-30: Case is Open, no decision since argument on March 24, 2026, and the caption names D. Andrew Wilson for Yost."
 type: dataset
-retrieved: 2026-11-21
+retrieved: 2026-11-30
 ttl_days: 14
 location:
   - kind: url
@@ -38,4 +38,6 @@ No bytes are stored here; this entry records the read.
 
 ## Currency
 
-Current as of 2026-11-21. A docket changes; read it again before relying on its silence.
+Current as of 2026-11-30. Read again in a browser that day, the Docket Items and Decisions
+tabs were the same as on 2026-11-21: the last docket item is the October 28, 2026 counsel
+notice, the Decisions tab still ends at 2026-Ohio-386, and the status is "Case is Open". A docket changes; read it again before relying on its silence.

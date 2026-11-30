@@ -18,6 +18,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-16
     from: 0
+  - sha256: 79f59dab57aededc79601c66dd584a4292a46035f41fbc4f0a0ff8845c7d0643
+    bytes: 4125
+    media_type: application/json
+    retrieved: 2026-11-30
+    from: 0
 ---
 
 The LIS API meetings list for H.B. 249 (136th GA), held in two versions.

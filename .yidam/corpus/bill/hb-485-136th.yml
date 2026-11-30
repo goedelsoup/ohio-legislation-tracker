@@ -53,8 +53,19 @@ description: |
     Brenner ([verified] — [Nov. 17 record](../../catalog/lis-136-hb485-meeting-s-education-2026-11-17.md)).
     The record gives no hearing type and does not say a vote is planned. On November 19 the
     meetings list and the November 17 record were re-fetched byte for byte unchanged, and the
-    meetings list again on November 23, with no later hearing listed. A live read of the
-    actions endpoint on November 23 still ends at the Senate referral of February 11, 2026.
+    meetings list again on November 23, with no later hearing listed.
+    [That hearing](../legislative-action/hb-485-senate-hearing-2026-11-17.yml) was the
+    opponents': LIS holds 35 pieces of testimony for it, 31 from opponents ([verified] —
+    [testimony list](../../catalog/lis-136-hb485-testimony-s-education-2026-11-17.md)).
+    **A committee vote is possible on December 1.** By November 30 LIS listed a 4th Senate
+    Education hearing for that day ([verified] —
+    [Dec. 1 record](../../catalog/lis-136-hb485-meeting-s-education-2026-12-01.md)).
+    Brenner's revised notice, dated November 27, puts the bill first on the agenda and
+    stars it "*Possible Vote", with no testimony type listed ([verified] —
+    [notice](../../catalog/lis-136-senate-education-notice-2026-12-01.md)). A possible
+    vote is not a scheduled one. The notice names no substitute bill, so it does not say
+    whether 3313.6034 will be renumbered; that is [open]. A live read of the
+    actions endpoint on November 30 still ends at the Senate referral of February 11, 2026.
     That read is not stored. LIS
     still records no Senate report, though the same committee reported
     [SB 113](sb-113-136th.yml), heard at that same meeting, the next day ([verified] —
@@ -72,7 +83,9 @@ description: |
   style of opt-out attaches, rather than a notice regime [inference]. Unless the Senate acts,
   the bill dies with the General Assembly on December 31, 2026 [inference]. Having passed
   the House, it needs only a Senate report and floor vote, and House concurrence if amended,
-  to reach DeWine; the November 17 hearing puts it back in motion for that [inference].
+  to reach DeWine; the November 17 hearing and the December 1 possible vote put it back in
+  motion for that [inference]. If the Senate rebases the text on current law, the bill is
+  amended and must go back to the House [inference].
 properties:
   number: HB 485
   lis_path: /api/v2/general_assembly_136/legislation/hb485/
@@ -81,7 +94,7 @@ properties:
   short_title: Enact the Baby Olivia Act
   introduced: 2025-09-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-23
+  stage_as_of: 2026-11-30
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

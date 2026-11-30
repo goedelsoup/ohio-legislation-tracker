@@ -35,7 +35,7 @@ description: |
   ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)), which is 60 of
   the House's 99 [inference]. The House passed the bill with 63 [verified].
 
-  **The lame duck** (as of November 22, 2026):
+  **The lame duck** (as of November 30, 2026):
   - **Senate hearings are now scheduled.** On November 9, LIS recorded no Senate committee
     meeting on the bill. By November 16 it listed two Senate Judiciary meetings chaired by
     Gavarone: a 1st hearing on November 17 and a 2nd on November 18 ([verified] —
@@ -57,10 +57,24 @@ description: |
     Proponents testified at the second, among them Celina council president Jason King, the
     sponsor's brother. The piece names no opponent at either ([verified] that it so
     reports — same).
+  - **A committee vote is possible on December 2.** By November 30 LIS listed two more
+    Senate Judiciary meetings: a 3rd hearing on December 1 and a 4th on December 2
+    ([verified] — [LIS meetings](../../catalog/lis-136-hb249-meetings.md),
+    [Dec. 1 record](../../catalog/lis-136-hb249-meeting-s-judiciary-2026-12-01.md),
+    [Dec. 2 record](../../catalog/lis-136-hb249-meeting-s-judiciary-2026-12-02.md)).
+    Gavarone's notices, both dated November 27, set the 3rd hearing for opponent and
+    interested-party testimony and the 4th for no testimony, with the bill first on the
+    agenda and starred "*Possible Vote" ([verified] —
+    [Dec. 1 notice](../../catalog/lis-136-senate-judiciary-notice-2026-12-01.md),
+    [Dec. 2 notice](../../catalog/lis-136-senate-judiciary-notice-2026-12-02.md)).
+    So opponents get one day, and the committee can report the bill the next morning
+    [inference]. A possible vote is not a scheduled one, and the notice names no substitute
+    bill. If the committee reports it on December 2, the Senate could pass it at any
+    session from that day on [inference].
   - **Not yet reported.** The LIS actions list ends at the Senate referral of April 15
     ([verified] for the November 19 bundle —
     [LIS measure records](../../catalog/lis-136-measure-records.md)). A live read of the
-    actions endpoint on November 22 and again on November 23 showed nothing later. Only the
+    actions endpoint on November 22, November 23 and November 30 showed nothing later. Only the
     bundle is catalogued, so those reads are not stored. No substitute bill, committee vote or report is recorded or
     reported. Whether the committee reports it before December 31 is [open].
   - **The forecast.** The Buckeye Flame expects "Likely movement" and calls HB 249 the only
@@ -78,7 +92,7 @@ description: |
   After the hearings, the bill still needs a Senate committee report, a Senate floor vote
   and, if amended, House concurrence. Floor sessions are held "typically once a week"
   ([verified] for the schedule — [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)),
-  with about six weeks left. Whether the Senate passes it before December 31 is [open].
+  with about a month left as of November 30. Whether the Senate passes it before December 31 is [open].
 properties:
   number: HB 249
   lis_path: /api/v2/general_assembly_136/legislation/hb249/
@@ -87,7 +101,7 @@ properties:
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
   stage: in-second-chamber
-  stage_as_of: 2026-11-23
+  stage_as_of: 2026-11-30
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

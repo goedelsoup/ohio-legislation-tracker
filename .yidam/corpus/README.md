@@ -231,7 +231,7 @@ Sorted by: kind, then alphabetically.
 | [hb-246-136th.yml](bill/hb-246-136th.yml) | bill | HB 246 (136th GA) — Require certain construction industry employers to use E-verify | 73 | — | 71v / 0i / 0o | 307 |
 | [hb-247-136th.yml](bill/hb-247-136th.yml) | bill | HB 247 (136th GA) — Revise dog law, including dangerous and vicious dogs | 98 | — | 96v / 0i / 0o | 407 |
 | [hb-248-136th.yml](bill/hb-248-136th.yml) | bill | HB 248 (136th GA) — Revise the Auditor of State law | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 15v / 6i / 2o | 2v / 0i / 0o | 105 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 17v / 8i / 2o | 2v / 0i / 0o | 119 |
 | [hb-25-136th.yml](bill/hb-25-136th.yml) | bill | HB 25 (136th GA) — Establish the Foster-to-College Scholarship Program | 65 | — | 63v / 0i / 0o | 275 |
 | [hb-250-136th.yml](bill/hb-250-136th.yml) | bill | HB 250 (136th GA) — Enact the Ohio Anti-Corruption Act | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 143 |
@@ -493,7 +493,7 @@ Sorted by: kind, then alphabetically.
 | [hb-482-136th.yml](bill/hb-482-136th.yml) | bill | HB 482 (136th GA) — Designate Bill Powell Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-483-136th.yml](bill/hb-483-136th.yml) | bill | HB 483 (136th GA) — Allow partial property tax deferral for eligible homeowners | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-484-136th.yml](bill/hb-484-136th.yml) | bill | HB 484 (136th GA) — Create Workforce Investment Now (WIN) Child Care pilot program | 14 | — | 12v / 0i / 0o | 71 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 9v / 7i / 2o | 1v / 0i / 0o | 95 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 12v / 8i / 3o | 1v / 0i / 0o | 108 |
 | [hb-486-136th.yml](bill/hb-486-136th.yml) | bill | HB 486 (136th GA) — Enact the Charlie Kirk American Heritage Act | 38 | — | 36v / 0i / 0o | 167 |
 | [hb-487-136th.yml](bill/hb-487-136th.yml) | bill | HB 487 (136th GA) — Create a repeat drug offender specification | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-488-136th.yml](bill/hb-488-136th.yml) | bill | HB 488 (136th GA) — Require amusement parks provide real-time ride operation status | 5 | — | 3v / 0i / 0o | 35 |
@@ -1884,7 +1884,8 @@ Sorted by: kind, then alphabetically.
 | [hb-485-house-referral-2025-10-01.yml](legislative-action/hb-485-house-referral-2025-10-01.yml) | legislative-action | HB 485 referred to House Education, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-485-introduced-2025-09-29.yml](legislative-action/hb-485-introduced-2025-09-29.yml) | legislative-action | HB 485 introduced in the House, 2025-09-29 | 3 | 1v / 0i / 0o | — | 14 |
 | [hb-485-senate-hearing-2026-03-10.yml](legislative-action/hb-485-senate-hearing-2026-03-10.yml) | legislative-action | HB 485 first hearing in Senate Education, 2026-03-10 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 17 |
-| [hb-485-senate-hearing-2026-03-24.yml](legislative-action/hb-485-senate-hearing-2026-03-24.yml) | legislative-action | HB 485 second hearing in Senate Education, 2026-03-24 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 21 |
+| [hb-485-senate-hearing-2026-03-24.yml](legislative-action/hb-485-senate-hearing-2026-03-24.yml) | legislative-action | HB 485 second hearing in Senate Education, 2026-03-24 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [hb-485-senate-hearing-2026-11-17.yml](legislative-action/hb-485-senate-hearing-2026-11-17.yml) | legislative-action | HB 485 third hearing in Senate Education, 2026-11-17 | 3 | 1v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [hb-485-senate-referral-2026-02-11.yml](legislative-action/hb-485-senate-referral-2026-02-11.yml) | legislative-action | HB 485 referred to Senate Education, 2026-02-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-583-introduced-2025-11-10.yml](legislative-action/hb-583-introduced-2025-11-10.yml) | legislative-action | HB 583 introduced in the House, 2025-11-10 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |

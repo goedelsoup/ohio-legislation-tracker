@@ -22,8 +22,13 @@ November 17, 2026, read 2026-11-30.
 
 - **35 witnesses:** 31 marked Opponent, 2 Proponent and 2 Interested Party.
 - **Written or in person:** 29 are flagged written-only; 6 are not.
-- **The first entry:** Matina Bliss of Honesty for Ohio Education, an opponent, not
-  written-only, submitted November 16, 2026.
+- **The six not written-only:** five opponents — Matina Bliss (Honesty for Ohio
+  Education), Jaime Miracle (Abortion Forward), Danielle Firsich (Planned Parenthood
+  Advocates of Ohio), Catherine Romanos (Ohio Academy of Family Physicians) and Cole
+  Wojdacz (self) — and one interested party, Sarah Crow.
+- **The two proponents,** both written-only: Greg Jevnikar (Protect Life in Ohio) and
+  Judith Harness (Right To Life Action Coalition of Ohio).
+- **Submission dates:** November 16 and 17, 2026.
 
 ## What it does not establish
 

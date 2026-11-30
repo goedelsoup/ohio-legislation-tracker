@@ -1,0 +1,28 @@
+class: legislative-action
+label: HB 485 third hearing in Senate Education, 2026-11-17
+description: |
+  Chaired by Andrew O. Brenner; LIS lists it as the bill's 3rd Senate hearing ([verified] —
+  [meetings](../../catalog/lis-136-hb485-meetings.md),
+  [Nov. 17 record](../../catalog/lis-136-hb485-meeting-s-education-2026-11-17.md)). LIS
+  holds 35 pieces of testimony for it: 31 opponents, 2 proponents and 2 interested parties,
+  29 of them written-only ([verified] —
+  [testimony list](../../catalog/lis-136-hb485-testimony-s-education-2026-11-17.md)). The
+  five opponents not filed as written-only are from Honesty for Ohio Education, Abortion
+  Forward, Planned Parenthood Advocates of Ohio and the Ohio Academy of Family Physicians,
+  and one individual (same). So this was the opponent hearing the bill had not had in March
+  [inference]. That the meeting was held rests on the testimony filed for it and on the
+  [4th hearing](../../catalog/lis-136-hb485-meeting-s-education-2026-12-01.md) LIS lists
+  for December 1 [inference]; no minutes are catalogued. The committee took no vote that
+  LIS records.
+properties:
+  action_type: hearing
+  action_date: 2026-11-17
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb485-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

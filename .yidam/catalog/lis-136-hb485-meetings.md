@@ -18,6 +18,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-17
     from: 0
+  - sha256: 7c131426a0282bb4fac54796cd9f65e55e80fd1f03c7a10fd80ef05998db8789
+    bytes: 4157
+    media_type: application/json
+    retrieved: 2026-11-30
+    from: 0
 ---
 
 The LIS API meetings list for H.B. 485 (136th GA), held in two versions.

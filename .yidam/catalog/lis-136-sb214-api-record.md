@@ -1,6 +1,6 @@
 ---
 name: "LIS API record, S.B. 214 (136th GA)"
-description: "The LIS JSON record for SB 214 (136th GA), read 2026-11-17 and again 2026-11-23: six versions from As Introduced to As Enrolled, sponsor Kyle Koehler (SD10, R), 70 cosponsors; the enrolled long title amends RC 1533.04, 2923.11, 2923.12 and 2923.17. The 2026-11-23 read gives the enrolled version a to-governor date of 2026-11-17 and no signature."
+description: "The LIS JSON record for SB 214 (136th GA), read 2026-11-17, 2026-11-23 and 2026-11-30: six versions from As Introduced to As Enrolled, sponsor Kyle Koehler (SD10, R), 70 cosponsors; the enrolled long title amends RC 1533.04, 2923.11, 2923.12 and 2923.17. The 2026-11-23 read gives the enrolled version a to-governor date of 2026-11-17; the 2026-11-30 read adds a governor-signed date of 2026-11-24 and still no effective date."
 type: dataset
 retrieved: 2026-11-17
 ttl_days: 30
@@ -25,7 +25,8 @@ artifacts:
     from: 0
 ---
 
-The LIS API record for S.B. 214 (136th GA), read 2026-11-17 and re-read 2026-11-23.
+The LIS API record for S.B. 214 (136th GA), read 2026-11-17 and re-read 2026-11-23 and
+2026-11-30.
 
 ## What it establishes
 
@@ -54,14 +55,21 @@ The LIS API record for S.B. 214 (136th GA), read 2026-11-17 and re-read 2026-11-
   `to_governor_date` went from absent to 2026-11-17, and `revno` went from 1372795 to
   1385814. LIS wrote the date after the first read, and it names the day of that read.
 
+- **Signed by the governor 2026-11-24 (the 2026-11-30 read).** The As Enrolled version now
+  carries `governor_signed_date: 2026-11-24`. `effective_date` is still null and
+  `effective_date_notes` is empty. `revno` on that version went from 1385814 to 1406758.
+  The 2026-11-26 re-read was byte for byte the 2026-11-23 one, so LIS wrote the signature
+  between November 26 and November 30, two to six days after the date it names.
+
 ## What it does not establish
 
-- **Governor's action.** Neither read has a signature, veto or effective date. A null
-  `governor_signed_date` on 2026-11-23 shows only that LIS had recorded no signature by then.
-  It does not show that none was made: the presentment date itself reached LIS days late.
-- **How presentment was made.** The record gives a date and nothing else.
+- **The effective date.** No read has one. A null `effective_date` on 2026-11-30 shows only
+  that LIS had recorded none by then.
+- **When the act was filed with the Secretary of State.** The record has no field for it.
+- **How presentment or signing was made.** The record gives two dates and nothing else.
 
 ## Currency
 
-The record changes when the governor acts or the act is filed. A 30-day TTL applies while
+Current as of 2026-11-30. The record changes when the act is filed or given an effective
+date. A 30-day TTL applies while
 the 136th sits.

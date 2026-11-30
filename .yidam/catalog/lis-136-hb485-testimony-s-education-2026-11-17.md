@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/meetings/cmte_s_education_1_2026-11-17-0300_1531/testimony/
+artifacts:
+  - sha256: 4917657e3c4907beefd13f6166439d5aa90d8a4b920339c965a856e8d864e2c9
+    bytes: 21292
+    media_type: application/json
+    retrieved: 2026-11-30
+    from: 0
 ---
 
 The LIS API list of testimony filed on H.B. 485 for the Senate Education meeting of

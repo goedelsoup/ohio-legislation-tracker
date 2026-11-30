@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/meetings/cmte_s_education_1_2026-12-01-0300_1575/
+artifacts:
+  - sha256: 2b6e759de0516374863741f7114e3f6e0af127e78e5ce0a9db7f52c3c795c16f
+    bytes: 1049
+    media_type: application/json
+    retrieved: 2026-11-30
+    from: 0
 ---
 
 The LIS API record for one Senate Education meeting, read 2026-11-30.

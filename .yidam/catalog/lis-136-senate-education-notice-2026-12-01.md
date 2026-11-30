@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_s_education_1/meetings/cmte_s_education_1_2026-12-01-0300_1575/pdf
+artifacts:
+  - sha256: 1e0991aa74506ccd5cfe7d38f9b037bafc62ed9050a39f5574451b82bda31e90
+    bytes: 122908
+    media_type: application/pdf
+    retrieved: 2026-11-30
+    from: 0
 ---
 
 The notice Chair Andrew O. Brenner sent Senate Education members for the committee's

@@ -51,15 +51,17 @@ description: |
   is on the enrolled version in the LIS record, added after the 2026-11-17 read.
 
   - [Signed by the Governor](../legislative-action/sb-214-signed-2026-11-24.yml) on
-    2026-11-24 ([verified] — [Daily Caller](../../catalog/dailycaller-2026-11-24-sb214-signed.md)
-    and [Ashland County Pictures](../../catalog/ashlandcountypictures-2026-11-25-sb214-signed.md),
-    independently sourced).
+    2026-11-24 ([verified] — [LIS record](../../catalog/lis-136-sb214-api-record.md), read
+    2026-11-30, and two independent reports:
+    [Daily Caller](../../catalog/dailycaller-2026-11-24-sb214-signed.md) and
+    [Ashland County Pictures](../../catalog/ashlandcountypictures-2026-11-25-sb214-signed.md)).
 
   The governor signed it four days before his ten-day window closed on November 28
   [inference]. The question this node carried, whether he would sign, veto or let it become
-  law without signature, is settled. The signature rests on news reports, not a governor's
-  release. As re-read on 2026-11-26, LIS still records no signature or effective date
-  ([verified] — [LIS record](../../catalog/lis-136-sb214-api-record.md)). The sheriff's
+  law without signature, is settled. The signature first rested on news reports alone. As
+  re-read on 2026-11-30, LIS dates the signature 2026-11-24 and still records no effective
+  date ([verified] — [LIS record](../../catalog/lis-136-sb214-api-record.md)); the
+  2026-11-26 read had neither. The sheriff's
   release puts the effective date 90 days out, in late February 2027 [inference]. Until
   then, the code changes it makes have not taken effect [inference].
 properties:
@@ -70,7 +72,7 @@ properties:
   short_title: Remove firearm mufflers, suppressors as dangerous ordnance
   introduced: 2025-06-03
   stage: enacted
-  stage_as_of: 2026-11-26
+  stage_as_of: 2026-11-30
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

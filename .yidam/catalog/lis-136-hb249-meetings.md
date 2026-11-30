@@ -1,8 +1,8 @@
 ---
 name: "LIS API committee meetings, H.B. 249 (136th GA)"
-description: "LIS committee-meeting list for HB 249, read 2026-11-16: four House Judiciary meetings chaired by Jim Thomas, then two Senate Judiciary meetings chaired by Theresa Gavarone, set for 2026-11-17 and 2026-11-18."
+description: "LIS committee-meeting list for HB 249, read 2026-11-30: four House Judiciary meetings chaired by Jim Thomas, then four Senate Judiciary meetings chaired by Theresa Gavarone — 2026-11-17, 2026-11-18, 2026-12-01 and 2026-12-02."
 type: dataset
-retrieved: 2026-11-16
+retrieved: 2026-11-30
 ttl_days: 30
 location:
   - kind: url
@@ -18,9 +18,14 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-16
     from: 0
+  - sha256: 79f59dab57aededc79601c66dd584a4292a46035f41fbc4f0a0ff8845c7d0643
+    bytes: 4125
+    media_type: application/json
+    retrieved: 2026-11-30
+    from: 0
 ---
 
-The LIS API meetings list for H.B. 249 (136th GA), held in two versions.
+The LIS API meetings list for H.B. 249 (136th GA), held in three versions.
 
 - **2026-11-09.** Four House Judiciary meetings, all chaired by Jim Thomas and none
   canceled: May 28, 2025, October 29, 2025, March 18, 2026 and March 25, 2026. No Senate
@@ -30,6 +35,11 @@ The LIS API meetings list for H.B. 249 (136th GA), held in two versions.
   records list them as the 1st and 2nd hearings
   ([Nov. 17](lis-136-hb249-meeting-s-judiciary-2026-11-17.md),
   [Nov. 18](lis-136-hb249-meeting-s-judiciary-2026-11-18.md)).
+- **2026-11-30.** The same six, plus two more Senate Judiciary meetings chaired by
+  Gavarone, neither canceled: December 1, 2026 at 10:30 a.m. and December 2, 2026 at
+  9:45 a.m. The per-meeting records list them as the 3rd and 4th hearings
+  ([Dec. 1](lis-136-hb249-meeting-s-judiciary-2026-12-01.md),
+  [Dec. 2](lis-136-hb249-meeting-s-judiciary-2026-12-02.md)).
 
 The list holds scheduled meetings, so a listed meeting is not proof that it was held or
 that the bill was taken up. It says nothing about testimony or votes.

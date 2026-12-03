@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.statenews.org/government-politics/2026-12-02/gop-lawmakers-approve-requiring-ohio-public-schools-to-show-anti-abortion-fetal-development-video
+artifacts:
+  - sha256: b13dca5b6596b70a7de54703ca143c7b02ee8ded7d2ac050475a7750cc27d3a2
+    bytes: 147558
+    media_type: text/html
+    retrieved: 2026-12-03
+    from: 0
 ---
 
 A news report from Ohio's public-radio statehouse bureau. Read on retrieval as HTML, with

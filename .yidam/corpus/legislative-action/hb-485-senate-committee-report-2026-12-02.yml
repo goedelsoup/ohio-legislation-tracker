@@ -1,0 +1,56 @@
+class: legislative-action
+label: HB 485 reported as a substitute by Senate Education, 2026-12-02
+description: |
+  Reported as a substitute, favorable passage, 5–2 ([verified] —
+  [actions](../../catalog/lis-136-hb485-actions.md)). The vote came a day after the
+  [December 1 meeting](../../catalog/lis-136-hb485-meeting-s-education-2026-12-01.md) at which
+  the bill was starred for a possible vote. The Senate's version renumbers the mandate to
+  RC 3313.6035 and adds substance-use instruction ([verified] —
+  [enrolled text](../../catalog/lis-136-hb485-05-en.md)). Which of those changes the committee
+  made, and which the floor, is [open]: only the enrolled text was read. It produced version
+  03, which is not seeded.
+
+  - YES: Brenner Andrew, Blessing Louis, Cutrona Al, Huffman Stephen, Koehler Kyle.
+  - NO: Ingram Catherine, Smith Kent.
+properties:
+  action_type: reported
+  action_date: 2026-12-02
+  yeas: 5
+  nays: 2
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/al-cutrona.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/stephen-huffman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/kyle-koehler.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/catherine-ingram.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/kent-smith.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

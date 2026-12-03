@@ -1,0 +1,397 @@
+class: legislative-action
+label: HB 485 House concurrence in Senate amendments, 2026-12-02
+description: |
+  The House concurred in the Senate amendments 61–31 ([verified] —
+  [actions](../../catalog/lis-136-hb485-actions.md)). That completed passage by both chambers.
+  LIS stamps the action 00:53 EST on December 3 but files it under the House session day of
+  December 2, and the [bill record](../../catalog/lis-136-hb485-api-record.md) dates the
+  concurrence 2026-12-02. This node uses the legislative day. Gayle Manning was the one
+  Republican no. Edges record the members with nodes here. Names are as the roll call gives them, surname first.
+  Sarah Fowler Arthur is listed as "Arthur Sarah".
+
+  The Statehouse News Bureau reports that the governor "has 10 days to sign the bill or veto
+  it" ([verified] — [Statehouse News](../../catalog/statenews-2026-12-02-hb485-baby-olivia-passes.md)).
+  LIS records no presentment yet. The enrolled text is version 05 ([verified] —
+  [enrolled text](../../catalog/lis-136-hb485-05-en.md)), which is not seeded as a
+  `bill-version`.
+
+  - YES: Abrams Cindy, Barhorst Tim, Bird Adam, Callender Jamie, Claggett Thaddeus, Click Gary, Craig Meredith, Creech Rodney, Dean Levi, Deeter Kellie, Demetriou Steve, Dovilla Mike, Ferguson Ron, Fischer Tex, Arthur Sarah, Ghanbari Haraz, Gross Jennifer, Hall Thomas, Hiner Mark, Holmes Adam, Hoops James, Huffman Matt, John Marilyn, Johnson Mark, King Angela, Kishman Matthew, Klopfenstein Roy, Lampton Brian, Lare Jeff, Lear Beth, Lorenz Brian, Mathews Adam, Mathews Ty, Mcclain Riordan, Miller Kevin, Miller Melanie, Mullins Diane, Newman Johnathan, Odioso Mike, Oelslager Scott, Peterson Bob, Pizzulli Justin, Plummer Phil, Richardson Tracy, Ritter Kevin, Robb Blasdel Monica, Roemer Bill, Salvo Jodi, Santucci Nick, Schmidt Jean, Stephens Jason, Stewart Brian, Teska Michelle, Thomas David, Thomas Jim, Williams Josh, Willis Bernard, Workman Heidi, Young Tom, Moore Ty, Stidham Caleb.
+  - NO: Baker Rachel, Brennan Sean, Brewer Darnell, Brownlee Karen, Cockley Christine, Glassburn Chris, Grim Michele, Hall Derrick, Humphrey Latyna, Isaacsohn Dani, Jarrells Dontavius, Lawson Rowe Meredith, Lett Crystal, Manning Gayle, Miller Joe, Mohamed Ismail, Piccolantonio Beryl, Rader Tristan, Robinson Phil, Rogers Elgin, Russo Allison, Sigrist Mark, Sims Veronica, Somani Anita, Sweeney Bride Rose, Synenberg Eric, Thomas Cecil, Troy Daniel, Upchurch Terrence, White Erika, Bailey Ashley.
+properties:
+  action_type: concurred
+  action_date: 2026-12-02
+  yeas: 61
+  nays: 31
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+  - target: ../legislator/cindy-abrams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/tim-barhorst.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jamie-callender.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/thaddeus-claggett.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/gary-click.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/meredith-craig.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/rodney-creech.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/levi-dean.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/kellie-deeter.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/steve-demetriou.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/michael-dovilla.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/ron-ferguson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/tex-fischer.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/sarah-fowler-arthur.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/haraz-ghanbari.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jennifer-gross.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/thomas-hall.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/mark-hiner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/adam-holmes.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/james-hoops.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/matt-huffman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/marilyn-john.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/mark-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/angela-king.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/matthew-kishman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/roy-klopfenstein.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/brian-lampton.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jeff-lare.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/beth-lear.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/brian-lorenz.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/adam-mathews.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/ty-mathews.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/riordan-mcclain.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/kevin-miller.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/melanie-miller.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/diane-mullins.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/johnathan-newman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/mike-odioso.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/scott-oelslager.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/bob-peterson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/justin-pizzulli.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/phil-plummer.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/tracy-richardson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/kevin-ritter.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/monica-robb-blasdel.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/bill-roemer.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jodi-salvo.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/nick-santucci.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jean-schmidt.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jason-stephens.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/brian-stewart.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/michelle-teska.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/david-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/jim-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/josh-williams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/bernard-willis.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/heidi-workman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/tom-young.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/ty-moore.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/caleb-stidham.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/rachel-baker.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/sean-brennan.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/darnell-brewer.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/karen-brownlee.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/christine-cockley.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/chris-glassburn.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/michele-grim.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/derrick-hall.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/latyna-humphrey.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/dani-isaacsohn.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/dontavius-jarrells.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/meredith-lawson-rowe.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/crystal-lett.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/gayle-manning.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/joseph-miller-iii.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/ismail-mohamed.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/beryl-piccolantonio.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/tristan-rader.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/phillip-robinson-jr.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/elgin-rogers-jr.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/allison-russo.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/mark-sigrist.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/veronica-sims.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/anita-somani.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/bride-rose-sweeney.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/eric-synenberg.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/cecil-thomas.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/daniel-troy.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/terrence-upchurch.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/erika-white.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislator/ashley-bryant-bailey.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb485-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

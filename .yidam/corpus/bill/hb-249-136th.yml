@@ -1,7 +1,31 @@
 class: bill
 label: HB 249 (136th GA) — Indecent Exposure Modernization Act
 description: |
-  It amends RC 2907.09, 2907.39 and 4301.25 ([verified] —
+  **Passed by both chambers on December 2, 2026, in a Senate substitute, and awaiting the
+  governor.** That evening Senate Judiciary
+  [reported a substitute 5–2](../legislative-action/hb-249-senate-committee-report-2026-12-02.yml),
+  the Senate [passed it 21–9](../legislative-action/hb-249-senate-passage-2026-12-02.yml),
+  and the House
+  [concurred 63–33](../legislative-action/hb-249-house-concurrence-2026-12-02.yml)
+  ([verified] — [LIS actions](../../catalog/lis-136-hb249-actions.md)). The enrolled bill
+  differs from the House-passed one described below ([verified] —
+  [enrolled text](../../catalog/lis-136-hb249-05-en.md)):
+  - **The gender-identity clause is gone.** The performer list no longer names those who
+    "exhibit a gender identity that is different from" their biological sex. In its place
+    are "Performers or entertainers who utilize exposed prosthetic or imitation genitals or
+    female areolas or nipples". The words "gender identity" and "biological sex" appear
+    nowhere in the enrolled text.
+  - **Minors must be present.** The definition reaches performances "where minors are
+    present", not where they "may be" present.
+  - **Public indecency keeps "private parts".** The switch to "private area" is dropped. A
+    breastfeeding exception is added, and so is a penalty ladder for sexual conduct or
+    masturbation likely to be viewed by a minor.
+  - **RC 2950.01 is added.** Exposure to a minor for sexual gratification moves from the
+    tier I to the tier II sex-offender list.
+  The code-change nodes linked below map the House-passed version, not the enrolled one.
+  The enrolled version is not seeded.
+
+  As passed by the House, it amends RC 2907.09, 2907.39 and 4301.25 ([verified] —
   [bill page](../../catalog/ohiohouse-136-hb249.md)). It is known as Ohio's drag ban
   ([verified] that it is so reported —
   [Buckeye Flame](../../catalog/buckeyeflame-2026-03-25-drag-ban-passes-house.md)), and it
@@ -30,12 +54,17 @@ description: |
   sponsor on 5/28/2025, proponents on 10/29/2025 and opponents on 3/18/2026.
 
   **Outlook.** It is the furthest-advanced anti-LGBTQ bill of the 136th seeded here outside
-  SB 1 [inference]. To become law it needs Senate passage and DeWine's signature before
-  December 31, 2026 [inference]. An override needs three-fifths of each house
+  SB 1 [inference]. Having passed both chambers, it becomes law on DeWine's signature, or
+  without it if he does not return it within ten days, Sundays excepted, of presentment,
+  unless adjournment prevents its return ([verified] —
+  [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). An override needs three-fifths of each house
   ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)), which is 60 of
-  the House's 99 [inference]. The House passed the bill with 63 [verified].
+  the House's 99 and 20 of the Senate's 33 [inference]. The House passed the bill with 63
+  and concurred with 63; the Senate passed it with 21 [verified]. Both margins clear the
+  override threshold, though narrowly [inference].
 
-  **The lame duck** (as of November 30, 2026):
+  **The lame duck** (as of December 3, 2026; the bullets below keep the record as it built
+  up):
   - **Senate hearings are now scheduled.** On November 9, LIS recorded no Senate committee
     meeting on the bill. By November 16 it listed two Senate Judiciary meetings chaired by
     Gavarone: a 1st hearing on November 17 and a 2nd on November 18 ([verified] —
@@ -71,12 +100,14 @@ description: |
     [inference]. A possible vote is not a scheduled one, and the notice names no substitute
     bill. If the committee reports it on December 2, the Senate could pass it at any
     session from that day on [inference].
-  - **Not yet reported.** The LIS actions list ends at the Senate referral of April 15
-    ([verified] for the November 19 bundle —
-    [LIS measure records](../../catalog/lis-136-measure-records.md)). A live read of the
-    actions endpoint on November 22, November 23 and November 30 showed nothing later. Only the
-    bundle is catalogued, so those reads are not stored. No substitute bill, committee vote or report is recorded or
-    reported. Whether the committee reports it before December 31 is [open].
+  - **Reported, passed and concurred in on December 2.** The committee took the starred
+    vote that evening, not that morning: LIS stamps the report 19:01, Senate passage 22:01
+    and House concurrence 23:52 ([verified] —
+    [LIS actions](../../catalog/lis-136-hb249-actions.md)). The report was of a substitute
+    bill, which the notice had not named. One Republican senator, Blessing, and three
+    Republican representatives, Callender, Manning and Andrea White, voted no. Before this
+    read the actions list had ended at the Senate referral of April 15 ([verified] for the
+    November 19 bundle — [LIS measure records](../../catalog/lis-136-measure-records.md)).
   - **The forecast.** The Buckeye Flame expects "Likely movement" and calls HB 249 the only
     LGBTQ-related bill out of committee ([verified] that it so reports —
     [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)).
@@ -89,10 +120,16 @@ description: |
     in time ([verified] that the piece reports the push "to get bills to a Republican
     governor before a Democratic governor takes office in January" — same).
 
-  After the hearings, the bill still needs a Senate committee report, a Senate floor vote
-  and, if amended, House concurrence. Floor sessions are held "typically once a week"
-  ([verified] for the schedule — [Buckeye Flame, Nov. 9](../../catalog/buckeyeflame-2026-11-09-lame-duck-begins.md)),
-  with about a month left as of November 30. Whether the Senate passes it before December 31 is [open].
+  **What is left is the governor.** The Statehouse News Bureau reported on the night of
+  December 2 that the bill was headed to DeWine, that the Senate had relaxed its drag
+  language, and that the ACLU of Ohio is urging a veto ([verified] that it so reports —
+  [Statehouse News](../../catalog/statenews-2026-12-02-hb249-indecency-bill-passes.md)).
+  Senate President McColley is quoted there saying people in drag in the chamber "would
+  not be illegal under the bill". As of December 3, LIS records no presentment, signature
+  or veto, and no effective date ([verified] —
+  [LIS actions](../../catalog/lis-136-hb249-actions.md)). Whether DeWine signs it, vetoes
+  it or lets it become law without his signature is [open]. So is whether a veto could be
+  overridden before the 136th ends on December 31.
 properties:
   number: HB 249
   lis_path: /api/v2/general_assembly_136/legislation/hb249/
@@ -100,8 +137,8 @@ properties:
   originating_chamber: house
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
-  stage: in-second-chamber
-  stage_as_of: 2026-11-30
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-03
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

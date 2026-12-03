@@ -1,7 +1,29 @@
 class: bill
 label: HB 485 (136th GA) — the Baby Olivia Act
 description: |
-  Would enact RC 3313.6034, requiring human growth and development instruction in grades 5
+  **Passed by both chambers on December 2, 2026, in a Senate substitute, and awaiting the
+  governor.** Senate Education
+  [reported a substitute 5–2](../legislative-action/hb-485-senate-committee-report-2026-12-02.yml),
+  the Senate [passed it 23–9](../legislative-action/hb-485-senate-passage-2026-12-02.yml),
+  and the House
+  [concurred 61–31](../legislative-action/hb-485-house-concurrence-2026-12-02.yml)
+  ([verified] — [LIS actions](../../catalog/lis-136-hb485-actions.md)). The enrolled bill
+  differs from the House-passed one described below ([verified] —
+  [enrolled text](../../catalog/lis-136-hb485-05-en.md)):
+  - **The mandate is renumbered to RC 3313.6035.** The cross-references in 3301.0718(B) and
+    3302.07 follow it, and 3328.24 is no longer amended.
+  - **Only the Live Action video.** The curriculum "shall include, at a minimum, the meet
+    baby Olivia video developed by live action, or its successor entity". The separate
+    ultrasound video and the "similar" alternative are gone. Live Action must supply copies
+    without donation appeals, or timestamps for them.
+  - **Substance-use instruction is added.** New RC 3313.6036 requires yearly K–12
+    instruction that substance use to alter one's mood is harmful, with companion sections
+    for community, STEM and chartered nonpublic schools.
+  Grades 5 through 12, the parental opt-out and the yearly audit are kept. The code-change
+  nodes linked below map the House-passed version, not the enrolled one. The enrolled
+  version is not seeded.
+
+  As passed by the House, it would enact RC 3313.6034, requiring human growth and development instruction in grades 5
   through 12 of public schools ([verified] —
   [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)). The instruction must
   include a high-definition ultrasound video of at least three minutes and the "meet baby
@@ -24,8 +46,9 @@ description: |
   - **3328.24 is gone.** No section by that number exists, and Chapter 3328 now holds only
     3328.40. So the bill amends a section that has since been repealed [inference]; which
     act repealed it is [open].
-  If the Senate acts, it would need to renumber the new section and rebase the amended
-  sections on current law [inference].
+  The Senate did both. The enrolled bill enacts the mandate as 3313.6035, lists it beside
+  3313.6034 in 3314.03 and 3326.11, and does not name 3328.24 ([verified] —
+  [enrolled text](../../catalog/lis-136-hb485-05-en.md)).
 
   Two amendments lock the curriculum in ([verified] —
   [As Passed by the House](../../catalog/lis-136-hb485-02-ph.md)):
@@ -37,8 +60,8 @@ description: |
   So the department could not soften the curriculum in rules, and a district could not opt
   out through a pilot waiver; the only exit is the parent's [inference].
 
-  Sponsor [Melanie Miller](../legislator/melanie-miller.yml) has 34 cosponsors (same
-  record).
+  Sponsor [Melanie Miller](../legislator/melanie-miller.yml) had 34 cosponsors at House
+  passage and has 44 on the enrolled version (same record).
 
   **Lifecycle** ([verified] — [status](../../catalog/ohiohouse-136-hb485-status.md),
   [meetings](../../catalog/lis-136-hb485-meetings.md)):
@@ -63,14 +86,14 @@ description: |
     Brenner's revised notice, dated November 27, puts the bill first on the agenda and
     stars it "*Possible Vote", with no testimony type listed ([verified] —
     [notice](../../catalog/lis-136-senate-education-notice-2026-12-01.md)). A possible
-    vote is not a scheduled one. The notice names no substitute bill, so it does not say
-    whether 3313.6034 will be renumbered; that is [open]. A live read of the
-    actions endpoint on November 30 still ends at the Senate referral of February 11, 2026.
-    That read is not stored. LIS
-    still records no Senate report, though the same committee reported
-    [SB 113](sb-113-136th.yml), heard at that same meeting, the next day ([verified] —
-    [SB 113 actions](../../catalog/lis-136-sb113-actions.md)). Whether the committee reports
-    HB 485 is [open].
+    vote is not a scheduled one. The notice named no substitute bill.
+    **The committee reported a substitute on December 2,** 5–2, and the section was
+    renumbered: the enrolled bill enacts RC 3313.6035, not 3313.6034 ([verified] —
+    [LIS actions](../../catalog/lis-136-hb485-actions.md),
+    [enrolled text](../../catalog/lis-136-hb485-05-en.md)). The Senate passed it 23–9 on
+    party lines that evening, and the House concurred 61–31 after midnight, on the
+    legislative day of December 2. The meetings list shows no Senate Education meeting on
+    December 2, so where the committee voted is not on the record read here.
   Former Rep. [Jena Powell](../legislator/jena-powell.yml) testified as a proponent in House
   Education on 10/28/2025 ([verified] —
   [committee record](../../catalog/ohiohouse-136-hb485-committee.md)), and again in Senate
@@ -80,12 +103,17 @@ description: |
   **Against the existing code.** The parental opt-out mirrors HB 8's
   [RC 3313.473](../code-section/rc-3313-473.yml), which already lets a parent excuse a child
   from instruction with sexuality content. HB 485 adds a mandatory curriculum to which that
-  style of opt-out attaches, rather than a notice regime [inference]. Unless the Senate acts,
-  the bill dies with the General Assembly on December 31, 2026 [inference]. Having passed
-  the House, it needs only a Senate report and floor vote, and House concurrence if amended,
-  to reach DeWine; the November 17 hearing and the December 1 possible vote put it back in
-  motion for that [inference]. If the Senate rebases the text on current law, the bill is
-  amended and must go back to the House [inference].
+  style of opt-out attaches, rather than a notice regime [inference]. 
+
+  **What is left is the governor.** The Statehouse News Bureau reports that DeWine "has 10
+  days to sign the bill or veto it" ([verified] that it so reports —
+  [Statehouse News](../../catalog/statenews-2026-12-02-hb485-baby-olivia-passes.md)). The
+  ten days, Sundays excepted, run from presentment ([verified] —
+  [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). As of December 3, LIS records
+  no presentment, signature or veto, and no effective date ([verified] —
+  [LIS record](../../catalog/lis-136-hb485-api-record.md)). Whether DeWine signs it, vetoes
+  it or lets it become law without his signature is [open]. The Senate's 23 yeas and the
+  House's 61 both clear the three-fifths an override needs, 20 and 60 [inference].
 properties:
   number: HB 485
   lis_path: /api/v2/general_assembly_136/legislation/hb485/
@@ -93,8 +121,8 @@ properties:
   originating_chamber: house
   short_title: Enact the Baby Olivia Act
   introduced: 2025-09-29
-  stage: in-second-chamber
-  stage_as_of: 2026-11-30
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-03
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

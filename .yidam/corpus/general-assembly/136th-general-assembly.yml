@@ -21,7 +21,17 @@ description: |
   The Buckeye Institute proposed lame-duck bills moving rulemaking control from the
   governor's agencies to the legislature, including HB 1024 and HB 11 ([verified] —
   [Statehouse News](../../catalog/statenews-2026-11-03-pull-power-from-governor.md)).
-  Leadership's actual agenda is [open].
+  **What the session has done so far** shows part of the agenda. By December 3 it had sent
+  three of the bills seeded here to the governor's desk or past it ([verified] — see each
+  node):
+  - [SB 214](../bill/sb-214-136th.yml), signed November 24.
+  - [HB 249](../bill/hb-249-136th.yml) and [HB 485](../bill/hb-485-136th.yml), both
+    reported, passed by the Senate and concurred in by the House in one evening, December 2.
+  [SB 113](../bill/sb-113-136th.yml) was referred to House Education the same day. The
+  [item-67 override](../challenge/hb-96-item-67-override-attempt.yml) has not been taken up.
+  So the agenda includes finishing House-passed social-policy bills in Senate substitutes
+  [inference]. What else leadership means to move before December 31, the rulemaking bills
+  among it, is [open].
 properties:
   number: 136
   convened: 2025-01-06

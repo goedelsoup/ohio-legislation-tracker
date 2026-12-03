@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb249/actions/
+artifacts:
+  - sha256: 46fe94e0ce6526c9e39e160f3ef5e585e1ad6c9d251841315b420f8fcfa8075d
+    bytes: 9867
+    media_type: application/json
+    retrieved: 2026-12-03
+    from: 0
 ---
 
 The LIS API actions list for H.B. 249 (136th GA), read 2026-12-03. This entry records the

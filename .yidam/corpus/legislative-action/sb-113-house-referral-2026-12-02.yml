@@ -1,0 +1,19 @@
+class: legislative-action
+label: SB 113 referred to House Education, 2026-12-02
+description: |
+  Referred to the House Education Committee on December 2, 2026, eight days after
+  [House introduction](sb-113-house-introduction-2026-11-24.yml) ([verified] —
+  [actions](../../catalog/lis-136-sb113-actions.md), read 2026-12-03). LIS files the referral
+  under House session day 182. As of that read, LIS shows no House hearing.
+properties:
+  action_type: referred
+  action_date: 2026-12-02
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb113-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

@@ -1,0 +1,53 @@
+class: legislative-action
+label: HB 249 reported as a substitute by Senate Judiciary, 2026-12-02
+description: |
+  Reported as a substitute, favorable passage, 5–2, on the evening of the bill's fourth hearing
+  ([verified] — [actions](../../catalog/lis-136-hb249-actions.md)). The substitute dropped the
+  House's gender-identity clause from the "adult cabaret performance" definition and added
+  RC 2950.01 ([verified] — [enrolled text](../../catalog/lis-136-hb249-05-en.md)). It produced
+  version 03, which is not seeded.
+
+  - YES: Gavarone Theresa, Reynolds Michele, Blessing Louis, Cutrona Al, Timken Jane.
+  - NO: Smith Kent, Hicks Hudson Paula.
+properties:
+  action_type: reported
+  action_date: 2026-12-02
+  yeas: 5
+  nays: 2
+links:
+  - target: ../bill/hb-249-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-judiciary-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/michele-reynolds.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/al-cutrona.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/jane-timken.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/kent-smith.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislator/paula-hicks-hudson.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb249-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

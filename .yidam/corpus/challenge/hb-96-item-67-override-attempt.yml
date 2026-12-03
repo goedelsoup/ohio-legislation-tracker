@@ -44,6 +44,12 @@ description: |
     the 26th. Those reads are not stored. A search of statehouse reporting on each day found
     no revival. Thanksgiving week leaves five weeks before the deadline [inference].
 
+  - **Still nothing on December 3.** A live read of HB 96's actions list that day showed the
+    same 17 actions, the last still the Senate's October 1, 2025 vote. That read is not
+    stored. The House and Senate both held long sessions on December 2, finishing
+    [HB 249](../bill/hb-249-136th.yml) and [HB 485](../bill/hb-485-136th.yml), and neither
+    took up item 67 [inference from the unchanged list].
+
   Whether it is revived before December 31 is [open]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
   override, sits in House Finance ([verified] — see that node). Calling it a successor
   would be [inference]; its sponsors did not say so.

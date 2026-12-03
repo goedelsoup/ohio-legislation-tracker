@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb485/actions/
+artifacts:
+  - sha256: 1226d41917b0ed7f8c4d40181046693d10ad26792ce99371c2f2c8dc5e168e90
+    bytes: 9665
+    media_type: application/json
+    retrieved: 2026-12-03
+    from: 0
 ---
 
 The LIS API actions list for H.B. 485 (136th GA), read 2026-12-03. This entry records the

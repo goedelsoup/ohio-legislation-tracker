@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.statenews.org/government-politics/2026-12-02/ohio-lawmakers-pass-bill-changing-indecency-laws-that-opponents-called-a-ban-on-drag
+artifacts:
+  - sha256: 8d52947ad855e7f60396f3925f59fca3c17bfacafd16cc9950f013f10aea99f1
+    bytes: 152403
+    media_type: text/html
+    retrieved: 2026-12-03
+    from: 0
 ---
 
 A news report from Ohio's public-radio statehouse bureau. Read on retrieval as HTML, with

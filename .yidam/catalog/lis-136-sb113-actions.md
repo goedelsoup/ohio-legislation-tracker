@@ -1,6 +1,6 @@
 ---
 name: "LIS API actions, S.B. 113 (136th GA)"
-description: "The LIS actions list for SB 113, read 2026-11-19: four actions, from introduction on 2025-02-25 to Senate passage as amended, 21–10, on 2026-11-18, with the roll call for each vote."
+description: "The LIS actions list for SB 113: from introduction on 2025-02-25 to Senate passage as amended, 21–10, on 2026-11-18, with the roll call for each vote; then House introduction on 2026-11-24 and referral to House Education on 2026-12-02 (read 2026-12-03)."
 type: dataset
 retrieved: 2026-11-19
 ttl_days: 30
@@ -35,6 +35,8 @@ The LIS API actions list for S.B. 113 (136th GA), read 2026-11-19.
 | 2025-02-26 | Senate | Refer to Committee | Education | |
 | 2026-11-18 | Senate | Reported – Substitute | Education | 5–2 |
 | 2026-11-18 | Senate | Passed – Amended | | 21–10 |
+| 2026-11-24 | House | Introduced | | |
+| 2026-12-02 | House | Refer to Committee | Education | |
 
 - **The committee vote** (recorded 19:10 EST): yeas Brenner, Blessing, Cutrona, Huffman
   (Stephen) and Koehler; nays Ingram and Smith (Kent).
@@ -50,11 +52,12 @@ are the roll calls the `legislative-action` nodes cite. The floor action carries
 
 - **Hearings.** The actions list records no hearing. The four hearings are in the meetings
   record.
-- **House action.** Nothing after Senate passage. No House introduction is recorded yet.
+- **House action beyond referral.** The 2026-12-03 read adds the referral to House
+  Education, filed under House session day 182 (`day182_h_20261202`). No House hearing,
+  report or vote is recorded.
 - **Who is absent.** Thirty-one of the Senate's 33 members voted. The list does not say
   who did not.
 
 ## Currency
 
-A 30-day TTL applies while the 136th sits. House introduction and referral are the next
-events.
+A 30-day TTL applies while the 136th sits. A House Education hearing is the next event.

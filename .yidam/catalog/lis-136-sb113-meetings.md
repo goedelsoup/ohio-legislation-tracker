@@ -18,6 +18,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-17
     from: 0
+  - sha256: 4b4de3f959cc2cbd837a8ee9291b65a2db01f9993a3b67605e36b0faccec0ade
+    bytes: 2614
+    media_type: application/json
+    retrieved: 2026-12-07
+    from: 0
 ---
 
 The LIS API meetings list for S.B. 113 (136th GA), held in two versions.

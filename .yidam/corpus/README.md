@@ -1094,7 +1094,7 @@ Sorted by: kind, then alphabetically.
 | [sb-110-136th.yml](bill/sb-110-136th.yml) | bill | SB 110 (136th GA) — Modify tax credits under the rural business growth program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 24 | — | 22v / 0i / 0o | 111 |
 | [sb-112-136th.yml](bill/sb-112-136th.yml) | bill | SB 112 (136th GA) — Establish appointment procedures for constitutional convention | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 11v / 4i / 1o | 2v / 0i / 0o | 95 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 14v / 5i / 1o | 2v / 0i / 0o | 107 |
 | [sb-114-136th.yml](bill/sb-114-136th.yml) | bill | SB 114 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 100 | — | 98v / 0i / 0o | 415 |
 | [sb-115-136th.yml](bill/sb-115-136th.yml) | bill | SB 115 (136th GA) — Revise the Securities Law | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-116-136th.yml](bill/sb-116-136th.yml) | bill | SB 116 (136th GA) — Reduce tangible personal property tax for pipe-line companies | 3 | — | 1v / 0i / 0o | 27 |
@@ -1828,7 +1828,7 @@ Sorted by: kind, then alphabetically.
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 8v / 1i / 0o | — | 44 |
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
-| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 4v / 3i / 1o | 1v / 0i / 0o | 44 |
+| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 6v / 3i / 1o | 1v / 0i / 0o | 50 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 16v / 10i / 5o | — | 93 |
 | [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |

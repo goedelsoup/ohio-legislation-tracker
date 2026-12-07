@@ -61,9 +61,21 @@ description: |
   [referred to House Education](../legislative-action/sb-113-house-referral-2026-12-02.yml)
   ([verified] — same, read 2026-12-03). That read shows no House hearing. The House sat
   late on December 2 to finish [HB 249](hb-249-136th.yml) and [HB 485](hb-485-136th.yml) and
-  did not take up SB 113, which had no committee report to act on [inference]. Whether the
-  House committee hears and reports it and the House passes it before December 31, and
-  whether the Senate must then concur, is [open].
+  did not take up SB 113, which had no committee report to act on [inference].
+
+  House Education, chaired by Sarah Fowler Arthur, has since put the bill on its agenda for
+  Tuesday, December 8, at 9:00 a.m.: a 1st hearing, on the version the Senate passed
+  ([verified] — [meetings](../../catalog/lis-136-sb113-meetings.md),
+  [Dec. 8 record](../../catalog/lis-136-sb113-meeting-h-education-2026-12-08.md), both read
+  2026-12-07). The committee notice lists it last of seven bills, for sponsor and proponent
+  testimony, and Brenner has filed sponsor testimony ([verified] —
+  [notice](../../catalog/lis-136-house-education-notice-2026-12-08.md), Dec. 8 record). So
+  the House has begun to act, which settles the first part of the question. The notice
+  marks SB 113 for no vote, amendment or substitute, though it marks two other bills on the
+  agenda for a possible amendment or substitute ([verified] — notice). A report on December 8 is therefore not
+  planned on the face of the notice [inference], and the hearing is scheduled, not yet
+  held. Whether the committee hears opponents, reports the bill and the House passes it
+  before December 31, and whether the Senate must then concur, is [open].
 
   As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
@@ -77,7 +89,7 @@ properties:
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
   stage: in-second-chamber
-  stage_as_of: 2026-12-03
+  stage_as_of: 2026-12-07
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

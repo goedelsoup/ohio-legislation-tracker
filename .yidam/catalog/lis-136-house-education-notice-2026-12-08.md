@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_education_1/meetings/cmte_h_education_1_2026-12-08-1000_1581/pdf
+artifacts:
+  - sha256: 85b780eedd5f6c0a998480606b6ec9ea62862960cc393d1f20f65d0dc1216e18
+    bytes: 73124
+    media_type: application/pdf
+    retrieved: 2026-12-07
+    from: 0
 ---
 
 The announcement of the House Education Committee's December 8, 2026 meeting, as a PDF read

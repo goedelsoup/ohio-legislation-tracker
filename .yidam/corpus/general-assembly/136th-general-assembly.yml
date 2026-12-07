@@ -30,10 +30,13 @@ description: |
   [SB 113](../bill/sb-113-136th.yml) was referred to House Education the same day, and the
   committee has listed it for a 1st hearing on December 8 ([verified] —
   [notice](../../catalog/lis-136-house-education-notice-2026-12-08.md), read 2026-12-07).
-  As of December 7 LIS records no presentment, signature or veto for HB 249 or HB 485
-  ([verified] — [HB 249 actions](../../catalog/lis-136-hb249-actions.md),
-  [HB 485 actions](../../catalog/lis-136-hb485-actions.md), each re-read on December 7 and found
-  byte-identical to its December 3 artifact). The
+  HB 249 and HB 485 were both sent to the governor on December 3, which puts the end of
+  his ten days at December 15 [inference]; as of December 7 LIS records no signature or
+  veto for either ([verified] — [HB 249 record](../../catalog/lis-136-hb249-api-record.md),
+  [HB 485 record](../../catalog/lis-136-hb485-api-record.md), read 2026-12-07). An earlier
+  draft of this paragraph, written the same day from the actions lists, said LIS recorded
+  no presentment. The actions lists do not carry it; the date is on each record's enrolled
+  version. The
   [item-67 override](../challenge/hb-96-item-67-override-attempt.yml) has not been taken up.
   So the agenda includes finishing House-passed social-policy bills in Senate substitutes
   [inference]. What else leadership means to move before December 31, the rulemaking bills

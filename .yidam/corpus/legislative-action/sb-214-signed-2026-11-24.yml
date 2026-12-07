@@ -19,7 +19,10 @@ description: |
   The sheriff's release says the act takes effect in 90 days. Article II, Section 1c sets
   that default for a law not passed as an emergency [inference]. Counting from filing with
   the Secretary of State, which neither report dates, puts it in late February 2027
-  [inference].
+  [inference]. LIS has since posted the date: re-read on 2026-12-07, the enrolled version
+  carries `effective_date: 2027-02-23` ([verified] —
+  [LIS record](../../catalog/lis-136-sb214-api-record.md)). That is the 91st day after the
+  signing date; what LIS counts it from is not in the record.
 properties:
   action_type: signed
   action_date: 2026-11-24

@@ -125,9 +125,15 @@ description: |
   language, and that the ACLU of Ohio is urging a veto ([verified] that it so reports —
   [Statehouse News](../../catalog/statenews-2026-12-02-hb249-indecency-bill-passes.md)).
   Senate President McColley is quoted there saying people in drag in the chamber "would
-  not be illegal under the bill". As of December 3, LIS records no presentment, signature
-  or veto, and no effective date ([verified] —
-  [LIS actions](../../catalog/lis-136-hb249-actions.md)). Whether DeWine signs it, vetoes
+  not be illegal under the bill". The bill was
+  [sent to the governor](../legislative-action/hb-249-sent-to-governor-2026-12-03.yml) on
+  December 3 ([verified] — [LIS record](../../catalog/lis-136-hb249-api-record.md), read
+  2026-12-07). His ten days, Sundays excepted, run to Tuesday, December 15 [inference —
+  see that node for the count]. As of December 7, LIS records no signature or veto and no
+  effective date ([verified] — same record, and the
+  [LIS actions](../../catalog/lis-136-hb249-actions.md), unchanged since December 3). An
+  earlier draft said on December 3 that LIS recorded no presentment; LIS wrote the date
+  after that read. Whether DeWine signs it, vetoes
   it or lets it become law without his signature is [open]. So is whether a veto could be
   overridden before the 136th ends on December 31.
 properties:
@@ -138,7 +144,7 @@ properties:
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
   stage: passed-both-chambers
-  stage_as_of: 2026-12-03
+  stage_as_of: 2026-12-07
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

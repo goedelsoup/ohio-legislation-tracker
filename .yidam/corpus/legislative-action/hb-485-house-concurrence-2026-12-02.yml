@@ -11,7 +11,8 @@ description: |
 
   The Statehouse News Bureau reports that the governor "has 10 days to sign the bill or veto
   it" ([verified] — [Statehouse News](../../catalog/statenews-2026-12-02-hb485-baby-olivia-passes.md)).
-  LIS records no presentment yet. The enrolled text is version 05 ([verified] —
+  LIS dates the [presentment](hb-485-sent-to-governor-2026-12-03.yml) December 3; the
+  December 3 read of the record showed none. The enrolled text is version 05 ([verified] —
   [enrolled text](../../catalog/lis-136-hb485-05-en.md)), which is not seeded as a
   `bill-version`.
 

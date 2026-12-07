@@ -1,0 +1,28 @@
+class: legislative-action
+label: HB 485 sent to the Governor, 2026-12-03
+description: |
+  Sent to the Governor the day after the House concurred
+  ([concurrence](hb-485-house-concurrence-2026-12-02.yml)). LIS gives the enrolled version a to-governor date of 2026-12-03
+  ([verified] — [LIS record](../../catalog/lis-136-hb485-api-record.md), read 2026-12-07). The
+  [actions list](../../catalog/lis-136-hb485-actions.md) does not carry the
+  presentment; re-read on 2026-12-07 it still ends at concurrence, as SB 214's did
+  ([verified] — see [SB 214's presentment](sb-214-sent-to-governor-2026-11-17.yml)).
+
+  Article II, Section 16 gives the governor ten days, Sundays excepted, to return the bill.
+  If it is not returned, it becomes law without signature unless adjournment prevents its
+  return ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). Counting
+  from December 4 and skipping the Sundays of December 6 and 13, the tenth day is Tuesday,
+  December 15, 2026 [inference]. That count assumes the presentment day itself is not
+  counted. As of the 2026-12-07 read LIS records no signature and no effective date
+  [verified]; it posted SB 214's signature two to six days late, so that silence is weak
+  evidence that the governor has not acted [inference].
+properties:
+  action_type: sent-to-governor
+  action_date: 2026-12-03
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-hb485-api-record
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

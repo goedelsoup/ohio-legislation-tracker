@@ -1,0 +1,38 @@
+---
+name: "LIS API record, H.B. 249 (136th GA)"
+description: "The LIS JSON record for HB 249 (136th GA), read 2026-12-07: six versions from As Introduced to As Enrolled; the enrolled version carries a concurrence date of 2026-12-02 and a to-governor date of 2026-12-03, with no signed date and no effective date."
+type: dataset
+retrieved: 2026-12-07
+ttl_days: 30
+location:
+  - kind: url
+    value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb249/
+---
+
+The LIS API record for H.B. 249 (136th GA), read 2026-12-07. It is a list of the bill's
+versions, each with its own dates.
+
+## What it establishes
+
+- **Six versions:** IN As Introduced, RH As Reported by the House committee, PH As Passed by
+  the House, RS As Reported by the Senate committee, PS As Passed by the Senate, and EN As
+  Enrolled.
+- **Concurrence:** versions PS and EN carry `concurrence_date: 2026-12-02`.
+- **Sent to the governor 2026-12-03.** The As Enrolled version carries
+  `to_governor_date: 2026-12-03`. Its `revno` is 1471074.
+- **No action by the governor recorded.** `governor_signed_date` and `effective_date` are
+  null on every version, and `effective_date_notes` is empty.
+
+## What it does not establish
+
+- **How or at what hour the bill was presented.** The record gives a date and nothing else.
+- **That the governor has not acted.** LIS posted SB 214's presentment and signature days
+  after the dates it gave them (see the [SB 214 record](lis-136-sb214-api-record.md)). A
+  null signed date shows only that LIS had recorded none by this read.
+- **A veto.** The record has no veto field among the dates read here; a veto would show on
+  the [actions list](lis-136-hb249-actions.md) or in the journals.
+
+## Currency
+
+Current as of 2026-12-07. The record changes when the governor acts. A 30-day TTL applies
+while the 136th sits.

@@ -1,6 +1,6 @@
 ---
 name: "LIS API record, S.B. 214 (136th GA)"
-description: "The LIS JSON record for SB 214 (136th GA), read 2026-11-17, 2026-11-23 and 2026-11-30: six versions from As Introduced to As Enrolled, sponsor Kyle Koehler (SD10, R), 70 cosponsors; the enrolled long title amends RC 1533.04, 2923.11, 2923.12 and 2923.17. The 2026-11-23 read gives the enrolled version a to-governor date of 2026-11-17; the 2026-11-30 read adds a governor-signed date of 2026-11-24 and still no effective date."
+description: "The LIS JSON record for SB 214 (136th GA), read 2026-11-17, 2026-11-23, 2026-11-30 and 2026-12-07: six versions from As Introduced to As Enrolled, sponsor Kyle Koehler (SD10, R), 70 cosponsors; the enrolled long title amends RC 1533.04, 2923.11, 2923.12 and 2923.17. The 2026-11-23 read gives the enrolled version a to-governor date of 2026-11-17; the 2026-11-30 read adds a governor-signed date of 2026-11-24 and still no effective date; the 2026-12-07 read adds an effective date of 2027-02-23."
 type: dataset
 retrieved: 2026-11-17
 ttl_days: 30
@@ -66,15 +66,19 @@ The LIS API record for S.B. 214 (136th GA), read 2026-11-17 and re-read 2026-11-
   The 2026-11-26 re-read was byte for byte the 2026-11-23 one, so LIS wrote the signature
   between November 26 and November 30, two to six days after the date it names.
 
+- **Effective 2027-02-23 (the 2026-12-07 read).** The As Enrolled version now carries
+  `effective_date: 2027-02-23`; `effective_date_notes` is still empty. `revno` on that
+  version went from 1406758 to 1467413. The other three dates on it are unchanged:
+  concurrence 2026-11-10, to-governor 2026-11-17, signed 2026-11-24. February 23, 2027 is
+  the 91st day after the signing date.
+
 ## What it does not establish
 
-- **The effective date.** No read has one. A null `effective_date` on 2026-11-30 shows only
-  that LIS had recorded none by then.
+- **What the effective date is counted from.** The record gives the date alone.
 - **When the act was filed with the Secretary of State.** The record has no field for it.
 - **How presentment or signing was made.** The record gives two dates and nothing else.
 
 ## Currency
 
-Current as of 2026-11-30. The record changes when the act is filed or given an effective
-date. A 30-day TTL applies while
+Current as of 2026-12-07. With an effective date posted, no further change is expected. A 30-day TTL applies while
 the 136th sits.

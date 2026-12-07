@@ -1,6 +1,6 @@
 ---
 name: "LIS API record, H.B. 485 (136th GA)"
-description: "The LIS JSON record for HB 485. Read 2026-12-03: six versions, through As Passed by the Senate and As Enrolled, concurrence dated 2026-12-02, 44 cosponsors, no signing or effective date. Read 2026-11-04: three versions, 34 cosponsors."
+description: "The LIS JSON record for HB 485. Read 2026-12-07: the enrolled version carries a to-governor date of 2026-12-03, still with no signing or effective date. Read 2026-12-03: six versions, through As Passed by the Senate and As Enrolled, concurrence dated 2026-12-02, 44 cosponsors, no signing or effective date. Read 2026-11-04: three versions, 34 cosponsors."
 type: dataset
 retrieved: 2026-11-04
 ttl_days: 3650
@@ -35,3 +35,12 @@ Education Committee, 04 As Passed by the Senate and 05 As Enrolled. Versions 04 
 enacts 3313.6035 where the earlier title enacted 3313.6034, drops 3328.24, and adds the
 substance-use sections. `governor_signed_date` and `effective_date` are null on every
 version.
+
+## The 2026-12-07 read
+
+The As Enrolled version now carries `to_governor_date: 2026-12-03`; the 2026-12-03 read had
+none. Its `revno` is 1471075. `governor_signed_date` and `effective_date` are still null on
+every version and `effective_date_notes` is empty. LIS posted SB 214's presentment and
+signature days after the dates it gave them (see the
+[SB 214 record](lis-136-sb214-api-record.md)), so a null signed date shows only that LIS had
+recorded none by this read.

@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb347/
+artifacts:
+  - sha256: 6f20f7e463b0406d2d99a34f9c3f77e67fc02700e94f598b9bec14c67875ea0c
+    bytes: 48330
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for H.B. 347 (136th GA), read 2026-12-11. It is a list of the bill's

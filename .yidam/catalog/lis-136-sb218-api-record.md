@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb218/
+artifacts:
+  - sha256: ce232630ab571f58b4bdad638ba3e62d6aba3a74786d33cded1d47f725d6453e
+    bytes: 39381
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for S.B. 218 (136th GA), read 2026-12-11. It is a list of the bill's

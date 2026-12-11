@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb278/
+artifacts:
+  - sha256: 2c83b7d0206d3397f5116c25d661da4d0f65b9cdcf1f6f3aa430a60a7c5482a3
+    bytes: 44550
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for S.B. 278 (136th GA), read 2026-12-11. It is a list of the bill's

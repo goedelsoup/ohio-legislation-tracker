@@ -141,7 +141,7 @@ Sorted by: kind, then alphabetically.
 | [hb-165-136th.yml](bill/hb-165-136th.yml) | bill | HB 165 (136th GA) — Regards implicit bias training for licensed educators | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-166-136th.yml](bill/hb-166-136th.yml) | bill | HB 166 (136th GA) — Designate Harriet Tubman Day | 75 | — | 73v / 0i / 0o | 315 |
 | [hb-167-136th.yml](bill/hb-167-136th.yml) | bill | HB 167 (136th GA) — Authorize tax credits for certain child care expenditures | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-168-136th.yml](bill/hb-168-136th.yml) | bill | HB 168 (136th GA) — Regards motivation or purpose to commit criminal child enticement | 76 | — | 74v / 0i / 0o | 319 |
+| [hb-168-136th.yml](bill/hb-168-136th.yml) | bill | HB 168 (136th GA) — Regards motivation or purpose to commit criminal child enticement | 76 | 1v / 0i / 0o | 74v / 0i / 0o | 325 |
 | [hb-169-136th.yml](bill/hb-169-136th.yml) | bill | HB 169 (136th GA) — Designate International Women's Day in Ohio | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-17-136th.yml](bill/hb-17-136th.yml) | bill | HB 17 (136th GA) — Regards tax classification of certain storage condominiums | 12 | — | 10v / 0i / 0o | 63 |
 | [hb-170-136th.yml](bill/hb-170-136th.yml) | bill | HB 170 (136th GA) — Establish process to regulate carbon capture, storage technology | 29 | — | 27v / 0i / 0o | 131 |
@@ -315,7 +315,7 @@ Sorted by: kind, then alphabetically.
 | [hb-321-136th.yml](bill/hb-321-136th.yml) | bill | HB 321 (136th GA) — Revise Unemployment Compensation Law | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-322-136th.yml](bill/hb-322-136th.yml) | bill | HB 322 (136th GA) — Enact the Ohio Fitness Test Act | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-323-136th.yml](bill/hb-323-136th.yml) | bill | HB 323 (136th GA) — Require employers to report sexual assault re: minor employees | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-324-136th.yml](bill/hb-324-136th.yml) | bill | HB 324 (136th GA) — Enact the Patient Protection Act | 34 | — | 32v / 0i / 0o | 151 |
+| [hb-324-136th.yml](bill/hb-324-136th.yml) | bill | HB 324 (136th GA) — Enact the Patient Protection Act | 34 | 1v / 0i / 0o | 32v / 0i / 0o | 157 |
 | [hb-325-136th.yml](bill/hb-325-136th.yml) | bill | HB 325 (136th GA) — Designate Marshal Teddy Ray Holcomb Memorial Highway | 59 | — | 57v / 0i / 0o | 251 |
 | [hb-326-136th.yml](bill/hb-326-136th.yml) | bill | HB 326 (136th GA) — Regards the Classic Learning Test entrance exam | 29 | — | 27v / 0i / 0o | 131 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 4v / 2i / 0o | 2v / 0i / 0o | 59 |
@@ -340,7 +340,7 @@ Sorted by: kind, then alphabetically.
 | [hb-344-136th.yml](bill/hb-344-136th.yml) | bill | HB 344 (136th GA) — Regards electronic instant bingo, lottery terminals; levy a tax | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-345-136th.yml](bill/hb-345-136th.yml) | bill | HB 345 (136th GA) — Increase the penalties for voyeurism | 35 | — | 33v / 0i / 0o | 155 |
 | [hb-346-136th.yml](bill/hb-346-136th.yml) | bill | HB 346 (136th GA) — Enact V.J.'s Law | 37 | — | 35v / 0i / 0o | 163 |
-| [hb-347-136th.yml](bill/hb-347-136th.yml) | bill | HB 347 (136th GA) — Enact SHE WINS Act | 51 | — | 49v / 0i / 0o | 219 |
+| [hb-347-136th.yml](bill/hb-347-136th.yml) | bill | HB 347 (136th GA) — Enact SHE WINS Act | 51 | 1v / 0i / 0o | 49v / 0i / 0o | 225 |
 | [hb-348-136th.yml](bill/hb-348-136th.yml) | bill | HB 348 (136th GA) — Regards duty to carry a concealed handgun license, notify police | 23 | — | 21v / 0i / 0o | 107 |
 | [hb-349-136th.yml](bill/hb-349-136th.yml) | bill | HB 349 (136th GA) — Enact the Consumer Protection Call Center Act | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-35-136th.yml](bill/hb-35-136th.yml) | bill | HB 35 (136th GA) — Designate the Al Oliver Highway | 12 | — | 10v / 0i / 0o | 63 |
@@ -598,7 +598,7 @@ Sorted by: kind, then alphabetically.
 | [hb-577-136th.yml](bill/hb-577-136th.yml) | bill | HB 577 (136th GA) — Require photo ID for absent voting; revise voter registration law | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-578-136th.yml](bill/hb-578-136th.yml) | bill | HB 578 (136th GA) — Require tick-related disease reporting to Department of Health | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-579-136th.yml](bill/hb-579-136th.yml) | bill | HB 579 (136th GA) — Regulate the use of artificial intelligence by health insurers | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-58-136th.yml](bill/hb-58-136th.yml) | bill | HB 58 (136th GA) — Create recovery housing residences certificate of need program | 71 | — | 69v / 0i / 0o | 299 |
+| [hb-58-136th.yml](bill/hb-58-136th.yml) | bill | HB 58 (136th GA) — Create recovery housing residences certificate of need program | 71 | 1v / 0i / 0o | 69v / 0i / 0o | 305 |
 | [hb-580-136th.yml](bill/hb-580-136th.yml) | bill | HB 580 (136th GA) — Designate PFC Francis Guillozet Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-581-136th.yml](bill/hb-581-136th.yml) | bill | HB 581 (136th GA) — Regards specified Medicaid disability, Ohio WorkAbility Programs | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-582-136th.yml](bill/hb-582-136th.yml) | bill | HB 582 (136th GA) — Regards embalmers, funeral directors, and crematories | 25 | — | 23v / 0i / 0o | 115 |
@@ -1210,7 +1210,7 @@ Sorted by: kind, then alphabetically.
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
-| [sb-218-136th.yml](bill/sb-218-136th.yml) | bill | SB 218 (136th GA) — Exempt armed forces-certified child care provider from licensure | 58 | — | 56v / 0i / 0o | 247 |
+| [sb-218-136th.yml](bill/sb-218-136th.yml) | bill | SB 218 (136th GA) — Exempt armed forces-certified child care provider from licensure | 58 | 1v / 0i / 0o | 56v / 0i / 0o | 253 |
 | [sb-219-136th.yml](bill/sb-219-136th.yml) | bill | SB 219 (136th GA) — Revise the law governing oil and gas wells | 31 | — | 29v / 0i / 0o | 139 |
 | [sb-22-136th.yml](bill/sb-22-136th.yml) | bill | SB 22 (136th GA) — Authorize tax credit or rebate for certain homeowners, renters | 8 | — | 6v / 0i / 0o | 47 |
 | [sb-220-136th.yml](bill/sb-220-136th.yml) | bill | SB 220 (136th GA) — Establish paramedicine programs; require insurance coverage | 3 | — | 1v / 0i / 0o | 27 |
@@ -1276,7 +1276,7 @@ Sorted by: kind, then alphabetically.
 | [sb-275-136th.yml](bill/sb-275-136th.yml) | bill | SB 275 (136th GA) — Allow partial property tax deferral for eligible homeowners | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-276-136th.yml](bill/sb-276-136th.yml) | bill | SB 276 (136th GA) — Ratify the Interstate Compact for School Psychologists | 29 | — | 27v / 0i / 0o | 131 |
 | [sb-277-136th.yml](bill/sb-277-136th.yml) | bill | SB 277 (136th GA) — Clarify that child independent activity is not abuse or neglect | 11 | — | 9v / 0i / 0o | 59 |
-| [sb-278-136th.yml](bill/sb-278-136th.yml) | bill | SB 278 (136th GA) — Permit monetary damages against municipal corps with gun controls | 66 | — | 64v / 0i / 0o | 279 |
+| [sb-278-136th.yml](bill/sb-278-136th.yml) | bill | SB 278 (136th GA) — Permit monetary damages against municipal corps with gun controls | 66 | 2v / 0i / 1o | 64v / 0i / 0o | 292 |
 | [sb-279-136th.yml](bill/sb-279-136th.yml) | bill | SB 279 (136th GA) — Ban discouraging, barring law enforcement from carrying off duty | 18 | — | 16v / 0i / 0o | 87 |
 | [sb-28-136th.yml](bill/sb-28-136th.yml) | bill | SB 28 (136th GA) — Levy a tax on certain high-volume landlords | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-280-136th.yml](bill/sb-280-136th.yml) | bill | SB 280 (136th GA) — Allow registration of a humvee as a historical motor vehicle | 11 | — | 9v / 0i / 0o | 59 |
@@ -1373,7 +1373,7 @@ Sorted by: kind, then alphabetically.
 | [sb-362-136th.yml](bill/sb-362-136th.yml) | bill | SB 362 (136th GA) — Establish the Ohio Defense and Space Commission | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-363-136th.yml](bill/sb-363-136th.yml) | bill | SB 363 (136th GA) — Designate William 'Bill' Burgett Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-364-136th.yml](bill/sb-364-136th.yml) | bill | SB 364 (136th GA) — Designate Cleveland Police Officer Jamieson Ritter Memorial Hwy | 69 | — | 67v / 0i / 0o | 291 |
-| [sb-365-136th.yml](bill/sb-365-136th.yml) | bill | SB 365 (136th GA) — Designate Trooper Nicholas P. Cayton Memorial Highway | 63 | — | 61v / 0i / 0o | 267 |
+| [sb-365-136th.yml](bill/sb-365-136th.yml) | bill | SB 365 (136th GA) — Designate Trooper Nicholas P. Cayton Memorial Highway | 63 | 1v / 0i / 0o | 61v / 0i / 0o | 273 |
 | [sb-366-136th.yml](bill/sb-366-136th.yml) | bill | SB 366 (136th GA) — Require some delinquent property tax payments upon lot transfer | 5 | — | 3v / 0i / 0o | 35 |
 | [sb-367-136th.yml](bill/sb-367-136th.yml) | bill | SB 367 (136th GA) — Allow a sales and use tax exemption for certain projects | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-368-136th.yml](bill/sb-368-136th.yml) | bill | SB 368 (136th GA) — Regards institutional violation of an endowment agreement | 3 | — | 1v / 0i / 0o | 27 |
@@ -1828,7 +1828,7 @@ Sorted by: kind, then alphabetically.
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 8v / 1i / 0o | — | 44 |
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
-| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 6v / 4i / 1o | 1v / 0i / 0o | 53 |
+| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 7v / 5i / 2o | 1v / 0i / 0o | 66 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 16v / 10i / 5o | — | 93 |
 | [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
@@ -1855,6 +1855,8 @@ Sorted by: kind, then alphabetically.
 | [hb-155-house-hearing-2025-05-20.yml](legislative-action/hb-155-house-hearing-2025-05-20.yml) | legislative-action | HB 155 second hearing in House Education, 2025-05-20 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-155-house-referral-2025-03-19.yml](legislative-action/hb-155-house-referral-2025-03-19.yml) | legislative-action | HB 155 referred to House Education, 2025-03-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
 | [hb-155-introduced-2025-03-06.yml](legislative-action/hb-155-introduced-2025-03-06.yml) | legislative-action | HB 155 introduced in the House, 2025-03-06 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [hb-168-sent-to-governor-2026-12-01.yml](legislative-action/hb-168-sent-to-governor-2026-12-01.yml) | legislative-action | HB 168 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [hb-168-signed-2026-12-11.yml](legislative-action/hb-168-signed-2026-12-11.yml) | legislative-action | HB 168 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [hb-172-house-hearing-2025-05-21.yml](legislative-action/hb-172-house-hearing-2025-05-21.yml) | legislative-action | HB 172 first hearing in House Health, 2025-05-21 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-172-house-hearing-2025-10-22.yml](legislative-action/hb-172-house-hearing-2025-10-22.yml) | legislative-action | HB 172 second hearing in House Health, 2025-10-22 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-172-house-hearing-2025-11-19.yml](legislative-action/hb-172-house-hearing-2025-11-19.yml) | legislative-action | HB 172 third hearing in House Health, 2025-11-19 | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 24 |
@@ -1877,8 +1879,12 @@ Sorted by: kind, then alphabetically.
 | [hb-262-introduced-2025-05-13.yml](legislative-action/hb-262-introduced-2025-05-13.yml) | legislative-action | HB 262 introduced in the House, 2025-05-13 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-300-house-referral-2025-05-28.yml](legislative-action/hb-300-house-referral-2025-05-28.yml) | legislative-action | HB 300 referred to House Health, 2025-05-28 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-300-introduced-2025-05-21.yml](legislative-action/hb-300-introduced-2025-05-21.yml) | legislative-action | HB 300 introduced in the House, 2025-05-21 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [hb-324-sent-to-governor-2026-12-01.yml](legislative-action/hb-324-sent-to-governor-2026-12-01.yml) | legislative-action | HB 324 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [hb-324-signed-2026-12-11.yml](legislative-action/hb-324-signed-2026-12-11.yml) | legislative-action | HB 324 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [hb-327-house-referral-2025-06-11.yml](legislative-action/hb-327-house-referral-2025-06-11.yml) | legislative-action | HB 327 referred to House Children and Human Services, 2025-06-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [hb-347-sent-to-governor-2026-12-01.yml](legislative-action/hb-347-sent-to-governor-2026-12-01.yml) | legislative-action | HB 347 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [hb-347-signed-2026-12-11.yml](legislative-action/hb-347-signed-2026-12-11.yml) | legislative-action | HB 347 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [hb-485-house-committee-report-2025-11-18.yml](legislative-action/hb-485-house-committee-report-2025-11-18.yml) | legislative-action | HB 485 reported by House Education, 2025-11-18 | 11 | 1v / 0i / 0o | 8v / 0i / 0o | 51 |
 | [hb-485-house-concurrence-2026-12-02.yml](legislative-action/hb-485-house-concurrence-2026-12-02.yml) | legislative-action | HB 485 House concurrence in Senate amendments, 2026-12-02 | 94 | 3v / 0i / 0o | 92v / 0i / 0o | 398 |
 | [hb-485-house-hearing-2025-10-07.yml](legislative-action/hb-485-house-hearing-2025-10-07.yml) | legislative-action | HB 485 first hearing in House Education, 2025-10-07 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
@@ -1895,6 +1901,8 @@ Sorted by: kind, then alphabetically.
 | [hb-485-senate-passage-2026-12-02.yml](legislative-action/hb-485-senate-passage-2026-12-02.yml) | legislative-action | HB 485 passed by the Senate, 2026-12-02 | 34 | 1v / 0i / 0o | 32v / 0i / 0o | 148 |
 | [hb-485-senate-referral-2026-02-11.yml](legislative-action/hb-485-senate-referral-2026-02-11.yml) | legislative-action | HB 485 referred to Senate Education, 2026-02-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-485-sent-to-governor-2026-12-03.yml](legislative-action/hb-485-sent-to-governor-2026-12-03.yml) | legislative-action | HB 485 sent to the Governor, 2026-12-03 | 2 | 4v / 1i / 0o | 1v / 0i / 0o | 28 |
+| [hb-58-sent-to-governor-2026-12-01.yml](legislative-action/hb-58-sent-to-governor-2026-12-01.yml) | legislative-action | HB 58 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [hb-58-signed-2026-12-11.yml](legislative-action/hb-58-signed-2026-12-11.yml) | legislative-action | HB 58 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-583-introduced-2025-11-10.yml](legislative-action/hb-583-introduced-2025-11-10.yml) | legislative-action | HB 583 introduced in the House, 2025-11-10 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-6-house-committee-report-2023-05-10.yml](legislative-action/hb-6-house-committee-report-2023-05-10.yml) | legislative-action | HB 6 reported by House Higher Education, 2023-05-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 25 |
@@ -1971,12 +1979,18 @@ Sorted by: kind, then alphabetically.
 | [sb-214-senate-referral-2025-06-04.yml](legislative-action/sb-214-senate-referral-2025-06-04.yml) | legislative-action | SB 214 referred to committee in the Senate, 2025-06-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-214-sent-to-governor-2026-11-17.yml](legislative-action/sb-214-sent-to-governor-2026-11-17.yml) | legislative-action | SB 214 sent to the Governor, 2026-11-17 | 2 | 2v / 1i / 0o | — | 24 |
 | [sb-214-signed-2026-11-24.yml](legislative-action/sb-214-signed-2026-11-24.yml) | legislative-action | SB 214 signed by the Governor, 2026-11-24 | 2 | 3v / 2i / 0o | — | 33 |
+| [sb-218-sent-to-governor-2026-12-01.yml](legislative-action/sb-218-sent-to-governor-2026-12-01.yml) | legislative-action | SB 218 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [sb-218-signed-2026-12-11.yml](legislative-action/sb-218-signed-2026-12-11.yml) | legislative-action | SB 218 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [sb-278-sent-to-governor-2026-12-01.yml](legislative-action/sb-278-sent-to-governor-2026-12-01.yml) | legislative-action | SB 278 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [sb-278-veto-2026-12-11.yml](legislative-action/sb-278-veto-2026-12-11.yml) | legislative-action | SB 278 vetoed by Governor DeWine, 2026-12-11 | 3 | 9v / 1i / 2o | 1v / 0i / 0o | 61 |
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
 | [sb-34-senate-education-reported-2025-11-18.yml](legislative-action/sb-34-senate-education-reported-2025-11-18.yml) | legislative-action | SB 34 reported by Senate Education, 2025-11-18 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-34-senate-passed-2025-11-19.yml](legislative-action/sb-34-senate-passed-2025-11-19.yml) | legislative-action | SB 34 passed by the Senate, 2025-11-19 | 7 | 2v / 0i / 0o | 4v / 0i / 0o | 38 |
+| [sb-365-sent-to-governor-2026-12-01.yml](legislative-action/sb-365-sent-to-governor-2026-12-01.yml) | legislative-action | SB 365 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
+| [sb-365-signed-2026-12-11.yml](legislative-action/sb-365-signed-2026-12-11.yml) | legislative-action | SB 365 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [sb-70-introduced-2025-02-04.yml](legislative-action/sb-70-introduced-2025-02-04.yml) | legislative-action | SB 70 introduced in the Senate, 2025-02-04 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-70-senate-referral-2025-02-12.yml](legislative-action/sb-70-senate-referral-2025-02-12.yml) | legislative-action | SB 70 referred to Senate Government Oversight and Reform, 2025-02-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [sb-71-introduced-2025-02-04.yml](legislative-action/sb-71-introduced-2025-02-04.yml) | legislative-action | SB 71 introduced in the Senate, 2025-02-04 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |

@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb324/
+artifacts:
+  - sha256: 002b207f46792ebe9419f17b31aa006e3a17b8f8ffab62154e7b4bb783167c24
+    bytes: 33097
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for H.B. 324 (136th GA), read 2026-12-11. It is a list of the bill's

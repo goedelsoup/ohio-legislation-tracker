@@ -1,0 +1,26 @@
+class: legislative-action
+label: HB 58 signed by the Governor, 2026-12-11
+description: |
+  Governor Mike DeWine signed HB 58 on Friday, December 11, 2026, ten days after it was
+  [sent to him](hb-58-sent-to-governor-2026-12-01.yml) and on the ninth day of the window
+  by the count there ([verified] — [WSYX](../../catalog/wsyx-2026-12-11-sb278-veto-and-signings.md),
+  which names all six bills signed that day; [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md)
+  gives the count of six without naming them). In WSYX's paraphrase of the long title,
+  recovery housing residences must be state-certified, and community addiction services providers take on additional duties.
+
+  LIS had not posted the signature by its read the same day: `governor_signed_date` is null
+  ([verified] — [LIS record](../../catalog/lis-136-hb58-api-record.md), read 2026-12-11).
+  It posted SB 214's late too. No effective date is posted. Article II, Section 1c's 90 days
+  run from filing with the Secretary of State, which no source here dates [inference].
+properties:
+  action_type: signed
+  action_date: 2026-12-11
+links:
+  - target: ../bill/hb-58-136th.yml
+    relationship: acts-on
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: wsyx-2026-12-11-sb278-veto-and-signings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

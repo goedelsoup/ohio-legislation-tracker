@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb278/actions/
+artifacts:
+  - sha256: a908a1d668a4ca9bb60046513974300fb7889a6a0437094dc6adbf7b46c18d03
+    bytes: 8577
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS actions list for S.B. 278 (136th GA), read 2026-12-11, with roll calls.

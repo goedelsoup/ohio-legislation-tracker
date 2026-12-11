@@ -1,0 +1,22 @@
+class: legislative-action
+label: HB 324 sent to the Governor, 2026-12-01
+description: |
+  LIS gives the enrolled version a to-governor date of 2026-12-01 ([verified] —
+  [LIS record](../../catalog/lis-136-hb324-api-record.md), read 2026-12-11). The actions list
+  records no presentment; the date is on the version, as it was for HB 249 and HB 485.
+
+  Article II, Section 16 gives the governor ten days, Sundays excepted, to return the bill
+  ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). Counting from
+  December 2 and skipping only Sunday, December 6, the tenth day is Saturday, December 12,
+  2026 [inference]. The same two assumptions as in the
+  [SB 214 count](sb-214-sent-to-governor-2026-11-17.yml) apply: the presentment day is not
+  counted, and only Sundays are excepted. All seven bills presented that day were acted on
+  Friday, December 11, the ninth day by that count [inference].
+properties:
+  action_type: sent-to-governor
+  action_date: 2026-12-01
+links:
+  - target: ../bill/hb-324-136th.yml
+    relationship: acts-on
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

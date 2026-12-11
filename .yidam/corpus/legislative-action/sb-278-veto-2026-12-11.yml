@@ -1,0 +1,61 @@
+class: legislative-action
+label: SB 278 vetoed by Governor DeWine, 2026-12-11
+description: |
+  Governor Mike DeWine vetoed Substitute SB 278 on Friday, December 11, 2026, ten days after
+  it was [sent to him](sb-278-sent-to-governor-2026-12-01.yml), and released the veto message
+  to the press that afternoon ([verified] — three independent reports:
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md),
+  [WSYX](../../catalog/wsyx-2026-12-11-sb278-veto-and-signings.md) and
+  [Fox 8](../../catalog/fox8-2026-12-11-sb278-veto.md)). The message has not been read here
+  in full. LIS had not posted the veto by its read the same day ([verified] —
+  [actions list](../../catalog/lis-136-sb278-actions.md)).
+
+  **What was vetoed.** SB 278 began as a bill letting citizens sue localities over gun
+  ordinances. Hours before the November 18 House vote, the House folded in HB 495. That added
+  concealed carry at 18 and dropped the rule on where a loaded gun may be kept in a vehicle
+  ([verified] — [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md)).
+  The House passed it 61–33 and the Senate concurred that night, 23–8 ([verified] —
+  [actions list](../../catalog/lis-136-sb278-actions.md)).
+
+  **What the message says**, as the reports quote it:
+  - **Age and training:** "18-year-olds with no required firearms training should not be
+    permitted to carry concealed firearms". It notes that other Ohio law bars the same
+    18-year-old from buying the handgun the bill would let that person carry ([verified] —
+    [WSYX](../../catalog/wsyx-2026-12-11-sb278-veto-and-signings.md),
+    [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md)).
+  - **The comparison:** it sets this beside the under-21 limits on alcohol, tobacco and
+    nicotine, marijuana, and driving without a training course ([verified] —
+    [Fox 8](../../catalog/fox8-2026-12-11-sb278-veto.md)).
+  - **Vehicles:** letting a loaded gun be within reach in a vehicle "increases the danger to
+    law enforcement officers who approach a vehicle during a traffic stop" ([verified] —
+    [Fox 8](../../catalog/fox8-2026-12-11-sb278-veto.md)).
+  - **Two further objections, unconfirmed** [open]. A social-media summary the user supplied
+    on 2026-12-11 attributes two more objections to the message. One is that knowingly
+    carrying a concealed gun into a prohibited place, such as a school safety zone, would
+    become a minor misdemeanor. The other is that a lettering error would drop explosives
+    from "dangerous ordnance" in RC 2923.11. None of the three reports read here mentions
+    either. Settling them needs the message itself, or the enrolled text read against RC
+    2923.11.
+
+  **Override.** Article II, Section 16 allows an override by three-fifths of each house: 20 of
+  33 senators and 60 of 99 representatives [inference]. The final votes, 23–8 in the Senate and 61–33 in the House, both clear those numbers on
+  paper ([verified] tallies — [actions list](../../catalog/lis-136-sb278-actions.md);
+  the margin over 60 in the House is one vote). The Statehouse News Bureau
+  reports lawmakers could still vote before the session ends, "likely next Wednesday",
+  December 16, with no decision known that afternoon [verified]. Whether the 136th may
+  override after it adjourns sine die is [open].
+
+  The action carries no `vetoes` edge because no code-change node is seeded for SB 278's
+  enrolled version.
+properties:
+  action_type: vetoed
+  action_date: 2026-12-11
+links:
+  - target: ../bill/sb-278-136th.yml
+    relationship: acts-on
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: statenews-2026-12-11-sb278-veto
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

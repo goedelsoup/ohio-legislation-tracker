@@ -5,8 +5,14 @@ description: |
   record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 2 primary sponsors and 47 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
-  hand edit makes this node authored.
+  by its fixed rule from the actions as of 2026-11-19. The generated part is not analysis.
+
+  **Governor's action.** The bill was
+  [sent to the governor](../legislative-action/hb-347-sent-to-governor-2026-12-01.yml) on
+  December 1, 2026, and Governor DeWine
+  [signed](../legislative-action/hb-347-signed-2026-12-11.yml) it on December 11 ([verified] — press
+  reports; LIS had posted neither by its 2026-12-11 read). The stage below is set by hand
+  from that action, not by the extractor's rule.
 properties:
   number: HB 347
   lis_path: /api/v2/general_assembly_136/legislation/hb347/
@@ -14,8 +20,8 @@ properties:
   originating_chamber: house
   short_title: Enact SHE WINS Act
   introduced: 2025-06-10
-  stage: passed-both-chambers
-  stage_as_of: 2026-11-19
+  stage: enacted
+  stage_as_of: 2026-12-11
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

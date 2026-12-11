@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/
+artifacts:
+  - sha256: 6e8504d6f91bf8b1ae396b3e5640d5866e56ddb102b64fff603ea156f6470a99
+    bytes: 59618
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for H.B. 58 (136th GA), read 2026-12-11. It is a list of the bill's

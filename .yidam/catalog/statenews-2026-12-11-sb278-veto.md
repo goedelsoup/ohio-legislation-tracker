@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.statenews.org/government-politics/2026-12-11/dewine-vetoes-bill-that-would-have-relaxed-some-restrictions-on-guns
+artifacts:
+  - sha256: 44bdfb7aefbed66a1f9b20f4884afc6c8a00c019df486c3e7b5c46320c0f52be
+    bytes: 126930
+    media_type: text/html
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 A news report from Ohio's public-radio statehouse bureau, read on its WYSO syndication,

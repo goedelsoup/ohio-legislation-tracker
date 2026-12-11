@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb365/
+artifacts:
+  - sha256: 24ab0233d3bf6a001b21f9bc435cda2d929f72f06f020e09bc70db37fd083c5c
+    bytes: 43264
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for S.B. 365 (136th GA), read 2026-12-11. It is a list of the bill's

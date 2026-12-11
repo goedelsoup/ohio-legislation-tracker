@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb168/
+artifacts:
+  - sha256: 786b081ac5430b53a214ae954906f8892427763190a3a962a997c4568650e737
+    bytes: 64524
+    media_type: application/json
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 The LIS API record for H.B. 168 (136th GA), read 2026-12-11. It is a list of the bill's

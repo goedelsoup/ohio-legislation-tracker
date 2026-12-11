@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://abc6onyourside.com/newsletter-daily/gov-dewine-vetoes-freedom-to-carry-act-signs-other-bills-into-law-gun-restrictions-ohio-governor-mike-senate-bill-278-218-365-house-58-168-324-347
+artifacts:
+  - sha256: 3747fa9cd9f8ec8e88008e0996a2183c9ac2ceba6d43542ba22e37449fefb9ee
+    bytes: 283518
+    media_type: text/html
+    retrieved: 2026-12-11
+    from: 0
 ---
 
 A Columbus television station's report. Read on retrieval as HTML, with tags stripped.

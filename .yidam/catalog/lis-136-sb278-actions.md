@@ -1,6 +1,6 @@
 ---
 name: "LIS actions list, S.B. 278 (136th GA)"
-description: "The LIS actions list for SB 278 (136th GA), read 2026-12-11: the House passed it 2026-11-18 and the Senate concurred in House amendments the same night, 23-8; no action after November 18 is listed."
+description: "The LIS actions list for SB 278 (136th GA), read 2026-12-11: the House passed it 61-33 on 2026-11-18 and the Senate concurred in House amendments the same night, 23-8; no action after November 18 is listed."
 type: dataset
 retrieved: 2026-12-11
 ttl_days: 30
@@ -19,10 +19,11 @@ The LIS actions list for S.B. 278 (136th GA), read 2026-12-11, with roll calls.
 
 ## What it establishes
 
-- **House passage, 2026-11-18,** at 8:34 p.m. by the action's timestamp.
+- **House passage, 2026-11-18,** at 8:34 p.m. by the action's timestamp, 61 yeas to 33
+  nays, the same day House Judiciary reported the substitute 8–4.
 - **Senate concurrence in House amendments, 2026-11-18,** at 10:06 p.m., 23 yeas to 8
-  nays. Every yea is a Republican senator and every nay a Democrat, among them Sen. Terry
-  Johnson, the sponsor, voting yea.
+  nays. The sponsor, Sen. Terry Johnson, voted yea. Every nay is a Democrat and every yea
+  a Republican [inference], since party is not in the roll call.
 
 ## What it does not establish
 

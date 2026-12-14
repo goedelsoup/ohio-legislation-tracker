@@ -1,0 +1,31 @@
+class: legislative-action
+label: SB 113 first hearing in House Education, 2026-12-08
+description: |
+  Chaired by Sarah Fowler Arthur; LIS lists it as the bill's 1st House hearing, on the
+  version the Senate passed ([verified] —
+  [meetings](../../catalog/lis-136-sb113-meetings.md),
+  [Dec. 8 record](../../catalog/lis-136-sb113-meeting-h-education-2026-12-08.md)). The
+  notice set it for sponsor and proponent testimony with no vote
+  ([verified] — [notice](../../catalog/lis-136-house-education-notice-2026-12-08.md)). LIS
+  holds one piece of testimony for it, from the sponsor,
+  [Andrew Brenner](../legislator/andrew-brenner.yml), not written-only and dated
+  December 8; no proponent testimony is filed ([verified] —
+  [Dec. 15 record](../../catalog/lis-136-sb113-meeting-h-education-2026-12-15.md), which
+  re-reads the list on 2026-12-14). That the meeting was held rests on the committee
+  listing a [2nd hearing](../../catalog/lis-136-house-education-notice-2026-12-15.md) for
+  December 15 and on the meeting still standing uncanceled in LIS [inference]; no minutes
+  are catalogued. The committee took no vote that LIS records ([verified] —
+  [actions](../../catalog/lis-136-sb113-actions.md), unchanged on 2026-12-14 since the
+  December 3 read).
+properties:
+  action_type: hearing
+  action_date: 2026-12-08
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb113-meetings
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

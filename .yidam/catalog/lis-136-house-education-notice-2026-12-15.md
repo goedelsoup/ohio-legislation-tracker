@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_education_1/meetings/cmte_h_education_1_2026-12-15-0215_1609/pdf
+artifacts:
+  - sha256: 264ce3ffff45aca223c10f6aa465ee569949efa57ca01fbd29928b7e5fddd27a
+    bytes: 69812
+    media_type: application/pdf
+    retrieved: 2026-12-14
+    from: 0
 ---
 
 The announcement of the House Education Committee's December 15, 2026 meeting, a two-page

@@ -7,6 +7,12 @@ ttl_days: 30
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/meetings/cmte_h_education_1_2026-12-15-0215_1609/
+artifacts:
+  - sha256: 99b43437f933fea0c3fcadbc19343b08bd0641e1ba67ef6fd6dada5ba614e74e
+    bytes: 1040
+    media_type: application/json
+    retrieved: 2026-12-14
+    from: 0
 ---
 
 The LIS API record for one House Education meeting, read 2026-12-14, the day before the

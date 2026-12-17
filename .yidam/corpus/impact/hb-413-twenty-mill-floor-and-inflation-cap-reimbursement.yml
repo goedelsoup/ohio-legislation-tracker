@@ -1,0 +1,113 @@
+class: impact
+label: "Allen County school districts at the 20-mill floor would see the floor recalculated and a one-time state reimbursement in FY 2028 under HB 413"
+description: |
+  Two things in the Senate's HB 413 land on school districts at the twenty-mill floor.
+
+  **The floor calculation changes.** By adding the new credit section to
+  [319.301](../code-change/hb-413-passed-senate-amends-319-301.yml) and
+  [319.303](../code-change/hb-413-passed-senate-amends-319-303.yml), the bill, in LSC's words,
+  "unavoidably modifies the calculation of the 20-mill floor", and so indirectly the inflation cap
+  credit and the revenue of "certain school districts" ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. With inside millage
+  restored to its authorized rate, a district's millage would count higher against the floor than
+  under the 2026 cuts, which would tend to keep a district off the floor or lift it above
+  [inference]. Neither LSC nor this corpus works out the direction or the size for any district
+  [open].
+
+  **A one-time reimbursement.** By August 1, 2027 the Tax Commissioner calculates what each
+  district lost to the inflation cap credit for tax year 2026, and the state pays it from Fund
+  7108 by August 15, 2027, in fiscal year 2028 ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 23) [verified]. The fund's
+  balance is $0 and LSC cannot estimate the transfer; it is "plausibly in the tens of millions"
+  statewide ([revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md))
+  [verified]. It is paid once [verified].
+
+  **Who it reaches in Allen County.** The twelve school districts with a tax set in the county are
+  linked, each as [open]: the effect reaches a district only if it is at the floor, and no source
+  read says which are. The [Allen County rate
+  table](../../catalog/allen-county-auditor-tax-rates-2025.md) gives each district's full rate
+  (29.650 mills at Columbus Grove to 47.400 at Delphos) without splitting current-expense millage
+  from the rest [verified]. As a base rate, 477 districts were at the floor in tax year 2024,
+  including 229 of 234 rural districts and 174 of 199 small-town ones ([LSC floor
+  brief](../../catalog/lsc-property-tax-millage-floors-2025.md)) [verified]; most Allen County
+  districts are of those two kinds [inference], so most are more likely at the floor than not
+  [inference]. The Apollo joint vocational district has a two-mill floor of its own [verified] and
+  is not linked; whether the reimbursement reaches it is [open].
+
+  No Allen County dollar figure is given. The statewide amount is itself unknown, so there is
+  nothing to apportion.
+
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: City, local and exempted village school districts at the 20-mill floor; in Allen County, whichever of twelve districts are
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-319-301.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-319-303.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../organization/allen-east-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/bath-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/bluffton-exempted-village-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/columbus-grove-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/delphos-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/elida-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/lima-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/pandora-gilboa-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/perry-local-school-district-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/shawnee-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/spencerville-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/waynesfield-goshen-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../impact.ont.yml
+    relationship: instance-of

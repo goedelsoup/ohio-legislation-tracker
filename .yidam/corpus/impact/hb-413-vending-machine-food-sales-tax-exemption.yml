@@ -1,0 +1,56 @@
+class: impact
+label: "Allen County and its transit authority would lose the sales tax on vending-machine food under HB 413"
+description: |
+  The bill would exempt "sales of food dispensed from a vending machine or micro market" from
+  sales tax ([5739.02](../code-change/hb-413-passed-senate-amends-5739-02.yml)) [verified], from
+  the first month after its effective date ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 29) [verified]. County and
+  transit authority permissive taxes ride on the state base, so they lose the same sales
+  [inference].
+
+  **Statewide.** LSC puts the state's loss at $9.5 million to $44.9 million a year and the loss to
+  local permissive sales taxes at about one fourth of that, $2.4 million to $11.3 million; the
+  Local Government Fund bears 1.75 percent of the state's loss ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. On that share the
+  fund would lose about $166,000 to $786,000 a year statewide (1.75 percent of 9.5 and of 44.9
+  million) [inference].
+
+  **Allen County.** The county levies 1.00 percent and the transit authority 0.10 percent
+  ([Taxation sales tax table](../../catalog/odt-sales-tax-rate-map-2025-10.md)) [verified]; the
+  county's tax brought in $21,546,571 in 2024 ([county's 2024
+  audit](../../catalog/allen-county-audit-2024.md)) [verified]. Whatever the county loses, the
+  transit authority loses one tenth as much, the two rates applying to the same sales (0.10 /
+  1.00) [inference]. The county's loss in dollars is [open]: apportioning LSC's range needs Allen
+  County's share of statewide permissive sales tax collections, and no statewide total was read.
+  The range LSC gives is itself nearly fivefold wide.
+
+  The county, cities, villages and townships that draw on the Local Government Fund would also see
+  a small cut through it [inference]; they are not linked on that footing, the amount per entity
+  being too small and too uncertain to state.
+
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: The state GRF, counties and transit authorities with permissive sales taxes, and the Local Government Fund; in Allen County the county and the transit authority
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-5739-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-audit-2024
+  - target: ../organization/allen-county-regional-transit-authority.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-sales-tax-rate-map-2025-10
+  - target: ../impact.ont.yml
+    relationship: instance-of

@@ -8,7 +8,7 @@ description: |
   The `filed` date is the day the House left item 67 pending, its first recorded action on
   the item [inference].
 
-  **How it stands** (as of November 26, 2026):
+  **How it stood** (as of November 26, 2026):
   - **House:** on July 21, 2025 it overrode item 66 only and left item 67 "pending"
     ([verified] — [House Journal, July 21](../../catalog/lis-136-journal-h-2025-07-21.md)).
   - **Speaker Huffman** then named the library item as one he was considering, and
@@ -56,14 +56,22 @@ description: |
     president quoted as doubting it passes; that report was found in a search summary and
     not read, so it is [open] here.
 
-  Whether it is revived before December 31 is [open]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
+  **Settled: revived, and failed in the House.** In its last session, the House took up the
+  library veto with three other HB 96 items. All four failed, short of the 60 votes needed,
+  so item 67 never reached the Senate ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-library-override-fails.md);
+  see [the vote](../legislative-action/hb-96-item-67-house-override-failed-2026-12-16.yml)).
+  Matching the report to item 67 by subject, and dating the vote December 16, are both
+  [inference]. The tally is [open]. The session ended in the early hours of December 17
+  ([verified] — [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)). The
+  veto stands, and RC 3375.47 is not enacted [inference]. [HB 583](../bill/hb-583-136th.yml), a related library bill that needs no
   override, sits in House Finance ([verified] — see that node). Calling it a successor
   would be [inference]; its sponsors did not say so.
 properties:
   challenge_type: veto-override-attempt
   filed: 2025-07-21
   forum: the General Assembly
-  outcome: pending
+  outcome: failed
 links:
   - target: ../bill/hb-96-136th.yml
     relationship: contests

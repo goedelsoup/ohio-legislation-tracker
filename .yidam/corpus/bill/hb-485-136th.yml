@@ -115,9 +115,15 @@ description: |
   the count]. As of December 7, LIS records no signature or veto and no effective date
   ([verified] — [LIS record](../../catalog/lis-136-hb485-api-record.md), read 2026-12-07).
   The December 3 read of that record had no presentment date; LIS wrote it afterwards.
-  Whether DeWine signs it, vetoes
-  it or lets it become law without his signature is [open]. The Senate's 23 yeas and the
-  House's 61 both clear the three-fifths an override needs, 20 and 60 [inference].
+  **Settled: signed December 15.** DeWine
+  [signed it](../legislative-action/hb-485-signed-2026-12-15.yml) on Tuesday, December 15,
+  the last of his ten days ([verified] — LIS gives the enrolled version
+  `governor_signed_date: 2026-12-15`, [record](../../catalog/lis-136-hb485-api-record.md),
+  read 2026-12-17; the [Statehouse News Bureau](../../catalog/statenews-2026-12-15-hb249-hb485-signed.md)
+  reported it that evening). The act enacts the mandate as 3313.6035, clear of SB 19's
+  3313.6034 ([verified] — [enrolled text](../../catalog/lis-136-hb485-05-en.md)). No
+  effective date is posted. The ninety days of Article II, Section 1c run from filing with
+  the Secretary of State, which no source here dates [inference].
 properties:
   number: HB 485
   lis_path: /api/v2/general_assembly_136/legislation/hb485/
@@ -125,8 +131,8 @@ properties:
   originating_chamber: house
   short_title: Enact the Baby Olivia Act
   introduced: 2025-09-29
-  stage: passed-both-chambers
-  stage_as_of: 2026-12-07
+  stage: enacted
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

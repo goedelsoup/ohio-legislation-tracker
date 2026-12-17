@@ -18,8 +18,17 @@ description: |
   folded HB 495 into it on November 18, adding concealed carry at 18 and loosening the rules
   on loaded guns in vehicles. The short title above still names only the original
   municipal-damages provision ([verified] —
-  [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md)). Whether the
-  General Assembly overrides before the session ends is [open].
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md)). **The override failed.** On December 16 the Senate
+  [voted 22–9 to override](../legislative-action/sb-278-senate-override-2026-12-16.yml)
+  ([verified] — [WSYX](../../catalog/wsyx-2026-12-16-sb278-senate-override.md)). Later that
+  night the House [fell one vote short](../legislative-action/sb-278-house-override-failed-2026-12-16.yml),
+  59–36 against the 60 required, and the veto stands ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb278-override-fails.md),
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)). The final
+  sessions of the 136th ended in the early hours of December 17 (Dispatch), so the bill dies
+  with the General Assembly [inference]. LIS records the veto's receipt, dated December 11,
+  but neither override vote as of December 17 ([verified] —
+  [actions list](../../catalog/lis-136-sb278-actions.md)).
 properties:
   number: SB 278
   lis_path: /api/v2/general_assembly_136/legislation/sb278/
@@ -28,7 +37,7 @@ properties:
   short_title: Permit monetary damages against municipal corps with gun controls
   introduced: 2025-10-07
   stage: vetoed
-  stage_as_of: 2026-12-11
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

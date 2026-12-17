@@ -88,9 +88,34 @@ description: |
   substitute, if adopted, would send the bill back to the Senate for concurrence
   [inference]. As of December 14 LIS records no House report, vote or House text
   ([verified] — [actions](../../catalog/lis-136-sb113-actions.md), unchanged since
-  December 3; [record](../../catalog/lis-136-sb113-api-record.md)). Whether the committee
-  reports it on December 15, with or without a substitute, whether the House passes it
-  before December 31, and whether the Senate then concurs, is [open].
+  December 3; [record](../../catalog/lis-136-sb113-api-record.md)).
+
+  **Settled, December 15–16.** House Education
+  [reported a substitute](../legislative-action/sb-113-house-committee-report-2026-12-15.yml):
+  LIS now holds a fourth version, As Reported by the House Education Committee ([verified] —
+  [record](../../catalog/lis-136-sb113-api-record.md), read 2026-12-17). The report's date,
+  December 15, is [inference]. On December 16 the House
+  [passed it](../legislative-action/sb-113-house-passage-2026-12-16.yml) "on a mostly
+  party-line vote", and the Senate
+  [concurred](../legislative-action/sb-113-senate-concurrence-2026-12-16.yml) in the House
+  amendments, sending it to the governor ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md),
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
+
+  **What the House changed.** The Statehouse News Bureau reports that the House narrowed the
+  DEI restrictions to teacher professional development, exempted special education training,
+  and folded in Rep. [Sean Brennan](../legislator/sean-brennan.yml)'s daily Pledge of
+  Allegiance bill. The Dispatch adds private schools as buyers of vacant school buildings.
+  The House long title amends 21 sections and enacts 12, amends an HB 96 earmark, and names
+  The Pledge of Allegiance Act ([verified] — record). The House text has not been read here
+  past its long title, so the code-changes of the version the governor receives are not
+  mapped [open]. Neither floor tally is read here, and LIS records neither vote as of
+  December 17 ([verified] — [actions](../../catalog/lis-136-sb113-actions.md)).
+
+  **What is left is the governor.** The final sessions of the 136th General Assembly ended
+  in the early hours of December 17 ([verified] — Dispatch). Whether DeWine signs SB 113,
+  vetoes it, or lets it become law without his signature is [open]. A veto could not now be
+  overridden by this General Assembly [inference].
 
   As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
@@ -103,8 +128,8 @@ properties:
   originating_chamber: senate
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
-  stage: in-second-chamber
-  stage_as_of: 2026-12-14
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

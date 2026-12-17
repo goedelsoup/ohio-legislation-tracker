@@ -1,6 +1,6 @@
 ---
 name: "LSC bill analysis, H.B. 413 (136th GA), As Passed by the House"
-description: "The LSC bill analysis LIS serves for the As Passed by the House version of HB 413."
+description: "LSC's bill analysis of HB 413 As Passed by the House, May 20, 2026: counties, cities, villages, townships, libraries, park districts, school districts, regional water and sewer districts and regional transit authorities must join the local database, using existing resources; $5 million to the Treasurer."
 type: document
 retrieved: 2026-12-17
 ttl_days: 3650
@@ -15,4 +15,22 @@ artifacts:
     from: 0
 ---
 
-Drafted 2026-12-17; not yet read.
+The Legislative Service Commission's bill analysis of H.B. 413, "Version: As Passed by the
+House", dated May 20, 2026, by Austin C. Strohacker, Attorney. Three pages, read 2026-12-17
+from the stored artifact.
+
+## What it establishes
+
+- The entities required to participate in the local database: "counties, cities, villages,
+  townships, public libraries, park districts, school districts, regional water and sewer
+  districts, and regional transit authorities".
+- "Expenditure" and "revenue" are not defined for the local database; the Treasurer adopts
+  rules to say what must be provided.
+- Each local entity posts a prominent link to the database and complies "using existing
+  resources".
+- The House version appropriates $5 million to the Treasurer; it requires retirement systems
+  to participate in the state database.
+
+## What it does not establish
+
+It analyses the House's version. No LSC analysis of the Senate's version is served by LIS.

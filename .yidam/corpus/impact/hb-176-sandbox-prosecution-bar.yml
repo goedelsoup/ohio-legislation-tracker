@@ -1,0 +1,64 @@
+class: impact
+label: "A sandbox agreement could switch off prosecution of a state criminal statute for one firm, inviting a suspension-of-laws challenge to HB 176"
+description: |
+  All four statements are in [1357.07](../code-change/hb-176-passed-senate-enacts-1357-07.yml)
+  [verified]. "A prosecutor shall not file or pursue charges pertaining to a law or regulation
+  waived or suspended pursuant to that agreement that occurs during the demonstration period." A
+  state agency "shall not file or pursue any punitive action". Yet "A sandbox participant does not
+  have immunity related to any criminal offense committed during the sandbox participant's
+  participation in the universal regulatory sandbox." And a participant "is deemed to possess an
+  appropriate license or other authorization under the laws of this state for the purposes of any
+  provision of federal law requiring licensure or other authorization by the state".
+
+  **The exposure.** The waivable set is not confined to civil regulation: an application covers
+  offerings "subject to licensing, legal prohibition, or other authorization requirements"
+  ([1357.05](../code-change/hb-176-passed-senate-enacts-1357-05.yml)) [verified]. So a written
+  agreement between an executive office and one firm stops every county prosecutor enforcing a
+  statute against that firm alone [inference]. The bar is keyed to when the violation "occurs", so
+  conduct inside the period appears to stay unchargeable after it ends [inference]. The bar and the
+  no-immunity sentence pull against each other; the reading that reconciles them is immunity for
+  waived laws only, and a defendant will argue for more [inference]. The Ohio Constitution, as
+  recalled and not catalogued here, reserves the power of suspending laws to the General Assembly
+  (Article I, Section 18); a delegation limited only by the two exclusions and by executive
+  discretion is the kind a person denied enforcement would test [inference]. The deemed licence
+  asserts something a state cannot settle: a federal agency reads federal law for itself, so a
+  participant relying on the clause carries that risk [inference].
+
+  **Counter-check.** An agency can end an application whose offering "fails to comply with standards
+  or specifications required by federal law or regulations"
+  ([1357.06](../code-change/hb-176-passed-senate-enacts-1357-06.yml)) [verified], and
+  consumer-restitution law cannot be waived [verified]. Neither answers the delegation question, so
+  the finding stands as litigation exposure, not as a prediction of the result [inference].
+
+  - [open] How Ohio courts read Article I, Section 18 against a delegated, case-by-case waiver was
+    not researched; the constitution is not in this catalog.
+
+  - [open] Which federal schemes defer to state licensure in a way the deeming clause could satisfy
+    was not surveyed.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: County prosecutors and state regulators; people harmed by a participant's waived conduct; participants relying on the deemed licence
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-07.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-05.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-06.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/regulatory-policy.yml
+    relationship: concerns
+  - target: ../issue-area/criminal-law.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

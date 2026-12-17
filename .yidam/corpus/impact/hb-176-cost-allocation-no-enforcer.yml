@@ -20,21 +20,34 @@ description: |
   can be turned on a subdivision: a shared road or main is infrastructure "used to build or operate
   a data center", so an opponent could sue to stop any public money going into it [inference]. (5)
   Transmission costs are to be those "as determined by the federal energy regulatory commission
-  rulemaking" under a 2026 federal act [verified]; transmission rates are set federally, so if that
-  rule allocates costs otherwise the state command gives way [inference].
+  rulemaking" under a 2026 federal act [verified]. That rule does not exist: the act gives the
+  federal commission "90 days after the date of enactment" to propose it and "1 year after" that to
+  finish ([federal act, section 2107](../../catalog/congress-119-hr2347-enr.md)) [verified]. Enactment is recorded as
+  2026-12-03, so a final rule is not due before about March 2028, and until then division (B) points
+  at nothing [inference]. When it comes, the federal measure is "the embedded cost and a reasonable
+  assessment ... of the incremental cost", not Ohio's "full cost", and the commission "may ...
+  assign some or all costs to the class rather than to individual customers" [verified]. Ohio's
+  clause takes its amount from that rule, so it can deliver less than its own words say
+  [inference].
 
   **Counter-check.** On the distribution side there is an enforcer: utilities must file a
   data-center tariff and the commission "shall ensure that a tariff under this section complies with
   sections 4905.22 and 4941.03 of the Revised Code"
   ([4941.04](../code-change/hb-176-passed-senate-enacts-4941-04.yml)) [verified]. That part of the
-  finding was dropped. What remains is roads, water and sewer under 9.93, the pre-effective-date
-  contracts, and transmission.
+  finding was dropped. The federal act adds a second floor for retail electric cost: "No portion of
+  the retail incremental cost may be allocated to, or recovered in the rates of, any customer other
+  than a computational load owner or a computational load operator", for sites that interconnect on
+  or after enactment ([federal act, section 2107](../../catalog/congress-119-hr2347-enr.md)) [verified]. It also defines its
+  operator, "an entity that operates a computational load site", and names the owner beside it;
+  Ohio's text does neither [verified]. What remains is roads, water and sewer under 9.93, the
+  pre-effective-date contracts, and the interval before the federal transmission rule.
 
   **What would close it.** Define the operator and make the owner jointly liable; name the body that
   allocates non-electric costs; limit the contract exception to work already under way [inference].
 
-  - [open] The federal act and any rule under it were not read, so what the transmission clause
-    incorporates is unknown.
+  - [open] What the federal rule will say, and who counts as an "eligible computational load
+    customer", which the act leaves to the commission. Only section 2107 of the act was read, and
+    its enactment date comes from the Congress.gov record, not from a stored source.
 
   - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
     there is none before the 136th General Assembly ends the bill dies ([As Passed by the

@@ -5,8 +5,8 @@ description: |
   ([House passage](../legislative-action/hb-176-house-passage-2026-03-25.yml)) [verified]. The
   version the Senate committee reported on 2026-12-15 was still only the sandbox ([As Reported by
   the Senate committee](../../catalog/lis-136-hb176-03-rs.md)) [verified]. The text the Senate
-  passed adds 31 sections on data centers by floor amendment ([amendment
-  record](../../catalog/lis-136-hb176-amendments.md); [As Passed by the
+  passed adds 31 sections on data centers by one floor amendment, am4373-1, which inserts all 31
+  and touches no line of Chapter 1357 ([amendment text](../../catalog/lis-136-hb176-am4373-1.md); [As Passed by the
   Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [verified]. Chapter 1357 never mentions a
   data center, and outside the enacting clause the data-center sections never mention Chapter 1357
   [verified, by search of the text]. The two halves share an act and nothing else: the sandbox
@@ -27,10 +27,15 @@ description: |
   **Counter-check.** Ohio courts have been deferential and strike provisions only for a plain
   disunity of subject; the General Assembly attaches unrelated matter to moving bills often and
   mostly without consequence [inference]. A common thread can be argued — the regulation of business
-  [inference]. The finding stands as exposure, not as a forecast.
+  [inference]. The amendment also rewrote the title, adding "to establish specified requirements
+  regarding data centers, to prohibit certain persons from owning or operating a data center in
+  Ohio, and to levy a tax on certain data center owners" ([amendment text](../../catalog/lis-136-hb176-am4373-1.md)) [verified].
+  That answers a complaint that the title hides the second subject; it does not answer the
+  complaint that there are two [inference]. The finding stands as exposure, not as a forecast.
 
-  - [open] The amendment's text (am4373-1) was not read, and neither was the title of the As Passed
-    by the Senate version against the one-subject case law.
+  - [open] The one-subject and three-consideration rules and the case law applying them are
+    recalled, not catalogued. How the Senate voted on the amendment itself is not recorded: the
+    published document leaves "The motion was __________ agreed to" blank.
 
   - [open] If the House concurred, it voted once on the data-center text; whether it did is itself
     unsettled ([As Passed by the Senate](../bill-version/hb-176-as-passed-by-senate.yml)).

@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.statenews.org/government-politics/2026-12-15/dewine-signs-charlie-kirk-and-baby-olivia-acts-among-other-bills
+artifacts:
+  - sha256: 89ef362d67ae1303dbb07afc60be1de997a809323ec9aeebd262804cbf91dd74
+    bytes: 130561
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A news report from Ohio's public-radio statehouse bureau. Read on retrieval as HTML, with

@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://allencountyohio.com/cities-villages/
+artifacts:
+  - sha256: eaceb7d89771a99b3df625f843c1564cd065597ef6c2bd459089fe35241bc746
+    bytes: 93433
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 ## What it establishes

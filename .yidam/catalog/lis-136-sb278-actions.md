@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-12-11
     from: 0
+  - sha256: 6de74b6067416c7f5f86e41271be9505c83563212fee1ec6742fc3a7608e63b5
+    bytes: 9057
+    media_type: application/json
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 The LIS actions list for S.B. 278 (136th GA), read 2026-12-11, with roll calls.

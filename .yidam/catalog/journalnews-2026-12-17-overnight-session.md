@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.journal-news.com/local/ohio-lawmakers-passed-bills-all-night-here-are-laws-they-wrote-while-you-slept/article_bfda2d44-e5fe-5c1b-b918-2df499af2872.html
+artifacts:
+  - sha256: e6e8e8edb37a1c37b2cac3d5208d0d8bbe85cc0fbb283f9c05552bf6511ae6a6
+    bytes: 448589
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A live-updated account of the 136th General Assembly's last sitting, read on retrieval as

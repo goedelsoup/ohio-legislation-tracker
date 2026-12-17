@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.wvxu.org/ohio-news/2026-12-17/dewine-veto-of-conceal-carry-bill-will-stand-after-ohio-house-vote-fails
+artifacts:
+  - sha256: 92ec169458f80f081b7532df66a3213aea68cdcc38e1ea3ab0a066c0c24b43af
+    bytes: 193958
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A Statehouse News Bureau report, read on its WVXU syndication. Read on retrieval as HTML,

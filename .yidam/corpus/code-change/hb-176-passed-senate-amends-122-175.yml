@@ -1,0 +1,24 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate amends RC 122.175"
+description: |
+  The exemption becomes "fifty per cent" in the three places the section in force says "complete
+  or partial" or caps it at one hundred ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md); [RC 122.175](../../catalog/orc-122-175.md)). The
+  text reads "the tax credit authority may shall enter into an agreement" and replaces the finding
+  that the exemption "is a major factor in the applicant's decision" with "That the computer data
+  center meets all the qualifications of an eligible computer data center" [verified]; that "may"
+  and the major-factor finding are struck is how extraction renders a strike [inference]. A new
+  qualification: above twenty-five megawatts the data center "offsets its consumption from the
+  electrical grid through one of the methods described in division (A) of section 4941.02", or
+  else it "is located on" a brownfield, "in a vacant space, or on the site of a former coal mine"
+  [verified]. Applicants are checked against the four federal lists of 122.1714 [verified].
+  Section 3 applies it to applications on or after the effective date [verified].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-122-175.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

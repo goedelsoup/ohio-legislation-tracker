@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1357.07"
+description: |
+  On the committee's recommendation the division, "in consultation with the governor, may enter
+  into a written agreement" naming the laws waived, for twenty-four months and for Ohio consumers
+  only ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It may not waive taxes
+  or "A law or regulation that allows a consumer to seek restitution"; nothing else is excluded
+  [verified]. The participant is "deemed to possess an appropriate license" for federal law
+  requiring licensure, agencies may not enforce a waived law, and "A prosecutor shall not file or
+  pursue charges" under one [verified]. The participant otherwise "does not have immunity related
+  to any criminal offense", and the division is not liable [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1357-07.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

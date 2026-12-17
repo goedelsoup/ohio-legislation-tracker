@@ -1,0 +1,70 @@
+class: impact
+label: "A data center could meet the water and wastewater duties in HB 176 with estimates and reports, because the bill sets no limit to stay under"
+description: |
+  An owner "shall accurately measure and report the consumptive use of water" and "shall implement
+  best industry practices for water conservation and water-use efficiency"
+  ([1521.301](../code-change/hb-176-passed-senate-enacts-1521-301.yml)) [verified]. Quarterly
+  reports give "site measurements if reasonably available", and otherwise "a consumptive-use
+  coefficient" ([1521.302](../code-change/hb-176-passed-senate-enacts-1521-302.yml)) [verified]. The
+  chief of the division of water resources "may adopt rules"
+  ([1521.303](../code-change/hb-176-passed-senate-enacts-1521-303.yml)) [verified]. For wastewater
+  the owner monitors, the Environmental Protection Agency tests quarterly, and compliance is judged
+  against "any contamination standards established under this section or rules adopted under it"
+  ([6111.70](../code-change/hb-176-passed-senate-enacts-6111-70.yml)) [verified].
+
+  **The attack.** The four sections cap nothing: no limit on withdrawal or consumptive use, no
+  permit triggered by volume, and in section 6111.70 no contamination standard — it leaves all of
+  them to rules [verified, by reading the sections]. The owner documents its own compliance with
+  practices the bill lists only as ones that "may include" certain technologies [verified]. Until
+  rules say otherwise the owner decides when a measurement is not reasonably available and falls
+  back on a coefficient, and the rules are optional [inference]. The wastewater baseline is taken at
+  the point of entry by "the environmental protection agency or a data center owner or operator, as
+  applicable", and the center "is not responsible for mitigating contamination present in the water
+  at the point of entry" [verified], so an owner doing its own testing gains from a high baseline
+  [inference]. None of the four sections states a penalty [verified].
+
+  **Counter-check.** The agency's own quarterly test is an independent check on wastewater, and its
+  rules are mandatory, due "Not later than sixty days after the effective date of this section"
+  [verified]. Existing law — discharge permits, pretreatment rules, withdrawal registration — is not
+  displaced. So the finding is narrower than no regulation: the new sections add information and add
+  no limit [inference]. A center below the 25-megawatt building line is outside even that
+  ([4941.01](../code-change/hb-176-passed-senate-enacts-4941-01.yml)).
+
+  **What would close it.** Mandatory rules under 1521.303; metering above a size; a stated penalty
+  for failing to report [inference].
+
+  - [open] Whether the general penalty provisions of Chapters 1521 and 6111 reach the new sections
+    was not read.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Communities and water systems sharing a source or a sewer with a data center; the Division of Water Resources and Ohio EPA
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-1521-301.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1521-302.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1521-303.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-6111-70.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-01.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

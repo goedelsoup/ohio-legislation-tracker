@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 4941.03"
+description: |
+  Direct costs of retail distribution and generation service to data centers, and of complying
+  with 4941.02, "shall be allocated and recovered solely from data center operators"; so shall
+  transmission costs "as determined by the federal energy regulatory commission rulemaking" under
+  a 2026 federal act; "No other electric service customer in this state" pays them ([verified] —
+  [Senate text](../../catalog/lis-136-hb176-04-ps.md)). The federal act and rulemaking were not
+  read here [open].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-4941-03.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

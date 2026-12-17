@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1357.06"
+description: |
+  Each applicable agency has thirty business days, extendable once by five, to report; "If an
+  applicable agency fails to deliver a written report", the division "shall proceed as though the
+  applicable agency does not object" ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md)). An agency's timely recommendation to deny, or its
+  finding of federal non-compliance, ends the application [verified]. The advisory committee
+  weighs listed factors, among them "Whether a competitor to the applicant is or has been" a
+  participant [verified]. The division, the office or the Governor may deny "for any reason" and
+  that is final [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1357-06.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,26 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 301.31"
+description: |
+  The owner of each "qualifying data center" and the county "shall enter into an agreement" for
+  payments; "The rate, basis, and term of the payment shall be set by the agreement" ([verified] —
+  [Senate text](../../catalog/lis-136-hb176-04-ps.md)). A quarter of the fund goes to capital
+  costs of community structures and the rest to purposes set by resolution, not the general fund,
+  operations or compensation [verified]. A municipal corporation or township can take the county's
+  place after 182 days [verified]. Not covered: a data center owned solely by the state, a
+  subdivision or a state university; a project on leased
+  federal land or land adjacent to it where the lease or "other written agreement" predates the
+  effective date, which "includes all phases of development, buildings, facilities, and related
+  infrastructure developed or planned by the lessee, developer, or its affiliates, successors, or
+  assigns"; and, under division (E), a data center that "has
+  entered into a written agreement" before the effective date requiring payments to a political
+  subdivision [verified]. No minimum, deadline or consequence of not agreeing is stated
+  [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-301-31.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

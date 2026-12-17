@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 323.155 — Tax bill to reflect reductions"
+description: |
+  Tax bills show the tax due after the listed reductions ([verified] — [RC
+  323.155](../../catalog/orc-323-155.md)).
+properties:
+  section_number: "323.155"
+  chapter: "323"
+  heading: "Tax bill to reflect reductions"
+  current_as_of: 2026-03-20
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

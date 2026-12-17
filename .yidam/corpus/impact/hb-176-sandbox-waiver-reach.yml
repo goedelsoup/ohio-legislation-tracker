@@ -1,0 +1,78 @@
+class: impact
+label: "A business could have almost any state law suspended for itself for up to seven years under HB 176"
+description: |
+  The sandbox exists so a person can "test products or services without obtaining any other license
+  or authorization that otherwise would be required"
+  ([1357.02](../code-change/hb-176-passed-senate-enacts-1357-02.yml)) [verified]. The applicant
+  names "Each law or regulation that the applicant seeks to have waived or suspended"
+  ([1357.05](../code-change/hb-176-passed-senate-enacts-1357-05.yml)) [verified], and the agreement
+  may waive any of them except two kinds: "Any tax levied by this state or a taxing authority of
+  this state" and "A law or regulation that allows a consumer to seek restitution in the event that
+  the consumer is harmed" ([1357.07](../code-change/hb-176-passed-senate-enacts-1357-07.yml))
+  [verified].
+
+  **The attack.** Nothing else is placed out of reach by the statute, so environmental,
+  workplace-safety, licensing, insurance, building and privacy law are all eligible [inference]. The
+  entry test is slight: *innovation* includes "a new use of existing technology"
+  ([1357.01](../code-change/hb-176-passed-senate-enacts-1357-01.yml)), and "How the offering is
+  different from other offerings available in this state" is a statement the applicant writes
+  [verified]. The period is "twenty-four months" and then up to "five extensions, each having a
+  duration of not more than twelve months"
+  ([1357.10](../code-change/hb-176-passed-senate-enacts-1357-10.yml)) [verified] — 84 months, seven
+  years (24 + 5 × 12) [inference]. The chapter sets no cap on participants or on the consumers a
+  participant may serve, and asks for no bond, insurance or capital [verified, by reading the whole
+  chapter]. Harm is framed around the *consumer*, a person who "purchases or otherwise enters into a
+  transaction or agreement to receive an offering" [verified]; a neighbour, an employee or a
+  competitor is not one [inference].
+
+  **Counter-check.** Three things can stop an application: an agency that "timely recommends that
+  the applicant be denied" forces rejection, the division, the office or the governor "may deny any
+  application submitted under this chapter for any reason"
+  ([1357.06](../code-change/hb-176-passed-senate-enacts-1357-06.yml)), and a waiver runs "only with
+  respect to consumers who are residents of this state" [verified]. Beer, wine and motor vehicles
+  are excluded, and federal law is untouched [verified]. Every one of these is a discretionary act
+  of the executive branch. The finding survives in this form: the statute itself sets no floor, so
+  the protection is as strong as the administration applying it [inference].
+
+  **What would close it.** A list of categories that may not be waived, as tax already is; a cap on
+  participants or consumers; a financial-responsibility requirement [inference].
+
+  - [open] How the Common Sense Initiative Office would use the discretion cannot be told from the
+    text.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Consumers, workers and neighbours of sandbox participants; licensed competitors still bound by the waived law; the agencies whose law is waived
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-07.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-05.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-10.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-01.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-06.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/regulatory-policy.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

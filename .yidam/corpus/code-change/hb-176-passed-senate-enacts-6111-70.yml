@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 6111.70"
+description: |
+  Owners or operators monitor wastewater discharge and report quarterly; Ohio EPA tests each data
+  center quarterly and charges a fee capped at its costs; rules are due in sixty days ([verified]
+  — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). Water is tested "at the point the water
+  enters the data center", a data center "is not responsible for mitigating contamination present
+  in the water at the point of entry", and plans address only "net increase in contamination above
+  the baseline" [verified]. The section sets no discharge limit and no penalty of its own
+  [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-6111-70.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: issue-area
+label: "Environment"
+description: |
+  Water use, wastewater and the agencies that regulate them. Opened for [HB
+  176](../bill/hb-176-136th.yml), whose Senate version adds water and wastewater reporting for
+  data centers.
+links:
+  - target: ../code-section/rc-1521-301.yml
+    relationship: includes
+  - target: ../code-section/rc-1521-302.yml
+    relationship: includes
+  - target: ../code-section/rc-1521-303.yml
+    relationship: includes
+  - target: ../code-section/rc-6111-70.yml
+    relationship: includes
+  - target: ../code-section/rc-3745-015.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

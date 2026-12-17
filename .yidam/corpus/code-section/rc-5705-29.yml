@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5705.29 — Contents of tax budget - contingency reserve balance - spending reserve"
+description: |
+  What a taxing unit's tax budget must contain ([verified] — [RC
+  5705.29](../../catalog/orc-5705-29.md)).
+properties:
+  section_number: "5705.29"
+  chapter: "5705"
+  heading: "Contents of tax budget - contingency reserve balance - spending reserve"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

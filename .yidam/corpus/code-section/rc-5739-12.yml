@@ -1,0 +1,14 @@
+class: code-section
+label: "RC 5739.12 — Monthly return by vendor - reconciliation return"
+description: |
+  The vendor's monthly sales tax return ([verified] — [RC 5739.12](../../catalog/orc-5739-12.md)).
+properties:
+  section_number: "5739.12"
+  chapter: "5739"
+  heading: "Monthly return by vendor - reconciliation return"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

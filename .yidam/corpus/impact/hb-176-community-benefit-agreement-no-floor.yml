@@ -1,0 +1,57 @@
+class: impact
+label: "A data-center owner could meet the county community benefit agreement in HB 176 with a token payment, or avoid it by signing something first"
+description: |
+  The owner of each qualifying data center and its county "shall enter into an agreement pursuant to
+  which the owner shall make one or more payments to the county or counties", and "The rate, basis,
+  and term of the payment shall be set by the agreement"
+  ([301.31](../code-change/hb-176-passed-senate-enacts-301-31.yml)) [verified]. The section states
+  no minimum, no deadline, no default rate and no consequence if no agreement is reached [verified,
+  by reading the section].
+
+  **The attack.** One nominal payment satisfies the words [inference]. So does stalling: the county
+  is given a duty to agree and no lever — no permit to withhold, no penalty to impose [inference].
+  The fallback after "one hundred eighty-two days" opens only to a municipality or township that
+  first adopts a measure "expressing support for the development or operation of a qualifying data
+  center" [verified], so a community that opposes the project cannot use it [inference].
+
+  Two carve-outs remove the duty altogether. It "does not apply to a qualifying data center that has
+  entered into a written agreement before the effective date of this section that relates to the
+  data center and requires the owner to make payments to one or more political subdivisions serving
+  the area of the data center" [verified] — any amount, to any one subdivision; a school
+  compensation agreement tied to an abatement would appear to do [inference]. The act has no
+  emergency clause ([As Passed by the Senate](../bill-version/hb-176-as-passed-by-senate.yml)), and
+  an ordinary act takes effect some three months after it is filed, so there is time to sign one
+  [inference]. And a center on federally owned leased land, or on adjacent land in the same campus,
+  is not a qualifying data center at all where the lease or "other written agreement" predates the
+  section, the campus taking in "all phases of development, buildings, facilities, and related
+  infrastructure developed or planned by the lessee, developer, or its affiliates, successors, or
+  assigns" [verified]. That reaches phases not yet designed and owners not yet in existence, and it
+  reads as drawn for one project [inference].
+
+  **Counter-check.** Where the owner wants an abatement the subdivision does hold a lever, and the
+  megawatt tax of section 301.32 sets a floor. Section 301.31 is therefore decisive only for centers
+  that take no abatement — where the county has nothing else to bargain with [inference].
+
+  **What would close it.** A default rate that applies when no agreement is signed by a date; a
+  floor; a carve-out limited to agreements of comparable value [inference].
+
+  - [open] Which project the federal-land exclusion describes is not stated in anything read.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Counties, municipalities and townships hosting data centers that take no property-tax abatement
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-301-31.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

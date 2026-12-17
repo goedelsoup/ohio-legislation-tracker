@@ -1,0 +1,16 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 4582.432"
+description: |
+  A port authority "shall not enter into a capital leaseback agreement for a data center project
+  located outside the authority's territorial jurisdiction" ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md)). Leasebacks inside its territory are untouched
+  [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-4582-432.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

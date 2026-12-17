@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 4941.01 — Data center electric service definitions"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It would define a data
+  center for the electric-service chapter and the sections that borrow from it.
+properties:
+  section_number: "4941.01"
+  chapter: "4941"
+  heading: "Data center electric service definitions"
+links:
+  - target: ../issue-area/energy-and-utilities.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

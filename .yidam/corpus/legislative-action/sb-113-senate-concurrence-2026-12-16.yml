@@ -1,0 +1,28 @@
+class: legislative-action
+label: SB 113 — Senate concurs in House amendments, 2026-12-16
+description: |
+  The Senate agreed to the House's changes, and the bill goes to Governor DeWine
+  ([verified] — [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md),
+  published early on December 17). The Dispatch reports that the final sessions of the 136th
+  General Assembly ended in the early hours of December 17
+  ([verified] — [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
+
+  The date is [inference]: the concurrence came after the House passage on December 16, in
+  a sitting that may have run past midnight. As with HB 485's concurrence, LIS would file it
+  under the legislative day it began. The tally is [open], and LIS had posted no
+  concurrence by its 2026-12-17 read ([verified] —
+  [actions](../../catalog/lis-136-sb113-actions.md),
+  [record](../../catalog/lis-136-sb113-api-record.md)).
+
+  Concurrence finishes the bill in the 136th General Assembly. What is left is presentment
+  and the governor's ten days, Sundays excepted [inference].
+properties:
+  action_type: concurred
+  action_date: 2026-12-16
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: statenews-2026-12-17-sb113-passes
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

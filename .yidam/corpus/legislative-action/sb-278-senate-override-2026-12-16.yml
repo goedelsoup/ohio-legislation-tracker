@@ -1,0 +1,27 @@
+class: legislative-action
+label: SB 278 veto overridden by the Senate, 2026-12-16
+description: |
+  The Senate voted 22–9 on Wednesday, December 16, 2026, at about 7:02 p.m., to pass SB 278
+  notwithstanding the governor's [veto](sb-278-veto-2026-12-11.yml) ([verified] —
+  [WSYX](../../catalog/wsyx-2026-12-16-sb278-senate-override.md); the
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb278-override-fails.md)
+  confirms a Senate override earlier that evening). 22 of 33 clears three-fifths, 20
+  [inference]. The Senate had concurred 23–8 on November 18 ([verified] —
+  [actions](../../catalog/lis-136-sb278-actions.md)).
+
+  The bill originated in the Senate and the veto was returned there, so the Senate voted
+  first ([inference] — Art. II §16 has the house of origin reconsider first). The vote did
+  not make the bill law. The [House vote](sb-278-house-override-failed-2026-12-16.yml) later
+  that night fell short. LIS had posted neither vote by its 2026-12-17 read (same).
+properties:
+  action_type: override
+  action_date: 2026-12-16
+  yeas: 22
+  nays: 9
+links:
+  - target: ../bill/sb-278-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: wsyx-2026-12-16-sb278-senate-override
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

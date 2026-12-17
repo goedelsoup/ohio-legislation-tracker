@@ -1,0 +1,71 @@
+class: impact
+label: "The Allen County auditor and treasurer would take on new certifications, a rewritten tax bill and a one-time homestead refund under HB 413"
+description: |
+  The property tax parts of the bill are carried out in each county by its auditor, treasurer and
+  budget commission. For Allen County, whose auditor and treasurer bill and distribute property
+  tax for every taxing district in the county ([county's 2024
+  audit](../../catalog/allen-county-audit-2024.md)) [verified], the Senate text would add:
+
+  - The budget commission determines a ceiling rate for each inside-millage levy each year, and
+    the auditor applies a credit parcel by parcel
+    ([319.305](../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml)) [verified].
+    On $1,724,320,560 of residential and agricultural assessed value ([county's 2024
+    audit](../../catalog/allen-county-audit-2024.md)) the credit would touch most parcels in the
+    county [inference].
+  - Within thirty days of the effective date, the auditor certifies to the Tax Commissioner the
+    tax year 2026 inside-millage rates by taxing unit, tax year 2025 collections and the 2026
+    reductions ([As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section
+    31) [verified].
+  - Each year from tax year 2026, the auditor certifies the number, total value and median of
+    inflation cap credits by school district ([revised LSC
+    note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
+  - The treasurer's tax bill states the effective rate in mills and as a percentage of true value
+    ([323.131](../code-change/hb-413-passed-senate-amends-323-131.yml)), and the auditor adds the
+    percentage to each levy certification from November 2028
+    ([5705.171](../code-change/hb-413-passed-senate-enacts-5705-171.yml)) [verified].
+  - A one-time homestead refund: where the HB 479 reduction exceeds a homeowner's tax year 2026
+    bill the excess is refunded, the treasurer certifying amounts by March 17 and September 9,
+    2027, and the state reimbursing from the GRF ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 25; [revised LSC
+    note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
+
+  LSC puts the cost of the certifications and the bill and ballot changes at minimal and the local
+  effect of the homestead refund at negligible ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. It does not cost the
+  parcel-level credit separately [verified]. A change to the county's tax software is the likely
+  real cost [inference], and nothing read prices it [open].
+
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: County auditors, treasurers and budget commissions; in Allen County the county government
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-323-131.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-enacts-5705-171.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-319-303.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-audit-2024
+  - target: ../impact.ont.yml
+    relationship: instance-of

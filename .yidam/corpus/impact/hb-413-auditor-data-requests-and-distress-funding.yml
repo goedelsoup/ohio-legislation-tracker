@@ -1,0 +1,249 @@
+class: impact
+label: "Every audited public office in Allen County could be asked for machine-readable fiscal records by the Auditor of State under HB 413"
+description: |
+  [117.61](../code-change/hb-413-passed-senate-enacts-117-61.yml) would let the Auditor of State's
+  new data analytics office require "any public office subject to audit" to hand over financial,
+  payroll, procurement, contract and grant records, in machine-readable form where the office
+  keeps them electronically, and on standards and schedules the Auditor may set [verified]. It is
+  a power to ask, not a standing duty to file [inference].
+
+  **Who it reaches in Allen County.** All 51 seeded entities, on the reading that each is a public
+  office the Auditor of State audits [inference]; the census did not confirm an audit for each
+  one. It matters most for the nine or ten entities the [database
+  mandate](hb-413-local-expenditure-database-mandate.yml) does not name, the port authority,
+  health district and solid waste district among them: for those this is the bill's only reach
+  [inference].
+
+  **Money beside it.** Section 10 gives the Auditor $750,000 for fiscal distress technical
+  assistance, $5,000,000 for the data analytics office and $5,000,000 for cybersecurity
+  modernization, which may "assist local governments with cybersecurity improvements" ([As Passed
+  by the Senate](../bill-version/hb-413-as-passed-by-senate.yml); [revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. As of July 2026, 15
+  local governments and three school districts statewide were in fiscal emergency [verified].
+  Whether any Allen County entity is in fiscal caution, watch or emergency, and so in line for
+  that help, is [open]: the note names none and no list was read.
+
+  The direction is mixed [inference]: an unfunded duty to answer requests, set against state-paid
+  help that an entity may or may not receive. No cost is estimated by LSC for the local side, and
+  none is estimated here.
+
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Every public office the Auditor of State audits; in Allen County, all 51 seeded entities
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-enacts-117-61.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/city-of-delphos.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-bluffton.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-beaverdam.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-cairo.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-elida.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-harrod.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-lafayette.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-spencerville.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/amanda-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/american-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/auglaize-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/bath-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/jackson-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/marion-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/monroe-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/perry-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/richland-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/shawnee-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/spencer-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/sugar-creek-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-east-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/bath-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/bluffton-exempted-village-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/columbus-grove-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/delphos-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/elida-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/lima-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/pandora-gilboa-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/perry-local-school-district-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/shawnee-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/spencerville-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/waynesfield-goshen-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/apollo-joint-vocational-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-county-educational-service-center.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/lima-public-library.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/bluffton-public-library.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/delphos-public-library.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/johnny-appleseed-metropolitan-park-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/mental-health-and-recovery-services-board-of-allen-auglaize-and-hardin-counties.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/combined-allen-county-general-health-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-soil-and-water-conservation-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/lima-allen-county-regional-planning-commission.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/north-central-ohio-solid-waste-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-water-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-county-transportation-improvement-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/port-authority-of-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-county-regional-airport-authority.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-county-veterans-memorial-civic-and-convention-center.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/allen-county-regional-transit-authority.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../impact.ont.yml
+    relationship: instance-of

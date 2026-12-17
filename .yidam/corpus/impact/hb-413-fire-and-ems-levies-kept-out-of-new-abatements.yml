@@ -1,0 +1,160 @@
+class: impact
+label: "Township fire and EMS levies in Allen County would be collected on property newly abated by a city, village or the county under HB 413"
+description: |
+  For tax increment financing and community reinvestment area exemptions approved on or after the
+  effective date, exempted improvements would stay taxable for a "qualifying fire or emergency
+  medical services tax" unless the subdivision levying that tax approves the exemption or
+  negotiates compensation ([5709.40](../code-change/hb-413-passed-senate-amends-5709-40.yml),
+  [5709.41](../code-change/hb-413-passed-senate-amends-5709-41.yml),
+  [5709.73](../code-change/hb-413-passed-senate-amends-5709-73.yml),
+  [5709.78](../code-change/hb-413-passed-senate-amends-5709-78.yml),
+  [3735.67](../code-change/hb-413-passed-senate-amends-3735-67.yml)) [verified]. Existing
+  exemptions are untouched [inference]. LSC calls the size indeterminate ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
+
+  **Who gains.** The definition names township fire and emergency medical taxes, the taxes of
+  joint fire, ambulance and emergency medical districts, and a county tax under 5705.19(U)
+  [verified]. In Allen County that means the twelve townships, each linked as [open] because the
+  [Allen County rate table](../../catalog/allen-county-auditor-tax-rates-2025.md) gives one
+  township rate per tax set and does not say whether any of it is a fire or emergency medical
+  levy. Shawnee's 21.600 mills and American's 10.800 are large enough that a fire levy is likely
+  among them [inference]; the match of tax set to township is itself an inference. The county-wide
+  levies on the table are general fund, developmental disabilities, mental health, children
+  services, parks and senior citizens [verified], so the county appears to have no qualifying tax
+  of its own [inference].
+
+  **Who gives something up.** The body granting a new exemption: a city or village under 5709.40,
+  5709.41 or 3735.67, a township under 5709.73, the county under 5709.78. Less of the increment
+  would be left to pay for the project or pass to the owner [inference]. Lima, Delphos, the seven
+  villages and the county are linked on that footing [inference]. The definition names no
+  municipal fire levy, so a city's own fire levy gets no protection [inference]. For property
+  inside a village, which also pays township millage ([Allen County rate
+  table](../../catalog/allen-county-auditor-tax-rates-2025.md)) [verified], a village abatement
+  would no longer reduce the township's fire levy.
+
+  The direction is mixed across entities and prospective only [inference]. How many exemptions
+  Allen County subdivisions grant in a year, and on how much value, was not read [open], so no
+  amount is given.
+
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Townships and fire, ambulance and EMS districts that levy for fire or emergency medical services, and the municipalities, townships and counties that grant new TIF or CRA exemptions
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-5709-40.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-5709-41.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-5709-73.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-5709-78.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../code-change/hb-413-passed-senate-amends-3735-67.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/amanda-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/american-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/auglaize-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/bath-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/jackson-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/marion-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/monroe-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/perry-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/richland-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/shawnee-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/spencer-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/sugar-creek-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/city-of-delphos.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-bluffton.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-beaverdam.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-cairo.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-elida.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-harrod.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-lafayette.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-spencerville.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../impact.ont.yml
+    relationship: instance-of

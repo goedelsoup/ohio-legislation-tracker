@@ -133,9 +133,17 @@ description: |
   effective date ([verified] — same record, and the
   [LIS actions](../../catalog/lis-136-hb249-actions.md), unchanged since December 3). An
   earlier draft said on December 3 that LIS recorded no presentment; LIS wrote the date
-  after that read. Whether DeWine signs it, vetoes
-  it or lets it become law without his signature is [open]. So is whether a veto could be
-  overridden before the 136th ends on December 31.
+  after that read.
+
+  **Settled: signed December 15.** DeWine
+  [signed it](../legislative-action/hb-249-signed-2026-12-15.yml) on Tuesday, December 15,
+  the last of his ten days ([verified] — LIS gives the enrolled version
+  `governor_signed_date: 2026-12-15`, [record](../../catalog/lis-136-hb249-api-record.md),
+  read 2026-12-17; the [Statehouse News Bureau](../../catalog/statenews-2026-12-15-hb249-hb485-signed.md)
+  reported it that evening). His statement says the version he signed no longer targets
+  transgender persons, because that language "was removed" (same). So no override arose. No
+  effective date is posted. The ninety days of Article II, Section 1c run from filing with
+  the Secretary of State, which no source here dates [inference].
 properties:
   number: HB 249
   lis_path: /api/v2/general_assembly_136/legislation/hb249/
@@ -143,8 +151,8 @@ properties:
   originating_chamber: house
   short_title: Indecent Exposure Modernization Act
   introduced: 2025-04-29
-  stage: passed-both-chambers
-  stage_as_of: 2026-12-07
+  stage: enacted
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

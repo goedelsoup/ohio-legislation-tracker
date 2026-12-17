@@ -231,7 +231,7 @@ Sorted by: kind, then alphabetically.
 | [hb-246-136th.yml](bill/hb-246-136th.yml) | bill | HB 246 (136th GA) — Require certain construction industry employers to use E-verify | 73 | — | 71v / 0i / 0o | 307 |
 | [hb-247-136th.yml](bill/hb-247-136th.yml) | bill | HB 247 (136th GA) — Revise dog law, including dangerous and vicious dogs | 98 | — | 96v / 0i / 0o | 407 |
 | [hb-248-136th.yml](bill/hb-248-136th.yml) | bill | HB 248 (136th GA) — Revise the Auditor of State law | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 23v / 8i / 1o | 2v / 0i / 0o | 162 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 24v / 9i / 0o | 2v / 0i / 0o | 170 |
 | [hb-25-136th.yml](bill/hb-25-136th.yml) | bill | HB 25 (136th GA) — Establish the Foster-to-College Scholarship Program | 65 | — | 63v / 0i / 0o | 275 |
 | [hb-250-136th.yml](bill/hb-250-136th.yml) | bill | HB 250 (136th GA) — Enact the Ohio Anti-Corruption Act | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 143 |
@@ -493,7 +493,7 @@ Sorted by: kind, then alphabetically.
 | [hb-482-136th.yml](bill/hb-482-136th.yml) | bill | HB 482 (136th GA) — Designate Bill Powell Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-483-136th.yml](bill/hb-483-136th.yml) | bill | HB 483 (136th GA) — Allow partial property tax deferral for eligible homeowners | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-484-136th.yml](bill/hb-484-136th.yml) | bill | HB 484 (136th GA) — Create Workforce Investment Now (WIN) Child Care pilot program | 14 | — | 12v / 0i / 0o | 71 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 18v / 5i / 2o | 1v / 0i / 0o | 140 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 20v / 5i / 1o | 1v / 0i / 0o | 146 |
 | [hb-486-136th.yml](bill/hb-486-136th.yml) | bill | HB 486 (136th GA) — Enact the Charlie Kirk American Heritage Act | 38 | — | 36v / 0i / 0o | 167 |
 | [hb-487-136th.yml](bill/hb-487-136th.yml) | bill | HB 487 (136th GA) — Create a repeat drug offender specification | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-488-136th.yml](bill/hb-488-136th.yml) | bill | HB 488 (136th GA) — Require amusement parks provide real-time ride operation status | 5 | — | 3v / 0i / 0o | 35 |
@@ -1094,7 +1094,7 @@ Sorted by: kind, then alphabetically.
 | [sb-110-136th.yml](bill/sb-110-136th.yml) | bill | SB 110 (136th GA) — Modify tax credits under the rural business growth program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 24 | — | 22v / 0i / 0o | 111 |
 | [sb-112-136th.yml](bill/sb-112-136th.yml) | bill | SB 112 (136th GA) — Establish appointment procedures for constitutional convention | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 17v / 7i / 1o | 2v / 0i / 0o | 122 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 22v / 9i / 2o | 2v / 0i / 0o | 147 |
 | [sb-114-136th.yml](bill/sb-114-136th.yml) | bill | SB 114 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 100 | — | 98v / 0i / 0o | 415 |
 | [sb-115-136th.yml](bill/sb-115-136th.yml) | bill | SB 115 (136th GA) — Revise the Securities Law | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-116-136th.yml](bill/sb-116-136th.yml) | bill | SB 116 (136th GA) — Reduce tangible personal property tax for pipe-line companies | 3 | — | 1v / 0i / 0o | 27 |
@@ -1276,7 +1276,7 @@ Sorted by: kind, then alphabetically.
 | [sb-275-136th.yml](bill/sb-275-136th.yml) | bill | SB 275 (136th GA) — Allow partial property tax deferral for eligible homeowners | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-276-136th.yml](bill/sb-276-136th.yml) | bill | SB 276 (136th GA) — Ratify the Interstate Compact for School Psychologists | 29 | — | 27v / 0i / 0o | 131 |
 | [sb-277-136th.yml](bill/sb-277-136th.yml) | bill | SB 277 (136th GA) — Clarify that child independent activity is not abuse or neglect | 11 | — | 9v / 0i / 0o | 59 |
-| [sb-278-136th.yml](bill/sb-278-136th.yml) | bill | SB 278 (136th GA) — Permit monetary damages against municipal corps with gun controls | 66 | 2v / 0i / 1o | 64v / 0i / 0o | 292 |
+| [sb-278-136th.yml](bill/sb-278-136th.yml) | bill | SB 278 (136th GA) — Permit monetary damages against municipal corps with gun controls | 66 | 5v / 1i / 0o | 64v / 0i / 0o | 301 |
 | [sb-279-136th.yml](bill/sb-279-136th.yml) | bill | SB 279 (136th GA) — Ban discouraging, barring law enforcement from carrying off duty | 18 | — | 16v / 0i / 0o | 87 |
 | [sb-28-136th.yml](bill/sb-28-136th.yml) | bill | SB 28 (136th GA) — Levy a tax on certain high-volume landlords | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-280-136th.yml](bill/sb-280-136th.yml) | bill | SB 280 (136th GA) — Allow registration of a humvee as a historical motor vehicle | 11 | — | 9v / 0i / 0o | 59 |
@@ -1635,7 +1635,7 @@ Sorted by: kind, then alphabetically.
 | [kristina-roegner-2026-treasurer-primary.yml](candidacy/kristina-roegner-2026-treasurer-primary.yml) | candidacy | Kristina Roegner, Ohio Treasurer Republican primary, 2026 | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 26 |
 | [sarah-fowler-arthur-2026-hd99-general.yml](candidacy/sarah-fowler-arthur-2026-hd99-general.yml) | candidacy | Sarah Fowler Arthur, 99th House District general election, 2026 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
-| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 10v / 6i / 2o | 3v / 0i / 0o | 81 |
+| [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 12v / 7i / 2o | 3v / 0i / 0o | 89 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 208 |
 | [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 8v / 3i / 1o | 3v / 1i / 0o | 75 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 42 |
@@ -1828,7 +1828,7 @@ Sorted by: kind, then alphabetically.
 | [senate-higher-education-136th.yml](committee/senate-higher-education-136th.yml) | committee | Senate Higher Education Committee (136th GA) | 2 | 8v / 1i / 0o | — | 44 |
 | [senate-judiciary-136th.yml](committee/senate-judiciary-136th.yml) | committee | Senate Judiciary Committee (136th GA) | 2 | 3v / 1i / 0o | — | 31 |
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
-| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 8v / 6i / 2o | 1v / 0i / 0o | 80 |
+| [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 13v / 7i / 1o | 1v / 0i / 0o | 111 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 16v / 10i / 5o | — | 93 |
 | [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
@@ -1871,6 +1871,7 @@ Sorted by: kind, then alphabetically.
 | [hb-249-senate-passage-2026-12-02.yml](legislative-action/hb-249-senate-passage-2026-12-02.yml) | legislative-action | HB 249 passed by the Senate, 2026-12-02 | 32 | 1v / 0i / 0o | 30v / 0i / 0o | 142 |
 | [hb-249-senate-referral-2026-04-15.yml](legislative-action/hb-249-senate-referral-2026-04-15.yml) | legislative-action | HB 249 referred to Senate Judiciary, 2026-04-15 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-249-sent-to-governor-2026-12-03.yml](legislative-action/hb-249-sent-to-governor-2026-12-03.yml) | legislative-action | HB 249 sent to the Governor, 2026-12-03 | 2 | 4v / 1i / 0o | 1v / 0i / 0o | 28 |
+| [hb-249-signed-2026-12-15.yml](legislative-action/hb-249-signed-2026-12-15.yml) | legislative-action | HB 249 signed by the Governor, 2026-12-15 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 32 |
 | [hb-262-house-hearing-2025-06-03.yml](legislative-action/hb-262-house-hearing-2025-06-03.yml) | legislative-action | HB 262 first hearing, House Community Revitalization, 2025-06-03 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-262-house-hearing-2025-06-10.yml](legislative-action/hb-262-house-hearing-2025-06-10.yml) | legislative-action | HB 262 second hearing, House Community Revitalization, 2025-06-10 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-262-house-hearing-2025-09-30.yml](legislative-action/hb-262-house-hearing-2025-09-30.yml) | legislative-action | HB 262 third hearing, House Community Revitalization, 2025-09-30 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
@@ -1901,6 +1902,7 @@ Sorted by: kind, then alphabetically.
 | [hb-485-senate-passage-2026-12-02.yml](legislative-action/hb-485-senate-passage-2026-12-02.yml) | legislative-action | HB 485 passed by the Senate, 2026-12-02 | 34 | 1v / 0i / 0o | 32v / 0i / 0o | 148 |
 | [hb-485-senate-referral-2026-02-11.yml](legislative-action/hb-485-senate-referral-2026-02-11.yml) | legislative-action | HB 485 referred to Senate Education, 2026-02-11 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-485-sent-to-governor-2026-12-03.yml](legislative-action/hb-485-sent-to-governor-2026-12-03.yml) | legislative-action | HB 485 sent to the Governor, 2026-12-03 | 2 | 4v / 1i / 0o | 1v / 0i / 0o | 28 |
+| [hb-485-signed-2026-12-15.yml](legislative-action/hb-485-signed-2026-12-15.yml) | legislative-action | HB 485 signed by the Governor, 2026-12-15 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 33 |
 | [hb-58-sent-to-governor-2026-12-01.yml](legislative-action/hb-58-sent-to-governor-2026-12-01.yml) | legislative-action | HB 58 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
 | [hb-58-signed-2026-12-11.yml](legislative-action/hb-58-signed-2026-12-11.yml) | legislative-action | HB 58 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
 | [hb-583-house-referral-2025-11-12.yml](legislative-action/hb-583-house-referral-2025-11-12.yml) | legislative-action | HB 583 referred to House Finance, 2025-11-12 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
@@ -1943,6 +1945,7 @@ Sorted by: kind, then alphabetically.
 | [hb-838-introduced-2026-04-30.yml](legislative-action/hb-838-introduced-2026-04-30.yml) | legislative-action | HB 838 introduced in the House, 2026-04-30 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [hb-96-house-override-2025-07-21.yml](legislative-action/hb-96-house-override-2025-07-21.yml) | legislative-action | HB 96 item 66 overridden by the House, 2025-07-21 | 2 | 1v / 1i / 0o | — | 22 |
 | [hb-96-item-66-effective-2025-12-30.yml](legislative-action/hb-96-item-66-effective-2025-12-30.yml) | legislative-action | HB 96 item 66 effective, 2025-12-30 | 2 | 5v / 1i / 0o | — | 38 |
+| [hb-96-item-67-house-override-failed-2026-12-16.yml](legislative-action/hb-96-item-67-house-override-failed-2026-12-16.yml) | legislative-action | HB 96 library veto (item 67) override fails in the House, 2026-12-16 | 2 | 2v / 2i / 1o | 1v / 0i / 0o | 34 |
 | [hb-96-line-item-veto-2025-06-30.yml](legislative-action/hb-96-line-item-veto-2025-06-30.yml) | legislative-action | HB 96 line-item vetoes by Governor DeWine, 2025-06-30 | 5 | 6v / 2i / 0o | 3v / 0i / 0o | 69 |
 | [hb-96-senate-override-2025-10-01.yml](legislative-action/hb-96-senate-override-2025-10-01.yml) | legislative-action | HB 96 item 66 overridden by the Senate, 2025-10-01 | 2 | 5v / 3i / 0o | — | 42 |
 | [sb-1-effective-2025-06-27.yml](legislative-action/sb-1-effective-2025-06-27.yml) | legislative-action | SB 1 takes effect, 2025-06-27 | 2 | 1v / 0i / 0o | — | 15 |
@@ -1959,11 +1962,14 @@ Sorted by: kind, then alphabetically.
 | [sb-1-signed-2025-03-28.yml](legislative-action/sb-1-signed-2025-03-28.yml) | legislative-action | SB 1 signed by the Governor, 2025-03-28 | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 19 |
 | [sb-104-house-amendment-2621-2024-06-26.yml](legislative-action/sb-104-house-amendment-2621-2024-06-26.yml) | legislative-action | SB 104 floor amendment 2621 (Protect All Students Act) adopted, 2024-06-26 | 5 | 3v / 1i / 0o | 3v / 0i / 0o | 49 |
 | [sb-104-house-passed-2024-06-26.yml](legislative-action/sb-104-house-passed-2024-06-26.yml) | legislative-action | SB 104 amended and passed by the House, 2024-06-26 | 12 | 3v / 0i / 0o | 9v / 0i / 0o | 67 |
+| [sb-113-house-committee-report-2026-12-15.yml](legislative-action/sb-113-house-committee-report-2026-12-15.yml) | legislative-action | SB 113 reported by House Education, 2026-12-15 | 3 | 1v / 1i / 1o | 2v / 0i / 0o | 29 |
 | [sb-113-house-hearing-2026-12-08.yml](legislative-action/sb-113-house-hearing-2026-12-08.yml) | legislative-action | SB 113 first hearing in House Education, 2026-12-08 | 3 | 4v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [sb-113-house-introduction-2026-11-24.yml](legislative-action/sb-113-house-introduction-2026-11-24.yml) | legislative-action | SB 113 introduced in the House, 2026-11-24 | 2 | 1v / 0i / 0o | — | 15 |
+| [sb-113-house-passage-2026-12-16.yml](legislative-action/sb-113-house-passage-2026-12-16.yml) | legislative-action | SB 113 passed by the House, 2026-12-16 | 3 | 1v / 0i / 1o | 2v / 0i / 0o | 35 |
 | [sb-113-house-referral-2026-12-02.yml](legislative-action/sb-113-house-referral-2026-12-02.yml) | legislative-action | SB 113 referred to House Education, 2026-12-02 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-introduced-2025-02-25.yml](legislative-action/sb-113-introduced-2025-02-25.yml) | legislative-action | SB 113 introduced in the Senate, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-senate-committee-report-2026-11-18.yml](legislative-action/sb-113-senate-committee-report-2026-11-18.yml) | legislative-action | SB 113 reported by Senate Education, 2026-11-18 | 11 | 2v / 0i / 0o | 9v / 0i / 0o | 55 |
+| [sb-113-senate-concurrence-2026-12-16.yml](legislative-action/sb-113-senate-concurrence-2026-12-16.yml) | legislative-action | SB 113 — Senate concurs in House amendments, 2026-12-16 | 2 | 2v / 2i / 1o | 1v / 0i / 0o | 28 |
 | [sb-113-senate-hearing-2025-03-04.yml](legislative-action/sb-113-senate-hearing-2025-03-04.yml) | legislative-action | SB 113 first hearing in Senate Education, 2025-03-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [sb-113-senate-hearing-2025-03-25.yml](legislative-action/sb-113-senate-hearing-2025-03-25.yml) | legislative-action | SB 113 second hearing in Senate Education, 2025-03-25 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
@@ -1985,6 +1991,8 @@ Sorted by: kind, then alphabetically.
 | [sb-274-introduced-2025-09-30.yml](legislative-action/sb-274-introduced-2025-09-30.yml) | legislative-action | SB 274 introduced in the Senate, 2025-09-30 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-274-senate-hearing-2026-06-03.yml](legislative-action/sb-274-senate-hearing-2026-06-03.yml) | legislative-action | SB 274 first hearing in Senate Health, 2026-06-03 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [sb-274-senate-referral-2025-10-01.yml](legislative-action/sb-274-senate-referral-2025-10-01.yml) | legislative-action | SB 274 referred to Senate Health, 2025-10-01 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 17 |
+| [sb-278-house-override-failed-2026-12-16.yml](legislative-action/sb-278-house-override-failed-2026-12-16.yml) | legislative-action | SB 278 veto override fails in the House, 59–36, 2026-12-16 | 2 | 2v / 1i / 0o | 1v / 0i / 0o | 28 |
+| [sb-278-senate-override-2026-12-16.yml](legislative-action/sb-278-senate-override-2026-12-16.yml) | legislative-action | SB 278 veto overridden by the Senate, 2026-12-16 | 2 | 2v / 2i / 0o | 1v / 0i / 0o | 27 |
 | [sb-278-sent-to-governor-2026-12-01.yml](legislative-action/sb-278-sent-to-governor-2026-12-01.yml) | legislative-action | SB 278 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
 | [sb-278-veto-2026-12-11.yml](legislative-action/sb-278-veto-2026-12-11.yml) | legislative-action | SB 278 vetoed by Governor DeWine, 2026-12-11 | 3 | 9v / 1i / 2o | 1v / 0i / 0o | 61 |
 | [sb-34-house-referral-2026-02-04.yml](legislative-action/sb-34-house-referral-2026-02-04.yml) | legislative-action | SB 34 referred to House Education, 2026-02-04 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |

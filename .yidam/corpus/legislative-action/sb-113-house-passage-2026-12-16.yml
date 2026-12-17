@@ -1,0 +1,35 @@
+class: legislative-action
+label: SB 113 passed by the House, 2026-12-16
+description: |
+  The House passed SB 113, as amended, "on a mostly party-line vote" on Wednesday,
+  December 16, 2026 ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md);
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md) reports the passage
+  too). Rep. [Adam Bird](../legislator/adam-bird.yml) spoke for it. Rep.
+  [Sean Brennan](../legislator/sean-brennan.yml), whose stand-alone Pledge of Allegiance bill
+  the House folded in, voted against the package (Statehouse News Bureau).
+
+  **What the House changed**, as the Statehouse News Bureau gives it: it narrowed the
+  Senate's DEI restrictions to teacher professional development, with an exemption for
+  special education training, and added a daily Pledge of Allegiance. The Dispatch adds
+  private schools to the entities that may buy or lease vacant public school buildings. The
+  text is the [House committee's report](sb-113-house-committee-report-2026-12-15.yml),
+  which has not been read here past its long title.
+
+  The tally is [open]. Search summaries give 56–40, but no source read here states it, and
+  LIS had posted no House floor action by its 2026-12-17 read ([verified] —
+  [actions](../../catalog/lis-136-sb113-actions.md)).
+properties:
+  action_type: passed
+  action_date: 2026-12-16
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: statenews-2026-12-17-sb113-passes
+  - target: ../legislator/sean-brennan.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: statenews-2026-12-17-sb113-passes
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

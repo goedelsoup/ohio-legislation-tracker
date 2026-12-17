@@ -1,0 +1,33 @@
+class: legislative-action
+label: HB 485 signed by the Governor, 2026-12-15
+description: |
+  Governor Mike DeWine signed HB 485, the Baby Olivia Act, on Tuesday, December 15, 2026
+  ([verified] — two independent sources: LIS gives the enrolled version
+  `governor_signed_date: 2026-12-15` ([LIS record](../../catalog/lis-136-hb485-api-record.md),
+  read 2026-12-17), and the
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-15-hb249-hb485-signed.md)
+  reported the signing that evening). It was the last of his ten days, Sundays excepted,
+  from [presentment on December 3](hb-485-sent-to-governor-2026-12-03.yml) [inference — see
+  that node].
+
+  The report describes the law as requiring state-funded schools to show the "Meet Baby
+  Olivia" video every year in grades 5 through 12 ([verified] — same). The act enacts the
+  mandate as RC 3313.6035, not the 3313.6034 the House passed, which SB 19 had since taken
+  ([verified] — [enrolled text](../../catalog/lis-136-hb485-05-en.md)).
+
+  No effective date is posted ([verified] — LIS record). Article II, Section 1c's ninety days
+  run from filing with the Secretary of State, which no source here dates [inference].
+properties:
+  action_type: signed
+  action_date: 2026-12-15
+links:
+  - target: ../bill/hb-485-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-hb485-api-record
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: statenews-2026-12-15-hb249-hb485-signed
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

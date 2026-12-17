@@ -1,0 +1,43 @@
+class: impact
+label: "A listed foreign entity could own an Ohio data center through an unlisted subsidiary without breaching the ownership bar in HB 176"
+description: |
+  "No individual or entity that appears on any of the following shall own or operate a data center
+  in this state", followed by four federal lists; every owner or operator files a certification that
+  "shall include the name of the owner or operator"
+  ([122.1714](../code-change/hb-176-passed-senate-enacts-122-1714.yml)) [verified].
+
+  **The attack.** The bar asks whether the owner of record *appears on* a list. A limited liability
+  company formed last month does not. The section has no beneficial-ownership disclosure, no control
+  test and no look-through to a parent [verified, by reading the section]. The certification has no
+  deadline, no renewal and no penalty for a false or missing one, and the only consequence stated is
+  that a listed owner "shall not own or operate a data center in this state" — with no officer
+  charged to enforce it, no divestiture procedure and no remedy [verified]. Two of the four lists,
+  as recalled, name governments and countries, which do not hold title to Ohio real estate in their
+  own names [inference].
+
+  **Counter-check.** Federal sanctions law already forbids dealing with persons on the terrorism
+  lists, so there the section adds a certification and little else [inference]. The definition used
+  here has no size floor, so every data center in the state must certify [verified]. The section is
+  paperwork for everyone and a barrier to no one who plans around it [inference].
+
+  **What would close it.** Reach any person owned or controlled, directly or indirectly, by a listed
+  party; require beneficial-ownership disclosure under penalty; name an enforcer [inference].
+
+  - [open] The federal lists themselves (15 C.F.R. 7.4 and the others) were not read.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: The Department of Development and every data-center owner and operator in the state
+  direction: neutral
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-122-1714.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

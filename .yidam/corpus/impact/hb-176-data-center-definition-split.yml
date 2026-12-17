@@ -1,0 +1,80 @@
+class: impact
+label: "A campus of buildings under 25 megawatts each could take the abatement HB 176 allows while standing outside its data-center duties"
+description: |
+  The bill defines a data center twice. In
+  [4941.01](../code-change/hb-176-passed-senate-enacts-4941-01.yml) it is buildings or facilities on
+  one parcel or on "contiguous, adjacent, or otherwise aggregated" parcels "requiring peak demand
+  capacity that is greater than twenty-five megawatts at a single building or physical location"
+  [verified]. That definition governs the infrastructure-cost rule
+  ([9.93](../code-change/hb-176-passed-senate-enacts-9-93.yml)), the community benefit agreement
+  ([301.31](../code-change/hb-176-passed-senate-enacts-301-31.yml)) and through it the megawatt tax,
+  water reporting ([1521.301](../code-change/hb-176-passed-senate-enacts-1521-301.yml)), wastewater
+  testing ([6111.70](../code-change/hb-176-passed-senate-enacts-6111-70.yml)), the hiring clause,
+  the port-authority clause and Chapter 4941 itself [verified]. The definition in
+  [122.17](../code-change/hb-176-passed-senate-amends-122-17.yml) has no size floor, and it is the
+  one [5709.94](../code-change/hb-176-passed-senate-enacts-5709-94.yml) uses to sort centers by "an
+  aggregate monthly maximum demand that is less than twenty-five megawatts" [verified].
+
+  **The attack.** Build the campus so that no building draws more than 25 megawatts. Argue that no
+  "single building or physical location" crosses the line, so the campus is not a data center for
+  cost allocation, community benefit, the megawatt tax, water or wastewater. The campus's aggregate
+  demand is still 25 megawatts or more, so under 5709.94 it is a *qualifying* data center and up to
+  half of its increased value can be abated [inference]. Separately, a genuinely small facility — a
+  20-megawatt virtual-currency mine, say — gets no abatement and none of the duties [inference].
+
+  **Counter-check.** The words about aggregated parcels show the drafters meant to gather a campus
+  together, and a court could read a campus as one *physical location*. But the megawatt test is
+  attached to the building or location, not to the aggregate, and neither *physical location* nor
+  *peak demand capacity* is defined; nor is the second measure, aggregate monthly maximum demand, or
+  who takes it [verified, by reading the sections]. The ambiguity is the opening [inference].
+
+  **What would close it.** One definition and one measure, taken at the campus, with a named
+  measuring body [inference].
+
+  - [open] Whether the Public Utilities Commission's rules under Chapter 4941 could settle the
+    meaning for the sections outside that chapter that borrow the definition.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Other utility customers, host communities and water regulators, wherever a campus is arranged below the per-building line
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-01.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-5709-94.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-9-93.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-301-31.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1521-301.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-6111-70.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-amends-122-17.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/energy-and-utilities.yml
+    relationship: concerns
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

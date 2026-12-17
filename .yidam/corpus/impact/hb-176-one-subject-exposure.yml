@@ -1,0 +1,69 @@
+class: impact
+label: "A litigant could attack the data-center half of HB 176 as a second subject the House never took up"
+description: |
+  The House passed HB 176 96–0 on 2026-03-25 as a bill enacting Chapter 1357 and nothing else
+  ([House passage](../legislative-action/hb-176-house-passage-2026-03-25.yml)) [verified]. The
+  version the Senate committee reported on 2026-12-15 was still only the sandbox ([As Reported by
+  the Senate committee](../../catalog/lis-136-hb176-03-rs.md)) [verified]. The text the Senate
+  passed adds 31 sections on data centers by floor amendment ([amendment
+  record](../../catalog/lis-136-hb176-amendments.md); [As Passed by the
+  Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [verified]. Chapter 1357 never mentions a
+  data center, and outside the enacting clause the data-center sections never mention Chapter 1357
+  [verified, by search of the text]. The two halves share an act and nothing else: the sandbox
+  office of [1357.02](../code-change/hb-176-passed-senate-enacts-1357-02.yml) on one side, and on
+  the other the self-supply rule of
+  [4941.02](../code-change/hb-176-passed-senate-enacts-4941-02.yml), the megawatt tax of
+  [301.32](../code-change/hb-176-passed-senate-enacts-301-32.yml) and the sales-tax diversion of
+  [5739.21](../code-change/hb-176-passed-senate-amends-5739-21.yml) [inference].
+
+  **The exposure.** The Ohio Constitution, as recalled and not catalogued here, confines a bill to
+  one subject clearly expressed in its title (Article II, Section 15(D)) and requires each chamber
+  to consider a bill on three different days (Section 15(C)). Anyone the data-center half burdens
+  has a reason to plead both: an owner facing the megawatt tax, a utility facing the tariff filing,
+  a developer refused a standard service offer [inference]. Where a court finds two subjects it
+  usually severs the one that is not the bill's original subject, which here is the data-center half
+  — the part homeowners, counties and ratepayers would be relying on [inference].
+
+  **Counter-check.** Ohio courts have been deferential and strike provisions only for a plain
+  disunity of subject; the General Assembly attaches unrelated matter to moving bills often and
+  mostly without consequence [inference]. A common thread can be argued — the regulation of business
+  [inference]. The finding stands as exposure, not as a forecast.
+
+  - [open] The amendment's text (am4373-1) was not read, and neither was the title of the As Passed
+    by the Senate version against the one-subject case law.
+
+  - [open] If the House concurred, it voted once on the data-center text; whether it did is itself
+    unsettled ([As Passed by the Senate](../bill-version/hb-176-as-passed-by-senate.yml)).
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Everyone relying on the data-center provisions — homeowners expecting credits, counties, other electric customers — and the data-center owners with a reason to sue
+  direction: unknown
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-301-32.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-amends-5739-21.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/regulatory-policy.yml
+    relationship: concerns
+  - target: ../issue-area/energy-and-utilities.yml
+    relationship: concerns
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

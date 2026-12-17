@@ -1,0 +1,66 @@
+class: impact
+label: "A large data center could meet the self-supply rule in HB 176 on paper with a purchase agreement, or step around it by size, site or timing"
+description: |
+  A new data center above 100 megawatts of aggregate monthly maximum demand — above 500 on a
+  preferred location — "shall be supplied with all of its electricity using any or all of the
+  following sources that must offset any consumption from the electrical grid by the data center",
+  and the list includes "Purchase power agreements"
+  ([4941.02](../code-change/hb-176-passed-senate-enacts-4941-02.yml)) [verified]. The chapter
+  defines neither that term nor *offset*
+  ([4941.01](../code-change/hb-176-passed-senate-enacts-4941-01.yml)) [verified].
+
+  **The attack.** (1) Sign a purchase agreement with a plant that already exists. Nothing requires
+  the generation to be new, nearby, deliverable or matched in time to the load, and once one such
+  source is used, market purchases and tariff service are allowed beside it — "Only if at least one
+  of the sources described in division (A)(1) or divisions (A)(2)(a) to (d) of this section is used"
+  — with no minimum share for the source that unlocks them [inference]. (2) Size the center at or
+  under the line, or divide it. (3) Choose a preferred location, which multiplies the threshold by
+  five: a *vacant space* is "any building or floor of a building, which has been unoccupied,
+  abandoned, idled, or underused" for twelve months, and *underused* is not defined [verified]. (4)
+  Rely on the grandfather clause: the rule and the tariff do "not apply to data center operators, or
+  the owner or developer, that have energized with an electric distribution utility prior to the
+  effective date of this section"
+  ([4941.05](../code-change/hb-176-passed-senate-enacts-4941-05.yml)) [verified]. That is written
+  about the operator, not the facility, so an operator with one energized site can argue it covers
+  its later ones, and anyone can energize before the act takes effect ([As Passed by the
+  Senate](../bill-version/hb-176-as-passed-by-senate.yml) has no emergency clause) [inference]. The
+  only limit is a "material capacity increase, as determined by the public utilities commission",
+  also undefined [verified].
+
+  **Counter-check.** The commission "shall adopt rules necessary to implement this chapter" and
+  could define every one of these terms, so the outcome rests on a rulemaking that has not happened
+  [inference]. And the grandfather clause does not reach the cost-allocation section, 4941.03, which
+  binds existing centers too [verified]. The finding stands: as enacted text, the rule can be met
+  without adding a megawatt of generation [inference].
+
+  **What would close it.** Define the purchase agreement by new or incremental capacity deliverable
+  to the zone; fix a minimum share; attach the grandfather clause to the facility and its capacity
+  on the effective date [inference].
+
+  - [open] What the commission would write, and whether a rule could narrow *Purchase power
+    agreements* beyond the statute's words.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Other electric customers and the reliability of the grid; data-center operators and developers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-01.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-05.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/energy-and-utilities.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

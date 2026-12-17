@@ -1,0 +1,61 @@
+class: impact
+label: "A data center on an underused site, or one at or under 25 megawatts, could claim the 50% sales-tax exemption in HB 176 without offsetting any grid power"
+description: |
+  To be an eligible computer data center a project must now be one that "Satisfies one of the
+  following requirements": "(i) If the computer data center has an aggregate monthly maximum demand
+  that is greater than twenty-five megawatts, the data center offsets its consumption from the
+  electrical grid through one of the methods described in division (A) of section 4941.02 of the
+  Revised Code", or (ii) it is "located on property that has been issued a covenant not to sue under
+  section 3746.12 of the Revised Code, in a vacant space, or on the site of a former coal mine"
+  ([122.175](../code-change/hb-176-passed-senate-amends-122-175.yml)) [verified]. The extracted text
+  reads "the tax credit authority may shall enter into an agreement" and "shall not exceed one
+  hundred equal fifty per cent"; it does not mark strikes, and set against the section in force ([RC
+  122.175](../../catalog/orc-122-175.md)) the new words are *shall* and *equal fifty* [inference].
+
+  **The attack.** (1) Requirement (i) is a conditional. A center at or under 25 megawatts does not
+  meet its condition, and can argue it therefore satisfies (i) with nothing to do [inference]. (2)
+  Requirement (ii) is an alternative, not an addition: a center of any size "in a vacant space"
+  qualifies with no offset, and a vacant space includes a building or floor that was "underused" for
+  twelve months ([4941.01](../code-change/hb-176-passed-senate-enacts-4941-01.yml)) [verified].
+  Between 25 and 500 megawatts on such a site, neither this section nor section 4941.02 requires any
+  self-supply [inference]. (3) Where an offset is required it can be one of the 4941.02 methods,
+  purchase agreements included [verified]. (4) With *shall* the authority must sign once the listed
+  findings are made; the finding that the exemption is "a major factor in the applicant's decision"
+  runs straight into its replacement in the extracted text and appears to be struck, so the
+  exemption stops being a tool to win a project and becomes an entitlement [inference].
+
+  **Counter-check.** The rate is halved, so each agreement costs the state less than one under
+  current law can [inference]. The investment and payroll thresholds elsewhere in the definition
+  were not re-read for this finding and may still screen out small projects. The change applies only
+  to new applications (Section 3 of [As Passed by the
+  Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [verified], so existing agreements keep
+  what they have.
+
+  **What would close it.** Make (i) and (ii) cumulative above a size, or say outright that a center
+  at or under 25 megawatts must meet (ii); define *underused* [inference].
+
+  - [open] Which words are struck is inferred from comparison with the section in force, not read
+    from a marked-up text.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: The state GRF and the new property tax reduction fund; other electric customers where no offset is required
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-amends-122-175.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-01.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

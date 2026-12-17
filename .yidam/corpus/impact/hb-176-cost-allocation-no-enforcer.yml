@@ -1,0 +1,64 @@
+class: impact
+label: "The rule in HB 176 that only data centers pay for their infrastructure has no enforcer outside electric tariffs and exempts every contract signed before it takes effect"
+description: |
+  "Notwithstanding any provision of the Revised Code to the contrary", "all costs for infrastructure
+  used to build or operate a data center, including any water and wastewater infrastructure or
+  streets and highways, shall be allocated and recovered solely from data center operators"
+  ([9.93](../code-change/hb-176-passed-senate-enacts-9-93.yml)) [verified]. Electric costs get the
+  same rule, and "No other electric service customer in this state, other than a data center
+  operator, shall pay" them ([4941.03](../code-change/hb-176-passed-senate-enacts-4941-03.yml))
+  [verified].
+
+  **The attack.** (1) Section 9.93 does not apply to "Any contract entered into prior to the
+  effective date of this section" [verified]: a development or utility agreement signed before then,
+  drafted to cover later phases, takes those phases out [inference]. (2) *Data center operator* is
+  defined nowhere in the bill [verified, by search of the text]. Where the owner, the landlord and
+  the tenant differ, each can point to another, and an operator that is a thinly capitalized entity
+  leaves an unrecovered cost with whoever built the road or the main [inference]. (3) For streets,
+  water and sewer the section names no one to do the allocating, no procedure and no remedy for a
+  resident or ratepayer who ends up paying [verified, by reading the section]. (4) The same words
+  can be turned on a subdivision: a shared road or main is infrastructure "used to build or operate
+  a data center", so an opponent could sue to stop any public money going into it [inference]. (5)
+  Transmission costs are to be those "as determined by the federal energy regulatory commission
+  rulemaking" under a 2026 federal act [verified]; transmission rates are set federally, so if that
+  rule allocates costs otherwise the state command gives way [inference].
+
+  **Counter-check.** On the distribution side there is an enforcer: utilities must file a
+  data-center tariff and the commission "shall ensure that a tariff under this section complies with
+  sections 4905.22 and 4941.03 of the Revised Code"
+  ([4941.04](../code-change/hb-176-passed-senate-enacts-4941-04.yml)) [verified]. That part of the
+  finding was dropped. What remains is roads, water and sewer under 9.93, the pre-effective-date
+  contracts, and transmission.
+
+  **What would close it.** Define the operator and make the owner jointly liable; name the body that
+  allocates non-electric costs; limit the contract exception to work already under way [inference].
+
+  - [open] The federal act and any rule under it were not read, so what the transmission clause
+    incorporates is unknown.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Water, sewer and road ratepayers and taxpayers in host communities; other electric customers as to transmission; the subdivisions that build shared infrastructure
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-9-93.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-03.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-4941-04.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/energy-and-utilities.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

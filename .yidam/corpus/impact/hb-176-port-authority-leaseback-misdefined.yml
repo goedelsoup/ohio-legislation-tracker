@@ -1,0 +1,46 @@
+class: impact
+label: "The port-authority leaseback ban in HB 176 defines a transaction that runs the opposite way from the one used to shelter construction costs"
+description: |
+  "Notwithstanding any section of the Revised Code to the contrary, a port authority shall not enter
+  into a capital leaseback agreement for a data center project located outside the authority's
+  territorial jurisdiction", a capital leaseback being "the sale or transfer of property by a port
+  authority to another person contemporaneously followed by the leasing of the property to the port
+  authority" ([4582.432](../code-change/hb-176-passed-senate-enacts-4582-432.yml)) [verified].
+
+  **The finding.** In the arrangement developers use, as understood and not sourced in this corpus,
+  the developer conveys the project to the port authority and leases it back, so that building
+  materials are bought by a tax-exempt owner [inference]. The definition describes the reverse: the
+  authority sells and then rents. If that is right the ban prohibits a transaction nobody does and
+  leaves the real one alone [inference]. Even read as intended it stops only an authority acting
+  outside its territory; the home authority may still do the deal [verified]. And it applies only to
+  a data center as Chapter 4941 defines one, above 25 megawatts at a building [verified].
+
+  **Counter-check.** A court could repair the definition by reading it for its evident purpose, but
+  a ban that takes away a statutory power is the kind of text that tends to be read narrowly
+  [inference]. No other section of the bill limits port-authority financing of data centers
+  [verified, by search of the text].
+
+  **What would close it.** Define the transaction from the developer's side: a transfer to the port
+  authority followed by a lease back to the transferor or its affiliate [inference].
+
+  - [open] No source on how Ohio port-authority capital leases are structured is in the catalog; the
+    premise is recalled.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Port authorities, the state and local sales-tax base, and data-center developers using lease financing
+  direction: neutral
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-4582-432.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

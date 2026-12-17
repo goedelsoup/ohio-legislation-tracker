@@ -1,0 +1,48 @@
+class: impact
+label: "Officials could still sign confidentiality agreements over data-center deals under HB 176 by fitting them into the open-meetings exceptions"
+description: |
+  A public official or employee may not enter a nondisclosure agreement that would prohibit
+  discussing official duties "unless the subject matter that the agreement prohibits is one that is
+  excepted from the open meetings law under section 121.22 of the Revised Code or prohibited from
+  disclosure under section 5703.21 of the Revised Code"; an agreement made in violation "is void and
+  unenforceable" ([9.662](../code-change/hb-176-passed-senate-enacts-9-662.yml)) [verified].
+
+  **The attack.** (1) The subjects on which section 121.22 lets a body close its doors include, as
+  recalled, the purchase of property and confidential information in applications for
+  economic-development assistance — the core of a siting agreement. An agreement scoped to those
+  subjects falls in the exception [inference]. (2) The ban covers an agreement containing a clause
+  that "prohibits a public official or employee" from speaking. An agreement signed by an entity
+  whose staff are not public officials — a private development corporation, a consultant, a
+  landowner — binds the people who know the most and is untouched [inference]. (3) The only sanction
+  is that the agreement is void. An official who keeps silent anyway breaks nothing, and nothing
+  penalizes signing one [verified, by reading the section].
+
+  **Counter-check.** Voidness does remove the developer's contractual threat, which is what gives
+  such an agreement its force; for subjects outside the exceptions that is a real change
+  [inference]. The section is not limited to data centers and applies to every public official on
+  any subject [verified].
+
+  **What would close it.** Narrow the exception to information actually exempt from disclosure at
+  the time; reach agreements made on a public body's behalf by its agents [inference].
+
+  - [open] Section 121.22 is not in the catalog; its list of exceptions is recalled, not read.
+
+  - [open] Whether staff of a nonprofit development corporation fall within the section 102.01
+    definition the bill borrows.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Residents and local officials near proposed projects; developers who ask for confidentiality
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-9-662.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

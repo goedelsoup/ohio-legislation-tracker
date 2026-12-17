@@ -1,0 +1,68 @@
+class: impact
+label: "A data-center owner could keep an abatement and stay outside the megawatt tax in HB 176 by extending an older incentive or understating capacity"
+description: |
+  The megawatt tax reaches a data center only if its site "is subject to a tax incentive and the
+  ordinance, resolution, or agreement authorizing the tax incentive was adopted or entered into on
+  or after the effective date of this section"; a measure that "amends, renews, or extends an
+  original resolution, ordinance, or agreement authorizing a tax incentive that was adopted before
+  that date" does not count; and *tax incentive* "does not include the exemption authorized by
+  section 5727.76 of the Revised Code"
+  ([301.32](../code-change/hb-176-passed-senate-enacts-301-32.yml)) [verified]. The rate "shall be
+  not less than twenty-five thousand dollars per megawatt of peak demand capacity per year", and the
+  tax is levied "at the rate specified in the enhanced community benefit agreement" [verified]. The
+  proceeds fund the homeowner credit of
+  [319.306](../code-change/hb-176-passed-senate-enacts-319-306.yml) [verified].
+
+  **The attack.** (1) A campus already inside a tax increment financing district, community
+  reinvestment area or enterprise zone expands under an amended or extended agreement and never
+  qualifies, for any later phase [inference]. (2) Until the act takes effect, a new incentive can be
+  adopted that is outside the tax for its whole life ([As Passed by the
+  Senate](../bill-version/hb-176-as-passed-by-senate.yml) has no emergency clause) [inference]. (3)
+  The base is the owner's own number: the agreement records the center's "estimated peak demand
+  capacity upon completion of the construction of the data center", and a later change surfaces only
+  when the center itself gives notice [verified]. The section names no meter, no audit and no
+  penalty for understating, and does not define *peak demand capacity* [verified, by reading the
+  section]. (4) The rate exists only in the agreement, and the section sets no date for signing and
+  no default rate, so a tax is levied that cannot be computed until the owner signs [inference]. (5)
+  The cap of [5709.94](../code-change/hb-176-passed-senate-enacts-5709-94.yml) and this tax both
+  stand aside for section 5727.76 [verified].
+
+  **Counter-check.** On (4) the subdivision holds the pen on the incentive and can refuse to adopt
+  it until the agreement is signed; the statute does not require that order, so the gap is real only
+  where an incentive is granted first [inference]. On scale the floor is not trivial: $2.5 million a
+  year for a 100-megawatt center (25,000 × 100) [inference]. Points (1) to (3) stand.
+
+  **What would close it.** Count an amendment that adds capacity or term as a new incentive; tie the
+  base to metered or interconnection figures; supply a default rate [inference].
+
+  - [open] Section 5727.76 was not read, so what the exclusion lets through is unknown.
+
+  - [open] How many Ohio data centers already sit under incentives that could be extended was not
+    counted.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Owner-occupants in communities hosting data centers, who receive the credit the tax funds; the counties, municipalities and townships that negotiate it
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-301-32.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-319-306.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-5709-94.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

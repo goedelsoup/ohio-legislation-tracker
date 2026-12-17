@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://allencountyohauditor.com/wp-content/uploads/2025/12/2025-TAX-RATES-FOR-WEBSITE.pdf
+artifacts:
+  - sha256: c498e84de72fd3449db1936b5d3d3a5cfd1c7bbfdc4d5b4e396c21da578b1315
+    bytes: 101176
+    media_type: application/pdf
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 ## What it establishes

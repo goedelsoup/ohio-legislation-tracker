@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://abc6onyourside.com/news/local/ohio-senate-overrides-dewine-veto-on-bill-lowering-permitless-concealed-carry-age-to-18-guns-firearm-gun-second-amendment-vote-today-now-congress
+artifacts:
+  - sha256: aa108bdbad3755d9ca17cc51626f330f267db54baee34317719262e853c6e7f3
+    bytes: 292821
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A Columbus television news report. Read on retrieval as HTML, with tags stripped.

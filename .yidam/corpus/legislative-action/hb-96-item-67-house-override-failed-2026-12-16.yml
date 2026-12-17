@@ -14,9 +14,12 @@ description: |
   is [inference]: the report gives no item number, but the subject is the one item 67 struck.
   The date is [inference] too. The report was published at 12:56 a.m. on December 17 and
   describes the vote as coming in the session that ended that night, which was the House
-  sitting of December 16. The tally is [open]. HB 96's LIS actions list, read live on
-  2026-12-17, still holds 17 actions, the last the Senate's October 1, 2025 vote. That read
-  is not stored.
+  sitting of December 16. The tally was 52–44 in favor of the override, eight short of 60
+  ([verified] — [WCMH](../../catalog/wcmh-2026-12-16-jam-packed-session.md), which names no
+  chamber; 96 votes cast against a 60-vote threshold make it the House [inference]). LIS
+  records no House vote on HB 96 in December; its bulk read later on December 17 adds only a
+  [Senate vote on another item](hb-96-senate-item-veto-sustained-2026-12-16.yml), sustained
+  19–13 ([verified] — [measure records](../../catalog/lis-136-measure-records.md)).
 
   This settles the [override attempt](../challenge/hb-96-item-67-override-attempt.yml): the
   House took the item up and it failed, and the session ended in the early hours of
@@ -25,6 +28,8 @@ description: |
 properties:
   action_type: override
   action_date: 2026-12-16
+  yeas: 52
+  nays: 44
 links:
   - target: ../bill/hb-96-136th.yml
     relationship: acts-on

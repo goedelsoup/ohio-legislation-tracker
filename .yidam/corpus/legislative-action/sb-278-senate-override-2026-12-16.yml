@@ -1,27 +1,38 @@
 class: legislative-action
 label: SB 278 veto overridden by the Senate, 2026-12-16
 description: |
-  The Senate voted 22–9 on Wednesday, December 16, 2026, at about 7:02 p.m., to pass SB 278
+  The Senate voted on Wednesday, December 16, 2026, at about 7:02 p.m., to pass SB 278
   notwithstanding the governor's [veto](sb-278-veto-2026-12-11.yml) ([verified] —
   [WSYX](../../catalog/wsyx-2026-12-16-sb278-senate-override.md); the
   [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb278-override-fails.md)
-  confirms a Senate override earlier that evening). 22 of 33 clears three-fifths, 20
-  [inference]. The Senate had concurred 23–8 on November 18 ([verified] —
+  confirms a Senate override earlier that evening).
+
+  **The tally is [open]: 23–9 or 22–9.** LIS now posts the vote as action `govern_857` in
+  the Senate's December 16 session, with a roll call of 23 named yeas, none repeated, and 9
+  nays ([verified] — [measure records](../../catalog/lis-136-measure-records.md) as read
+  2026-12-17). Two independent press accounts give 22–9 ([verified] — WSYX and the
+  [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md)). `yeas` below
+  follows the roll call, the official record; a member added to it after the vote was
+  announced would explain the gap, and the journal will settle it. Either count clears
+  three-fifths of 33, 20 [inference]. LIS stamps the action 00:32 on December 17, when it was
+  entered rather than when it was taken [inference]. The Senate had concurred 23–8 on November 18 ([verified] —
   [actions](../../catalog/lis-136-sb278-actions.md)).
 
   The bill originated in the Senate and the veto was returned there, so the Senate voted
   first ([inference] — Art. II §16 has the house of origin reconsider first). The vote did
   not make the bill law. The [House vote](sb-278-house-override-failed-2026-12-16.yml) later
-  that night fell short. LIS had posted neither vote by its 2026-12-17 read (same).
+  that night fell short. LIS's first 2026-12-17 read held neither vote (same); its bulk read
+  later that day holds this one and still no House vote.
 properties:
   action_type: override
   action_date: 2026-12-16
-  yeas: 22
+  yeas: 23
   nays: 9
+  journal_ref: chamber/136th_ga/ready_for_publication/journals/senate/journal_s_20261612/actions/govern_857_23844.html
 links:
   - target: ../bill/sb-278-136th.yml
     relationship: acts-on
     claim_tag: verified
-    source: wsyx-2026-12-16-sb278-senate-override
+    source: lis-136-measure-records
   - target: ../legislative-action.ont.yml
     relationship: instance-of

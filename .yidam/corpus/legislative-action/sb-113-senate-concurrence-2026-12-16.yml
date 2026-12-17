@@ -7,10 +7,11 @@ description: |
   General Assembly ended in the early hours of December 17
   ([verified] — [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
 
-  The date is [inference]: the concurrence came after the House passage on December 16, in
-  a sitting that may have run past midnight. As with HB 485's concurrence, LIS would file it
-  under the legislative day it began. The tally is [open], and LIS had posted no
-  concurrence by its 2026-12-17 read ([verified] —
+  LIS's bulk read later on December 17 posts it: concurred 22–10, under session day
+  `day199_s_20261216` and the Senate journal of December 16 ([verified] —
+  [measure records](../../catalog/lis-136-measure-records.md)). That settles the date as the
+  legislative day of December 16; LIS stamps the entry 7:26 a.m. on December 17. Its first
+  read that morning had held no concurrence ([verified] —
   [actions](../../catalog/lis-136-sb113-actions.md),
   [record](../../catalog/lis-136-sb113-api-record.md)).
 
@@ -19,6 +20,9 @@ description: |
 properties:
   action_type: concurred
   action_date: 2026-12-16
+  yeas: 22
+  nays: 10
+  journal_ref: chamber/136th_ga/ready_for_publication/journals/senate/journal_s_20261612/actions/msg_507_24479.html
 links:
   - target: ../bill/sb-113-136th.yml
     relationship: acts-on

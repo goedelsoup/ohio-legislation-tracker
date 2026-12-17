@@ -74,6 +74,11 @@
       "direction": "out",
       "relationship": "concerns",
       "target": "issue-area"
+    },
+    {
+      "direction": "out",
+      "relationship": "exemplified-by",
+      "target": "organization"
     }
   ]
 }

@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://allencountyohauditor.com/wp-content/uploads/2025/12/Financial-Statements.pdf
+artifacts:
+  - sha256: e746ece8581b0c982e83a12549b456e71e668250daba795a29d92a4b5241a5b2
+    bytes: 44361957
+    media_type: application/pdf
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 ## What it establishes

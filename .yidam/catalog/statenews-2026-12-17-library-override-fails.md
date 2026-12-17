@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.wvxu.org/ohio-news/2026-12-17/ohio-librarians-get-a-win-as-house-fails-to-override-dewine-veto-on-budget-measure
+artifacts:
+  - sha256: 4f416b6c1fbacd3c1e608225887e18b7db0dc7bb55c859cee4cc18bb24d7dd15
+    bytes: 195908
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A Statehouse News Bureau report, read on its WVXU syndication. Read on retrieval as HTML,

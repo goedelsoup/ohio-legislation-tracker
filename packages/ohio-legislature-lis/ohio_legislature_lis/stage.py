@@ -23,6 +23,13 @@ conference is `in-conference` until both chambers agree to the report.
 A veto receipt makes the bill `vetoed`, and no signature date then overrides it.
 A line-item veto receipt or an item override changes nothing: the bill was
 signed, and the signature date says so.
+
+A whole-bill veto is overridden only when both chambers have passed the bill
+notwithstanding the Governor's objections; the stage is then `veto-overridden`.
+One chamber's override leaves it `vetoed`: the other chamber may still fail or
+never vote (SB 278, December 2026). An objection sustained changes nothing — for
+a whole-bill veto the bill stays `vetoed`, and for an item veto the bill was
+signed.
 """
 import re
 from collections import namedtuple
@@ -55,6 +62,8 @@ RULES = [
     ("govern", "Veto receipt", "veto"),
     ("govern", re.compile(r"^[Ll]ine item veto receipt$"), "ignore"),
     ("govern", "Item passed notwithstanding objections of the Governor", "ignore"),
+    ("govern", "Passed notwithstanding objections of the Governor", "override"),
+    ("govern", "Objection of the Governor sustained", "ignore"),
 ]
 
 ORDER = ["introduced", "in-committee", "reported", "passed-originating-chamber",
@@ -79,6 +88,7 @@ def classify(a):
 def compute(actions, record, origin, as_of):
     acts = sorted(actions, key=lambda a: a.get("occurred") or "")
     stage, introduced, changed, agreed, vetoed = None, None, False, set(), False
+    overridden = set()
     for a in acts:
         tr = classify(a)
         day = (a.get("occurred") or "")[:10]
@@ -123,6 +133,13 @@ def compute(actions, record, origin, as_of):
             stage = "passed-both-chambers" if len(agreed) == 2 else "in-conference"
         elif tr == "veto":
             stage, vetoed = "vetoed", True
+        elif tr == "override":
+            if not vetoed:
+                return Result(None, None, "override with no veto receipt on %s" % day)
+            if (a.get("result") or "Passed") != "Passed":
+                return Result(None, None, "override action with result %r on %s" % (a.get("result"), day))
+            overridden.add(here)
+            stage = "veto-overridden" if len(overridden) == 2 else "vetoed"
     if stage is None:
         return Result(None, None, "no actions")
     if introduced is None:

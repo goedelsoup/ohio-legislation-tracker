@@ -1,0 +1,33 @@
+class: legislative-action
+label: SB 61 vetoed by Governor DeWine, 2026-12-15
+description: |
+  Governor Mike DeWine vetoed SB 61, "Regards courts and court procedures". The Senate, where
+  the bill originated, recorded receipt of the veto on December 15, 2026 ([verified] — LIS
+  action `govern_851`, [measure records](../../catalog/lis-136-measure-records.md) as read
+  2026-12-17). That the veto itself is dated December 15 is [inference]: LIS records
+  receipt, not signature of the message, and the message has not been read here.
+
+  The House had passed a substitute 61–35 on December 2 and the Senate concurred 21–8 on
+  December 3 ([verified] — same). As the press describes it, the bill made the General
+  Assembly a client of the attorney general and sent challenges to new state laws to the
+  Ohio Supreme Court. DeWine objected that the attorney-general provisions threaten the
+  separation of powers ([inference] — read only in coverage not cataloged here; the
+  [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md) confirms the veto
+  and the override attempt, not the grounds).
+
+  The [Senate overrode](sb-61-senate-override-2026-12-16.yml) the next day. The House did
+  not vote. No code-change node is seeded for SB 61, so the action carries no `vetoes` edge.
+properties:
+  action_type: vetoed
+  action_date: 2026-12-15
+links:
+  - target: ../bill/sb-61-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../official/mike-dewine.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

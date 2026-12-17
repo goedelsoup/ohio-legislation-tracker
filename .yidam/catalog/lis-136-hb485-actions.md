@@ -1,8 +1,8 @@
 ---
 name: "LIS API actions, H.B. 485 (136th GA)"
-description: "The LIS actions list for HB 485, read 2026-12-03: on December 2, 2026 Senate Education reported a substitute 5–2, the Senate passed it 23–9, and the House concurred in the Senate amendments 61–31, with the roll call for each vote."
+description: "The LIS actions list for HB 485, read 2026-12-03 and 2026-12-17: on December 2, 2026 Senate Education reported a substitute 5–2, the Senate passed it 23–9, and the House concurred in the Senate amendments 61–31, with the roll call for each vote; the later read differs only in the concurrence's stamp and revision."
 type: dataset
-retrieved: 2026-12-03
+retrieved: 2026-12-17
 ttl_days: 30
 location:
   - kind: url
@@ -47,7 +47,7 @@ Each vote carries yea and nay lists of member identifiers. These are the roll ca
 
 ## What it does not establish
 
-- **The governor.** No presentment, signature or veto is recorded.
+- **The governor.** No presentment, signature or veto is recorded, at either read.
 - **A committee meeting on December 2.** The meetings list read the same day ends with the
   December 1 Senate Education meeting. The report is dated December 2 all the same.
 - **Who is absent.** Thirty-two of 33 senators and 92 of 99 representatives voted. The list
@@ -57,3 +57,10 @@ Each vote carries yea and nay lists of member identifiers. These are the roll ca
 
 A 30-day TTL applies while the 136th sits. Presentment and the governor's action are the
 next events.
+
+## The 2026-12-17 read
+
+The bytes changed, but the substance did not. The concurrence action has a new `revno`,
+1492818, and a new stamp, 2026-12-03 23:53 EST in place of 00:53. It is still filed under
+session day `day182_h_20261202`, and the 61–31 roll call is unchanged. The list records no
+signature. The [record](lis-136-hb485-api-record.md) carries it.

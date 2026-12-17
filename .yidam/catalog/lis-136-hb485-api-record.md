@@ -1,8 +1,8 @@
 ---
 name: "LIS API record, H.B. 485 (136th GA)"
-description: "The LIS JSON record for HB 485. Read 2026-12-07: the enrolled version carries a to-governor date of 2026-12-03, still with no signing or effective date. Read 2026-12-03: six versions, through As Passed by the Senate and As Enrolled, concurrence dated 2026-12-02, 44 cosponsors, no signing or effective date. Read 2026-11-04: three versions, 34 cosponsors."
+description: "The LIS JSON record for HB 485. Read 2026-12-17: the enrolled version carries a governor-signed date of 2026-12-15, still with no effective date. Read 2026-12-07: a to-governor date of 2026-12-03. Read 2026-12-03: six versions, through As Passed by the Senate and As Enrolled, concurrence dated 2026-12-02, 44 cosponsors. Read 2026-11-04: three versions, 34 cosponsors."
 type: dataset
-retrieved: 2026-11-04
+retrieved: 2026-12-17
 ttl_days: 3650
 location:
   - kind: url
@@ -49,3 +49,11 @@ every version and `effective_date_notes` is empty. LIS posted SB 214's presentme
 signature days after the dates it gave them (see the
 [SB 214 record](lis-136-sb214-api-record.md)), so a null signed date shows only that LIS had
 recorded none by this read.
+
+## The 2026-12-17 read
+
+The As Enrolled version now carries `governor_signed_date: 2026-12-15`. Its `revno` is
+1492819. `effective_date` is still null and `effective_date_notes` empty. The enrolled long
+title enacts 3313.6035 and 3313.6036 and no 3313.6034, as the 2026-12-03 read already
+showed. The [Statehouse News Bureau](statenews-2026-12-15-hb249-hb485-signed.md) reported
+the signing the evening of December 15.

@@ -1,8 +1,8 @@
 ---
 name: "LIS API record, S.B. 278 (136th GA)"
-description: "The LIS JSON record for SB 278 (136th GA), read 2026-12-11: six versions from As Introduced to As Enrolled; the enrolled version carries a concurrence date of 2026-11-18 and a to-governor date of 2026-12-01, with no signed date and no effective date."
+description: "The LIS JSON record for SB 278 (136th GA), read 2026-12-11 and 2026-12-17: six versions from As Introduced to As Enrolled; the enrolled version carries a concurrence date of 2026-11-18 and a to-governor date of 2026-12-01, with no signed date and no effective date, as a vetoed bill would."
 type: dataset
-retrieved: 2026-12-11
+retrieved: 2026-12-17
 ttl_days: 30
 location:
   - kind: url
@@ -45,3 +45,10 @@ versions, each with its own dates.
 
 Current as of 2026-12-11. The record changes when LIS posts the governor's action. A 30-day
 TTL applies while the 136th sits.
+
+## The 2026-12-17 read
+
+The As Enrolled version has a new `revno`, 1505038. Its dates are the same:
+`to_governor_date` 2026-12-01, `governor_signed_date` and `effective_date` null. The
+[actions list](lis-136-sb278-actions.md), read the same day, now records the veto's
+receipt. Neither file records the December 16 override votes.

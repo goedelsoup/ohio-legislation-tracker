@@ -1,0 +1,11 @@
+class: organization
+label: "Allen County Soil and Water Conservation District"
+description: |
+  A separate entity for which the county is fiscal agent [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 1). It has no levy on the [rate
+  table](../../catalog/allen-county-auditor-tax-rates-2025.md) [verified].
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

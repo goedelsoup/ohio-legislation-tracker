@@ -1,0 +1,19 @@
+class: organization
+label: "Monroe Township (Allen County)"
+description: |
+  One of the twelve townships of Allen County [verified] ([county township
+  list](../../catalog/allen-county-townships-page.md)).
+
+  - Property tax: the [rate table](../../catalog/allen-county-auditor-tax-rates-2025.md) gives
+    township millage by lettered tax set and names no township. Tax set B is read here as Monroe
+    Township, which would put its rate outside any village at 2.950 mills for tax year 2025
+    [inference]: its township house has a Columbus Grove address and the B sets include the
+    Columbus Grove school district and Cairo. The rate is in the table; the match to this township
+    is not.
+  - [open] Which levies make up that millage (general, road, fire, emergency medical), and whether
+    any belongs to a joint district: the table does not split it.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

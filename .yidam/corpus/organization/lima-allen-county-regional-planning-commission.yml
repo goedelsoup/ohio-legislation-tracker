@@ -1,0 +1,11 @@
+class: organization
+label: "Lima-Allen County Regional Planning Commission"
+description: |
+  A jointly governed organization under R.C. 713.21. Each participating municipality and township
+  pays a per capita charge; the county paid no membership fee in 2024 [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 23).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

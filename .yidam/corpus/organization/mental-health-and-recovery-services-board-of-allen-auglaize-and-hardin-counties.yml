@@ -1,0 +1,16 @@
+class: organization
+label: "Mental Health and Recovery Services Board of Allen, Auglaize, and Hardin Counties"
+description: |
+  A three-county board of sixteen members, reported by Allen County as a joint venture; Allen
+  County is its fiscal agent and it receives tax revenue from the three counties [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 22).
+
+  - Property tax: 1.500 mills in Allen County, tax year 2025, shown as "Tri-Cty Mental Health"
+    inside the county's 11.400 [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)). That the line is this board's
+    is [inference] from the name.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

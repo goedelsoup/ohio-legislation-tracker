@@ -1,0 +1,11 @@
+class: organization
+label: "Allen County Regional Airport Authority"
+description: |
+  A regional airport authority under R.C. Chapter 308 with seven trustees appointed by the county
+  commissioners. It keeps its own funds; the county allocated it $61,784 in 2024 [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 25; read by OCR).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: organization
+label: "Lima Public Library"
+description: |
+  One of three public libraries the county auditor lists [verified] ([auditor's links
+  page](../../catalog/allen-county-auditor-links-page.md)).
+
+  - Property tax, tax year 2025: no library millage appears in any tax set outside the Bluffton
+    and Delphos school districts [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+  - [open] How the library is organized (county, school district, municipal or association) and
+    what it receives from the Public Library Fund: not in any source read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

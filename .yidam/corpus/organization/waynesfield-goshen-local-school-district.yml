@@ -1,0 +1,23 @@
+class: organization
+label: "Waynesfield-Goshen Local School District"
+description: |
+  A school district taxing property in Allen County. It has a tax set on the [rate
+  table](../../catalog/allen-county-auditor-tax-rates-2025.md) [verified]. It is not on the
+  [auditor's schools list](../../catalog/allen-county-auditor-schools-page.md); its seat is in
+  another county.
+
+  - Property tax: full rate 40.800 mills in its Allen County tax sets, tax year 2025 [verified]
+    ([rate table](../../catalog/allen-county-auditor-tax-rates-2025.md)). The same sets carry a
+    joint vocational rate of 2.600.
+  - School district income tax: 1% in 2026; the district is listed for Auglaize, Allen and Logan
+    (Auglaize first) counties [verified] ([Taxation income tax
+    list](../../catalog/odt-school-district-income-tax-rates-2026.md)).
+  - [open] Whether it sits on the 20-mill floor. The rate table does not split current-expense
+    millage from the rest. As a base rate, 477 city, local and exempted village districts, about
+    four in five, were at the floor in tax year 2024 ([LSC floor
+    brief](../../catalog/lsc-property-tax-millage-floors-2025.md)).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

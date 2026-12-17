@@ -1,0 +1,16 @@
+class: organization
+label: "Village of Beaverdam"
+description: |
+  A village in Allen County [verified] ([county list of cities and
+  villages](../../catalog/allen-county-cities-villages-page.md)).
+
+  - Property tax: 2.500 mills in the Beaverdam corporation tax set (A04), tax year 2025; property
+    in the village also pays township millage of 2.500 [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+  - [open] Whether the village levies a municipal income tax, and at what rate: not in any source
+    read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

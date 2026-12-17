@@ -1,0 +1,13 @@
+class: organization
+label: "Allen Water District"
+description: |
+  A separate entity for which the county is fiscal agent [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 1).
+
+  - [open] Whether it is a regional water and sewer district under R.C. Chapter 6119: the audit
+    names it and does not say how it is organized.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

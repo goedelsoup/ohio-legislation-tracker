@@ -25,7 +25,12 @@ description: |
   section]. (4) The rate exists only in the agreement, and the section sets no date for signing and
   no default rate, so a tax is levied that cannot be computed until the owner signs [inference]. (5)
   The cap of [5709.94](../code-change/hb-176-passed-senate-enacts-5709-94.yml) and this tax both
-  stand aside for section 5727.76 [verified].
+  stand aside for section 5727.76 [verified]. That section exempts, for five tax years, property
+  "dedicated to transporting or transmitting electricity or natural gas" placed in service in a
+  priority investment area ([RC 5727.76](../../catalog/orc-5727-76.md)) [verified]. So the lines and
+  pipeline built to feed a center in such an area can be exempt with no megawatt tax owed for it
+  and no fifty-per-cent cap [inference]. It is a narrow opening: it covers delivery property, not
+  the center, and lasts five years [inference].
 
   **Counter-check.** On (4) the subdivision holds the pen on the incentive and can refuse to adopt
   it until the agreement is signed; the statute does not require that order, so the gap is real only
@@ -35,7 +40,8 @@ description: |
   **What would close it.** Count an amendment that adds capacity or term as a new incentive; tie the
   base to metered or interconnection figures; supply a default rate [inference].
 
-  - [open] Section 5727.76 was not read, so what the exclusion lets through is unknown.
+  - [open] Where the priority investment areas are, and who may own qualifying property there:
+    section 122.161 was not read.
 
   - [open] How many Ohio data centers already sit under incentives that could be extended was not
     counted.

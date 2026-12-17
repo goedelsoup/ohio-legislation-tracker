@@ -7,10 +7,12 @@ description: |
   electrical grid through one of the methods described in division (A) of section 4941.02 of the
   Revised Code", or (ii) it is "located on property that has been issued a covenant not to sue under
   section 3746.12 of the Revised Code, in a vacant space, or on the site of a former coal mine"
-  ([122.175](../code-change/hb-176-passed-senate-amends-122-175.yml)) [verified]. The extracted text
-  reads "the tax credit authority may shall enter into an agreement" and "shall not exceed one
-  hundred equal fifty per cent"; it does not mark strikes, and set against the section in force ([RC
-  122.175](../../catalog/orc-122-175.md)) the new words are *shall* and *equal fifty* [inference].
+  ([122.175](../code-change/hb-176-passed-senate-amends-122-175.yml)) [verified]. The marked-up
+  text strikes *may* for *shall* in division (D), strikes "not exceed one hundred" for "equal fifty"
+  in division (F), and strikes the finding that the exemption "is a major factor in the applicant's
+  decision" ([Senate-passed text, HTML rendition](../../catalog/lis-136-hb176-04-ps.md); [RC
+  122.175](../../catalog/orc-122-175.md)) [verified]. Division (B) is left reading "may partially
+  exempt", which sits beside the new *shall* in (D) [verified].
 
   **The attack.** (1) Requirement (i) is a conditional. A center at or under 25 megawatts does not
   meet its condition, and can argue it therefore satisfies (i) with nothing to do [inference]. (2)
@@ -34,8 +36,10 @@ description: |
   **What would close it.** Make (i) and (ii) cumulative above a size, or say outright that a center
   at or under 25 megawatts must meet (ii); define *underused* [inference].
 
-  - [open] Which words are struck is inferred from comparison with the section in force, not read
-    from a marked-up text.
+  - [open] Whether the *may* left in division (B) gives the authority any discretion that the
+    *shall* in division (D) takes away. The amendment's synopsis says the change "Removes the Tax
+    Credit Authority's (TCA) discretion" ([amendment text](../../catalog/lis-136-hb176-am4373-1.md)), which is the drafter's
+    reading and not the text's.
 
   - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
     there is none before the 136th General Assembly ends the bill dies ([As Passed by the

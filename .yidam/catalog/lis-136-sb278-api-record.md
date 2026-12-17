@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-12-11
     from: 0
+  - sha256: e56aa718bc3fcaf0781c040ca909afa25649f0a3f98710fd90db32cf81ce670f
+    bytes: 44550
+    media_type: application/json
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 The LIS API record for S.B. 278 (136th GA), read 2026-12-11. It is a list of the bill's

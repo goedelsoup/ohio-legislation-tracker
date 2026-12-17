@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/02_PH/attachments/analysis/
+artifacts:
+  - sha256: a149fc45eae9b13c2f172e7a2efd757f209237d9c6ff0b8879decc09c7964ad7
+    bytes: 364896
+    media_type: application/pdf
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 Drafted 2026-12-17; not yet read.

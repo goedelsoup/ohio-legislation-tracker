@@ -1,0 +1,18 @@
+class: code-section
+label: "RC 718.04 — Authority for tax on income and withholding tax"
+description: |
+  What a municipal income tax ordinance must state, and the ballot form for a rate above one per
+  cent. As in force neither carries a revenue estimate ([verified] — [RC
+  718.04](../../catalog/orc-718-04.md)).
+properties:
+  section_number: "718.04"
+  chapter: "718"
+  heading: "Authority for tax on income and withholding tax"
+  current_as_of: 2015-09-29
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

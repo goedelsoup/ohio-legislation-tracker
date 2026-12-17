@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 319.303"
+description: |
+  Adds 319.305 to the list of other reductions the inflation cap credit is computed alongside;
+  nothing else in the section changes ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), compared word for word with [RC
+  319.303](../../catalog/orc-319-303.md)). The credit's reach still depends on which districts are
+  at the floor under [319.301](hb-413-passed-senate-amends-319-301.yml) [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-319-303.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

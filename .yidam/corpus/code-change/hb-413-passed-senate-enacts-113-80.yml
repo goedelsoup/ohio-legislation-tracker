@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 113.80"
+description: |
+  Defines the bodies the local database reaches: "a county, city, village, public library,
+  township, park district, school district, regional water and sewer district, or regional transit
+  authority" ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md)). "School district"
+  takes in city, local, exempted village and joint vocational districts, STEM schools and
+  educational service centers, and leaves out community schools [verified]. The list is closed. A
+  port authority, a general health district, a joint fire or ambulance district, a regional
+  planning commission and a soil and water conservation district are not on it [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-80.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

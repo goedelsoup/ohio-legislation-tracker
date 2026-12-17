@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 3735.67"
+description: |
+  Adds a division (G): for community reinvestment area agreements and exemptions approved on or
+  after the effective date, a structure is not exempt from a qualifying fire or emergency medical
+  services tax unless the subdivision levying it waives that by resolution ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), compared word for word with [RC
+  3735.67](../../catalog/orc-3735-67.md)). LSC calls the size of the effect indeterminate
+  ([verified] — [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3735-67.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

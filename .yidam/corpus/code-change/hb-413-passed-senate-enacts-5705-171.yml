@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 5705.171"
+description: |
+  "for elections occurring on or after November 1, 2028", wherever the millage of a real property
+  tax appears in an election notice or on a ballot it "shall be immediately followed by an
+  expression of the proposed tax as a percentage of true value" ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md)). The Secretary of State prescribes the form, and
+  the county auditor includes the figure in the certification it gives a taxing authority under
+  5705.03(B)(2) [verified]. Every body that puts a property tax levy to the voters is reached
+  [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5705-171.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

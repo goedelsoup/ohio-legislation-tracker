@@ -1,0 +1,25 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5709.40"
+description: |
+  Defines a "qualifying fire or emergency medical services tax": a tax of a joint fire district,
+  township fire district, fire and ambulance district, joint ambulance district or joint emergency
+  medical services district; a township tax under 505.39 or 5705.19(I), (U) or (JJ); a county tax
+  under 5705.19(U) ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md), compared
+  word for word with [RC 5709.40](../../catalog/orc-5709-40.md)). Improvements a municipal
+  corporation exempts under division (B) "shall not be exempted from" such a tax unless the
+  subdivision levying the tax, by resolution, approves the exemption or negotiates compensation
+  [verified]. The definition names no municipal fire levy, so a city's or village's own fire levy
+  is not protected by it [inference]. A new division (M) bars new ordinances from designating
+  public art as a public infrastructure improvement or spending service payments on it [verified].
+  Applies to exemptions authorized in ordinances adopted on or after the effective date
+  ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md), Section 34), so existing
+  exemptions are untouched [inference].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5709-40.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

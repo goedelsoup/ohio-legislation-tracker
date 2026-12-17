@@ -4,9 +4,9 @@ description: |
   House Bill 948 of the 136th General Assembly, "Regards electric bicycle operation,
   education, and traffic safety". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
-  edit makes this node authored.
+  ohio-legislature-lis extractor: 2 primary sponsors and 19 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
+  hand edit makes this node authored.
 properties:
   number: HB 948
   lis_path: /api/v2/general_assembly_136/legislation/hb948/
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: "Regards electric bicycle operation, education, and traffic safety"
   introduced: 2026-05-19
-  stage: in-committee
-  stage_as_of: 2026-11-19
+  stage: in-second-chamber
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -24,6 +24,82 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/kevin-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/karen-brownlee.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jack-daniels.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/michele-grim.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/derrick-hall.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/matthew-kishman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/crystal-lett.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/joseph-miller-iii.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/justin-pizzulli.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/monica-robb-blasdel.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/elgin-rogers-jr.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jean-schmidt.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-sigrist.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bride-rose-sweeney.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/eric-synenberg.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/daniel-troy.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/heidi-workman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tom-young.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

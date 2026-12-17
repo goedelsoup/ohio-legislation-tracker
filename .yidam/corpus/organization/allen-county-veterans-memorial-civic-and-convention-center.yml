@@ -1,0 +1,11 @@
+class: organization
+label: "Allen County Veterans Memorial Civic and Convention Center"
+description: |
+  A memorial and convention facility created under R.C. Chapter 345, governed by eleven trustees
+  appointed by the county commissioners [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 25).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

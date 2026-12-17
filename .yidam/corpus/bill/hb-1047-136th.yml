@@ -1,0 +1,27 @@
+class: bill
+label: HB 1047 (136th GA) — Require LIS to publish online all reports submitted to the GA
+description: |
+  House Bill 1047 of the 136th General Assembly, "Require LIS to publish online all reports
+  submitted to the GA". Generated from the LIS record and actions list in
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
+  ohio-legislature-lis extractor: 1 primary sponsor and 0 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
+  edit makes this node authored.
+properties:
+  number: HB 1047
+  lis_path: /api/v2/general_assembly_136/legislation/hb1047/
+  measure_type: bill
+  originating_chamber: house
+  short_title: Require LIS to publish online all reports submitted to the GA
+  introduced: 2026-12-14
+  stage: introduced
+  stage_as_of: 2026-12-17
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: introduced-in
+  - target: ../legislator/andrea-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../bill.ont.yml
+    relationship: instance-of

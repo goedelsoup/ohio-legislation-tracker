@@ -1,0 +1,15 @@
+class: organization
+label: "Allen County Educational Service Center"
+description: |
+  The educational service center the county auditor lists with the county's schools [verified]
+  ([auditor's schools list](../../catalog/allen-county-auditor-schools-page.md)).
+
+  - It has no column and no rate on the [rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md) [verified]; an educational
+    service center levies no property tax of its own [inference].
+  - [open] Its budget and which districts it serves: not in any source read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

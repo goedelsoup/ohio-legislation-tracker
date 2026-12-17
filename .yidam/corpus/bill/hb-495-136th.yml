@@ -5,7 +5,7 @@ description: |
   from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 2 primary sponsors and 29 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 495
@@ -15,7 +15,7 @@ properties:
   short_title: Enact the Freedom to Carry Act
   introduced: 2025-10-01
   stage: in-committee
-  stage_as_of: 2026-11-19
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

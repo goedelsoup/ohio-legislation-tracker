@@ -1,0 +1,51 @@
+class: organization
+label: "Allen County"
+description: |
+  The county government of Allen County, Ohio, seated at Lima and governed by three commissioners.
+  The Children's Services Board and the Board of Developmental Disabilities are part of its
+  primary government, not separate entities [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 1).
+
+  - Property tax: 11.400 mills in every tax set for tax year 2025, of which general fund 2.400,
+    developmental disabilities 3.750, mental health 1.500, children services 1.250, park district
+    1.500 and senior citizens 1.000 [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)). The mental health and park
+    millage is levied county-wide for two entities that are not the county.
+  - Assessed value behind 2024 receipts: $2,483,369,120, of which residential and agricultural
+    real property $1,724,320,560 (1,546,117,560 + 178,203,000) [verified] ([2024
+    audit](../../catalog/allen-county-audit-2024.md), Note 10; read by OCR).
+  - Sales tax: a 1 percent permissive sales and use tax [verified] ([2024
+    audit](../../catalog/allen-county-audit-2024.md), Note 9; [Taxation sales tax
+    table](../../catalog/odt-sales-tax-rate-map-2025-10.md)), which brought in $21,546,571 in 2024
+    [verified] ([2024 audit](../../catalog/allen-county-audit-2024.md), management's discussion;
+    read by OCR).
+  - The county auditor and treasurer assess, bill and distribute property tax for every taxing
+    district in the county [verified] ([2024 audit](../../catalog/allen-county-audit-2024.md),
+    Note 10).
+
+  This node is also where the census records its boundary. Fifty-one entities are seeded: the
+  county, two cities, seven villages, twelve townships, twelve school districts with a tax set in
+  the county, the joint vocational district and educational service center the county auditor
+  lists, three public libraries, and twelve districts, boards and authorities the county's audit
+  names.
+
+  - Left out because they are not subdivisions: LODDI, Inc. and the Allen County Land
+    Reutilization Corporation (component units organized as nonprofit corporations), the Family
+    and Children First Council, the Special Emergency Planning Commission, the District Court of
+    Appeals, the WORTH Center, the Lima-Allen County Joint Parking Commission and the two
+    insurance pools [verified] ([2024 audit](../../catalog/allen-county-audit-2024.md), Notes 1,
+    22 to 25).
+  - [open] The [rate table](../../catalog/allen-county-auditor-tax-rates-2025.md) shows joint
+    vocational rates of 4.300 mills in the Delphos tax sets and 2.600 in the Waynesfield-Goshen
+    set without naming the districts that levy them. They are seated in other counties and are not
+    seeded.
+  - [open] Joint fire, ambulance or cemetery districts, if any exist in the county, appear in none
+    of the nine sources read; the township column of the [rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md) may contain their millage.
+  - [open] The villages of Bluffton and Delphos and six school districts extend into other
+    counties; only their Allen County tax sets were read.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

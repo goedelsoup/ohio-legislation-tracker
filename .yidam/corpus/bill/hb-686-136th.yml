@@ -4,8 +4,8 @@ description: |
   House Bill 686 of the 136th General Assembly, "Enact the Parker Kahle Act". Generated from
   the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 12 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 31 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: HB 686
@@ -14,12 +14,16 @@ properties:
   originating_chamber: house
   short_title: Enact the Parker Kahle Act
   introduced: 2026-02-10
-  stage: in-committee
-  stage_as_of: 2026-11-19
+  stage: in-second-chamber
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
   - target: ../legislator/jean-schmidt.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/cindy-abrams.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -28,6 +32,10 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/darnell-brewer.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -43,6 +51,26 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/chris-glassburn.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/michele-grim.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jennifer-gross.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/derrick-hall.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-holmes.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/dontavius-jarrells.yml
     relationship: sponsored-by
     claim_tag: verified
@@ -55,7 +83,23 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/beth-lear.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/crystal-lett.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-lorenz.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-mathews.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/diane-mullins.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -63,11 +107,43 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/monica-robb-blasdel.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-sigrist.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/anita-somani.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/eric-synenberg.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/cecil-thomas.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/andrea-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/erika-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tom-young.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

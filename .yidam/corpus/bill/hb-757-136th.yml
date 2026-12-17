@@ -4,8 +4,8 @@ description: |
   House Bill 757 of the 136th General Assembly, "Enact the Rental Home Marketplace Guarantees
   Act". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 9 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 12 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: HB 757
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Enact the Rental Home Marketplace Guarantees Act
   introduced: 2026-03-11
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -56,6 +56,18 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/george-lang.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

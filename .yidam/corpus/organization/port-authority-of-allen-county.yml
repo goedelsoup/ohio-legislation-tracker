@@ -1,0 +1,11 @@
+class: organization
+label: "Port Authority of Allen County"
+description: |
+  A port authority whose directors, six at present, are appointed by the county commissioners; it
+  keeps its own funds and records [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 25).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

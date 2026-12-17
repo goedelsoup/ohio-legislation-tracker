@@ -1,0 +1,65 @@
+class: impact
+label: "Six school districts taxing income in Allen County would carry a first-year revenue estimate on their next income tax ballot under HB 413"
+description: |
+  A school district income tax ballot would add "estimated to collect $_____ in the first year it
+  is levied", the Tax Commissioner supplying the figure
+  ([5748.03](../code-change/hb-413-passed-senate-amends-5748-03.yml)) [verified], for elections on
+  or after November 1, 2028 ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 28) [verified].
+
+  **Who it reaches in Allen County.** Six of the twelve districts levy the tax in 2026: Bluffton
+  and Delphos at 0.50 percent, Spencerville, Columbus Grove and Waynesfield-Goshen at 1 percent,
+  and Pandora-Gilboa at 1.75 percent ([Taxation income tax
+  list](../../catalog/odt-school-district-income-tax-rates-2026.md)) [verified]. Three of them,
+  Bluffton, Delphos and Pandora-Gilboa, hold the tax by renewal [verified], so they return to the
+  ballot when the term ends and would be first to print the estimate [inference]. When each term
+  ends was not read [open]. The other six districts (Allen East, Bath, Elida, Lima, Perry and
+  Shawnee) are reached only if they propose a tax and are not linked.
+
+  The cost falls on the Tax Commissioner, not the district [inference]. Whether printing a dollar
+  figure helps or hurts a renewal is [open].
+
+  - [open] The bill also amends 5748.02, 5748.021 and 5748.08, which were not compared with
+    current law.
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: School districts that levy or propose a school district income tax; in Allen County six districts
+  direction: neutral
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-5748-03.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../organization/bluffton-exempted-village-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-school-district-income-tax-rates-2026
+  - target: ../organization/delphos-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-school-district-income-tax-rates-2026
+  - target: ../organization/spencerville-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-school-district-income-tax-rates-2026
+  - target: ../organization/columbus-grove-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-school-district-income-tax-rates-2026
+  - target: ../organization/pandora-gilboa-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-school-district-income-tax-rates-2026
+  - target: ../organization/waynesfield-goshen-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-school-district-income-tax-rates-2026
+  - target: ../impact.ont.yml
+    relationship: instance-of

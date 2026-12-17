@@ -4,8 +4,8 @@ description: |
   Senate Bill 151 of the 136th General Assembly, "Allow certain natural gas suppliers to offer
   carbon offsets". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 11 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 24 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 151
@@ -14,8 +14,8 @@ properties:
   originating_chamber: senate
   short_title: Allow certain natural gas suppliers to offer carbon offsets
   introduced: 2025-03-18
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: enacted
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -23,15 +23,67 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/nickie-antonio.yml
+  - target: ../legislator/tim-barhorst.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tex-fischer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-holmes.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/roy-klopfenstein.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-lorenz.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-mathews.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/riordan-mcclain.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/johnathan-newman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bob-peterson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/monica-robb-blasdel.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/david-thomas.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/heidi-workman.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/jerry-cirino.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/hearcel-craig.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

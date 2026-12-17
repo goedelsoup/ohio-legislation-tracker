@@ -1,0 +1,29 @@
+class: legislative-action
+label: SB 113 reported by House Education, 2026-12-15
+description: |
+  House Education reported SB 113 with a substitute. LIS has posted a fourth version, As
+  Reported by the House Education Committee ([verified] —
+  [LIS record](../../catalog/lis-136-sb113-api-record.md), read 2026-12-17). Its long title
+  is much broader than the Senate's: it amends 21 sections and enacts 12, amends Section
+  265.210 of HB 96, names "certain provisions" The Pledge of Allegiance Act, and modifies an
+  educational service center earmark (same).
+
+  The date is [inference]. The committee's
+  [December 15 meeting](../../catalog/lis-136-sb113-meeting-h-education-2026-12-15.md) was
+  noticed for a possible vote and substitute on SB 113 alone, and the House passed the bill
+  the next day. LIS's [actions list](../../catalog/lis-136-sb113-actions.md) does not yet
+  carry the report, and the committee's tally is [open].
+properties:
+  action_type: reported
+  action_date: 2026-12-15
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-sb113-api-record
+  - target: ../committee/house-education-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-sb113-api-record
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

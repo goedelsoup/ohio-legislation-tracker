@@ -1,0 +1,40 @@
+class: legislative-action
+label: SB 113 passed by the House, 2026-12-16
+description: |
+  The House passed SB 113, as amended, "on a mostly party-line vote" on Wednesday,
+  December 16, 2026 ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md);
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md) reports the passage
+  too). Rep. [Adam Bird](../legislator/adam-bird.yml) spoke for it. Rep.
+  [Sean Brennan](../legislator/sean-brennan.yml), whose stand-alone Pledge of Allegiance bill
+  the House folded in, voted against the package (Statehouse News Bureau).
+
+  **What the House changed**, as the Statehouse News Bureau gives it: it narrowed the
+  Senate's DEI restrictions to teacher professional development, with an exemption for
+  special education training, and added a daily Pledge of Allegiance. The Dispatch adds
+  private schools to the entities that may buy or lease vacant public school buildings. The
+  text is the [House committee's report](sb-113-house-committee-report-2026-12-15.yml),
+  which has not been read here past its long title.
+
+  The tally was 56–40, "largely along party lines", in an entry timestamped 7:12 p.m.
+  ([verified] — one source, the
+  [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md), which also says
+  the House folded in parts of SB 311). LIS has posted no House floor action, even in its bulk
+  read later on December 17, though it does post the Senate's concurrence ([verified] —
+  [measure records](../../catalog/lis-136-measure-records.md)).
+properties:
+  action_type: passed
+  action_date: 2026-12-16
+  yeas: 56
+  nays: 40
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: statenews-2026-12-17-sb113-passes
+  - target: ../legislator/sean-brennan.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: statenews-2026-12-17-sb113-passes
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

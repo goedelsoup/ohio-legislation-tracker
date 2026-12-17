@@ -1,0 +1,20 @@
+class: code-section
+label: "RC 5709.40 — Declaration that improvements constitute public purpose - blighted areas"
+description: |
+  Municipal tax increment financing: a municipal corporation exempts the increase in a parcel's
+  value and the owner makes service payments in place of the taxes. As in force the section has no
+  general carve-out for fire or emergency medical levies; only in incentive districts does
+  division (F) direct service payments to certain township fire levies ([verified] — [RC
+  5709.40](../../catalog/orc-5709-40.md)).
+properties:
+  section_number: "5709.40"
+  chapter: "5709"
+  heading: "Declaration that improvements constitute public purpose - blighted areas"
+  current_as_of: 2026-03-20
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 323.131 — Form and contents of tax bill"
+description: |
+  What a real property tax bill must show. As in force it requires "the effective tax rate" in
+  boldface and nothing about true value ([verified] — [RC 323.131](../../catalog/orc-323-131.md)).
+properties:
+  section_number: "323.131"
+  chapter: "323"
+  heading: "Form and contents of tax bill"
+  current_as_of: 2019-10-17
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

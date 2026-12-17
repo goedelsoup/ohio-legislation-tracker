@@ -29,3 +29,7 @@ edges:
     target: issue-area
     direction: out
     description: The policy domain the effect falls in.
+  - relationship: exemplified-by
+    target: organization
+    direction: out
+    description: A named entity the effect reaches, held up as a worked case of it; the edge claims the effect reaches that entity, not that it is the only one.

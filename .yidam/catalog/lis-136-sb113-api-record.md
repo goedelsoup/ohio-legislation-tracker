@@ -1,8 +1,8 @@
 ---
 name: "LIS API legislation record, S.B. 113 of the 136th GA"
-description: "The LIS JSON record for SB 113: one version (As Introduced), sponsor Brenner, enacting RC 3313.475 to prohibit DEI in public schools."
+description: "The LIS JSON record for SB 113, read 2026-11-04, 2026-12-14 and 2026-12-17: by the last read four versions, the fourth As Reported by the House Education Committee, whose long title now runs to some fifty sections and names The Pledge of Allegiance Act; no concurrence, signing or effective date."
 type: dataset
-retrieved: 2026-11-04
+retrieved: 2026-12-17
 ttl_days: 3650
 location:
   - kind: url
@@ -13,6 +13,34 @@ artifacts:
     media_type: application/json
     retrieved: 2026-11-04
     from: 0
+  - sha256: 90330ab05c83cbff443e6c061182b0ad28c1e04dac45d9ce015c34002d847215
+    bytes: 7809
+    media_type: application/json
+    retrieved: 2026-12-14
+    from: 0
+  - sha256: 3037ea93213829d76a9322cd5dfbd97198f405f794f1538cd4ae3c79083cefe2
+    bytes: 12474
+    media_type: application/json
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 The LIS API record for S.B. 113 (136th GA), read 2026-11-04. It has one version, As Introduced. The sponsor is Andrew O. Brenner (SD19); the cosponsors include Jerry C. Cirino, Sandra O'Brien, Tim Schaffer and Shane Wilkin. The long title amends 3314.03, 3326.11 and 3328.24 and enacts 3313.475 "to prohibit diversity, equity, and inclusion in public schools". The local_impact_statement is "No - Minimal cost".
+
+Read again 2026-12-14, the record has three versions: As Introduced, As Reported by the
+Senate Education Committee and As Passed by the Senate. The two later long titles drop
+3328.24. No version carries a concurrence date, a governor's signing date or an effective
+date, and none is a House version: as of this read LIS holds no House committee substitute
+or As Reported by the House text.
+
+## The 2026-12-17 read
+
+The record has four versions. The new one is 03, As Reported by the House Education
+Committee, `revno` 1509297. Its long title is much longer than the Senate's. It amends 21
+sections, among them 3301.0712, 3313.602, 3313.603, 3317.0215 and 3319.316, and enacts 12,
+among them 3313.475, 3313.6039, 3301.165 and 3345.065. It also amends Section 265.210 of
+HB 96, names "certain provisions" The Pledge of Allegiance Act, and modifies an educational
+service center earmark. No version carries a concurrence date, a governor's signing date
+or an effective date. No As Passed by the House version is posted, though the press
+reports House passage and Senate concurrence on December 16
+([Statehouse News Bureau](statenews-2026-12-17-sb113-passes.md)). LIS lags the floor.

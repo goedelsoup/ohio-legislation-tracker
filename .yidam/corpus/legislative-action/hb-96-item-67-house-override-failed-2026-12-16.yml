@@ -1,0 +1,39 @@
+class: legislative-action
+label: HB 96 library veto (item 67) override fails in the House, 2026-12-16
+description: |
+  In its last session of the 136th General Assembly, the House failed to override four of
+  Governor DeWine's HB 96 line-item vetoes. One was the library provision: the struck
+  language ordered libraries to keep materials on sexual orientation or gender identity out
+  of minors' sight. Republicans fell short of the 60 votes needed, so the item never reached
+  the Senate ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-library-override-fails.md)).
+  Rep. [Brian Stewart](../legislator/brian-stewart.yml) argued for the override and Rep.
+  [Karen Brownlee](../legislator/karen-brownlee.yml) against it (same).
+
+  That this was veto item 67, the corpus's [RC 3375.47](../code-change/hb-96-enrolled-enacts-3375-47.yml),
+  is [inference]: the report gives no item number, but the subject is the one item 67 struck.
+  The date is [inference] too. The report was published at 12:56 a.m. on December 17 and
+  describes the vote as coming in the session that ended that night, which was the House
+  sitting of December 16. The tally was 52–44 in favor of the override, eight short of 60
+  ([verified] — [WCMH](../../catalog/wcmh-2026-12-16-jam-packed-session.md), which names no
+  chamber; 96 votes cast against a 60-vote threshold make it the House [inference]). LIS
+  records no House vote on HB 96 in December; its bulk read later on December 17 adds only a
+  [Senate vote on another item](hb-96-senate-item-veto-sustained-2026-12-16.yml), sustained
+  19–13 ([verified] — [measure records](../../catalog/lis-136-measure-records.md)).
+
+  This settles the [override attempt](../challenge/hb-96-item-67-override-attempt.yml): the
+  House took the item up and it failed, and the session ended in the early hours of
+  December 17 ([verified] —
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
+properties:
+  action_type: override
+  action_date: 2026-12-16
+  yeas: 52
+  nays: 44
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: statenews-2026-12-17-library-override-fails
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

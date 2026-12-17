@@ -1,0 +1,22 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 117.61"
+description: |
+  For the new office of government data analytics, the Auditor of State "may require any public
+  office subject to audit under this chapter to provide financial, expenditure, procurement,
+  contract, grant, payroll, payment, and other fiscal records" ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md)). On request the office provides them "in an
+  electronic, machine-readable format, to the extent such records are maintained electronically
+  and are reasonably capable of being provided in that format", and "A public office shall
+  cooperate" [verified]. The Auditor may set uniform data standards and submission schedules
+  [verified]. Unlike [113.80](hb-413-passed-senate-enacts-113-80.yml), this reaches every audited
+  public office, so it covers the special districts the database list leaves out [inference]. It
+  is a power to ask, not a standing duty to file [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-117-61.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -2,7 +2,7 @@
 name: "LIS measure records and actions, 136th General Assembly bills and joint resolutions"
 description: "Every 136th GA bill and joint resolution's LIS version records and actions list, read 2026-11-17 and bundled as one JSON object keyed by measure number: 1,555 measures, 2,612 version records, 4,746 actions. The source of every generated bill and legislator node."
 type: dataset
-retrieved: 2026-11-19
+retrieved: 2026-12-17
 ttl_days: 7
 location:
   - kind: url_template
@@ -21,6 +21,11 @@ artifacts:
     bytes: 15184359
     media_type: application/json
     retrieved: 2026-11-19
+    from: 0
+  - sha256: 73d8b358d06174be27c39a1bdb45e203f856c1e50be74c98b21e0bca08bd65bb
+    bytes: 17036613
+    media_type: application/json
+    retrieved: 2026-12-17
     from: 0
 ---
 

@@ -1,0 +1,32 @@
+class: legislative-action
+label: SB 278 veto override fails in the House, 59–36, 2026-12-16
+description: |
+  Late on Wednesday, December 16, 2026, the House voted 59–36 to pass SB 278 over the
+  governor's [veto](sb-278-veto-2026-12-11.yml), one vote short of the 60 that three-fifths
+  of 99 requires. The veto stands ([verified] — two independent reports:
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb278-override-fails.md) and
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md), the latter without
+  a tally). This was an `override` vote that failed.
+
+  The House had passed the bill 61–33 on November 18 ([verified] —
+  [actions](../../catalog/lis-136-sb278-actions.md)). The governor-acts phase had warned
+  that the override could afford to lose only one of those votes. It lost two
+  [inference — 59 against 61; the roll call is not read]. The final sessions of the 136th
+  ended in the early hours of December 17 (Dispatch), so the bill dies with the General
+  Assembly [inference]. The [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md)
+  puts the vote at about 11:20 p.m. and names two Republicans, Rep. Andrea White among them,
+  voting no with every Democrat ([verified]). LIS's bulk read later on December 17 posts the
+  Senate's override and still no House vote ([verified] —
+  [measure records](../../catalog/lis-136-measure-records.md)).
+properties:
+  action_type: override
+  action_date: 2026-12-16
+  yeas: 59
+  nays: 36
+links:
+  - target: ../bill/sb-278-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: statenews-2026-12-17-sb278-override-fails
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

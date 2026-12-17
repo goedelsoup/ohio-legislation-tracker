@@ -39,8 +39,8 @@ description: |
   version. The
   [item-67 override](../challenge/hb-96-item-67-override-attempt.yml) has not been taken up.
   So the agenda includes finishing House-passed social-policy bills in Senate substitutes
-  [inference]. What else leadership means to move before December 31, the rulemaking bills
-  among it, is [open].
+  [inference]. What else leadership meant to move before December 31, the rulemaking bills
+  among it, was an open question as of December 7; it is settled below for the bills seeded here.
 
   **The first lame-duck veto.** Seven bills that passed on November 18 were sent to the
   governor on December 1. On December 11 DeWine [vetoed SB 278](../legislative-action/sb-278-veto-2026-12-11.yml),
@@ -52,8 +52,53 @@ description: |
   [Statehouse News Bureau](../../catalog/statenews-2026-12-11-sb278-veto.md)). SB 278's
   final votes, 23–8 and 61–33, clear three-fifths of each house, with one vote to spare in
   the House [inference]. The press expects the session to end around December 16. Whether
-  the assembly overrides before then is [open]. HB 249 and HB 485 had no reported action as
+  the assembly would override before then was an open question on December 11; it did not (below). HB 249 and HB 485 had no reported action as
   of December 11 [inference — no source read reports one].
+
+  **As of December 14.** LIS still records no signature, veto or effective date for HB 249
+  or HB 485, and no action on SB 278 after November 18: each bill's record and actions list
+  is byte-identical to the last read ([verified] —
+  [HB 249 record](../../catalog/lis-136-hb249-api-record.md),
+  [HB 485 record](../../catalog/lis-136-hb485-api-record.md),
+  [SB 278 actions](../../catalog/lis-136-sb278-actions.md), each compared by sha256 on
+  2026-12-14). A news search the same morning found no report of a signature or veto of
+  either bill and none of an override vote [inference — absence in a search]. The one
+  thing that moved is SB 113: House Education has set a
+  [2nd hearing for December 15](../../catalog/lis-136-house-education-notice-2026-12-15.md)
+  with a possible vote and a possible substitute ([verified] — notice, read 2026-12-14).
+  December 15 is therefore both the last of the governor's ten days on HB 249 and HB 485
+  and the day SB 113 may be reported [inference].
+
+  **The end of the session, December 15–17.** Settled, each from the record and the press:
+  - **The governor:** DeWine signed [HB 249](../legislative-action/hb-249-signed-2026-12-15.yml)
+    and [HB 485](../legislative-action/hb-485-signed-2026-12-15.yml) on December 15, among
+    fourteen bills that day ([verified] —
+    [Statehouse News Bureau](../../catalog/statenews-2026-12-15-hb249-hb485-signed.md); LIS
+    signed dates, read 2026-12-17).
+  - **SB 113:** House Education reported a substitute. The House
+    [passed it](../legislative-action/sb-113-house-passage-2026-12-16.yml) on December 16,
+    and the Senate [concurred](../legislative-action/sb-113-senate-concurrence-2026-12-16.yml),
+    so it goes to the governor ([verified] —
+    [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md)).
+  - **SB 278:** the Senate [overrode 22–9](../legislative-action/sb-278-senate-override-2026-12-16.yml)
+    and the House [failed 59–36](../legislative-action/sb-278-house-override-failed-2026-12-16.yml),
+    so the veto stands ([verified] —
+    [WSYX](../../catalog/wsyx-2026-12-16-sb278-senate-override.md),
+    [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb278-override-fails.md)).
+  - **HB 96:** the House failed to override four line-item vetoes, the
+    [library item](../legislative-action/hb-96-item-67-house-override-failed-2026-12-16.yml)
+    among them ([verified] —
+    [Statehouse News Bureau](../../catalog/statenews-2026-12-17-library-override-fails.md)).
+  - **The end:** lawmakers wrapped up their final House and Senate sessions for the 136th in
+    the early hours of December 17 ([verified] —
+    [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
+
+  So leadership's lame-duck agenda, as far as the bills seeded here go, was settled on
+  December 16. It finished the K-12 DEI ban and tried the overrides, and every House override
+  failed. The governor's own vetoes held in the House even with Republicans still holding a
+  supermajority [inference]. What else it passed, the rulemaking bills among it, is outside
+  the bills seeded here and is not read [inference]. The open question above is closed in
+  that narrower form. The one question left is what DeWine does with SB 113 [open].
 properties:
   number: 136
   convened: 2025-01-06

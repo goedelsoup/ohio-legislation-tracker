@@ -40,8 +40,17 @@ description: |
   2026 [verified].
   - Item 14 struck words from RC 123.30 and item 67 struck all of
     [RC 3375.47](../code-section/rc-3375-47.yml), the public-library provision. Republicans
-    still seek an override of item 67; none has happened ([verified] —
-    [lookup](../../catalog/orc-3375-47.md)).
+    sought an override of item 67 to the end. On December 16, 2026 the
+    [House failed](../legislative-action/hb-96-item-67-house-override-failed-2026-12-16.yml),
+    52–44, and the item stays struck ([verified] —
+    [WCMH](../../catalog/wcmh-2026-12-16-jam-packed-session.md),
+    [Statehouse News Bureau](../../catalog/statenews-2026-12-17-library-override-fails.md)).
+  - The same night the Senate
+    [sustained another item](../legislative-action/hb-96-senate-item-veto-sustained-2026-12-16.yml),
+    19–13, one vote short. LIS does not say which [open]. No override after item 66's
+    succeeded, and the 136th's sessions are over ([verified] —
+    [measure records](../../catalog/lis-136-measure-records.md),
+    [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
   - Item 8 struck the legislative committees from a $75 million FY2027 SSI set-aside. That
     money is withheld from any state university not in full compliance with SB 1 [verified].
     See the veto node for what survives.
@@ -53,7 +62,7 @@ properties:
   originating_chamber: house
   short_title: Make state operating appropriations for FY 2026-27
   stage: effective
-  stage_as_of: 2025-10-01
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

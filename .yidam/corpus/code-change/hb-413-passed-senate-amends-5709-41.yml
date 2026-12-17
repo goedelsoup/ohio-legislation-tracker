@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5709.41"
+description: |
+  Improvements exempted under the section "shall not be exempted from a qualifying fire or
+  emergency medical services tax, as defined in section 5709.40" unless the subdivision levying
+  the tax, by resolution, approves the exemption or negotiates compensation; a new division (F)
+  carries the public-art bar ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md),
+  compared word for word with [RC 5709.41](../../catalog/orc-5709-41.md)). Prospective, as in
+  [5709.40](hb-413-passed-senate-amends-5709-40.yml).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5709-41.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

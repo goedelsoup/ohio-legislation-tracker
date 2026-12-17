@@ -73,9 +73,49 @@ description: |
   the House has begun to act, which settles the first part of the question. The notice
   marks SB 113 for no vote, amendment or substitute, though it marks two other bills on the
   agenda for a possible amendment or substitute ([verified] — notice). A report on December 8 is therefore not
-  planned on the face of the notice [inference], and the hearing is scheduled, not yet
-  held. Whether the committee hears opponents, reports the bill and the House passes it
-  before December 31, and whether the Senate must then concur, is [open].
+  planned on the face of the notice [inference].
+
+  The committee [heard the bill on December 8](../legislative-action/sb-113-house-hearing-2026-12-08.yml)
+  [inference — it has since listed a 2nd hearing] and set that 2nd hearing for Tuesday,
+  December 15, at 3:30 p.m. in Room 121, with SB 113 first on the agenda ([verified] —
+  [meetings](../../catalog/lis-136-sb113-meetings.md),
+  [Dec. 15 record](../../catalog/lis-136-sb113-meeting-h-education-2026-12-15.md), both read
+  2026-12-14). The notice marks it "Poss. Vote" and "Poss. Sub. Bill" and opens it to
+  proponents, opponents and interested parties; it is the only bill of six marked for a
+  vote ([verified] — [notice](../../catalog/lis-136-house-education-notice-2026-12-15.md)).
+  So the committee will hear opponents and may report the bill the same afternoon, which
+  settles that the House means to act on it before the session ends [inference]. A
+  substitute, if adopted, would send the bill back to the Senate for concurrence
+  [inference]. As of December 14 LIS records no House report, vote or House text
+  ([verified] — [actions](../../catalog/lis-136-sb113-actions.md), unchanged since
+  December 3; [record](../../catalog/lis-136-sb113-api-record.md)).
+
+  **Settled, December 15–16.** House Education
+  [reported a substitute](../legislative-action/sb-113-house-committee-report-2026-12-15.yml):
+  LIS now holds a fourth version, As Reported by the House Education Committee ([verified] —
+  [record](../../catalog/lis-136-sb113-api-record.md), read 2026-12-17). The report's date,
+  December 15, is [inference]. On December 16 the House
+  [passed it](../legislative-action/sb-113-house-passage-2026-12-16.yml) "on a mostly
+  party-line vote", and the Senate
+  [concurred](../legislative-action/sb-113-senate-concurrence-2026-12-16.yml) in the House
+  amendments, sending it to the governor ([verified] —
+  [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md),
+  [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
+
+  **What the House changed.** The Statehouse News Bureau reports that the House narrowed the
+  DEI restrictions to teacher professional development, exempted special education training,
+  and folded in Rep. [Sean Brennan](../legislator/sean-brennan.yml)'s daily Pledge of
+  Allegiance bill. The Dispatch adds private schools as buyers of vacant school buildings.
+  The House long title amends 21 sections and enacts 12, amends an HB 96 earmark, and names
+  The Pledge of Allegiance Act ([verified] — record). The House text has not been read here
+  past its long title, so the code-changes of the version the governor receives are not
+  mapped [open]. Neither floor tally is read here, and LIS records neither vote as of
+  December 17 ([verified] — [actions](../../catalog/lis-136-sb113-actions.md)).
+
+  **What is left is the governor.** The final sessions of the 136th General Assembly ended
+  in the early hours of December 17 ([verified] — Dispatch). Whether DeWine signs SB 113,
+  vetoes it, or lets it become law without his signature is [open]. A veto could not now be
+  overridden by this General Assembly [inference].
 
   As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
@@ -88,8 +128,8 @@ properties:
   originating_chamber: senate
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
-  stage: in-second-chamber
-  stage_as_of: 2026-12-07
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

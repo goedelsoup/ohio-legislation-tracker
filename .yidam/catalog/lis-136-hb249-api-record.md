@@ -1,8 +1,8 @@
 ---
 name: "LIS API record, H.B. 249 (136th GA)"
-description: "The LIS JSON record for HB 249 (136th GA), read 2026-12-07: six versions from As Introduced to As Enrolled; the enrolled version carries a concurrence date of 2026-12-02 and a to-governor date of 2026-12-03, with no signed date and no effective date."
+description: "The LIS JSON record for HB 249 (136th GA), read 2026-12-07 and 2026-12-17: six versions from As Introduced to As Enrolled; the enrolled version carries a concurrence date of 2026-12-02, a to-governor date of 2026-12-03 and, by the later read, a governor-signed date of 2026-12-15, with no effective date."
 type: dataset
-retrieved: 2026-12-07
+retrieved: 2026-12-17
 ttl_days: 30
 location:
   - kind: url
@@ -12,6 +12,11 @@ artifacts:
     bytes: 75005
     media_type: application/json
     retrieved: 2026-12-07
+    from: 0
+  - sha256: 3c3a9cae96a38253cac160ec7f1f3e4e5bc7f7f7424623f7a14d783f4a2dafd8
+    bytes: 75013
+    media_type: application/json
+    retrieved: 2026-12-17
     from: 0
 ---
 
@@ -42,3 +47,11 @@ versions, each with its own dates.
 
 Current as of 2026-12-07. The record changes when the governor acts. A 30-day TTL applies
 while the 136th sits.
+
+## The 2026-12-17 read
+
+The As Enrolled version now carries `governor_signed_date: 2026-12-15`, the tenth day of
+the window, Sundays excepted, from the December 3 presentment. Its `revno` is 1489620.
+`effective_date` is still null and `effective_date_notes` empty. The
+[Statehouse News Bureau](statenews-2026-12-15-hb249-hb485-signed.md) reported the signing
+the evening of December 15.

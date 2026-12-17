@@ -1,0 +1,30 @@
+class: legislative-action
+label: SB 61 veto overridden by the Senate, 2026-12-16
+description: |
+  The Senate voted 22–10 at about 7 p.m. on Wednesday, December 16, 2026, to pass SB 61
+  notwithstanding the governor's [veto](sb-61-veto-2026-12-15.yml) ([verified] — two
+  independent records agree on the tally: LIS action `govern_857` in the Senate's
+  December 16 session, [measure records](../../catalog/lis-136-measure-records.md), and the
+  [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md)). 22 of 33 clears
+  three-fifths, 20 [inference]. LIS stamps the action 00:36 on December 17, hours after the
+  vote; that is when it was entered, not when it was taken [inference].
+
+  The override did not make the bill law. That morning the House Republican leader said the
+  House would not vote to override this veto ([verified] — Journal-News), and LIS records no
+  House vote as of December 17 [verified]. WCMH reported the override "headed back to the
+  House" ([verified] — [WCMH](../../catalog/wcmh-2026-12-16-jam-packed-session.md)). With
+  the 136th's sessions over, the veto stands and the bill dies with the General Assembly
+  [inference].
+properties:
+  action_type: override
+  action_date: 2026-12-16
+  yeas: 22
+  nays: 10
+  journal_ref: chamber/136th_ga/ready_for_publication/journals/senate/journal_s_20261612/actions/govern_857_23858.html
+links:
+  - target: ../bill/sb-61-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

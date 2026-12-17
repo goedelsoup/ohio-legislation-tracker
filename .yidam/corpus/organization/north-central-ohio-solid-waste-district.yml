@@ -1,0 +1,12 @@
+class: organization
+label: "North Central Ohio Solid Waste District"
+description: |
+  A six-county solid waste district (Allen, Champaign, Hardin, Madison, Shelby and Union) governed
+  by the counties' commissioners. It has been self-supporting since 1994; Allen County is its
+  fiscal agent and does not contribute [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 23).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

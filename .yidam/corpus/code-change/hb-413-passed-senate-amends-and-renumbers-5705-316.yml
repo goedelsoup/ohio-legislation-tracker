@@ -1,0 +1,28 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5705.316 and renumbers it 319.305"
+description: |
+  Turns the inflation limit on inside millage from a rate cut into a credit, the taxpayer
+  stability credit. The county budget commission no longer "shall adjust the rate" of a levy
+  within the ten-mill limitation; it "shall determine the ceiling rate" at which the levy's taxes
+  would grow by no more than the inflation factor ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), compared word for word with [RC
+  5705.316](../../catalog/orc-5705-316.md)). Each parcel then receives a credit against that levy:
+  its taxes for the levy times one minus the ceiling rate over the authorized rate [verified]. The
+  levy's authorized rate stays where the taxing authority set it [inference]. Applies from tax
+  year 2027; for that year the county auditor restores every rate reduced for tax year 2026 and
+  grants the credit instead, the ceiling being the 2026 rate ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), Section 31). Within thirty days of the effective
+  date each county auditor certifies to the Tax Commissioner its tax year 2026 inside-millage
+  rates by taxing unit, tax year 2025 collections and the 2026 reductions [verified]. LSC expects
+  no direct change in local revenue, the credit being "equivalent" to the limitation, but an
+  indirect one for school districts through the twenty-mill floor ([verified] — [revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)).
+properties:
+  change_type: amend-and-renumber
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5705-316.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

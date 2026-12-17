@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/03_RS/attachments/fiscal_notes/
+artifacts:
+  - sha256: c1b92b17df87bfb35e711f55009f53c28e7ac2eda2d6c5a7e249ba8987346581
+    bytes: 286664
+    media_type: application/pdf
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 Drafted 2026-12-17; not yet read.

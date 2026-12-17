@@ -1,0 +1,14 @@
+class: organization
+label: "Johnny Appleseed Metropolitan Park District"
+description: |
+  The park district of Allen County, a separate entity for which the county is fiscal agent; its
+  money is reported as an external investment pool custodial fund [verified] ([2024
+  audit](../../catalog/allen-county-audit-2024.md), Note 1).
+
+  - Property tax: 1.500 mills county-wide, tax year 2025, shown inside the county's 11.400
+    [verified] ([rate table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

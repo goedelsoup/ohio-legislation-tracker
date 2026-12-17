@@ -1,0 +1,16 @@
+class: organization
+label: "Delphos Public Library"
+description: |
+  One of three public libraries the county auditor lists [verified] ([auditor's links
+  page](../../catalog/allen-county-auditor-links-page.md)).
+
+  - Property tax, tax year 2025: a library rate of 0.600 mill is charged in the Delphos school
+    district tax sets [verified]; that it is this library's is [inference] from the name ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+  - [open] How the library is organized (county, school district, municipal or association) and
+    what it receives from the Public Library Fund: not in any source read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -1,0 +1,17 @@
+class: organization
+label: "Village of Bluffton"
+description: |
+  A village in Allen County [verified] ([county list of cities and
+  villages](../../catalog/allen-county-cities-villages-page.md)). The county describes it as split
+  between Allen and Hancock counties; only the Allen County tax set was read.
+
+  - Property tax: 2.500 mills in the Bluffton corporation tax set (A02), tax year 2025; property
+    in the village also pays township millage of 2.500 [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+  - [open] Whether the village levies a municipal income tax, and at what rate: not in any source
+    read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

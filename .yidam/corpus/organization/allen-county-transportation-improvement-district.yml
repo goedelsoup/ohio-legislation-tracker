@@ -1,0 +1,11 @@
+class: organization
+label: "Allen County Transportation Improvement District"
+description: |
+  A political subdivision created under R.C. 5540.02 to finance and build roads; five of its
+  voting trustees are appointed by the county commissioners and the county engineer is a voting
+  member [verified] ([2024 audit](../../catalog/allen-county-audit-2024.md), Note 25).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -1,0 +1,18 @@
+class: organization
+label: "Allen County Regional Transit Authority"
+description: |
+  The transit authority serving Allen County.
+
+  - Sales tax: a transit rate of 0.10% is in effect in Allen County, beside the county's 1.00%
+    [verified] ([Taxation sales tax table](../../catalog/odt-sales-tax-rate-map-2025-10.md)). That
+    this authority levies it is [inference]: the table gives the rate without naming the
+    authority.
+  - The county's audit lists "Allen County Regional Transit" among vendors with outstanding
+    contracts and does not describe it as an entity [verified] ([2024
+    audit](../../catalog/allen-county-audit-2024.md), Note 14). Its legal name and form as a
+    regional transit authority are [inference].
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -1,0 +1,14 @@
+class: organization
+label: "Combined Allen County General Health District"
+description: |
+  The county's health district, a separate entity for which the county is fiscal agent [verified]
+  ([2024 audit](../../catalog/allen-county-audit-2024.md), Note 1).
+
+  - It has no line among the county-wide levies on the [rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md) [verified].
+  - [open] How it is funded: not in any source read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

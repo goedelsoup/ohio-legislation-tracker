@@ -1,0 +1,19 @@
+class: organization
+label: "Apollo Joint Vocational School District (Apollo Career Center)"
+description: |
+  The career-technical district the county auditor lists as Apollo Career Center [verified]
+  ([auditor's schools list](../../catalog/allen-county-auditor-schools-page.md)).
+
+  - Property tax: the [rate table](../../catalog/allen-county-auditor-tax-rates-2025.md) carries a
+    JVS rate of 2.947 mills in most Allen County tax sets, tax year 2025 [verified]. That this
+    rate is Apollo's is [inference]: the table does not name the district, and Apollo is the only
+    career center the auditor lists.
+  - No JVS millage is charged in the Lima City and Pandora-Gilboa tax sets [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+  - A joint vocational district has a two-mill floor in place of the twenty-mill one ([LSC floor
+    brief](../../catalog/lsc-property-tax-millage-floors-2025.md)).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

@@ -4,9 +4,9 @@ description: |
   House Bill 180 of the 136th General Assembly, "Bar adverse employment action against
   precinct election officials". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 7 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
-  edit makes this node authored.
+  ohio-legislature-lis extractor: 2 primary sponsors and 27 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
+  hand edit makes this node authored.
 properties:
   number: HB 180
   lis_path: /api/v2/general_assembly_136/legislation/hb180/
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Bar adverse employment action against precinct election officials
   introduced: 2025-03-18
-  stage: in-committee
-  stage_as_of: 2026-11-19
+  stage: in-second-chamber
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -27,6 +27,22 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/cindy-abrams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/darnell-brewer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thaddeus-claggett.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/christine-cockley.yml
     relationship: sponsored-by
     claim_tag: verified
@@ -35,11 +51,35 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/tex-fischer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/chris-glassburn.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/mark-hiner.yml
+  - target: ../legislator/james-hoops.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/marilyn-john.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/matthew-kishman.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/meredith-lawson-rowe.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/joseph-miller-iii.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -47,11 +87,51 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/bob-peterson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tristan-rader.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/allison-russo.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jodi-salvo.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jean-schmidt.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/veronica-sims.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/david-thomas.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/terrence-upchurch.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/erika-white.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tom-young.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

@@ -4,9 +4,9 @@ description: |
   Senate Bill 249 of the 136th General Assembly, "Authorize dispensing of ivermectin without a
   prescription". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 7 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
-  edit makes this node authored.
+  ohio-legislature-lis extractor: 2 primary sponsors and 11 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
+  hand edit makes this node authored.
 properties:
   number: SB 249
   lis_path: /api/v2/general_assembly_136/legislation/sb249/
@@ -14,8 +14,8 @@ properties:
   originating_chamber: senate
   short_title: Authorize dispensing of ivermectin without a prescription
   introduced: 2025-08-27
-  stage: passed-originating-chamber
-  stage_as_of: 2026-11-19
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -24,6 +24,22 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jennifer-gross.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/angela-king.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/melanie-miller.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jean-schmidt.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

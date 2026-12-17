@@ -4,8 +4,8 @@ description: |
   House Bill 639 of the 136th General Assembly, "Create defense to nuisance claims re: racing
   facilities". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 27 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 32 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 639
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: "Create defense to nuisance claims re: racing facilities"
   introduced: 2026-01-05
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: awaiting-concurrence
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -132,6 +132,26 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bill-reineke.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-romanchuk.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

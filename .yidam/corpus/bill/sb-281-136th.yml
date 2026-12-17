@@ -4,8 +4,8 @@ description: |
   Senate Bill 281 of the 136th General Assembly, "Allow county comm to award a franchise for
   public transit system". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 2 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 3 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 281
@@ -15,11 +15,15 @@ properties:
   short_title: Allow county comm to award a franchise for public transit system
   introduced: 2025-10-07
   stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
   - target: ../legislator/kristina-roegner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/bernard-willis.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

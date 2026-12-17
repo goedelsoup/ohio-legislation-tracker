@@ -4,8 +4,8 @@ description: |
   House Bill 258 of the 136th General Assembly, "Require notice before driver's license
   expires, instead of after". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 20 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 25 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 258
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: "Require notice before driver's license expires, instead of after"
   introduced: 2025-05-07
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: awaiting-concurrence
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -24,6 +24,10 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/kellie-deeter.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-bird.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -104,6 +108,22 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/al-cutrona.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tim-schaffer.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

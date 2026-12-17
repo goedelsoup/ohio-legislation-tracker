@@ -4,8 +4,8 @@ description: |
   House Bill 252 of the 136th General Assembly, "Modify offenses of burglary, breaking and
   entering, and trespass". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 20 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 29 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 252
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: "Modify offenses of burglary, breaking and entering, and trespass"
   introduced: 2025-04-30
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: enacted
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -104,6 +104,42 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/josh-williams.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thomas-patton.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/michele-reynolds.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/mark-romanchuk.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tim-schaffer.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jane-timken.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

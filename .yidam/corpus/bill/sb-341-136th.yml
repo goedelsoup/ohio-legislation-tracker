@@ -5,7 +5,7 @@ description: |
   17 to marry". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 2 primary sponsors and 7 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 341
@@ -15,7 +15,7 @@ properties:
   short_title: Repeal law that authorizes a person who is 17 to marry
   introduced: 2026-01-20
   stage: reported
-  stage_as_of: 2026-11-19
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

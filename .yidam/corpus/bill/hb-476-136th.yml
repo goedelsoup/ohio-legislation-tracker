@@ -4,8 +4,8 @@ description: |
   House Bill 476 of the 136th General Assembly, "Authorize online raffles under the Charitable
   Gaming Law". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 37 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 38 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 476
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Authorize online raffles under the Charitable Gaming Law
   introduced: 2025-09-29
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: awaiting-concurrence
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -172,6 +172,10 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/tom-young.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jerry-cirino.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

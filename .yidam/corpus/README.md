@@ -2199,17 +2199,68 @@ Sorted by: kind, then alphabetically.
 | [dave-yost.yml](official/dave-yost.yml) | official | Dave Yost, Attorney General of Ohio (to June 7, 2026) | 2 | 8v / 2i / 0o | 1v / 0i / 0o | 37 |
 | [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 40 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [allen-county-educational-service-center.yml](organization/allen-county-educational-service-center.yml) | organization | Allen County Educational Service Center | 1 | 2v / 1i / 1o | — | 15 |
+| [allen-county-regional-airport-authority.yml](organization/allen-county-regional-airport-authority.yml) | organization | Allen County Regional Airport Authority | 1 | 1v / 0i / 0o | — | 11 |
+| [allen-county-regional-transit-authority.yml](organization/allen-county-regional-transit-authority.yml) | organization | Allen County Regional Transit Authority | 1 | 2v / 2i / 0o | — | 18 |
+| [allen-county-transportation-improvement-district.yml](organization/allen-county-transportation-improvement-district.yml) | organization | Allen County Transportation Improvement District | 1 | 1v / 0i / 0o | — | 11 |
+| [allen-county-veterans-memorial-civic-and-convention-center.yml](organization/allen-county-veterans-memorial-civic-and-convention-center.yml) | organization | Allen County Veterans Memorial Civic and Convention Center | 1 | 1v / 0i / 0o | — | 11 |
+| [allen-county.yml](organization/allen-county.yml) | organization | Allen County | 1 | 7v / 0i / 3o | — | 51 |
+| [allen-east-local-school-district.yml](organization/allen-east-local-school-district.yml) | organization | Allen East Local School District | 1 | 2v / 0i / 1o | — | 22 |
+| [allen-soil-and-water-conservation-district.yml](organization/allen-soil-and-water-conservation-district.yml) | organization | Allen County Soil and Water Conservation District | 1 | 2v / 0i / 0o | — | 11 |
+| [allen-water-district.yml](organization/allen-water-district.yml) | organization | Allen Water District | 1 | 1v / 0i / 1o | — | 13 |
+| [amanda-township-allen-county.yml](organization/amanda-township-allen-county.yml) | organization | Amanda Township (Allen County) | 1 | 1v / 1i / 1o | — | 19 |
+| [american-township-allen-county.yml](organization/american-township-allen-county.yml) | organization | American Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [apollo-joint-vocational-school-district.yml](organization/apollo-joint-vocational-school-district.yml) | organization | Apollo Joint Vocational School District (Apollo Career Center) | 1 | 3v / 1i / 0o | — | 19 |
+| [auglaize-township-allen-county.yml](organization/auglaize-township-allen-county.yml) | organization | Auglaize Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [bath-local-school-district.yml](organization/bath-local-school-district.yml) | organization | Bath Local School District | 1 | 2v / 0i / 1o | — | 22 |
+| [bath-township-allen-county.yml](organization/bath-township-allen-county.yml) | organization | Bath Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [bluffton-exempted-village-school-district.yml](organization/bluffton-exempted-village-school-district.yml) | organization | Bluffton Exempted Village School District | 1 | 3v / 0i / 1o | — | 22 |
+| [bluffton-public-library.yml](organization/bluffton-public-library.yml) | organization | Bluffton Public Library | 1 | 2v / 1i / 1o | — | 16 |
+| [city-of-delphos.yml](organization/city-of-delphos.yml) | organization | City of Delphos | 1 | 2v / 1i / 1o | — | 19 |
+| [city-of-lima.yml](organization/city-of-lima.yml) | organization | City of Lima | 1 | 4v / 1i / 1o | — | 23 |
+| [columbus-grove-local-school-district.yml](organization/columbus-grove-local-school-district.yml) | organization | Columbus Grove Local School District | 1 | 3v / 0i / 1o | — | 22 |
+| [combined-allen-county-general-health-district.yml](organization/combined-allen-county-general-health-district.yml) | organization | Combined Allen County General Health District | 1 | 2v / 0i / 1o | — | 14 |
+| [delphos-city-school-district.yml](organization/delphos-city-school-district.yml) | organization | Delphos City School District | 1 | 3v / 0i / 1o | — | 22 |
+| [delphos-public-library.yml](organization/delphos-public-library.yml) | organization | Delphos Public Library | 1 | 2v / 1i / 1o | — | 16 |
+| [elida-local-school-district.yml](organization/elida-local-school-district.yml) | organization | Elida Local School District | 1 | 2v / 0i / 1o | — | 22 |
 | [governor-of-ohio.yml](organization/governor-of-ohio.yml) | organization | Governor of Ohio (the office) | 1 | 1v / 0i / 0o | — | 17 |
+| [jackson-township-allen-county.yml](organization/jackson-township-allen-county.yml) | organization | Jackson Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [johnny-appleseed-metropolitan-park-district.yml](organization/johnny-appleseed-metropolitan-park-district.yml) | organization | Johnny Appleseed Metropolitan Park District | 1 | 2v / 0i / 0o | — | 14 |
+| [lima-allen-county-regional-planning-commission.yml](organization/lima-allen-county-regional-planning-commission.yml) | organization | Lima-Allen County Regional Planning Commission | 1 | 1v / 0i / 0o | — | 11 |
+| [lima-city-school-district.yml](organization/lima-city-school-district.yml) | organization | Lima City School District | 1 | 2v / 0i / 1o | — | 22 |
+| [lima-public-library.yml](organization/lima-public-library.yml) | organization | Lima Public Library | 1 | 2v / 0i / 1o | — | 16 |
+| [marion-township-allen-county.yml](organization/marion-township-allen-county.yml) | organization | Marion Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [mental-health-and-recovery-services-board-of-allen-auglaize-and-hardin-counties.yml](organization/mental-health-and-recovery-services-board-of-allen-auglaize-and-hardin-counties.yml) | organization | Mental Health and Recovery Services Board of Allen, Auglaize, and Hardin Counties | 1 | 2v / 1i / 0o | — | 16 |
 | [miami-university.yml](organization/miami-university.yml) | organization | Miami University | 1 | 1v / 2i / 0o | — | 17 |
+| [monroe-township-allen-county.yml](organization/monroe-township-allen-county.yml) | organization | Monroe Township (Allen County) | 1 | 1v / 1i / 1o | — | 19 |
+| [north-central-ohio-solid-waste-district.yml](organization/north-central-ohio-solid-waste-district.yml) | organization | North Central Ohio Solid Waste District | 1 | — | — | 12 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 1v / 0i / 0o | 56 |
 | [ohio-bureau-of-motor-vehicles.yml](organization/ohio-bureau-of-motor-vehicles.yml) | organization | Ohio Bureau of Motor Vehicles | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 17v / 8i / 2o | 10v / 0i / 0o | 157 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [pandora-gilboa-local-school-district.yml](organization/pandora-gilboa-local-school-district.yml) | organization | Pandora-Gilboa Local School District | 1 | 3v / 0i / 1o | — | 22 |
+| [perry-local-school-district-allen-county.yml](organization/perry-local-school-district-allen-county.yml) | organization | Perry Local School District (Allen County) | 1 | 2v / 0i / 1o | — | 22 |
+| [perry-township-allen-county.yml](organization/perry-township-allen-county.yml) | organization | Perry Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [port-authority-of-allen-county.yml](organization/port-authority-of-allen-county.yml) | organization | Port Authority of Allen County | 1 | 1v / 0i / 0o | — | 11 |
+| [richland-township-allen-county.yml](organization/richland-township-allen-county.yml) | organization | Richland Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [shawnee-local-school-district.yml](organization/shawnee-local-school-district.yml) | organization | Shawnee Local School District | 1 | 2v / 0i / 1o | — | 22 |
+| [shawnee-township-allen-county.yml](organization/shawnee-township-allen-county.yml) | organization | Shawnee Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [spencer-township-allen-county.yml](organization/spencer-township-allen-county.yml) | organization | Spencer Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [spencerville-local-school-district.yml](organization/spencerville-local-school-district.yml) | organization | Spencerville Local School District | 1 | 3v / 0i / 1o | — | 22 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 26 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 0v / 2i / 0o | 27 |
+| [sugar-creek-township-allen-county.yml](organization/sugar-creek-township-allen-county.yml) | organization | Sugar Creek Township (Allen County) | 1 | 1v / 1i / 1o | — | 19 |
 | [supreme-court-of-ohio.yml](organization/supreme-court-of-ohio.yml) | organization | Supreme Court of Ohio | 1 | 2v / 0i / 0o | — | 14 |
 | [us-court-of-appeals-sixth-circuit.yml](organization/us-court-of-appeals-sixth-circuit.yml) | organization | U.S. Court of Appeals for the Sixth Circuit | 1 | 1v / 0i / 0o | — | 12 |
 | [us-district-court-southern-district-of-ohio.yml](organization/us-district-court-southern-district-of-ohio.yml) | organization | U.S. District Court for the Southern District of Ohio | 1 | 2v / 0i / 0o | — | 15 |
+| [village-of-beaverdam.yml](organization/village-of-beaverdam.yml) | organization | Village of Beaverdam | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-bluffton.yml](organization/village-of-bluffton.yml) | organization | Village of Bluffton | 1 | 2v / 0i / 1o | — | 17 |
+| [village-of-cairo.yml](organization/village-of-cairo.yml) | organization | Village of Cairo | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-elida.yml](organization/village-of-elida.yml) | organization | Village of Elida | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-harrod.yml](organization/village-of-harrod.yml) | organization | Village of Harrod | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-lafayette.yml](organization/village-of-lafayette.yml) | organization | Village of Lafayette | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-spencerville.yml](organization/village-of-spencerville.yml) | organization | Village of Spencerville | 1 | 2v / 0i / 1o | — | 16 |
+| [waynesfield-goshen-local-school-district.yml](organization/waynesfield-goshen-local-school-district.yml) | organization | Waynesfield-Goshen Local School District | 1 | 3v / 0i / 1o | — | 23 |
 <!-- /REGEN -->
 
 ## Semantic index status

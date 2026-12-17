@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-12-07
     from: 0
+  - sha256: 3c3a9cae96a38253cac160ec7f1f3e4e5bc7f7f7424623f7a14d783f4a2dafd8
+    bytes: 75013
+    media_type: application/json
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 The LIS API record for H.B. 249 (136th GA), read 2026-12-07. It is a list of the bill's

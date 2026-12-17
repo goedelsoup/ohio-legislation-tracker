@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://yahoo.com/news/politics/articles/ohio-lawmakers-final-votes-session-090947440.html
+artifacts:
+  - sha256: 9dcc5023750d542389eb9ab94cf00cb10fa04cd2697d386541bfcffefcff85ac
+    bytes: 791327
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A Columbus Dispatch roundup, read on its Yahoo News syndication. Read on retrieval as

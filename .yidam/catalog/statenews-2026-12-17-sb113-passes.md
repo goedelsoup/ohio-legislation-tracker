@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.statenews.org/government-politics/2026-12-17/ohio-lawmakers-ban-mandatory-dei-programming-and-training-in-k-12-public-schools
+artifacts:
+  - sha256: 9b53b9efc16a15b7035a2179a2d24117e0113e92804dcdfcfed0fda096719cd4
+    bytes: 138742
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A news report from Ohio's public-radio statehouse bureau. Read on retrieval as HTML, with

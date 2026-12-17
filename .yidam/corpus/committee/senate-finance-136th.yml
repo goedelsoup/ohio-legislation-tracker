@@ -1,0 +1,16 @@
+class: committee
+label: "Senate Finance Committee (136th GA)"
+description: |
+  The Senate standing committee to which [HB 413](../bill/hb-413-136th.yml) was referred on June
+  2, 2026 and which [reported it as a
+  substitute](../legislative-action/hb-413-senate-committee-report-2026-12-16.yml) on December 16,
+  2026 ([verified] — [actions](../../catalog/lis-136-hb413-actions.md)). Its roster and officers
+  were not read; thirteen members voted on the report [verified].
+properties:
+  chamber: senate
+  committee_type: standing
+links:
+  - target: ../general-assembly/136th-general-assembly.yml
+    relationship: constituted-in
+  - target: ../committee.ont.yml
+    relationship: instance-of

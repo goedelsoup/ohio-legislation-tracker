@@ -1,0 +1,40 @@
+class: issue-area
+label: "Local government finance"
+description: |
+  What counties, municipal corporations, townships, school districts and special districts
+  collect, spend and must report: their levies, the state's reporting and audit demands on them,
+  and the state money that reaches them. Opened for [HB 413](../bill/hb-413-136th.yml). It
+  overlaps [taxation](taxation.yml) wherever a tax is a local one.
+links:
+  - target: ../code-section/rc-113-77.yml
+    relationship: includes
+  - target: ../code-section/rc-113-80.yml
+    relationship: includes
+  - target: ../code-section/rc-113-81.yml
+    relationship: includes
+  - target: ../code-section/rc-113-82.yml
+    relationship: includes
+  - target: ../code-section/rc-117-61.yml
+    relationship: includes
+  - target: ../code-section/rc-5705-316.yml
+    relationship: includes
+  - target: ../code-section/rc-319-301.yml
+    relationship: includes
+  - target: ../code-section/rc-319-303.yml
+    relationship: includes
+  - target: ../code-section/rc-718-04.yml
+    relationship: includes
+  - target: ../code-section/rc-5748-03.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-40.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-41.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-73.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-78.yml
+    relationship: includes
+  - target: ../code-section/rc-3735-67.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

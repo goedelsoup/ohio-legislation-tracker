@@ -1,0 +1,37 @@
+class: issue-area
+label: "Taxation"
+description: |
+  State and local taxes: the property tax and its credits and exemptions, municipal and school
+  district income taxes, and the sales tax. Opened for [HB 413](../bill/hb-413-136th.yml), whose
+  Senate version rewrites parts of each. Only the sections that version changes and that bear on a
+  local government are seeded; the state income tax and the business taxes it also touches are
+  not.
+links:
+  - target: ../code-section/rc-5705-316.yml
+    relationship: includes
+  - target: ../code-section/rc-319-301.yml
+    relationship: includes
+  - target: ../code-section/rc-319-303.yml
+    relationship: includes
+  - target: ../code-section/rc-323-131.yml
+    relationship: includes
+  - target: ../code-section/rc-5705-171.yml
+    relationship: includes
+  - target: ../code-section/rc-718-04.yml
+    relationship: includes
+  - target: ../code-section/rc-5748-03.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-40.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-41.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-73.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-78.yml
+    relationship: includes
+  - target: ../code-section/rc-3735-67.yml
+    relationship: includes
+  - target: ../code-section/rc-5739-02.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

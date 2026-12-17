@@ -1,0 +1,36 @@
+class: legislative-action
+label: An HB 96 line-item veto sustained in the Senate, 2026-12-16
+description: |
+  In its December 16, 2026 session the Senate voted 19–13 on an HB 96 line-item veto, and LIS
+  records the outcome as "Objection of the Governor sustained" ([verified] — LIS action
+  `govern_855`, session day `day199_s_20261216`, from the Senate journal of that day,
+  [measure records](../../catalog/lis-136-measure-records.md) as read 2026-12-17). 19 yeas
+  is one short of three-fifths of 33, so the motion to override failed [inference]. LIS
+  stamps the action 10:40 a.m. on December 17. As with the Senate's SB 278 and SB 61
+  overrides that night, that is the time it was entered, not the time of the vote
+  [inference].
+
+  **Which item is [open].** The action names none, and neither account of the last sitting
+  read here mentions a Senate vote on HB 96
+  ([Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md),
+  [WCMH](../../catalog/wcmh-2026-12-16-jam-packed-session.md)). It cannot be item 67, the
+  library provision: the [House failed](hb-96-item-67-house-override-failed-2026-12-16.yml)
+  on that one, so it never reached the Senate. WCMH reported that a July 2025 veto on
+  legislative oversight was expected to be taken up that night; that this is the item is a
+  guess this node does not make. The Senate journal for December 16 will name it.
+
+  Nothing changes for the law. The item stays struck, and the rest of HB 96 was
+  [signed](hb-96-line-item-veto-2025-06-30.yml) on June 30, 2025.
+properties:
+  action_type: override
+  action_date: 2026-12-16
+  yeas: 19
+  nays: 13
+  journal_ref: chamber/136th_ga/ready_for_publication/journals/senate/journal_s_20261612/actions/govern_855_24678.html
+links:
+  - target: ../bill/hb-96-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

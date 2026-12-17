@@ -16,12 +16,17 @@ description: |
   text is the [House committee's report](sb-113-house-committee-report-2026-12-15.yml),
   which has not been read here past its long title.
 
-  The tally is [open]. Search summaries give 56–40, but no source read here states it, and
-  LIS had posted no House floor action by its 2026-12-17 read ([verified] —
-  [actions](../../catalog/lis-136-sb113-actions.md)).
+  The tally was 56–40, "largely along party lines", in an entry timestamped 7:12 p.m.
+  ([verified] — one source, the
+  [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md), which also says
+  the House folded in parts of SB 311). LIS has posted no House floor action, even in its bulk
+  read later on December 17, though it does post the Senate's concurrence ([verified] —
+  [measure records](../../catalog/lis-136-measure-records.md)).
 properties:
   action_type: passed
   action_date: 2026-12-16
+  yeas: 56
+  nays: 40
 links:
   - target: ../bill/sb-113-136th.yml
     relationship: acts-on

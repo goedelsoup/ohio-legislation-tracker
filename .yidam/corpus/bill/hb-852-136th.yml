@@ -4,8 +4,8 @@ description: |
   House Bill 852 of the 136th General Assembly, "Require appointed police chief to complete
   officer basic training". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 26 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 31 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: HB 852
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Require appointed police chief to complete officer basic training
   introduced: 2026-05-12
-  stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage: enacted
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -24,14 +24,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/cindy-abrams.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/sean-brennan.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/christine-cockley.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -47,19 +39,11 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/chris-glassburn.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
   - target: ../legislator/mark-johnson.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/brian-lampton.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/meredith-lawson-rowe.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -83,31 +67,11 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/tristan-rader.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
   - target: ../legislator/monica-robb-blasdel.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/allison-russo.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
   - target: ../legislator/nick-santucci.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/mark-sigrist.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/veronica-sims.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/cecil-thomas.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -124,6 +88,62 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/bernard-willis.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/willis-blackshear-jr.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/andrew-brenner.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/jerry-cirino.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/hearcel-craig.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/william-demora.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/paula-hicks-hudson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/catherine-ingram.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/terry-johnson.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/george-lang.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/beth-liston.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/thomas-patton.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/michele-reynolds.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/tim-schaffer.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

@@ -4,8 +4,8 @@ description: |
   Senate Bill 224 of the 136th General Assembly, "Make changes to the telemarketing law".
   Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 16 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-11-19. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 17 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 224
@@ -15,11 +15,15 @@ properties:
   short_title: Make changes to the telemarketing law
   introduced: 2025-06-18
   stage: in-second-chamber
-  stage_as_of: 2026-11-19
+  stage_as_of: 2026-12-17
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
   - target: ../legislator/theresa-gavarone.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/adam-mathews.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

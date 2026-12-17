@@ -1,0 +1,160 @@
+class: legislative-action
+label: "HB 413 passed by the Senate, 2026-12-17"
+description: |
+  The Senate passed the substitute 21–11 at 1:20 a.m. on December 17, 2026, five hours after [the
+  committee reported it](hb-413-senate-committee-report-2026-12-16.yml); the journal carries it
+  under the legislative day of December 16 ([verified] —
+  [actions](../../catalog/lis-136-hb413-actions.md)). Two Republicans, Blessing and Cutrona, voted
+  no with the nine Democrats recorded [verified]; their party is from their nodes here. It
+  produced version 06, [As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml).
+  The record shows no House concurrence [verified]. Names are as the roll call gives them, surname
+  first.
+
+  - YES: Wilson Steve, Mccolley Robert, Huffman Stephen, Brenner Andrew, Roegner Kristina,
+    Gavarone Theresa, Schaffer Tim, Johnson Terry, Lang George, Cirino Jerry, Romanchuk Mark,
+    Reineke Bill, Obrien Sandra, Landis Al, Wilkin Shane, Reynolds Michele, Chavez Brian, Koehler
+    Kyle, Manchester Susan, Patton Thomas, Timken Jane.
+  - NO: Craig Hearcel, Antonio Nickie, Blessing Louis, Hicks Hudson Paula, Demora William, Smith
+    Kent, Ingram Catherine, Cutrona Al, Blackshear Willis, Liston Beth, Weinstein Casey.
+properties:
+  action_type: passed
+  action_date: 2026-12-17
+  yeas: 21
+  nays: 11
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: acts-on
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: produced
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/steve-wilson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/rob-mccolley.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/stephen-huffman.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/kristina-roegner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/theresa-gavarone.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/tim-schaffer.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/terry-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/george-lang.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/jerry-cirino.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/mark-romanchuk.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/bill-reineke.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/sandra-obrien.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/al-landis.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/shane-wilkin.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/michele-reynolds.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/brian-chavez.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/kyle-koehler.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/susan-manchester.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/thomas-patton.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/jane-timken.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/hearcel-craig.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/nickie-antonio.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/paula-hicks-hudson.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/william-demora.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/kent-smith.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/catherine-ingram.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/al-cutrona.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/willis-blackshear-jr.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/beth-liston.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/casey-weinstein.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

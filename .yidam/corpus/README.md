@@ -1596,6 +1596,8 @@ Sorted by: kind, then alphabetically.
 | [hb-262-as-introduced.yml](bill-version/hb-262-as-introduced.yml) | bill-version | HB 262 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
+| [hb-413-as-passed-by-house.yml](bill-version/hb-413-as-passed-by-house.yml) | bill-version | HB 413 (136th GA) As Passed by the House | 2 | 3v / 0i / 0o | — | 21 |
+| [hb-413-as-passed-by-senate.yml](bill-version/hb-413-as-passed-by-senate.yml) | bill-version | HB 413 (136th GA) As Passed by the Senate | 3 | 4v / 3i / 2o | — | 97 |
 | [hb-485-as-introduced.yml](bill-version/hb-485-as-introduced.yml) | bill-version | HB 485 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 12 |
 | [hb-485-as-passed-by-house.yml](bill-version/hb-485-as-passed-by-house.yml) | bill-version | HB 485 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 27 |
 | [hb-485-as-reported-by-house-committee.yml](bill-version/hb-485-as-reported-by-house-committee.yml) | bill-version | HB 485 (136th GA) As Reported by the House Education Committee | 2 | 1v / 0i / 0o | — | 12 |
@@ -1666,6 +1668,24 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-repeals-3319-90.yml](code-change/hb-327-introduced-repeals-3319-90.yml) | code-change | HB 327 As Introduced repeals RC 3319.90 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
 | [hb-327-introduced-repeals-3345-562.yml](code-change/hb-327-introduced-repeals-3345-562.yml) | code-change | HB 327 As Introduced repeals RC 3345.562 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
 | [hb-327-introduced-repeals-3345-90.yml](code-change/hb-327-introduced-repeals-3345-90.yml) | code-change | HB 327 As Introduced repeals RC 3345.90 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-113-77.yml](code-change/hb-413-passed-senate-amends-113-77.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 113.77 | 3 | 2v / 0i / 0o | — | 21 |
+| [hb-413-passed-senate-amends-319-301.yml](code-change/hb-413-passed-senate-amends-319-301.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 319.301 | 3 | 2v / 1i / 0o | — | 22 |
+| [hb-413-passed-senate-amends-319-303.yml](code-change/hb-413-passed-senate-amends-319-303.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 319.303 | 3 | 1v / 1i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-323-131.yml](code-change/hb-413-passed-senate-amends-323-131.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 323.131 | 3 | 2v / 1i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-3735-67.yml](code-change/hb-413-passed-senate-amends-3735-67.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 3735.67 | 3 | 2v / 0i / 0o | — | 18 |
+| [hb-413-passed-senate-amends-5709-40.yml](code-change/hb-413-passed-senate-amends-5709-40.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.40 | 3 | 4v / 2i / 0o | — | 25 |
+| [hb-413-passed-senate-amends-5709-41.yml](code-change/hb-413-passed-senate-amends-5709-41.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.41 | 3 | 1v / 0i / 0o | — | 18 |
+| [hb-413-passed-senate-amends-5709-73.yml](code-change/hb-413-passed-senate-amends-5709-73.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.73 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-413-passed-senate-amends-5709-78.yml](code-change/hb-413-passed-senate-amends-5709-78.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.78 | 3 | 1v / 0i / 0o | — | 16 |
+| [hb-413-passed-senate-amends-5739-02.yml](code-change/hb-413-passed-senate-amends-5739-02.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5739.02 | 3 | 4v / 0i / 0o | — | 21 |
+| [hb-413-passed-senate-amends-5748-03.yml](code-change/hb-413-passed-senate-amends-5748-03.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5748.03 | 3 | 3v / 0i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-718-04.yml](code-change/hb-413-passed-senate-amends-718-04.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 718.04 | 3 | 2v / 0i / 0o | — | 19 |
+| [hb-413-passed-senate-amends-and-renumbers-5705-316.yml](code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5705.316 and renumbers it 319.305 | 3 | 5v / 1i / 0o | — | 28 |
+| [hb-413-passed-senate-enacts-113-80.yml](code-change/hb-413-passed-senate-enacts-113-80.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 113.80 | 3 | 2v / 0i / 0o | — | 19 |
+| [hb-413-passed-senate-enacts-113-81.yml](code-change/hb-413-passed-senate-enacts-113-81.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 113.81 | 3 | 4v / 1i / 0o | — | 22 |
+| [hb-413-passed-senate-enacts-113-82.yml](code-change/hb-413-passed-senate-enacts-113-82.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 113.82 | 3 | 4v / 0i / 0o | — | 22 |
+| [hb-413-passed-senate-enacts-117-61.yml](code-change/hb-413-passed-senate-enacts-117-61.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 117.61 | 3 | 3v / 2i / 0o | — | 22 |
+| [hb-413-passed-senate-enacts-5705-171.yml](code-change/hb-413-passed-senate-enacts-5705-171.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 5705.171 | 3 | 2v / 1i / 0o | — | 19 |
 | [hb-485-passed-house-amends-3301-0718.yml](code-change/hb-485-passed-house-amends-3301-0718.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3301.0718 | 3 | 1v / 2i / 0o | — | 20 |
 | [hb-485-passed-house-amends-3302-07.yml](code-change/hb-485-passed-house-amends-3302-07.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3302.07 | 3 | 1v / 2i / 0o | — | 20 |
 | [hb-485-passed-house-amends-3314-03.yml](code-change/hb-485-passed-house-amends-3314-03.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3314.03 | 3 | 3v / 2i / 0o | — | 23 |
@@ -1745,6 +1765,11 @@ Sorted by: kind, then alphabetically.
 | [sb-461-introduced-amends-3345-382.yml](code-change/sb-461-introduced-amends-3345-382.yml) | code-change | SB 461 As Introduced amends RC 3345.382 (proposed) | 3 | 1v / 3i / 0o | — | 32 |
 | [sb-70-introduced-amends-4112-01.yml](code-change/sb-70-introduced-amends-4112-01.yml) | code-change | SB 70 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [sb-70-introduced-amends-4112-05.yml](code-change/sb-70-introduced-amends-4112-05.yml) | code-change | SB 70 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |
+| [rc-113-77.yml](code-section/rc-113-77.yml) | code-section | RC 113.77 — Political subdivisions and state retirement systems expenditure information | 2 | 1v / 0i / 0o | — | 17 |
+| [rc-113-80.yml](code-section/rc-113-80.yml) | code-section | RC 113.80 — Definitions for the local government expenditure database | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-113-81.yml](code-section/rc-113-81.yml) | code-section | RC 113.81 — Ohio local government expenditure database | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-113-82.yml](code-section/rc-113-82.yml) | code-section | RC 113.82 — Rules for the local government expenditure database; existing resources | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-117-61.yml](code-section/rc-117-61.yml) | code-section | RC 117.61 — Auditor of State access to the fiscal data of public offices | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-123-30.yml](code-section/rc-123-30.yml) | code-section | RC 123.30 — Flag display on state buildings and grounds | 2 | 5v / 1i / 1o | — | 31 |
 | [rc-1533-04.yml](code-section/rc-1533-04.yml) | code-section | RC 1533.04 — Use of suppressor while hunting | 2 | 1v / 0i / 0o | — | 19 |
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
@@ -1759,6 +1784,9 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
+| [rc-319-301.yml](code-section/rc-319-301.yml) | code-section | RC 319.301 — Determining and certifying tax reduction percentage for carryover property | 3 | 1v / 0i / 0o | — | 19 |
+| [rc-319-303.yml](code-section/rc-319-303.yml) | code-section | RC 319.303 — Property tax credit for school districts on a millage floor | 4 | 1v / 1i / 0o | — | 21 |
+| [rc-323-131.yml](code-section/rc-323-131.yml) | code-section | RC 323.131 — Form and contents of tax bill | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3301-0718.yml](code-section/rc-3301-0718.yml) | code-section | RC 3301.0718 — Health education standards and curricula | 2 | 4v / 0i / 0o | — | 25 |
 | [rc-3302-07.yml](code-section/rc-3302-07.yml) | code-section | RC 3302.07 — Innovative education pilot program waivers | 2 | 3v / 0i / 0o | — | 23 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 6v / 2i / 0o | — | 46 |
@@ -1808,11 +1836,21 @@ Sorted by: kind, then alphabetically.
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 6v / 3i / 1o | — | 39 |
 | [rc-3702-30.yml](code-section/rc-3702-30.yml) | code-section | RC 3702.30 — Licensing of health care facilities | 2 | 2v / 1i / 1o | — | 26 |
 | [rc-3722-06.yml](code-section/rc-3722-06.yml) | code-section | RC 3722.06 — Hospital licensing rules | 2 | 3v / 1i / 0o | — | 28 |
+| [rc-3735-67.yml](code-section/rc-3735-67.yml) | code-section | RC 3735.67 — Applying for exemption from taxation | 4 | 1v / 0i / 0o | — | 19 |
 | [rc-4112-01.yml](code-section/rc-4112-01.yml) | code-section | RC 4112.01 — Civil rights commission definitions | 2 | 2v / 2i / 0o | — | 39 |
 | [rc-4112-05.yml](code-section/rc-4112-05.yml) | code-section | RC 4112.05 — Filing a charge of unlawful discriminatory practice | 2 | 2v / 1i / 1o | — | 25 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |
+| [rc-5705-171.yml](code-section/rc-5705-171.yml) | code-section | RC 5705.171 — Millage expressed as a percentage of true value in election notices and ballots | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-5705-316.yml](code-section/rc-5705-316.yml) | code-section | RC 5705.316 — Inflation limitation on levies within the ten-mill limitation | 3 | 1v / 0i / 0o | — | 19 |
+| [rc-5709-40.yml](code-section/rc-5709-40.yml) | code-section | RC 5709.40 — Declaration that improvements constitute public purpose - blighted areas | 3 | 1v / 0i / 0o | — | 20 |
+| [rc-5709-41.yml](code-section/rc-5709-41.yml) | code-section | RC 5709.41 — Declaration that improvements constitute public purpose | 4 | 1v / 0i / 0o | — | 19 |
+| [rc-5709-73.yml](code-section/rc-5709-73.yml) | code-section | RC 5709.73 — Exemption for increase in property value due to public infrastructure improvement | 4 | 1v / 0i / 0o | — | 18 |
+| [rc-5709-78.yml](code-section/rc-5709-78.yml) | code-section | RC 5709.78 — Exemption for increase in property value due to county public infrastructure improvement | 4 | 1v / 0i / 0o | — | 18 |
+| [rc-5739-02.yml](code-section/rc-5739-02.yml) | code-section | RC 5739.02 — Levy of sales tax - purpose - rate - exemptions | 2 | 1v / 1i / 0o | — | 17 |
+| [rc-5748-03.yml](code-section/rc-5748-03.yml) | code-section | RC 5748.03 — Ballot form | 3 | 1v / 0i / 0o | — | 17 |
+| [rc-718-04.yml](code-section/rc-718-04.yml) | code-section | RC 718.04 — Authority for tax on income and withholding tax | 3 | 1v / 0i / 0o | — | 18 |
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 4v / 2i / 1o | — | 46 |
 | [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 26 |
 | [house-community-revitalization-136th.yml](committee/house-community-revitalization-136th.yml) | committee | House Community Revitalization Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
@@ -1828,6 +1866,7 @@ Sorted by: kind, then alphabetically.
 | [senate-armed-services-136th.yml](committee/senate-armed-services-136th.yml) | committee | Senate Armed Services, Veterans Affairs and Public Safety Committee (136th GA) | 2 | 4v / 1i / 0o | — | 28 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 4v / 1i / 0o | — | 30 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 5v / 0i / 0o | — | 37 |
+| [senate-finance-136th.yml](committee/senate-finance-136th.yml) | committee | Senate Finance Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 6v / 0i / 1o | — | 39 |
 | [senate-government-oversight-136th.yml](committee/senate-government-oversight-136th.yml) | committee | Senate Government Oversight and Reform Committee (136th GA) | 2 | 4v / 1i / 0o | — | 20 |
 | [senate-health-136th.yml](committee/senate-health-136th.yml) | committee | Senate Health Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
@@ -1855,6 +1894,8 @@ Sorted by: kind, then alphabetically.
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | — | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 1v / 1i / 0o | — | 26 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | — | 22 |
+| [local-government-finance.yml](issue-area/local-government-finance.yml) | issue-area | Local government finance | 16 | — | — | 40 |
+| [taxation.yml](issue-area/taxation.yml) | issue-area | Taxation | 14 | — | — | 37 |
 | [hb-136-house-referral-2025-03-05.yml](legislative-action/hb-136-house-referral-2025-03-05.yml) | legislative-action | HB 136 referred to House Judiciary, 2025-03-05 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-136-introduced-2025-02-25.yml](legislative-action/hb-136-introduced-2025-02-25.yml) | legislative-action | HB 136 introduced in the House, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-155-house-hearing-2025-05-06.yml](legislative-action/hb-155-house-hearing-2025-05-06.yml) | legislative-action | HB 155 first hearing in House Education, 2025-05-06 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 18 |
@@ -1892,6 +1933,10 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-347-sent-to-governor-2026-12-01.yml](legislative-action/hb-347-sent-to-governor-2026-12-01.yml) | legislative-action | HB 347 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
 | [hb-347-signed-2026-12-11.yml](legislative-action/hb-347-signed-2026-12-11.yml) | legislative-action | HB 347 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
+| [hb-413-house-committee-report-2026-05-20.yml](legislative-action/hb-413-house-committee-report-2026-05-20.yml) | legislative-action | HB 413 reported by House Finance, 2026-05-20 | 32 | 1v / 0i / 0o | 30v / 0i / 0o | 145 |
+| [hb-413-house-passage-2026-05-20.yml](legislative-action/hb-413-house-passage-2026-05-20.yml) | legislative-action | HB 413 passed by the House, 2026-05-20 | 99 | 2v / 0i / 0o | 97v / 0i / 0o | 423 |
+| [hb-413-senate-committee-report-2026-12-16.yml](legislative-action/hb-413-senate-committee-report-2026-12-16.yml) | legislative-action | HB 413 reported as a substitute by Senate Finance, 2026-12-16 | 16 | 2v / 0i / 1o | 14v / 0i / 0o | 81 |
+| [hb-413-senate-passage-2026-12-17.yml](legislative-action/hb-413-senate-passage-2026-12-17.yml) | legislative-action | HB 413 passed by the Senate, 2026-12-17 | 35 | 3v / 0i / 0o | 33v / 0i / 0o | 160 |
 | [hb-485-house-committee-report-2025-11-18.yml](legislative-action/hb-485-house-committee-report-2025-11-18.yml) | legislative-action | HB 485 reported by House Education, 2025-11-18 | 11 | 1v / 0i / 0o | 8v / 0i / 0o | 51 |
 | [hb-485-house-concurrence-2026-12-02.yml](legislative-action/hb-485-house-concurrence-2026-12-02.yml) | legislative-action | HB 485 House concurrence in Senate amendments, 2026-12-02 | 94 | 3v / 0i / 0o | 92v / 0i / 0o | 398 |
 | [hb-485-house-hearing-2025-10-07.yml](legislative-action/hb-485-house-hearing-2025-10-07.yml) | legislative-action | HB 485 first hearing in House Education, 2025-10-07 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |

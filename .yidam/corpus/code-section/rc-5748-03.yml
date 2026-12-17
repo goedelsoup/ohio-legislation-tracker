@@ -1,0 +1,17 @@
+class: code-section
+label: "RC 5748.03 — Ballot form"
+description: |
+  The ballot form for a school district income tax. As in force it carries no revenue estimate
+  ([verified] — [RC 5748.03](../../catalog/orc-5748-03.md)).
+properties:
+  section_number: "5748.03"
+  chapter: "5748"
+  heading: "Ballot form"
+  current_as_of: 2026-01-01
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

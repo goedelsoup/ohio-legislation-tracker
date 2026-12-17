@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.81 — Ohio local government expenditure database"
+description: |
+  Not in the Revised Code. [HB 413](../bill/hb-413-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md)). It is the mandate:
+  political subdivisions provide expenditure and revenue information to the Treasurer of State.
+properties:
+  section_number: "113.81"
+  chapter: "113"
+  heading: "Ohio local government expenditure database"
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

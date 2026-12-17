@@ -1,0 +1,18 @@
+class: code-section
+label: "RC 5709.78 — Exemption for increase in property value due to county public infrastructure improvement"
+description: |
+  County tax increment financing ([verified] — [RC 5709.78](../../catalog/orc-5709-78.md)).
+properties:
+  section_number: "5709.78"
+  chapter: "5709"
+  heading: "Exemption for increase in property value due to county public infrastructure improvement"
+  current_as_of: 2026-03-20
+links:
+  - target: rc-5709-40.yml
+    relationship: cross-references
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

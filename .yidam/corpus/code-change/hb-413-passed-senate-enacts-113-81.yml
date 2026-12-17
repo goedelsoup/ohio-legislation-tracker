@@ -1,0 +1,22 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 113.81"
+description: |
+  The mandate. The Treasurer of State establishes the Ohio local government expenditure database,
+  and "Political subdivisions shall provide expenditure and revenue information to the treasurer
+  of state for inclusion in the database" ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md)). Each subdivision "shall display on its web site a
+  prominent internet link to the database" [verified]. The section sets no deadline, no reporting
+  frequency and no penalty [verified]. The annual and then six-monthly schedule LSC describes is
+  written into 113.71 for state entities [verified]; for subdivisions it is left to the
+  Treasurer's [rules](hb-413-passed-senate-enacts-113-82.yml) [inference]. Roughly 900
+  subdivisions already participate in Ohio Checkbook by choice ([verified] — [revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-81.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

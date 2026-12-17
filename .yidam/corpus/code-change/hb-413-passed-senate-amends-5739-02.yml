@@ -1,0 +1,21 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5739.02"
+description: |
+  The food exemption in (B)(2) now takes in "sales of food dispensed from a vending machine or
+  micro market" ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md)); the phrase is
+  absent from [the section in force](../../catalog/orc-5739-02.md) [verified]. Effective the first
+  day of the first month after the bill's effective date ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), Section 29). LSC: a state loss of $9.5 million to
+  $44.9 million a year, and local sales tax losses of "roughly one-fourth" of that, $2.4 million
+  to $11.3 million; the Local Government Fund bears 1.75% of the state's loss ([verified] —
+  [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)). The section's
+  other changes, a relettering within (B)(42), were not read for effect.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5739-02.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: code-section
+label: "RC 5709.41 — Declaration that improvements constitute public purpose"
+description: |
+  Municipal tax increment financing for parcels the municipal corporation once held title to
+  ([verified] — [RC 5709.41](../../catalog/orc-5709-41.md)).
+properties:
+  section_number: "5709.41"
+  chapter: "5709"
+  heading: "Declaration that improvements constitute public purpose"
+  current_as_of: 2026-03-20
+links:
+  - target: rc-5709-40.yml
+    relationship: cross-references
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

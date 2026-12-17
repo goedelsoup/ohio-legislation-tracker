@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5709.73"
+description: |
+  The same carve-out for township tax increment financing: exempted improvements stay taxable for
+  a qualifying fire or emergency medical services tax unless the subdivision levying the tax, by
+  resolution, approves the exemption or negotiates compensation ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), compared word for word with [RC
+  5709.73](../../catalog/orc-5709-73.md)). For incentive districts a new (F)(14) adds county
+  5705.19(U) levies and the levies of joint fire, fire and ambulance, joint ambulance and joint
+  emergency medical services districts to those paid from service payments, which the levying
+  subdivision may waive [verified]. A new division (M) carries the public-art bar [verified].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5709-73.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

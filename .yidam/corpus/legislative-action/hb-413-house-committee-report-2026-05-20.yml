@@ -1,0 +1,145 @@
+class: legislative-action
+label: "HB 413 reported by House Finance, 2026-05-20"
+description: |
+  House Finance reported the bill 29–0, the third House committee to report it after Technology
+  and Innovation (March 17, 2026, 8–4, amended) and Rules and Reference (March 18, 11–0), each of
+  which re-referred it ([verified] — [actions](../../catalog/lis-136-hb413-actions.md)). The two
+  earlier reports have no nodes here. The House passed it [the same
+  day](hb-413-house-passage-2026-05-20.yml).
+
+  - YES: Stewart Brian, Dovilla Mike, Sweeney Bride Rose, Abdullahi Munira, Abrams Cindy, Baker
+    Rachel, Bird Adam, Callender Jamie, Glassburn Chris, Grim Michele, Hall Thomas, Jarrells
+    Dontavius, John Marilyn, Johnson Mark, Manning Gayle, Piccolantonio Beryl, Plummer Phil, Ray
+    Sharon, Ritter Kevin, Robinson Phil, Roemer Bill, Santucci Nick, Schmidt Jean, Sims Veronica,
+    Thomas Jim, White Andrea, Williams Josh, Willis Bernard, Young Tom.
+  - NO: none.
+properties:
+  action_type: reported
+  action_date: 2026-05-20
+  yeas: 29
+  nays: 0
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: acts-on
+  - target: ../committee/house-finance-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/brian-stewart.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/michael-dovilla.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/bride-rose-sweeney.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/munira-abdullahi.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/cindy-abrams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/rachel-baker.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/adam-bird.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/jamie-callender.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/chris-glassburn.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/michele-grim.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/thomas-hall.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/dontavius-jarrells.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/marilyn-john.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/mark-johnson.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/gayle-manning.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/beryl-piccolantonio.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/phil-plummer.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/sharon-ray.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/kevin-ritter.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/phillip-robinson-jr.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/bill-roemer.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/nick-santucci.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/jean-schmidt.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/veronica-sims.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/jim-thomas.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/andrea-white.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/josh-williams.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/bernard-willis.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/tom-young.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

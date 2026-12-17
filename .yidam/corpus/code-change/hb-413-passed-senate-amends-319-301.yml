@@ -1,0 +1,22 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 319.301"
+description: |
+  Adds section 319.305 to the reductions the section refers to ([verified] — [Senate
+  text](../../catalog/lis-136-hb413-06-ps.md), compared word for word with [RC
+  319.301](../../catalog/orc-319-301.md)). This is where the conversion of the inside-millage
+  limit to a [credit](hb-413-passed-senate-amends-and-renumbers-5705-316.yml) meets the
+  twenty-mill floor. With inside-millage rates restored to their authorized level, a school
+  district's millage would count higher against the floor than it did under the 2026 rate cuts
+  [inference]. LSC says only that the bill "unavoidably modifies the calculation of the 20-mill
+  floor" ([verified] — [revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)). The direction and size for any
+  one district were not worked out [open].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-319-301.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

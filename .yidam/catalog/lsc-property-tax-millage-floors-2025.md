@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-millage-floors-for-school-districts.pdf
+artifacts:
+  - sha256: 047017b4ffd0eba6c2d4e64860f7732e3dfda72020c7afab079d96084d9c3928
+    bytes: 363360
+    media_type: application/pdf
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 ## What it establishes

@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 9.662 — Nondisclosure agreements by public officials and employees"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It would bar public
+  officials and employees from nondisclosure agreements about their official duties, with
+  exceptions.
+properties:
+  section_number: "9.662"
+  chapter: "9"
+  heading: "Nondisclosure agreements by public officials and employees"
+links:
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

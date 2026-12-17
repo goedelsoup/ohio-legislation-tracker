@@ -1,0 +1,15 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1357.10"
+description: |
+  The division may grant up to "five extensions, each having a duration of not more than twelve
+  months" ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)), so a demonstration
+  can run seven years [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1357-10.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

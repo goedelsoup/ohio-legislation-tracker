@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 4503.06 — Manufactured or mobile home tax"
+description: |
+  The manufactured home tax and the property tax reductions that carry over to it ([verified] —
+  [RC 4503.06](../../catalog/orc-4503-06.md)).
+properties:
+  section_number: "4503.06"
+  chapter: "4503"
+  heading: "Manufactured or mobile home tax"
+  current_as_of: 2026-03-20
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

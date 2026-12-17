@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 319.307"
+description: |
+  Each April from 2028 the Tax Commissioner determines whether the property tax reduction fund can
+  reduce taxes on every owner-occupied home in the state "by at least one hundred fifty dollars";
+  if so each is reduced by $150 and the fund reimburses the counties, and if not nothing is paid
+  that year ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). The reimbursement
+  is credited to the county's "undivided income tax fund" [verified], which looks like a drafting
+  error [inference].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-319-307.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

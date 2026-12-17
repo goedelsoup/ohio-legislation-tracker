@@ -1,0 +1,15 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 122.55"
+description: |
+  The Department of Development publishes resources for political subdivisions that authorize
+  exemptions limited by 5709.94 ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-122-55.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

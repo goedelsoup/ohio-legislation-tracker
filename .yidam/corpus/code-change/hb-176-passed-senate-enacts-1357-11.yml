@@ -1,0 +1,16 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1357.11"
+description: |
+  Participants keep records, report quarterly, and notify the division and agencies of "incidents
+  that result in harm to the health, safety, or financial well-being of a consumer"; the division
+  may remove a participant ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)).
+  Division (D) cites a "division (D)(1)" the section does not have [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1357-11.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

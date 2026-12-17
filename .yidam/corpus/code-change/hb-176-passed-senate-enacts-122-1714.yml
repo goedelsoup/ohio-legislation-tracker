@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 122.1714"
+description: |
+  A person on the Commerce Department's foreign-adversary list, the terrorist exclusion list, the
+  state-sponsors-of-terrorism list, or designated under Executive Orders 13224 or 13268 may not
+  own or operate a data center, and each owner or operator certifies compliance to the Director of
+  Development on a form giving "the name of the owner or operator" ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md)). The section defines "data center" itself, by use
+  and without a size floor [verified]. It states no penalty, no deadline, no duty to verify and no
+  reach to parent companies or beneficial owners [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-122-1714.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

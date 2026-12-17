@@ -1,0 +1,94 @@
+class: bill-version
+label: "HB 176 (136th GA) As Passed by the Senate"
+description: |
+  Version 04 of [HB 176](../bill/hb-176-136th.yml), "Am. Sub. H. B. No. 176", the text [the
+  Senate passed 22–10](../legislative-action/hb-176-senate-passage-2026-12-17.yml) ([verified] —
+  [Senate text](../../catalog/lis-136-hb176-04-ps.md);
+  [actions](../../catalog/lis-136-hb176-actions.md)). It is the latest text LIS holds ([verified]
+  — [LIS record](../../catalog/lis-136-hb176-api-record.md)).
+
+  **It is two bills in one.** [The House passed](../legislative-action/hb-176-house-passage-2026-03-25.yml)
+  a universal regulatory sandbox, chapter 1357, 96–0 in March 2026, and the Senate committee
+  reported that text unamended on December 15 [verified]. The sandbox chapter in the reported
+  text and in this one is the same, word for word ([verified] — [reported
+  text](../../catalog/lis-136-hb176-03-rs.md)). The other thirty-one sections — data center tax
+  incentives, community benefit payments, a megawatt tax, electric supply and cost rules, water
+  and wastewater reporting — are not in the reported text, so they were added on the Senate floor
+  [inference]. LIS lists one amendment, am4373-1, offered by Sen. Brian Chavez; its text was not
+  read ([verified] — [amendments](../../catalog/lis-136-hb176-amendments.md)). The bill node's
+  short title, "Establish a universal regulatory sandbox program", is LIS's and describes a
+  quarter of this text [inference].
+
+  **Status, on which every impact drawn from this text depends.** As of 2026-12-17 LIS records no
+  House concurrence, conference committee or presentment, and the bill node's stage is
+  awaiting-concurrence [verified]. [One press
+  account](../../catalog/journalnews-2026-12-17-overnight-session.md) has a data center bill it
+  calls HB 176 passing the House 53–40 at 3:47 a.m. on December 17 "after the Senate"; LIS stamps
+  the Senate vote at 8:02 that morning, and the account gives the bill another number elsewhere,
+  so whether the House has concurred is [open]. The text has no emergency clause [verified]. If
+  the House does not concur before the 136th General Assembly ends, none of it becomes law
+  [inference]. No LSC analysis or fiscal note of this version exists in LIS; the latest of each
+  covers the sandbox only ([verified] — [analysis](../../catalog/lsc-136-hb176-analysis-ph.md);
+  [fiscal note](../../catalog/lsc-136-hb176-fiscal-note-rs.md)).
+
+  **What it changes.** All forty-three sections in its title are mapped, each from the stored
+  text; the ten amended sections were compared word for word with the sections in force, because
+  the extracted text does not mark strikes [verified].
+
+  - Sandbox, enacted: [1357.01](../code-change/hb-176-passed-senate-enacts-1357-01.yml),
+    [.02](../code-change/hb-176-passed-senate-enacts-1357-02.yml),
+    [.03](../code-change/hb-176-passed-senate-enacts-1357-03.yml),
+    [.04](../code-change/hb-176-passed-senate-enacts-1357-04.yml),
+    [.05](../code-change/hb-176-passed-senate-enacts-1357-05.yml),
+    [.06](../code-change/hb-176-passed-senate-enacts-1357-06.yml),
+    [.07](../code-change/hb-176-passed-senate-enacts-1357-07.yml),
+    [.08](../code-change/hb-176-passed-senate-enacts-1357-08.yml),
+    [.09](../code-change/hb-176-passed-senate-enacts-1357-09.yml),
+    [.10](../code-change/hb-176-passed-senate-enacts-1357-10.yml),
+    [.11](../code-change/hb-176-passed-senate-enacts-1357-11.yml),
+    [.12](../code-change/hb-176-passed-senate-enacts-1357-12.yml).
+  - State incentives and eligibility: [122.17](../code-change/hb-176-passed-senate-amends-122-17.yml)
+    and [122.175](../code-change/hb-176-passed-senate-amends-122-175.yml) amended;
+    [122.1714](../code-change/hb-176-passed-senate-enacts-122-1714.yml),
+    [122.55](../code-change/hb-176-passed-senate-enacts-122-55.yml),
+    [9.662](../code-change/hb-176-passed-senate-enacts-9-662.yml),
+    [4113.25](../code-change/hb-176-passed-senate-enacts-4113-25.yml) and
+    [4582.432](../code-change/hb-176-passed-senate-enacts-4582-432.yml) enacted.
+  - Local payments and property tax: [301.31](../code-change/hb-176-passed-senate-enacts-301-31.yml),
+    [301.32](../code-change/hb-176-passed-senate-enacts-301-32.yml),
+    [319.306](../code-change/hb-176-passed-senate-enacts-319-306.yml),
+    [319.307](../code-change/hb-176-passed-senate-enacts-319-307.yml) and
+    [5709.94](../code-change/hb-176-passed-senate-enacts-5709-94.yml) enacted;
+    [323.155](../code-change/hb-176-passed-senate-amends-323-155.yml),
+    [4503.06](../code-change/hb-176-passed-senate-amends-4503-06.yml) and
+    [5705.29](../code-change/hb-176-passed-senate-amends-5705-29.yml) amended.
+  - Sales tax and the property tax reduction fund:
+    [5739.21](../code-change/hb-176-passed-senate-amends-5739-21.yml),
+    [5739.031](../code-change/hb-176-passed-senate-amends-5739-031.yml),
+    [5739.12](../code-change/hb-176-passed-senate-amends-5739-12.yml) and
+    [127.14](../code-change/hb-176-passed-senate-amends-127-14.yml) amended.
+  - Electricity and infrastructure cost: [9.93](../code-change/hb-176-passed-senate-enacts-9-93.yml),
+    [4941.01](../code-change/hb-176-passed-senate-enacts-4941-01.yml),
+    [.02](../code-change/hb-176-passed-senate-enacts-4941-02.yml),
+    [.03](../code-change/hb-176-passed-senate-enacts-4941-03.yml),
+    [.04](../code-change/hb-176-passed-senate-enacts-4941-04.yml),
+    [.05](../code-change/hb-176-passed-senate-enacts-4941-05.yml) and
+    [.06](../code-change/hb-176-passed-senate-enacts-4941-06.yml) enacted.
+  - Water and wastewater: [1521.301](../code-change/hb-176-passed-senate-enacts-1521-301.yml),
+    [1521.302](../code-change/hb-176-passed-senate-enacts-1521-302.yml),
+    [1521.303](../code-change/hb-176-passed-senate-enacts-1521-303.yml) and
+    [6111.70](../code-change/hb-176-passed-senate-enacts-6111-70.yml) enacted;
+    [3745.015](../code-change/hb-176-passed-senate-amends-3745-015.yml) amended.
+
+  Two uncodified sections are not code changes and have no node: Section 2 repeals the existing
+  text of the amended sections, and Section 3 applies the 122.17, 122.175 and 5739.21 amendments
+  prospectively [verified]. Earlier versions — As Introduced, As Reported by the House committee,
+  As Passed by the House, As Reported by the Senate committee — are not nodes here.
+properties:
+  version_label: As Passed by the Senate
+  version_date: 2026-12-17
+links:
+  - target: ../bill/hb-176-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

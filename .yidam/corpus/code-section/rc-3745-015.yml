@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 3745.015 — Environmental protection fund"
+description: |
+  The fund that receives specified waste fees and pays Ohio EPA's costs ([verified] — [RC
+  3745.015](../../catalog/orc-3745-015.md)).
+properties:
+  section_number: "3745.015"
+  chapter: "3745"
+  heading: "Environmental protection fund"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

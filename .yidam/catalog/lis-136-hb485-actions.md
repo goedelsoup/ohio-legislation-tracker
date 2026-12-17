@@ -13,6 +13,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-12-03
     from: 0
+  - sha256: fd2b0b1b9ec4eaee23ee1133a0a26193df1d1aae1920a06beeda0c49d28db04f
+    bytes: 9665
+    media_type: application/json
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 The LIS API actions list for H.B. 485 (136th GA), read 2026-12-03. This entry records the

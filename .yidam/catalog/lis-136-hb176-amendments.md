@@ -26,9 +26,9 @@ passage, and the [Senate-passed text](lis-136-hb176-04-ps.md) differs from the
 
 ## What it does not establish
 
-The amendment's own text was not fetched, so that `am4373-1` is the whole of the difference
-between the two versions is an inference from there being one listed amendment and one
-amending action. Whether other floor amendments were offered and tabled is not shown.
+The amendment's own text is read in [its own entry](lis-136-hb176-am4373-1.md), which shows it
+to be the whole of the difference between the two versions. Whether other floor amendments were
+offered and tabled is not shown.
 
 ## Currency
 

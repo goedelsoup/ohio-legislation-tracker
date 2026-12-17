@@ -17,12 +17,12 @@ artifacts:
 
 ## What it establishes
 
-Draft. Not yet read.
+Read 2026-12-17 from the stored artifact. Twelve townships, each with a township house address and trustees' meeting time: Amanda, American, Auglaize, Bath, Jackson, Marion, Monroe, Perry, Richland, Shawnee, Spencer, Sugar Creek.
 
 ## What it does not establish
 
-Draft.
+No finances, levies or officers. It is the county commissioners' list, not a legal record of the townships' boundaries.
 
 ## Currency
 
-Draft.
+Page footer copyright 2026. Undated otherwise.

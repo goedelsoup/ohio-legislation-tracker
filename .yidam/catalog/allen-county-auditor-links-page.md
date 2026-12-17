@@ -17,12 +17,12 @@ artifacts:
 
 ## What it establishes
 
-Draft. Not yet read.
+Read 2026-12-17 from the stored artifact. Under "Taxing Entities": Allen County Board of Developmental Disabilities, Allen County Children Services, Johnny Appleseed Metropolitan Parks, Tri-County Mental Health Board, Senior Citizens. Under "Libraries": Bluffton Public Library, Delphos Public Library, Lima Public Library.
 
 ## What it does not establish
 
-Draft.
+Which library levies which rate, or how any library is organized.
 
 ## Currency
 
-Draft.
+Page last modified June 2024 per the site; read 2026-12-17.

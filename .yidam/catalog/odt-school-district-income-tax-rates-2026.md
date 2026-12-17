@@ -17,12 +17,12 @@ artifacts:
 
 ## What it establishes
 
-Draft. Not yet read.
+Read 2026-12-17 from the stored artifact, "Updated School Districts, Effective January 1, 2026" (Rev. 3/26). Districts with an income tax whose counties include Allen, primary county first: Bluffton EVSD (0203; Allen, Hancock) 0.50%; Delphos CSD (0204; Allen, Van Wert) 0.50%; Spencerville LSD (0209; Allen, Auglaize, Van Wert) 1%; Columbus Grove LSD (6901; Putnam, Allen) 1%; Pandora-Gilboa LSD (6909; Putnam, Allen) 1.75%; Waynesfield-Goshen LSD (0606; Auglaize, Allen, Logan) 1%. Bluffton, Delphos and Pandora-Gilboa appear in the table of 21 districts whose taxes were renewed. None of the six carries the mark for an earned-income-only base.
 
 ## What it does not establish
 
-Draft.
+A district absent from the list has no school district income tax in 2026: for Allen County that is Allen East, Bath, Elida, Lima, Perry and Shawnee, an absence read from the list and not a statement in it. It gives no collections.
 
 ## Currency
 
-Draft.
+Effective January 1, 2026, revised March 2026. Reissued each year.

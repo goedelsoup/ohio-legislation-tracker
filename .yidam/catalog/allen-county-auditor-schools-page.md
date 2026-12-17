@@ -17,12 +17,12 @@ artifacts:
 
 ## What it establishes
 
-Draft. Not yet read.
+Read 2026-12-17 from the stored artifact. Thirteen links under "Allen County Schools": Allen County Educational Service Center, Allen East, Apollo Career Center, Bath Schools, Bluffton Schools, Columbus Grove Schools, Delphos City Schools, Elida Schools, Lima City Schools, Pandora Gilboa Schools, Perry Schools, Shawnee Schools, Spencerville Schools.
 
 ## What it does not establish
 
-Draft.
+District types, boundaries or finances. Waynesfield-Goshen, which has a tax set on the [rate table](allen-county-auditor-tax-rates-2025.md), is not on this list.
 
 ## Currency
 
-Draft.
+Undated; read 2026-12-17.

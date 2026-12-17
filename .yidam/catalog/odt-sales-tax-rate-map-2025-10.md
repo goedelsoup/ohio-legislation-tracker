@@ -17,12 +17,12 @@ artifacts:
 
 ## What it establishes
 
-Draft. Not yet read.
+Read 2026-12-17 from the stored artifact. Allen County: permissive county rate 1.00%, transit rate 0.10%, total state and local rate 6.85%, in effect October 2025.
 
 ## What it does not establish
 
-Draft.
+Which transit authority levies the 0.10%, or what either tax yields.
 
 ## Currency
 
-Draft.
+In effect October 2025. Reissued when a rate changes.

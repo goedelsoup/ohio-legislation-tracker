@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 1357.10 — Extensions"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). Part of the universal
+  regulatory sandbox chapter.
+properties:
+  section_number: "1357.10"
+  chapter: "1357"
+  heading: "Extensions"
+links:
+  - target: ../issue-area/regulatory-policy.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

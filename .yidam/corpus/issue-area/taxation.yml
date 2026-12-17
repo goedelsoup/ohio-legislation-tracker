@@ -33,5 +33,27 @@ links:
     relationship: includes
   - target: ../code-section/rc-5739-02.yml
     relationship: includes
+  - target: ../code-section/rc-301-32.yml
+    relationship: includes
+  - target: ../code-section/rc-319-306.yml
+    relationship: includes
+  - target: ../code-section/rc-319-307.yml
+    relationship: includes
+  - target: ../code-section/rc-5709-94.yml
+    relationship: includes
+  - target: ../code-section/rc-122-175.yml
+    relationship: includes
+  - target: ../code-section/rc-127-14.yml
+    relationship: includes
+  - target: ../code-section/rc-323-155.yml
+    relationship: includes
+  - target: ../code-section/rc-4503-06.yml
+    relationship: includes
+  - target: ../code-section/rc-5739-031.yml
+    relationship: includes
+  - target: ../code-section/rc-5739-12.yml
+    relationship: includes
+  - target: ../code-section/rc-5739-21.yml
+    relationship: includes
   - target: ../issue-area.ont.yml
     relationship: instance-of

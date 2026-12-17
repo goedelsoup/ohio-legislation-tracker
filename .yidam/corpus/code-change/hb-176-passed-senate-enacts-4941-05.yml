@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 4941.05"
+description: |
+  Sections 4941.02 and 4941.04 "do not apply to data center operators, or the owner or developer,
+  that have energized with an electric distribution utility prior to the effective date", unless
+  the operator "makes a material capacity increase, as determined by the public utilities
+  commission" ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). 4941.03 is not
+  in the exemption [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-4941-05.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

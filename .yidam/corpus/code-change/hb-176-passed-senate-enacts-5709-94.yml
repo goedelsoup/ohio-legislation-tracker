@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 5709.94"
+description: |
+  Property within a data center under twenty-five megawatts of aggregate monthly maximum demand
+  "may not be exempted" under the tax increment financing, community reinvestment area, enterprise
+  zone and similar sections; above that, "Not more than fifty per cent of the increased value" may
+  be ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It uses 122.17's
+  definition of data center, not 4941.01's, and leaves the 5727.76 exemption outside both rules
+  [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5709-94.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,14 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate amends RC 323.155"
+description: |
+  Adds 319.306 and 319.307 to the reductions a tax bill reflects ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md); [RC 323.155](../../catalog/orc-323-155.md)).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-323-155.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

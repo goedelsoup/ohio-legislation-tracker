@@ -1,0 +1,23 @@
+class: issue-area
+label: "Energy and utilities"
+description: |
+  Electric, water and other utility service: who must be served, from what supply, and who pays
+  for the infrastructure. Opened for [HB 176](../bill/hb-176-136th.yml), whose Senate version sets
+  supply and cost rules for data centers.
+links:
+  - target: ../code-section/rc-9-93.yml
+    relationship: includes
+  - target: ../code-section/rc-4941-01.yml
+    relationship: includes
+  - target: ../code-section/rc-4941-02.yml
+    relationship: includes
+  - target: ../code-section/rc-4941-03.yml
+    relationship: includes
+  - target: ../code-section/rc-4941-04.yml
+    relationship: includes
+  - target: ../code-section/rc-4941-05.yml
+    relationship: includes
+  - target: ../code-section/rc-4941-06.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

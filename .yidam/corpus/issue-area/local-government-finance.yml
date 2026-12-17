@@ -36,5 +36,9 @@ links:
     relationship: includes
   - target: ../code-section/rc-3735-67.yml
     relationship: includes
+  - target: ../code-section/rc-301-31.yml
+    relationship: includes
+  - target: ../code-section/rc-5705-29.yml
+    relationship: includes
   - target: ../issue-area.ont.yml
     relationship: instance-of

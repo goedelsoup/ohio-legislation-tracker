@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5739.21 — Crediting of funds"
+description: |
+  State sales tax is credited to the general revenue fund, with listed exceptions; no fund is
+  dedicated to property tax relief ([verified] — [RC 5739.21](../../catalog/orc-5739-21.md)).
+properties:
+  section_number: "5739.21"
+  chapter: "5739"
+  heading: "Crediting of funds"
+  current_as_of: 2020-03-27
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate amends RC 5705.29"
+description: |
+  Adds division (G): the tax budget shows property tax revenue received and expected "from real
+  property that is the site of, or constitutes, a data center", in aggregate and for each levy
+  ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md); [RC
+  5705.29](../../catalog/orc-5705-29.md)).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5705-29.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

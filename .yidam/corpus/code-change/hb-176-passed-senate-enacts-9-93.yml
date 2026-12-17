@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 9.93"
+description: |
+  "Notwithstanding any provision of the Revised Code to the contrary", all infrastructure costs to
+  construct and operate a data center, water, wastewater, streets and highways among them, "shall
+  be allocated and recovered solely from data center operators" ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md)). Two exceptions: "Any contract entered into prior
+  to the effective date of this section", and costs under 4941.03 [verified]. "Data center" is
+  4941.01's; "operator" is not defined, and the section names no one to make the allocation or
+  enforce it [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-9-93.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 6111.70 — Data center wastewater monitoring"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It would require data
+  centers to monitor wastewater and Ohio EPA to test it.
+properties:
+  section_number: "6111.70"
+  chapter: "6111"
+  heading: "Data center wastewater monitoring"
+links:
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

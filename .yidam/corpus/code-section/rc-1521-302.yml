@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 1521.302 — Data center quarterly water reports"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It would require
+  quarterly water-use reports to the Chief of the Division of Water Resources.
+properties:
+  section_number: "1521.302"
+  chapter: "1521"
+  heading: "Data center quarterly water reports"
+links:
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

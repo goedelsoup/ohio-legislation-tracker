@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 122.55 — Development resources on data center exemptions"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It would have the
+  Department of Development publish guidance for subdivisions on data center tax exemptions.
+properties:
+  section_number: "122.55"
+  chapter: "122"
+  heading: "Development resources on data center exemptions"
+links:
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

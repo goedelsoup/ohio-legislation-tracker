@@ -7,6 +7,12 @@ ttl_days: 3650
 location:
   - kind: url
     value: https://www.yahoo.com/news/politics/articles/ohio-statehouse-considers-k-12-214008349.html
+artifacts:
+  - sha256: 252d534f2b3e53208f224f8f05d2040cbb698a55c8ab1f90eff4236fed49fb80
+    bytes: 780170
+    media_type: text/html
+    retrieved: 2026-12-17
+    from: 0
 ---
 
 A Columbus television news account of the last sitting, read on its Yahoo News

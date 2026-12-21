@@ -19,9 +19,11 @@ description: |
   The tally was 56–40, "largely along party lines", in an entry timestamped 7:12 p.m.
   ([verified] — one source, the
   [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md), which also says
-  the House folded in parts of SB 311). LIS has posted no House floor action, even in its bulk
-  read later on December 17, though it does post the Senate's concurrence ([verified] —
-  [measure records](../../catalog/lis-136-measure-records.md)).
+  the House folded in parts of SB 311). LIS's roll call now confirms it: passed 56–40 under
+  House session day `day186_h_20261216`, with Brennan among the nays ([verified] —
+  [actions](../../catalog/lis-136-sb113-actions.md), read 2026-12-21). It had posted no House
+  floor action by its bulk read late on December 17
+  ([measure records](../../catalog/lis-136-measure-records.md)).
 properties:
   action_type: passed
   action_date: 2026-12-16

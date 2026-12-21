@@ -11,11 +11,19 @@ description: |
   The date is [inference]. The committee's
   [December 15 meeting](../../catalog/lis-136-sb113-meeting-h-education-2026-12-15.md) was
   noticed for a possible vote and substitute on SB 113 alone, and the House passed the bill
-  the next day. LIS's [actions list](../../catalog/lis-136-sb113-actions.md) does not yet
-  carry the report, and the committee's tally is [open].
+  the next day.
+
+  **The tally is 9–3** ([verified] — [actions](../../catalog/lis-136-sb113-actions.md), read
+  2026-12-21). The yeas are Reps. Arthur, Odioso, Bird, Click, Dean, Gayle Manning, Newman,
+  Ritter and Jim Thomas. The nays are Reps. [Sean Brennan](../legislator/sean-brennan.yml),
+  Piccolantonio and Robinson. LIS files the report under the House's December 16 session day,
+  the day it reached the floor, so it does not date the committee's vote; December 15 stays
+  [inference].
 properties:
   action_type: reported
   action_date: 2026-12-15
+  yeas: 9
+  nays: 3
 links:
   - target: ../bill/sb-113-136th.yml
     relationship: acts-on

@@ -141,9 +141,12 @@ description: |
   `governor_signed_date: 2026-12-15`, [record](../../catalog/lis-136-hb249-api-record.md),
   read 2026-12-17; the [Statehouse News Bureau](../../catalog/statenews-2026-12-15-hb249-hb485-signed.md)
   reported it that evening). His statement says the version he signed no longer targets
-  transgender persons, because that language "was removed" (same). So no override arose. No
-  effective date is posted. The ninety days of Article II, Section 1c run from filing with
-  the Secretary of State, which no source here dates [inference].
+  transgender persons, because that language "was removed" (same). So no override arose. It
+  takes effect March 16, 2027 ([verified] — LIS gives the enrolled version `effective_date:
+  2027-03-16`, [record](../../catalog/lis-136-hb249-api-record.md), read 2026-12-21). That is
+  the ninety-first day after the signing, which fits Article II, Section 1c's ninety days
+  running from filing with the Secretary of State on December 15 [inference — no source here
+  dates the filing]. See [the signing](../legislative-action/hb-249-signed-2026-12-15.yml).
 properties:
   number: HB 249
   lis_path: /api/v2/general_assembly_136/legislation/hb249/

@@ -14,8 +14,11 @@ description: |
   language that had the effect of targeting transgender persons. Equality Ohio had urged a
   veto ([verified] — Statehouse News Bureau).
 
-  No effective date is posted ([verified] — LIS record). Article II, Section 1c's ninety days
-  run from filing with the Secretary of State, which no source here dates [inference].
+  **Effective March 16, 2027.** LIS now gives the enrolled version `effective_date:
+  2027-03-16` ([verified] — [LIS record](../../catalog/lis-136-hb249-api-record.md), read
+  2026-12-21). That is the ninety-first day after December 15, which fits Article II,
+  Section 1c's ninety days running from filing with the Secretary of State that same day
+  [inference — no source here dates the filing].
 properties:
   action_type: signed
   action_date: 2026-12-15

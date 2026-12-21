@@ -28,8 +28,9 @@ description: |
   for the Senate override counts 23 yeas, not 22 [open — see the override node]. The final
   sessions of the 136th ended in the early hours of December 17 (Dispatch), so the bill dies
   with the General Assembly [inference]. LIS records the veto's receipt and, by its bulk read
-  later on December 17, the Senate override, but no House vote ([verified] —
-  [measure records](../../catalog/lis-136-measure-records.md)).
+  later on December 17, the Senate override; by December 21 it posts the House vote too,
+  59–36, with four Republicans among the nays ([verified] —
+  [actions](../../catalog/lis-136-sb278-actions.md); see the House override node).
 properties:
   number: SB 278
   lis_path: /api/v2/general_assembly_136/legislation/sb278/

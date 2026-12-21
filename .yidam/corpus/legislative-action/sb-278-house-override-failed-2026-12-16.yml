@@ -10,14 +10,24 @@ description: |
 
   The House had passed the bill 61–33 on November 18 ([verified] —
   [actions](../../catalog/lis-136-sb278-actions.md)). The governor-acts phase had warned
-  that the override could afford to lose only one of those votes. It lost two
-  [inference — 59 against 61; the roll call is not read]. The final sessions of the 136th
+  that the override could afford to lose only one of those votes. It lost two, net, and
+  not by anyone changing sides ([verified] — LIS's roll call,
+  [actions](../../catalog/lis-136-sb278-actions.md), read 2026-12-21). No member who voted on
+  both occasions switched. Three November yeas, Reps. Callender, Hutson and Rogers, did not
+  vote; Rep. Ty Mathews, who had not voted in November, voted yea. Four members who had not
+  voted in November voted nay: Republicans Abrams, Ghanbari and Oelslager, and the Democrat
+  Jarrells. LIS lists the vote twice, as "Objection of the Governor sustained", under two
+  journal entries with identical roll calls; it is one vote [inference]. The final sessions of the 136th
   ended in the early hours of December 17 (Dispatch), so the bill dies with the General
   Assembly [inference]. The [Journal-News](../../catalog/journalnews-2026-12-17-overnight-session.md)
   puts the vote at about 11:20 p.m. and names two Republicans, Rep. Andrea White among them,
-  voting no with every Democrat ([verified]). LIS's bulk read later on December 17 posts the
-  Senate's override and still no House vote ([verified] —
-  [measure records](../../catalog/lis-136-measure-records.md)).
+  voting no with every Democrat ([verified] that it so reports). The roll call has four
+  Republican nays: [Andrea White](../legislator/andrea-white.yml), who had voted nay in
+  November too, [Cindy Abrams](../legislator/cindy-abrams.yml),
+  [Haraz Ghanbari](../legislator/haraz-ghanbari.yml) and
+  [Scott Oelslager](../legislator/scott-oelslager.yml) ([verified] — LIS actions; party from
+  the legislator nodes). LIS's bulk read late on December 17 had posted no House vote
+  ([measure records](../../catalog/lis-136-measure-records.md)).
 properties:
   action_type: override
   action_date: 2026-12-16

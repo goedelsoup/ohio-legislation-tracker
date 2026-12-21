@@ -23,6 +23,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-12-03
     from: 0
+  - sha256: 1545fbb686137fab6b1d31c394a127185dcc44d52d9ba3533a422da0145ffc12
+    bytes: 8575
+    media_type: application/json
+    retrieved: 2026-12-21
+    from: 0
 ---
 
 The LIS API actions list for S.B. 113 (136th GA), read 2026-11-19.

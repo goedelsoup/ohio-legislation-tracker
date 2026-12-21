@@ -1,6 +1,6 @@
 ---
 name: "LIS API legislation record, S.B. 113 of the 136th GA"
-description: "The LIS JSON record for SB 113, read 2026-11-04, 2026-12-14 and 2026-12-17: by the last read four versions, the fourth As Reported by the House Education Committee, whose long title now runs to some fifty sections and names The Pledge of Allegiance Act; no concurrence, signing or effective date."
+description: "The LIS JSON record for SB 113, read 2026-11-04, 2026-12-14, 2026-12-17 and 2026-12-21: by the last read five versions, the fifth As Passed by the House, carrying a concurrence date of 2026-12-16; no enrolled version, presentment, signing or effective date."
 type: dataset
 retrieved: 2026-12-17
 ttl_days: 3650
@@ -49,3 +49,10 @@ service center earmark. No version carries a concurrence date, a governor's sign
 or an effective date. No As Passed by the House version is posted, though the press
 reports House passage and Senate concurrence on December 16
 ([Statehouse News Bureau](statenews-2026-12-17-sb113-passes.md)). LIS lags the floor.
+
+## The 2026-12-21 read
+
+The record has five versions. The new one is 04, As Passed by the House, `revno` 1525963,
+with the same long title as the House committee's version and `concurrence_date:
+2026-12-16`. No As Enrolled version is posted, and no version carries a to-governor date,
+a governor's signing date or an effective date. LIS has not recorded presentment.

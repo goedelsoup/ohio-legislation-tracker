@@ -1,6 +1,6 @@
 ---
 name: "LIS API actions, S.B. 113 (136th GA)"
-description: "The LIS actions list for SB 113: from introduction on 2025-02-25 to Senate passage as amended, 21–10, on 2026-11-18, with the roll call for each vote; then House introduction on 2026-11-24 and referral to House Education on 2026-12-02 (read 2026-12-03)."
+description: "The LIS actions list for SB 113: from introduction on 2025-02-25 to Senate passage as amended, 21–10, on 2026-11-18, with the roll call for each vote; then House introduction on 2026-11-24 and referral to House Education on 2026-12-02 (read 2026-12-03); by the 2026-12-21 read, the House committee's 9–3 report and 56–40 passage and the Senate's 22–10 concurrence, all on the legislative day of 2026-12-16."
 type: dataset
 retrieved: 2026-11-19
 ttl_days: 30
@@ -66,3 +66,31 @@ are the roll calls the `legislative-action` nodes cite. The floor action carries
 ## Currency
 
 A 30-day TTL applies while the 136th sits. A House Education hearing is the next event.
+
+## The 2026-12-21 read
+
+Three actions are new, each with its roll call, and all three are filed under the legislative
+day of December 16 (House `day186_h_20261216`, Senate `day199_s_20261216`):
+
+| Stamped | Chamber | Action | Committee | Result |
+|---|---|---|---|---|
+| 2026-12-16 21:05 | House | Reported – Substitute | Education | 9–3 |
+| 2026-12-17 00:08 | House | Passed | | 56–40 |
+| 2026-12-17 23:26 | Senate | Concurred in House amendments | | 22–10 |
+
+- **The committee vote:** yeas Arthur, Odioso, Bird, Click, Dean, Manning (Gayle), Newman,
+  Ritter and Thomas (Jim); nays Brennan, Piccolantonio and Robinson.
+- **The House floor vote:** 56 yeas, 40 nays. Brennan is among the nays.
+- **The concurrence:** 22 yeas, 10 nays. The nays are the eight Democrats who voted no on
+  November 18, Hicks-Hudson, and the Republican Blessing. Patton, a nay on
+  November 18, voted yea.
+
+The stamps are when LIS wrote each entry, not when the vote was taken: the concurrence's
+stamp falls a day after the Statehouse News Bureau reported it.
+
+## What it still does not establish
+
+- **When House Education voted.** LIS files the report under the House's December 16 session
+  day, the day the report reached the floor. Whether the committee voted at its December 15
+  meeting or on December 16 is not in this list.
+- **Presentment or the governor's action.** Neither is listed.

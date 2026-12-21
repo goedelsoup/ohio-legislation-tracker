@@ -1,6 +1,6 @@
 ---
 name: "LIS actions list, S.B. 278 (136th GA)"
-description: "The LIS actions list for SB 278 (136th GA), read 2026-12-11 and 2026-12-17: the House passed it 61-33 on 2026-11-18 and the Senate concurred the same night, 23-8; by the later read the Senate records receipt of the veto, dated 2026-12-11; no override vote is listed."
+description: "The LIS actions list for SB 278 (136th GA), read 2026-12-11, 2026-12-17 and 2026-12-21: the House passed it 61-33 on 2026-11-18 and the Senate concurred the same night, 23-8; the Senate records receipt of the veto, dated 2026-12-11; by the last read the Senate's 23-9 override and the House's failed 59-36 vote, both on the legislative day of 2026-12-16."
 type: dataset
 retrieved: 2026-12-17
 ttl_days: 30
@@ -54,3 +54,25 @@ vote is listed. The press reports the Senate overrode 22-9 on December 16 and th
 failed, 59-36, later that night ([WSYX](wsyx-2026-12-16-sb278-senate-override.md),
 [Statehouse News Bureau](statenews-2026-12-17-sb278-override-fails.md)). LIS had posted
 neither by this read.
+
+## The 2026-12-21 read
+
+Three actions are new, each with its roll call:
+
+- **Passed notwithstanding objections of the Governor,** Senate, session day
+  `day199_s_20261216`, stamped 2026-12-17 00:32: 23 yeas, 9 nays. Every nay is one of the
+  Senate's Democrats [inference — party from the legislator nodes].
+- **Objection of the Governor sustained,** House, session day `day186_h_20261216`: 59 yeas,
+  36 nays. It is listed twice, under two journal entries (`govern_855_24989`, stamped
+  2026-12-17 23:40, and `govern_859_24696`, stamped 18:21), with the same yea and nay lists.
+  It is one vote recorded twice [inference], since the House sat once that night and the
+  tallies match the press.
+
+Against the House's November 18 passage, 61–33, the override roll call shows:
+
+- **No member switched from yea to nay, or from nay to yea.**
+- **Three who voted yea on November 18 did not vote:** Callender, Hutson and Rogers.
+- **Five who did not vote on November 18 did:** Mathews (Ty) yea; Abrams, Ghanbari,
+  Oelslager and Jarrells nay.
+- **Four Republicans voted nay:** Abrams, Ghanbari, Oelslager and White (Andrea) [verified
+  — party from the legislator nodes]. White had voted nay on November 18 as well.

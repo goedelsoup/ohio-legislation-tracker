@@ -23,6 +23,11 @@ artifacts:
     media_type: application/json
     retrieved: 2026-12-17
     from: 0
+  - sha256: e0de91f45941fbd06128573aca0b8a806302b27ae6770e2f5c12cc2ad0c516d7
+    bytes: 19774
+    media_type: application/json
+    retrieved: 2026-12-21
+    from: 0
 ---
 
 The LIS API record for S.B. 113 (136th GA), read 2026-11-04. It has one version, As Introduced. The sponsor is Andrew O. Brenner (SD19); the cosponsors include Jerry C. Cirino, Sandra O'Brien, Tim Schaffer and Shane Wilkin. The long title amends 3314.03, 3326.11 and 3328.24 and enacts 3313.475 "to prohibit diversity, equity, and inclusion in public schools". The local_impact_statement is "No - Minimal cost".

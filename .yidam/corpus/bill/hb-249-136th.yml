@@ -156,6 +156,7 @@ properties:
   introduced: 2025-04-29
   stage: enacted
   stage_as_of: 2026-12-17
+  next_date: 2027-03-16
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

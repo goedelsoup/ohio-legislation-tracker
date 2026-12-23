@@ -2,7 +2,12 @@ class: organization
 label: "Apollo Joint Vocational School District (Apollo Career Center)"
 description: |
   The career-technical district the county auditor lists as Apollo Career Center [verified]
-  ([auditor's schools list](../../catalog/allen-county-auditor-schools-page.md)).
+  ([auditor's schools list](../../catalog/allen-county-auditor-schools-page.md)). The two names
+  are one entity: the state gives IRN 050773 both to Apollo JVSD ([state district
+  list](../../catalog/dew-career-technical-planning-districts.md)) and to Apollo Career Center,
+  3325 Shawnee Road, Lima ([state
+  directory](../../catalog/ohio-ct2-career-technical-locations-2017.md)) [verified]. No other
+  career-technical planning district in Ohio is named Apollo [verified].
 
   - Property tax: the [rate table](../../catalog/allen-county-auditor-tax-rates-2025.md) carries a
     JVS rate of 2.947 mills in most Allen County tax sets, tax year 2025 [verified]. That this

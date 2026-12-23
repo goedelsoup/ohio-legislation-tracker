@@ -32,7 +32,7 @@
           "type": "string"
         },
         "next_date": {
-          "description": "The next date on which the bill's standing is due to change (a signing deadline, an\neffective date), as its prose sources it. `yidam due` reads it; once it passes, move it\nor remove it. See decision deadline-clock-2026-12.\n",
+          "description": "The next date on which the bill's standing is due to change (a signing deadline, an\neffective date, or the date some of its provisions take effect), as its prose or its LIS\nrecord gives it. `yidam due` reads it; once it passes, move it or remove it. See decisions\ndeadline-clock-2026-12 and extracted-next-date-2026-12.\n",
           "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
           "type": "string"
         },

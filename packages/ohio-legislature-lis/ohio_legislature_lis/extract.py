@@ -11,9 +11,12 @@ extraction-authorship-2026-11's:
   commit, and authored otherwise. A node with uncommitted changes counts as
   authored. The extractor creates missing nodes, rewrites generated ones, and
   never writes an authored one; where an authored bill's stage or short title
-  or `lis_path` disagrees with the source, it reports the disagreement.
+  or `lis_path` disagrees with the source, it reports the disagreement. So too
+  where the source gives a `next_date` the node does not carry.
 - Stage comes from `stage.py`'s fixed rule over the actions list. An action the
   rule does not know stops that bill, and the bill is reported, not written.
+- `next_date` is the earliest effective date still ahead, from the version
+  records' `effective_date` and its notes. A bill with none carries none.
 - Sponsors are matched by LIS `member_lpid` through `crosswalk.tsv`, never by
   name. A sponsor with no entry gets a generated legislator node, filed under
   its full name without middle initials; if that file is authored, or two identifiers want the same
@@ -127,8 +130,10 @@ def bill_yaml(ga, num, info, sponsor_files, source):
             "  short_title: %s" % yq(info["short_title"]),
             "  introduced: %s" % info["introduced"],
             "  stage: %s" % info["stage"],
-            "  stage_as_of: %s" % info["as_of"],
-            "links:",
+            "  stage_as_of: %s" % info["as_of"]]
+    if info["next_date"]:
+        out += ["  next_date: %s" % info["next_date"]]
+    out += ["links:",
             "  - target: ../general-assembly/%s" % ga_file,
             "    relationship: introduced-in"]
     seen = set()
@@ -248,6 +253,7 @@ def main(argv=None):
         bills[num] = {"prefix": prefix, "n": n, "short_title": latest_version(titled)["short_title"],
                       "lis_path": v["versions"],
                       "introduced": res.introduced, "stage": res.stage, "as_of": a.as_of,
+                      "next_date": stage_rule.next_date(d["record"], res.stage, a.as_of),
                       "primary": members(v, "sponsors"), "co": members(v, "cosponsors"), "files": files}
 
     # A generated member's file must not be an authored node the crosswalk does not name.
@@ -294,6 +300,10 @@ def main(argv=None):
             path = path.group(1) if path else None
             if path != info["lis_path"]:
                 disagree.append((f, "lis_path", path, info["lis_path"]))
+            nxt = re.search(r"^  next_date: *(\S+)", t, re.M)
+            nxt = nxt.group(1) if nxt else None
+            if info["next_date"] and nxt != info["next_date"]:
+                disagree.append((f, "next_date", nxt, info["next_date"]))
             continue
         put(rel, bill_yaml(a.ga, num, info, info["files"], a.source), "bill")
 

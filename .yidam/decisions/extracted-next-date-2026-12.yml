@@ -1,0 +1,34 @@
+id: extracted-next-date-2026-12
+summary: The LIS extractor writes `next_date` on generated bills, from the effective date and the dates in its notes
+amends: extraction-authorship-2026-11
+context: |
+  deadline-clock-2026-12 put `next_date` on two authored bills and left the generated ones for
+  a separate change, because a hand edit would stop the extractor refreshing them.
+
+  LIS states effective dates in two fields of a version record. `effective_date` holds one
+  date, and `effective_date_notes` says in prose what it leaves out. HB 58 shows why both
+  matter: its date is March 12, 2028, and its note is "Certain provisions effective March 12,
+  2027". In the 2026-12-17 bundle, 19 measures carry a note.
+
+  The elector asked for the change on 2026-12-23 ("Extend the extractor").
+decision: |
+  A generated bill carries `next_date` when it is law and LIS names a date still ahead: the
+  earliest date after the as-of date in `effective_date` or `effective_date_notes`. Otherwise it
+  carries none.
+
+  A bill already `effective` keeps a `next_date` while some of its provisions are still to come.
+
+  For an authored bill, the extractor reports a date the node does not carry, and writes nothing.
+rationale: |
+  **The earliest date, not LIS's one date.** The clock exists to bring a bill back when its
+  standing changes. Waiting for the last provision would miss the first by a year on HB 58.
+
+  **No signing deadlines.** LIS gives `to_governor_date`, but the ten days, Sundays excepted, are
+  a count this corpus makes and tags [inference]. A generated node asserts only what its source
+  states, so a deadline stays an authored bill's to carry.
+
+  **Dates are read only when the note writes one in full.** "Effective immediately" and "special
+  effective dates" name no day, and are left alone.
+
+  **A passed date clears itself on the next extraction.** Until then the clock reports it, which
+  is a true report that the bundle is old.

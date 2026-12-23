@@ -20,7 +20,7 @@ rule and the crosswalk move with it: they are data and rules, not Python.
 | File | What it does |
 |---|---|
 | `ohio_legislature_lis/fetch.py` | Fetches each listed bill and joint resolution's version records and actions into one bundle. It reads the measure numbers from the cataloged legislation list. Requests are paced, and an interrupted run resumes. |
-| `ohio_legislature_lis/stage.py` | The fixed stage rule: classifies every action by code family and text, and walks the actions in order. An unrecognized action stops the bill. |
+| `ohio_legislature_lis/stage.py` | The fixed stage rule: classifies every action by code family and text, and walks the actions in order. An unrecognized action stops the bill. It also finds `next_date`, the earliest effective date still ahead, from `effective_date` and the dates its notes write out ([extracted-next-date-2026-12](../../.yidam/decisions/extracted-next-date-2026-12.yml)). |
 | `ohio_legislature_lis/extract.py` | Writes nodes from a bundle. It prints a report, and writes only with `--write`. |
 | `crosswalk.tsv` | LIS `member_lpid` → authored legislator node. Every line is checked by hand. |
 | `fixtures/` | A small bundle sliced from a real one, for running offline. |
@@ -56,7 +56,8 @@ nodes the next run cannot refresh.
 - **Authored disagreements.** An authored bill whose stage or short title differs from the
   source. Revise the node by hand (`revise:`). The extractor never will. A node carrying an
   act's popular name agrees with an LIS title of "Enact [the] <name>", since the bill class
-  allows either; any other difference is reported.
+  allows either; any other difference is reported. A `next_date` LIS gives and the node
+  lacks is reported too.
 - **A STOP on a legislator.** An lpid with no crosswalk line wants a file that is authored,
   or two lpids want one file. Decide who is who, and add the line.
 

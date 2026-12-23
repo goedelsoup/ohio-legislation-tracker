@@ -31,6 +31,7 @@ never vote (SB 278, December 2026). An objection sustained changes nothing — f
 a whole-bill veto the bill stays `vetoed`, and for an item veto the bill was
 signed.
 """
+import datetime
 import re
 from collections import namedtuple
 
@@ -151,6 +152,39 @@ def compute(actions, record, origin, as_of):
         if effective and min(effective) <= as_of:
             stage = "effective"
     return Result(stage, introduced, None)
+
+
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august",
+          "september", "october", "november", "december"]
+NOTE_DATE = re.compile(r"\b(%s) (\d{1,2}), (\d{4})\b|\b(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})\b" % "|".join(MONTHS), re.I)
+
+
+def note_dates(text):
+    """Every full date an `effective_date_notes` states, as YYYY-MM-DD."""
+    out = []
+    for month, d, y, m2, d2, y2 in NOTE_DATE.findall(text or ""):
+        m = MONTHS.index(month.lower()) + 1 if month else int(m2)
+        year = int(y or y2)
+        out.append(datetime.date(year + 2000 if year < 100 else year, m, int(d or d2)).isoformat())
+    return out
+
+
+def next_date(record, stage, as_of):
+    """The earliest date after `as_of` on which LIS says any of an enacted measure takes effect.
+
+    `effective_date` alone is not enough: it can be the last of several. HB 58 carries
+    2028-03-12 with the note "Certain provisions effective March 12, 2027", so the notes'
+    dates count too. A measure already `effective` may still have provisions to come.
+    None when the measure is not law or LIS names no later date.
+    """
+    if stage not in ("enacted", "effective", "veto-overridden"):
+        return None
+    dates = []
+    for r in record:
+        if r.get("effective_date"):
+            dates.append(r["effective_date"][:10])
+        dates += note_dates(r.get("effective_date_notes"))
+    return min((d for d in dates if d > as_of), default=None)
 
 
 def compatible(authored, computed):

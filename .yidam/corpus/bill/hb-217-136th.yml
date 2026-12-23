@@ -14,7 +14,7 @@ properties:
   originating_chamber: house
   short_title: Enact the Finding and Identifying with NamUs Data (FIND) Act
   introduced: 2025-04-01
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

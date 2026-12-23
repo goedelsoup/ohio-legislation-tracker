@@ -14,7 +14,7 @@ properties:
   originating_chamber: house
   short_title: Adopt the Zebra Swallowtail as the state butterfly
   introduced: 2026-05-12
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

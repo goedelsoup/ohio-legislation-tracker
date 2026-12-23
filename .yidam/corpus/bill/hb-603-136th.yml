@@ -14,7 +14,7 @@ properties:
   originating_chamber: house
   short_title: Prohibit certain clauses from conservancy district contracts
   introduced: 2025-11-18
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

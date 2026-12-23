@@ -14,7 +14,7 @@ properties:
   originating_chamber: senate
   short_title: "Allow tax increment financing for police, firefighting facilities"
   introduced: 2025-10-28
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

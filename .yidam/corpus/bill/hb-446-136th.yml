@@ -14,7 +14,7 @@ properties:
   originating_chamber: house
   short_title: Modify trust and probate laws
   introduced: 2025-09-12
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

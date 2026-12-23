@@ -14,7 +14,7 @@ properties:
   originating_chamber: senate
   short_title: Codify the common law action for piercing the corporate veil
   introduced: 2025-03-12
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

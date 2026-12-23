@@ -14,7 +14,7 @@ properties:
   originating_chamber: house
   short_title: Allow surviving spouse to retain Purple Heart license plate
   introduced: 2025-06-10
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

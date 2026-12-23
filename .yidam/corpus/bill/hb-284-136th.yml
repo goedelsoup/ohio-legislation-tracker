@@ -14,7 +14,7 @@ properties:
   originating_chamber: house
   short_title: "Require US-produced iron, steel be used on state-funded projects"
   introduced: 2025-05-14
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

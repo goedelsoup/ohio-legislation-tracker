@@ -14,7 +14,7 @@ properties:
   originating_chamber: senate
   short_title: Authorize dispensing of ivermectin without a prescription
   introduced: 2025-08-27
-  stage: passed-both-chambers
+  stage: sent-to-governor
   stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml

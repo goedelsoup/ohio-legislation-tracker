@@ -25,6 +25,10 @@ conference is `in-conference` until both chambers agree to the report.
 A floor vote that fails makes the bill `failed` (SB 281, House, 46-48, December 2026).
 A later action, such as a passage on reconsideration, moves it on as any other would.
 
+A measure still in one of the `PENDING` stages when its General Assembly adjourned sine die
+is `died` (decision stage-died-2026-12). `at_adjournment` applies that after `compute`,
+because the adjournment is a fact about the assembly and not one of the bill's actions.
+
 A veto receipt makes the bill `vetoed`, and no signature date then overrides it.
 A line-item veto receipt or an item override changes nothing: the bill was
 signed, and the signature date says so.
@@ -76,6 +80,21 @@ RULES = [
 ORDER = ["introduced", "in-committee", "reported", "passed-originating-chamber",
          "in-second-chamber", "awaiting-concurrence", "in-conference", "passed-both-chambers",
          "sent-to-governor", "enacted", "vetoed", "veto-overridden", "effective"]
+
+
+# The stages a sine die adjournment ends. Past these, both chambers have passed the measure.
+PENDING = ORDER[:ORDER.index("passed-both-chambers")]
+
+
+def at_adjournment(stage, adjourned, as_of):
+    """(stage, stage_reached) once the assembly's adjournment is taken into account.
+
+    The bundle must have been read after the adjournment date: one read on the day may
+    predate that day's actions. With no date, nothing dies.
+    """
+    if adjourned and as_of > adjourned and stage in PENDING:
+        return "died", stage
+    return stage, None
 
 
 def family(code):

@@ -15,6 +15,9 @@ extraction-authorship-2026-11's:
   where the source gives a `next_date` the node does not carry.
 - Stage comes from `stage.py`'s fixed rule over the actions list. An action the
   rule does not know stops that bill, and the bill is reported, not written.
+- Once the assembly's own node carries an `adjourned` date earlier than --as-of, a
+  measure still pending is `died`, and `stage_reached` says where it stopped
+  (decision stage-died-2026-12).
 - `next_date` is the earliest effective date still ahead, from the version
   records' `effective_date` and its notes. A bill with none carries none.
 - Sponsors are matched by LIS `member_lpid` through `crosswalk.tsv`, never by
@@ -91,6 +94,13 @@ def latest_version(record):
     return max(record, key=lambda r: (r.get("formatted_version") or "", r.get("revno") or 0))
 
 
+def adjourned_date(root, corpus, ga):
+    """The assembly's sine die date from its own node, or None while it sits."""
+    path = os.path.join(root, corpus, "general-assembly", "%s-general-assembly.yml" % ordinal(ga))
+    m = re.search(r"^  adjourned: *[\"']?(\d{4}-\d{2}-\d{2})", open(path, encoding="utf-8").read(), re.M)
+    return m.group(1) if m else None
+
+
 def members(v, key):
     m = v.get(key) or []
     return m if isinstance(m, list) else []
@@ -114,10 +124,11 @@ def bill_yaml(ga, num, info, sponsor_files, source):
     desc = ('%s %s of the %s General Assembly, "%s". Generated from the LIS record and actions '
             "list in [%s](../../catalog/%s.md) by the ohio-legislature-lis extractor: %d primary "
             "sponsor%s and %d cosponsor%s, and a stage computed by its fixed rule from the actions "
-            "as of %s. Nothing here is analysis; the first hand edit makes this node authored."
+            "as of %s%s. Nothing here is analysis; the first hand edit makes this node authored."
             % (long, n, ordinal(ga), info["short_title"], source, source, primaries,
                "" if primaries == 1 else "s", len(info["co"]), "" if len(info["co"]) == 1 else "s",
-               info["as_of"]))
+               info["as_of"],
+               " and the assembly's adjournment on %s" % info["adjourned"] if info["stage"] == "died" else ""))
     out = ["class: bill",
            "label: %s" % yq("%s %s (%s GA) — %s" % (short, n, ordinal(ga), info["short_title"])),
            "description: |"]
@@ -129,8 +140,10 @@ def bill_yaml(ga, num, info, sponsor_files, source):
             "  originating_chamber: %s" % chamber,
             "  short_title: %s" % yq(info["short_title"]),
             "  introduced: %s" % info["introduced"],
-            "  stage: %s" % info["stage"],
-            "  stage_as_of: %s" % info["as_of"]]
+            "  stage: %s" % info["stage"]]
+    if info["stage_reached"]:
+        out += ["  stage_reached: %s" % info["stage_reached"]]
+    out += ["  stage_as_of: %s" % info["as_of"]]
     if info["next_date"]:
         out += ["  next_date: %s" % info["next_date"]]
     out += ["links:",
@@ -208,6 +221,7 @@ def main(argv=None):
     def generated(rel):
         return last.get(rel, "").startswith("extract:")
 
+    adjourned = adjourned_date(a.root, corpus, a.ga)
     cw = load_crosswalk(a.crosswalk)
     for lpid, node in cw.items():
         if not os.path.exists(os.path.join(a.root, leg_dir, node)):
@@ -227,6 +241,7 @@ def main(argv=None):
         if res.error:
             stopped.append((num, res.error))
             continue
+        stage, reached = stage_rule.at_adjournment(res.stage, adjourned, a.as_of)
         files = []
         for m in members(v, "sponsors") + members(v, "cosponsors"):
             lpid = m["member_lpid"]
@@ -252,8 +267,9 @@ def main(argv=None):
             continue
         bills[num] = {"prefix": prefix, "n": n, "short_title": latest_version(titled)["short_title"],
                       "lis_path": v["versions"],
-                      "introduced": res.introduced, "stage": res.stage, "as_of": a.as_of,
-                      "next_date": stage_rule.next_date(d["record"], res.stage, a.as_of),
+                      "introduced": res.introduced, "stage": stage, "stage_reached": reached,
+                      "adjourned": adjourned, "as_of": a.as_of,
+                      "next_date": stage_rule.next_date(d["record"], stage, a.as_of),
                       "primary": members(v, "sponsors"), "co": members(v, "cosponsors"), "files": files}
 
     # A generated member's file must not be an authored node the crosswalk does not name.
@@ -292,6 +308,10 @@ def main(argv=None):
             have = have.group(1) if have else None
             if have != info["stage"] and not stage_rule.compatible(have, info["stage"]):
                 disagree.append((f, "stage", have, info["stage"]))
+            got = re.search(r"^  stage_reached: *(\S+)", t, re.M)
+            got = got.group(1) if got else None
+            if got != info["stage_reached"] and not stage_rule.compatible(got, info["stage_reached"]):
+                disagree.append((f, "stage_reached", got, info["stage_reached"]))
             title = re.search(r"^  short_title: *(.+)$", t, re.M)
             title = title.group(1).strip().strip('"') if title else None
             if not title_compatible(title, info["short_title"]):

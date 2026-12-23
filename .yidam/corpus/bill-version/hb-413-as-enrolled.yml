@@ -1,0 +1,21 @@
+class: bill-version
+label: "HB 413 (136th GA), As Enrolled"
+description: |
+  Version 08, Sub. H.B. 413, the text [sent to the
+  governor](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21. It is
+  word for word the text [the Senate passed](hb-413-as-passed-by-senate.yml), with the same
+  strikes and insertions; only the front matter, the capitals of the enacting clause and the
+  signature block differ ([verified] — [enrolled text](../../catalog/lis-136-hb413-08-en.md)).
+
+  The code changes stay on the Senate version, which they were read from. Because the texts are
+  the same, each of them, and each impact drawn from it, holds for this one [inference].
+properties:
+  version_label: As Enrolled
+  version_date: 2026-12-16
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: version-of
+  - target: hb-413-as-passed-by-senate.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

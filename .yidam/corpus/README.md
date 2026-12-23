@@ -626,7 +626,7 @@ Sorted by: kind, then alphabetically.
 | [hb-597-136th.yml](bill/hb-597-136th.yml) | bill | HB 597 (136th GA) — Prohibit the operation of unmanned aerial vehicles over schools | 9 | — | 7v / 0i / 0o | 51 |
 | [hb-598-136th.yml](bill/hb-598-136th.yml) | bill | HB 598 (136th GA) — Authorize local governments to create residential stability zone | 18 | — | 16v / 0i / 0o | 87 |
 | [hb-599-136th.yml](bill/hb-599-136th.yml) | bill | HB 599 (136th GA) — Designate Charlie Kirk Memorial Day | 7 | — | 5v / 0i / 0o | 43 |
-| [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 66 |
+| [hb-6-135th.yml](bill/hb-6-135th.yml) | bill | HB 6 (135th GA) — Save Women's Sports Act | 7 | 5v / 1i / 0o | 4v / 0i / 0o | 67 |
 | [hb-6-136th.yml](bill/hb-6-136th.yml) | bill | HB 6 (136th GA) — Advance Ohio Higher Education Act (House version) | 5 | 3v / 4i / 0o | 1v / 1i / 0o | 45 |
 | [hb-60-136th.yml](bill/hb-60-136th.yml) | bill | HB 60 (136th GA) — Allow use of campaign funds to pay certain child care costs | 17 | — | 15v / 0i / 0o | 83 |
 | [hb-600-136th.yml](bill/hb-600-136th.yml) | bill | HB 600 (136th GA) — Designate PFC Wetzel Eldridge USMC Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
@@ -1602,7 +1602,7 @@ Sorted by: kind, then alphabetically.
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
 | [hb-413-as-enrolled.yml](bill-version/hb-413-as-enrolled.yml) | bill-version | HB 413 (136th GA), As Enrolled | 3 | 1v / 1i / 0o | — | 21 |
 | [hb-413-as-passed-by-house.yml](bill-version/hb-413-as-passed-by-house.yml) | bill-version | HB 413 (136th GA) As Passed by the House | 2 | 3v / 0i / 0o | — | 21 |
-| [hb-413-as-passed-by-senate.yml](bill-version/hb-413-as-passed-by-senate.yml) | bill-version | HB 413 (136th GA) As Passed by the Senate | 3 | 17v / 10i / 4o | — | 250 |
+| [hb-413-as-passed-by-senate.yml](bill-version/hb-413-as-passed-by-senate.yml) | bill-version | HB 413 (136th GA) As Passed by the Senate | 3 | 17v / 10i / 4o | — | 251 |
 | [hb-485-as-introduced.yml](bill-version/hb-485-as-introduced.yml) | bill-version | HB 485 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 12 |
 | [hb-485-as-passed-by-house.yml](bill-version/hb-485-as-passed-by-house.yml) | bill-version | HB 485 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 27 |
 | [hb-485-as-reported-by-house-committee.yml](bill-version/hb-485-as-reported-by-house-committee.yml) | bill-version | HB 485 (136th GA) As Reported by the House Education Committee | 2 | 1v / 0i / 0o | — | 12 |
@@ -2126,7 +2126,7 @@ Sorted by: kind, then alphabetically.
 | [hb-176-house-concurrence-2026-12-16.yml](legislative-action/hb-176-house-concurrence-2026-12-16.yml) | legislative-action | HB 176 — House concurs in Senate amendments, 2026-12-16 | 2 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [hb-176-house-passage-2026-03-25.yml](legislative-action/hb-176-house-passage-2026-03-25.yml) | legislative-action | HB 176 passed by the House, 2026-03-25 | 98 | 3v / 0i / 0o | 96v / 0i / 0o | 421 |
 | [hb-176-senate-passage-2026-12-17.yml](legislative-action/hb-176-senate-passage-2026-12-17.yml) | legislative-action | HB 176 passed by the Senate, 2026-12-17 | 35 | 4v / 1i / 0o | 33v / 0i / 0o | 166 |
-| [hb-176-sent-to-governor-2026-12-21.yml](legislative-action/hb-176-sent-to-governor-2026-12-21.yml) | legislative-action | HB 176 sent to the Governor, 2026-12-21 | 2 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
+| [hb-176-sent-to-governor-2026-12-21.yml](legislative-action/hb-176-sent-to-governor-2026-12-21.yml) | legislative-action | HB 176 sent to the Governor, 2026-12-21 | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 35 |
 | [hb-190-house-hearing-2025-04-29.yml](legislative-action/hb-190-house-hearing-2025-04-29.yml) | legislative-action | HB 190 first hearing in House Education, 2025-04-29 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-190-house-referral-2025-03-26.yml](legislative-action/hb-190-house-referral-2025-03-26.yml) | legislative-action | HB 190 referred to House Education, 2025-03-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-190-introduced-2025-03-24.yml](legislative-action/hb-190-introduced-2025-03-24.yml) | legislative-action | HB 190 introduced in the House, 2025-03-24 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
@@ -2156,7 +2156,7 @@ Sorted by: kind, then alphabetically.
 | [hb-413-house-passage-2026-05-20.yml](legislative-action/hb-413-house-passage-2026-05-20.yml) | legislative-action | HB 413 passed by the House, 2026-05-20 | 99 | 2v / 0i / 0o | 97v / 0i / 0o | 423 |
 | [hb-413-senate-committee-report-2026-12-16.yml](legislative-action/hb-413-senate-committee-report-2026-12-16.yml) | legislative-action | HB 413 reported as a substitute by Senate Finance, 2026-12-16 | 16 | 2v / 0i / 1o | 14v / 0i / 0o | 81 |
 | [hb-413-senate-passage-2026-12-17.yml](legislative-action/hb-413-senate-passage-2026-12-17.yml) | legislative-action | HB 413 passed by the Senate, 2026-12-17 | 35 | 3v / 0i / 0o | 33v / 0i / 0o | 162 |
-| [hb-413-sent-to-governor-2026-12-21.yml](legislative-action/hb-413-sent-to-governor-2026-12-21.yml) | legislative-action | HB 413 sent to the Governor, 2026-12-21 | 2 | 3v / 1i / 0o | 1v / 0i / 0o | 27 |
+| [hb-413-sent-to-governor-2026-12-21.yml](legislative-action/hb-413-sent-to-governor-2026-12-21.yml) | legislative-action | HB 413 sent to the Governor, 2026-12-21 | 2 | 4v / 2i / 1o | 1v / 0i / 0o | 36 |
 | [hb-485-house-committee-report-2025-11-18.yml](legislative-action/hb-485-house-committee-report-2025-11-18.yml) | legislative-action | HB 485 reported by House Education, 2025-11-18 | 11 | 1v / 0i / 0o | 8v / 0i / 0o | 51 |
 | [hb-485-house-concurrence-2026-12-02.yml](legislative-action/hb-485-house-concurrence-2026-12-02.yml) | legislative-action | HB 485 House concurrence in Senate amendments, 2026-12-02 | 94 | 3v / 0i / 0o | 92v / 0i / 0o | 398 |
 | [hb-485-house-hearing-2025-10-07.yml](legislative-action/hb-485-house-hearing-2025-10-07.yml) | legislative-action | HB 485 first hearing in House Education, 2025-10-07 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
@@ -2247,7 +2247,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-113-senate-passage-2026-11-18.yml](legislative-action/sb-113-senate-passage-2026-11-18.yml) | legislative-action | SB 113 passed by the Senate, 2026-11-18 | 34 | 2v / 0i / 0o | 32v / 0i / 0o | 150 |
 | [sb-113-senate-referral-2025-02-26.yml](legislative-action/sb-113-senate-referral-2025-02-26.yml) | legislative-action | SB 113 referred to Senate Education, 2025-02-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
-| [sb-113-sent-to-governor-2026-12-21.yml](legislative-action/sb-113-sent-to-governor-2026-12-21.yml) | legislative-action | SB 113 sent to the Governor, 2026-12-21 | 2 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
+| [sb-113-sent-to-governor-2026-12-21.yml](legislative-action/sb-113-sent-to-governor-2026-12-21.yml) | legislative-action | SB 113 sent to the Governor, 2026-12-21 | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 35 |
 | [sb-214-house-committee-report-2026-11-10.yml](legislative-action/sb-214-house-committee-report-2026-11-10.yml) | legislative-action | SB 214 reported as a substitute by House Public Safety, 2026-11-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [sb-214-house-introduction-2026-03-30.yml](legislative-action/sb-214-house-introduction-2026-03-30.yml) | legislative-action | SB 214 introduced in the House, 2026-03-30 | 2 | 1v / 1i / 0o | — | 14 |
 | [sb-214-house-passage-2026-11-10.yml](legislative-action/sb-214-house-passage-2026-11-10.yml) | legislative-action | SB 214 passed by the House, 2026-11-10 | 19 | 1v / 0i / 0o | 17v / 0i / 0o | 87 |

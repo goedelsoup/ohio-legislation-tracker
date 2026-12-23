@@ -49,9 +49,11 @@ description: |
     customer", which the act leaves to the commission. Only section 2107 of the act was read, and
     its enactment date comes from the Congress.gov record, not from a stored source.
 
-  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
-    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
-    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-176-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-176-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-176-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
 properties:
   affected: Water, sewer and road ratepayers and taxpayers in host communities; other electric customers as to transmission; the subdivisions that build shared infrastructure
   direction: mixed

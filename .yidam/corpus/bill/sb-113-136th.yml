@@ -115,14 +115,15 @@ description: |
   the [report](../legislative-action/sb-113-house-committee-report-2026-12-15.yml)).
   Brennan voted nay in committee and on the floor.
 
-  **What is left is the governor.** The final sessions of the 136th General Assembly ended
-  in the early hours of December 17 ([verified] — Dispatch). Whether DeWine signs SB 113,
-  vetoes it, or lets it become law without his signature is [open]. A veto could not now be
-  overridden by this General Assembly [inference]. As of December 21 LIS posts an As Passed
-  by the House version with a concurrence date of December 16, but no enrolled version and
-  no presentment ([verified] — [record](../../catalog/lis-136-sb113-api-record.md)), so the
-  governor's ten days, Sundays excepted, have no recorded start [inference]. A news search
-  that day found no report that he had acted.
+  **What is left is the governor.** The final sessions of the 136th General Assembly ended in
+  the early hours of December 17 ([verified] — Dispatch). Whether DeWine signs SB 113, vetoes
+  it, or lets it become law without his signature is [open]. A veto could not now be overridden
+  by this General Assembly [inference]. The bill was [sent to
+  him](../legislative-action/sb-113-sent-to-governor-2026-12-21.yml) on December 21 ([verified]
+  — [LIS measure records](../../catalog/lis-136-measure-records.md), read 2026-12-23), so his
+  ten days, Sundays excepted, run to Friday, January 1, 2027 [inference — see that node for the
+  count]. LIS posted the presentment after its December 21 read here, which had none. As of
+  December 23 it records no signature and no veto [verified].
 
   As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
@@ -135,8 +136,9 @@ properties:
   originating_chamber: senate
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
-  stage: passed-both-chambers
-  stage_as_of: 2026-12-21
+  stage: sent-to-governor
+  stage_as_of: 2026-12-23
+  next_date: 2027-01-01
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

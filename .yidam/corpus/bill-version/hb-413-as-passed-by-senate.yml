@@ -1,13 +1,18 @@
 class: bill-version
 label: "HB 413 (136th GA) As Passed by the Senate"
 description: |
-  Version 06, Sub. H.B. 413, the current version, passed in the early hours of December 17, 2026
-  ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md);
-  [actions](../../catalog/lis-136-hb413-actions.md)). The House's eleven-page database bill became
-  a 685-page omnibus: the title amends 106 sections, amends and renumbers one, enacts ten, repeals
-  three and amends uncodified sections of HB 96, HB 186, HB 479, HB 730 and SB 450 [verified]. The
-  House has not concurred [verified]. If it does not before the 136th General Assembly ends, the
-  bill dies and nothing below takes effect [inference]. The Governor's line-item veto reaches the
+  Version 06, Sub. H.B. 413, passed in the early hours of December 17, 2026 ([verified] —
+  [Senate text](../../catalog/lis-136-hb413-06-ps.md);
+  [actions](../../catalog/lis-136-hb413-actions.md)). The House's eleven-page database bill
+  became a 685-page omnibus: the title amends 106 sections, amends and renumbers one, enacts
+  ten, repeals three and amends uncodified sections of HB 96, HB 186, HB 479, HB 730 and SB 450
+  [verified]. The House [concurred
+  55–39](../legislative-action/hb-413-house-concurrence-2026-12-16.yml) on the legislative day
+  of December 16, and the bill [went to the
+  governor](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
+  ([verified] — [LIS measure records](../../catalog/lis-136-measure-records.md), read
+  2026-12-23). Whether it becomes law is [open]. LIS now holds a concurred and an enrolled
+  version, neither read here against this one [open]. The Governor's line-item veto reaches the
   appropriation items [inference].
 
   Eighteen code changes are mapped here, the ones that land on a local government:

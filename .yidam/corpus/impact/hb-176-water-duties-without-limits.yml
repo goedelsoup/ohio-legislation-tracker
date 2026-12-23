@@ -36,9 +36,11 @@ description: |
   - [open] Whether the general penalty provisions of Chapters 1521 and 6111 reach the new sections
     was not read.
 
-  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
-    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
-    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-176-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-176-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-176-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
 properties:
   affected: Communities and water systems sharing a source or a sewer with a data center; the Division of Water Resources and Ohio EPA
   direction: mixed

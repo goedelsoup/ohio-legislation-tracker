@@ -4,8 +4,9 @@ description: |
   Version 04 of [HB 176](../bill/hb-176-136th.yml), "Am. Sub. H. B. No. 176", the text [the
   Senate passed 22–10](../legislative-action/hb-176-senate-passage-2026-12-17.yml) ([verified] —
   [Senate text](../../catalog/lis-136-hb176-04-ps.md);
-  [actions](../../catalog/lis-136-hb176-actions.md)). It is the latest text LIS holds ([verified]
-  — [LIS record](../../catalog/lis-136-hb176-api-record.md)).
+  [actions](../../catalog/lis-136-hb176-actions.md)). It was the latest text LIS held on
+  2026-12-17 ([verified] — [LIS record](../../catalog/lis-136-hb176-api-record.md)). A concurred
+  and an enrolled version have been posted since; neither was read here against this one [open].
 
   **It is two bills in one.** [The House passed](../legislative-action/hb-176-house-passage-2026-03-25.yml)
   a universal regulatory sandbox, chapter 1357, 96–0 in March 2026, and the Senate committee
@@ -19,15 +20,16 @@ description: |
   short title, "Establish a universal regulatory sandbox program", is LIS's and describes a
   quarter of this text [inference].
 
-  **Status, on which every impact drawn from this text depends.** As of 2026-12-17 LIS records no
-  House concurrence, conference committee or presentment, and the bill node's stage is
-  awaiting-concurrence [verified]. [One press
-  account](../../catalog/journalnews-2026-12-17-overnight-session.md) has a data center bill it
-  calls HB 176 passing the House 53–40 at 3:47 a.m. on December 17 "after the Senate"; LIS stamps
-  the Senate vote at 8:02 that morning, and the account gives the bill another number elsewhere,
-  so whether the House has concurred is [open]. The text has no emergency clause [verified]. If
-  the House does not concur before the 136th General Assembly ends, none of it becomes law
-  [inference]. No LSC analysis or fiscal note of this version exists in LIS; the latest of each
+  **Status, on which every impact drawn from this text depends.** The House [concurred
+  53–40](../legislative-action/hb-176-house-concurrence-2026-12-16.yml) on the legislative day
+  of December 16, and the bill [went to the
+  governor](../legislative-action/hb-176-sent-to-governor-2026-12-21.yml) on December 21
+  ([verified] — [LIS measure records](../../catalog/lis-136-measure-records.md), read
+  2026-12-23). Whether it becomes law is [open]. An earlier draft left the concurrence open,
+  because LIS had not posted it on December 17 and [one press
+  account](../../catalog/journalnews-2026-12-17-overnight-session.md) of a 53–40 House vote gave
+  the bill two numbers. The LIS tally matches that account. The text has no emergency clause
+  [verified]. No LSC analysis or fiscal note of this version exists in LIS; the latest of each
   covers the sandbox only ([verified] — [analysis](../../catalog/lsc-136-hb176-analysis-ph.md);
   [fiscal note](../../catalog/lsc-136-hb176-fiscal-note-rs.md)).
 

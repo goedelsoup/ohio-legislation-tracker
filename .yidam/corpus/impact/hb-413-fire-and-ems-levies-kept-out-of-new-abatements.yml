@@ -36,9 +36,11 @@ description: |
   Allen County subdivisions grant in a year, and on how much value, was not read [open], so no
   amount is given.
 
-  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
-    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
-    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
 properties:
   affected: Townships and fire, ambulance and EMS districts that levy for fire or emergency medical services, and the municipalities, townships and counties that grant new TIF or CRA exemptions
   direction: mixed

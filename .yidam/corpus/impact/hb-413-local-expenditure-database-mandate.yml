@@ -35,10 +35,13 @@ description: |
   Unknowns, each [open]: - Which Allen County entities already participate in Ohio Checkbook
   (about 900 subdivisions statewide do), and which use the Uniform Accounting Network. No source
   read for the census says. - Whether a subdivision that agreed to appear in the state database
-  under [113.77](../code-change/hb-413-passed-senate-amends-113-77.yml) must now report twice. -
-  All of it is conditional: the House has not concurred in the Senate's changes, and if it does
-  not before the 136th General Assembly ends the bill dies ([As Passed by the
-  Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+  under [113.77](../code-change/hb-413-passed-senate-amends-113-77.yml) must now report twice.
+
+  - All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is [open].
 properties:
   affected: Counties, cities, villages, townships, school districts, libraries, park districts, regional water and sewer districts and regional transit authorities; in Allen County, 40 to 42 of the 51 seeded entities
   direction: burden

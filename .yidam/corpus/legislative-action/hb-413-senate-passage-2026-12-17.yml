@@ -1,14 +1,16 @@
 class: legislative-action
 label: "HB 413 passed by the Senate, 2026-12-17"
 description: |
-  The Senate passed the substitute 21–11 at 1:20 a.m. on December 17, 2026, five hours after [the
-  committee reported it](hb-413-senate-committee-report-2026-12-16.yml); the journal carries it
-  under the legislative day of December 16 ([verified] —
-  [actions](../../catalog/lis-136-hb413-actions.md)). Two Republicans, Blessing and Cutrona, voted
-  no with the nine Democrats recorded [verified]; their party is from their nodes here. It
-  produced version 06, [As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml).
-  The record shows no House concurrence [verified]. Names are as the roll call gives them, surname
-  first.
+  The Senate passed the substitute 21–11 at 1:20 a.m. on December 17, 2026, five hours after
+  [the committee reported it](hb-413-senate-committee-report-2026-12-16.yml); the journal
+  carries it under the legislative day of December 16 ([verified] —
+  [actions](../../catalog/lis-136-hb413-actions.md)). Two Republicans, Blessing and Cutrona,
+  voted no with the nine Democrats recorded [verified]; their party is from their nodes here. It
+  produced version 06, [As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml). The House
+  [concurred](hb-413-house-concurrence-2026-12-16.yml) on the same legislative day ([verified] —
+  [LIS measure records](../../catalog/lis-136-measure-records.md), read 2026-12-23). Names are
+  as the roll call gives them, surname first.
 
   - YES: Wilson Steve, Mccolley Robert, Huffman Stephen, Brenner Andrew, Roegner Kristina,
     Gavarone Theresa, Schaffer Tim, Johnson Terry, Lang George, Cirino Jerry, Romanchuk Mark,

@@ -5,13 +5,15 @@ description: |
   and files it under session day 199, the legislative day of December 16 ([verified] —
   [actions](../../catalog/lis-136-hb176-actions.md)). [The committee had reported
   it](../../catalog/lis-136-hb176-actions.md) 7–0 without amendment the day before, so the floor
-  vote is the action that added everything outside chapter 1357 [inference]: the text reported and
-  the text passed have the same sandbox chapter, word for word ([verified] — [reported
+  vote is the action that added everything outside chapter 1357 [inference]: the text reported
+  and the text passed have the same sandbox chapter, word for word ([verified] — [reported
   text](../../catalog/lis-136-hb176-03-rs.md); [Senate
   text](../../catalog/lis-136-hb176-04-ps.md)). One Republican, Blessing, voted no with the 9
-  Democrats recorded [verified]; their party is from their nodes here. It produced version 04, [As
-  Passed by the Senate](../bill-version/hb-176-as-passed-by-senate.yml). The record shows no House
-  concurrence [verified]. Names are as the roll call gives them, surname first.
+  Democrats recorded [verified]; their party is from their nodes here. It produced version 04,
+  [As Passed by the Senate](../bill-version/hb-176-as-passed-by-senate.yml). The House
+  [concurred](hb-176-house-concurrence-2026-12-16.yml) on the same legislative day ([verified] —
+  [LIS measure records](../../catalog/lis-136-measure-records.md), read 2026-12-23). Names are
+  as the roll call gives them, surname first.
 
   - YES: Wilson Steve, Mccolley Robert, Huffman Stephen, Brenner Andrew, Roegner Kristina,
     Gavarone Theresa, Schaffer Tim, Johnson Terry, Lang George, Cirino Jerry, Romanchuk Mark,

@@ -15,8 +15,9 @@ description: |
   [actions](../../catalog/lis-136-sb113-actions.md),
   [record](../../catalog/lis-136-sb113-api-record.md)).
 
-  Concurrence finishes the bill in the 136th General Assembly. What is left is presentment
-  and the governor's ten days, Sundays excepted [inference].
+  Concurrence finishes the bill in the 136th General Assembly. What was left was presentment,
+  which [came on December 21](sb-113-sent-to-governor-2026-12-21.yml), and the governor's ten
+  days, Sundays excepted [inference].
 properties:
   action_type: concurred
   action_date: 2026-12-16

@@ -26,9 +26,11 @@ description: |
   - [open] No source on how Ohio port-authority capital leases are structured is in the catalog; the
     premise is recalled.
 
-  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
-    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
-    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-176-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-176-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-176-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
 properties:
   affected: Port authorities, the state and local sales-tax base, and data-center developers using lease financing
   direction: neutral

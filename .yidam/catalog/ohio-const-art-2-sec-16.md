@@ -20,6 +20,7 @@ artifacts:
 - **Override:** a vetoed bill becomes law only if three-fifths of the members elected to each house vote to repass it, first the house of origin, then the other. That is 60 of 99 House members and 20 of 33 Senators [inference: arithmetic on chamber sizes not stated here].
 - **Override floor:** no bill may be repassed by a smaller vote than its original passage required.
 - **Without signature:** a bill not returned within ten days, Sundays excepted, becomes law without signature unless adjournment prevents its return.
+- **After adjournment:** where adjournment prevents the return, the bill becomes law unless, within ten days after the adjournment, the governor files it with written objections in the office of the secretary of state.
 - **Line items:** the governor may disapprove items in any appropriation bill. A disapproved item is void unless repassed the same way.
 
 ## What it does not establish

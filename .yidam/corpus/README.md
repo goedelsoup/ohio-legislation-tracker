@@ -236,7 +236,7 @@ Sorted by: kind, then alphabetically.
 | [hb-246-136th.yml](bill/hb-246-136th.yml) | bill | HB 246 (136th GA) — Require certain construction industry employers to use E-verify | 73 | — | 71v / 0i / 0o | 307 |
 | [hb-247-136th.yml](bill/hb-247-136th.yml) | bill | HB 247 (136th GA) — Revise dog law, including dangerous and vicious dogs | 98 | — | 96v / 0i / 0o | 407 |
 | [hb-248-136th.yml](bill/hb-248-136th.yml) | bill | HB 248 (136th GA) — Revise the Auditor of State law | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 25v / 8i / 0o | 2v / 0i / 0o | 173 |
+| [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 25v / 8i / 0o | 2v / 0i / 0o | 174 |
 | [hb-25-136th.yml](bill/hb-25-136th.yml) | bill | HB 25 (136th GA) — Establish the Foster-to-College Scholarship Program | 65 | — | 63v / 0i / 0o | 275 |
 | [hb-250-136th.yml](bill/hb-250-136th.yml) | bill | HB 250 (136th GA) — Enact the Ohio Anti-Corruption Act | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 143 |
@@ -1211,7 +1211,7 @@ Sorted by: kind, then alphabetically.
 | [sb-211-136th.yml](bill/sb-211-136th.yml) | bill | SB 211 (136th GA) — Designate Love Makes a Family Week | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-212-136th.yml](bill/sb-212-136th.yml) | bill | SB 212 (136th GA) — Create Play Golf Ohio license plate | 16 | — | 14v / 0i / 0o | 79 |
 | [sb-213-136th.yml](bill/sb-213-136th.yml) | bill | SB 213 (136th GA) — License traffic law photo-monitoring device companies; levy a tax | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 10v / 6i / 0o | 18v / 0i / 0o | 156 |
+| [sb-214-136th.yml](bill/sb-214-136th.yml) | bill | SB 214 (136th GA) — Remove suppressors and sawed-off firearms from dangerous ordnance | 21 | 10v / 6i / 0o | 18v / 0i / 0o | 157 |
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
@@ -1646,7 +1646,7 @@ Sorted by: kind, then alphabetically.
 | [tom-young-2026-hd37-general.yml](candidacy/tom-young-2026-hd37-general.yml) | candidacy | Tom Young, 37th House District general election, 2026 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 24 |
 | [hb-96-item-67-override-attempt.yml](challenge/hb-96-item-67-override-attempt.yml) | challenge | Attempt to override HB 96 veto item 67 (public-library placement, RC 3375.47) | 4 | 12v / 7i / 2o | 3v / 0i / 0o | 89 |
 | [moe-v-yost.yml](challenge/moe-v-yost.yml) | challenge | Moe v. Yost — state-constitutional challenge to HB 68's care ban | 8 | 24v / 12i / 0o | 7v / 0i / 0o | 208 |
-| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 5 | 8v / 3i / 1o | 3v / 1i / 0o | 75 |
+| [rice-v-schell.yml](challenge/rice-v-schell.yml) | challenge | Rice v. Schell — a Miami professor's federal suit over SB 1 DEI closures (dismissed 2026, on appeal) | 4 | 8v / 3i / 1o | 2v / 1i / 0o | 71 |
 | [sb-1-referendum-2025.yml](challenge/sb-1-referendum-2025.yml) | challenge | SB 1 repeal referendum (2025) — failed for want of signatures | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 42 |
 | [hb-136-introduced-amends-4112-01.yml](code-change/hb-136-introduced-amends-4112-01.yml) | code-change | HB 136 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [hb-136-introduced-amends-4112-05.yml](code-change/hb-136-introduced-amends-4112-05.yml) | code-change | HB 136 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |

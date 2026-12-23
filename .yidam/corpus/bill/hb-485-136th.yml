@@ -121,9 +121,10 @@ description: |
   `governor_signed_date: 2026-12-15`, [record](../../catalog/lis-136-hb485-api-record.md),
   read 2026-12-17; the [Statehouse News Bureau](../../catalog/statenews-2026-12-15-hb249-hb485-signed.md)
   reported it that evening). The act enacts the mandate as 3313.6035, clear of SB 19's
-  3313.6034 ([verified] — [enrolled text](../../catalog/lis-136-hb485-05-en.md)). No
-  effective date is posted. The ninety days of Article II, Section 1c run from filing with
-  the Secretary of State, which no source here dates [inference].
+  3313.6034 ([verified] — [enrolled text](../../catalog/lis-136-hb485-05-en.md)). As of the
+  2026-12-17 read no effective date was posted. LIS now gives the enrolled version
+  `effective_date: 2027-03-16` ([verified] —
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md), read 2026-12-23).
 properties:
   number: HB 485
   lis_path: /api/v2/general_assembly_136/legislation/hb485/
@@ -133,6 +134,7 @@ properties:
   introduced: 2025-09-29
   stage: enacted
   stage_as_of: 2026-12-17
+  next_date: 2027-03-16
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

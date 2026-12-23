@@ -13,6 +13,10 @@ description: |
   [signed](../legislative-action/sb-218-signed-2026-12-11.yml) it on December 11 ([verified] — press
   reports; LIS had posted neither by its 2026-12-11 read). The stage below is set by hand
   from that action, not by the extractor's rule.
+
+  **Effective March 12, 2027.** LIS now gives the enrolled version `effective_date:
+  2027-03-12` ([verified] —
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md), read 2026-12-23).
 properties:
   number: SB 218
   lis_path: /api/v2/general_assembly_136/legislation/sb218/
@@ -22,6 +26,7 @@ properties:
   introduced: 2025-06-10
   stage: enacted
   stage_as_of: 2026-12-11
+  next_date: 2027-03-12
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

@@ -13,6 +13,11 @@ description: |
   [signed](../legislative-action/hb-58-signed-2026-12-11.yml) it on December 11 ([verified] — press
   reports; LIS had posted neither by its 2026-12-11 read). The stage below is set by hand
   from that action, not by the extractor's rule.
+
+  **Effective in two steps.** LIS now gives the enrolled version `effective_date: 2028-03-12`
+  with the note "Certain provisions effective March 12, 2027" ([verified] —
+  [lis-136-measure-records](../../catalog/lis-136-measure-records.md), read 2026-12-23).
+  Which provisions start first was not read [open].
 properties:
   number: HB 58
   lis_path: /api/v2/general_assembly_136/legislation/hb58/
@@ -22,6 +27,7 @@ properties:
   introduced: 2025-02-04
   stage: enacted
   stage_as_of: 2026-12-11
+  next_date: 2027-03-12
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

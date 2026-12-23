@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate repeals RC 154.25"
+description: |
+  Repeals the section, in Section 3 of the bill [verified]. The state could no longer issue
+  these bonds for a community or technical college [inference], and 154.07 drops its reference
+  to them [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  and [RC 154.25](../../catalog/orc-154-25.md) in force.
+properties:
+  change_type: repeal
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-154-25.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

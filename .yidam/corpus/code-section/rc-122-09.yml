@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 122.09 — Transformational mixed use development tax credit"
+description: |
+  Gives insurers and property owners a tax credit for transformational mixed use developments,
+  under yearly caps ([verified] — [RC 122.09](../../catalog/orc-122-09.md)).
+properties:
+  section_number: "122.09"
+  chapter: "122"
+  heading: "Transformational mixed use development tax credit"
+  current_as_of: 2025-11-25
+links:
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 9.28 — Competitive selection as public record"
+description: |
+  Keeps bids and proposals in a competitive purchase from being public records until the
+  contract is awarded ([verified] — [RC 9.28](../../catalog/orc-9-28.md)).
+properties:
+  section_number: "9.28"
+  chapter: "9"
+  heading: "Competitive selection as public record"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5703.60"
+description: |
+  Three changes for a taxpayer contesting an assessment [verified]: ninety days, not sixty, to
+  petition again after a corrected assessment; a new motion for reconsideration within sixty
+  days of a final determination; and a stop to interest one year after the petition, or after
+  the hearing or last submission where there is one, until the determination issues. The
+  interest stop does not apply to public utility property assessments under 5727.23 [verified].
+  Section 32 delays it to petitions filed after December 31, 2028 [verified]. Local taxes the
+  state assesses, such as the [county sales tax](hb-413-passed-senate-amends-5739-13.yml), would
+  go through the same steps [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 5703.60](../../catalog/orc-5703-60.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5703-60.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

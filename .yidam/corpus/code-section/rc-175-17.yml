@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 175.17 — Tax credit for single-family housing development"
+description: |
+  Gives a tax credit for building single-family homes for income-limited buyers, through
+  projects owned by a unit of government ([verified] — [RC
+  175.17](../../catalog/orc-175-17.md)).
+properties:
+  section_number: "175.17"
+  chapter: "175"
+  heading: "Tax credit for single-family housing development"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

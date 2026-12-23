@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5745.12 — Assessment for deficiencies"
+description: |
+  Sets how the Tax Commissioner assesses the municipal income tax of electric and telephone
+  companies ([verified] — [RC 5745.12](../../catalog/orc-5745-12.md)).
+properties:
+  section_number: "5745.12"
+  chapter: "5745"
+  heading: "Assessment for deficiencies"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5747.13"
+description: |
+  A taxpayer or employer has ninety days instead of sixty to contest an assessment, and interest
+  on an unpaid one starts after ninety [verified]. The section covers school district income
+  taxes under Chapter 5748 along with the state's [verified]. For assessments issued on or after
+  July 1, 2027 ([verified] — Section 33).
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 5747.13](../../catalog/orc-5747-13.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5747-13.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

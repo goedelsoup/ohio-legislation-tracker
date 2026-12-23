@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5747.13 — Liability of employer for failure to file return or collect or remit tax"
+description: |
+  Sets how the Tax Commissioner assesses unpaid income tax, school district income taxes
+  included ([verified] — [RC 5747.13](../../catalog/orc-5747-13.md)).
+properties:
+  section_number: "5747.13"
+  chapter: "5747"
+  heading: "Liability of employer for failure to file return or collect or remit tax"
+  current_as_of: 2026-06-16
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,37 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 175.17"
+description: |
+  Reworks the credit in four ways that reach local governments [verified]:
+
+  - **Who may own a project.** Now only a "unit of government": a county, township, municipal
+    corporation, regional planning commission, land bank, port authority or like body. The bill
+    adds an "eligible developer", an Ohio housing nonprofit or a partnership or company it runs,
+    which could apply without a local government.
+
+  - **How much.** The credit is capped at thirty-five per cent of development cost, in place of
+    the gap between cost and appraised value, and comes as one credit instead of ten yearly
+    parts.
+
+  - **How long.** Buyers stay income-limited for seven years, not ten, and the owner no longer
+    has to service the homes through that period.
+
+  - **How much money is left.** The yearly $50 million is struck. What stays is the unreserved
+    carryover and returned credits. Section 30(B) starts that in fiscal year 2028. Reservations
+    may be made until June 30, 2029, not 2027.
+
+  So after fiscal year 2027 the program runs on what is left over [inference]. Whether the new
+  terms reach credits reserved before the act is unclear: division (D)(4) says they do, and
+  Section 30(A) applies the amendment to credits reserved after it [verified]; which governs is
+  [open].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 175.17](../../catalog/orc-175-17.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-175-17.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

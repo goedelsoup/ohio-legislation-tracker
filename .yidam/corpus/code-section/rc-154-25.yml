@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 154.25 — Issuance of revenue obligations"
+description: |
+  Lets the state issue bonds for community and technical college buildings, repaid from the
+  college's receipts ([verified] — [RC 154.25](../../catalog/orc-154-25.md)).
+properties:
+  section_number: "154.25"
+  chapter: "154"
+  heading: "Issuance of revenue obligations"
+  current_as_of: 2013-09-29
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

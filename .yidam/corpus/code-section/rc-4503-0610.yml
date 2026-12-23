@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 4503.0610 — Partial real property tax exemption"
+description: |
+  Has a county that grants the 323.158 homestead exemption give the same to manufactured homes
+  ([verified] — [RC 4503.0610](../../catalog/orc-4503-0610.md)).
+properties:
+  section_number: "4503.0610"
+  chapter: "4503"
+  heading: "Partial real property tax exemption"
+  current_as_of: 2026-03-20
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

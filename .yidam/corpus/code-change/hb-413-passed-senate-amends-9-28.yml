@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 9.28"
+description: |
+  Extends the wait to construction. Materials from a solicitation for a construction manager at
+  risk, for professional design services or for a design-build firm would not be public records
+  until the contract is awarded [verified]. "Public office" includes every political subdivision
+  [verified]. If all bids are rejected and the job is to be rebid, both rounds stay closed until
+  the second award [verified], a rule the section already has for other purchases.
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 9.28](../../catalog/orc-9-28.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-9-28.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

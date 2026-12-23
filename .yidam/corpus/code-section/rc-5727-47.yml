@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5727.47 — Notice of assessment - petition for reassessment"
+description: |
+  Sets how a public utility contests an assessment of its property or excise tax ([verified] —
+  [RC 5727.47](../../catalog/orc-5727-47.md)).
+properties:
+  section_number: "5727.47"
+  chapter: "5727"
+  heading: "Notice of assessment - petition for reassessment"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5703.60 — Petition for reassessment"
+description: |
+  Sets how the Tax Commissioner decides a petition for reassessment ([verified] — [RC
+  5703.60](../../catalog/orc-5703-60.md)).
+properties:
+  section_number: "5703.60"
+  chapter: "5703"
+  heading: "Petition for reassessment"
+  current_as_of: 2002-09-06
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

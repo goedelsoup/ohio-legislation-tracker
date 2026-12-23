@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate repeals RC 3333.59"
+description: |
+  Repeals the section, in Section 3 of the bill [verified]. A district could no longer arrange
+  for its state share of instruction to be withheld for bondholders, a backstop meant to make
+  its bonds easier to sell [inference]. The bill has no clause for agreements already made
+  [verified, by search of the uncodified sections]; whether any district has one is [open].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  and [RC 3333.59](../../catalog/orc-3333-59.md) in force.
+properties:
+  change_type: repeal
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3333-59.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

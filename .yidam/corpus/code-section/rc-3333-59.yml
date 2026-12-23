@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 3333.59 — Bonds"
+description: |
+  Lets a community or technical college district pledge its state aid, withheld at the source,
+  to pay its bonds ([verified] — [RC 3333.59](../../catalog/orc-3333-59.md)).
+properties:
+  section_number: "3333.59"
+  chapter: "3333"
+  heading: "Bonds"
+  current_as_of: 2019-10-17
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

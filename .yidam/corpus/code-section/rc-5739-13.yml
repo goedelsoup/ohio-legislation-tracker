@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5739.13 — Liability of vendor and consumer - assessment - petition for reassessment - penalties - appeal - judgment - execution"
+description: |
+  Sets how the Tax Commissioner assesses unpaid sales tax, county and transit authority taxes
+  included ([verified] — [RC 5739.13](../../catalog/orc-5739-13.md)).
+properties:
+  section_number: "5739.13"
+  chapter: "5739"
+  heading: "Liability of vendor and consumer - assessment - petition for reassessment - penalties - appeal - judgment - execution"
+  current_as_of: 2026-06-16
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

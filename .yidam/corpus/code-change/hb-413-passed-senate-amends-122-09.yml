@@ -1,0 +1,21 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 122.09"
+description: |
+  Raises the fiscal year 2027 cap on new credits from $125 million to $140 million. The share
+  open to projects more than ten miles from a city of over 100,000 people rises from $40 million
+  to $44 million, and the share near such cities from $85 million to $96 million [verified]. A
+  political subdivision cannot be the owner that applies [verified], so a local government gains
+  only through a project built in it [inference]. An application still earns a point for a
+  letter from the municipality or township and one for a letter from the county [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 122.09](../../catalog/orc-122-09.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-122-09.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

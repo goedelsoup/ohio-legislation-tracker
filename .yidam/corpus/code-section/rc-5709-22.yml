@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5709.22 — Tax commissioner - powers and duties"
+description: |
+  Sets how the Tax Commissioner decides an application to exempt pollution control property
+  ([verified] — [RC 5709.22](../../catalog/orc-5709-22.md)).
+properties:
+  section_number: "5709.22"
+  chapter: "5709"
+  heading: "Tax commissioner - powers and duties"
+  current_as_of: 2018-09-13
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

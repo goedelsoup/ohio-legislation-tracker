@@ -1,0 +1,38 @@
+id: edge-bounds-2026-12
+summary: Bound how many links fourteen edge declarations may have, and declare bill-version `supersedes` acyclic
+amends: ontology
+context: |
+  yidam 0.29 lets an edge declare a `cardinality:` and 0.31 lets it declare `acyclic:`. Until
+  now several class descriptions stated a count that nothing checked: a code change is an edit
+  "one bill version makes to one Revised Code section", and an action is a step in "a bill's
+  lifecycle".
+
+  The bounds were tried against all 2362 instances on 2026-12-23. Three instances broke them:
+  - `challenge/rice-v-schell` was heard in two courts at once. `heard-in` means the court now
+    hearing it, and the district court had terminated the case. The link was removed.
+  - `candidacy/kristina-roegner-2026-treasurer-primary` names no General Assembly.
+  - `impact/hb-413-appropriations-landing-in-allen-county` arises from no code change, and
+    says why: its effects come from uncodified sections.
+
+  The elector approved the bounds on 2026-12-23 ("Adopt the batch").
+decision: |
+  one           bill introduced-in; bill-version version-of; code-change made-by, modifies;
+                legislative-action acts-on; candidacy run-by; official holds;
+                committee constituted-in
+  zero-or-one   bill-version supersedes; candidacy for-term-in; challenge heard-in
+  one-or-more   legislator serves-in; challenge contests (both targets)
+  acyclic       bill-version supersedes
+rationale: |
+  **Only counts the class descriptions already claim.** Edges that are partial by design, such
+  as `yea-by`, `nay-by` and `exemplified-by`, carry no bound, because an absent edge there means
+  "not identified".
+
+  **`for-term-in` is zero-or-one.** A statewide office sits in no assembly, so the treasurer
+  primary is right as it stands and `one` would have been wrong.
+
+  **`impact arises-from` carries no bound.** An impact is defined as what a code change would
+  bring about, so `one-or-more` looked right. The HB 413 appropriations impact leaves the edge
+  out on purpose, and a bound would report that stated choice as a fault forever. Whether
+  uncodified law needs a class of its own is [open], and belongs to the next ontology review.
+
+  **Cost.** Exceeding a bound is an error and gates; falling short is a warning.

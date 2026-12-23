@@ -31,6 +31,7 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: acts-on
+    cardinality: one
     target: bill
     direction: out
     description: The bill the step was taken on.

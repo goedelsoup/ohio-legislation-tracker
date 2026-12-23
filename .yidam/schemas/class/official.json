@@ -42,6 +42,7 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "holds",
       "target": "organization"

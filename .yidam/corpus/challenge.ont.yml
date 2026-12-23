@@ -33,10 +33,12 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: contests
+    cardinality: one-or-more
     target: bill
     direction: out
     description: The bill or enacted law challenged.
   - relationship: contests
+    cardinality: one-or-more
     target: code-change
     direction: out
     description: The specific provision a challenge targets, where it is narrower than the whole bill.
@@ -61,6 +63,7 @@ edges:
     direction: out
     description: An organization backing a side without being a party — counsel, petition organizer, amicus; which is said in prose.
   - relationship: heard-in
+    cardinality: zero-or-one
     target: organization
     direction: out
     description: The court now hearing it.

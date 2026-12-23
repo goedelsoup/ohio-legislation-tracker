@@ -43,6 +43,7 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "constituted-in",
       "target": "general-assembly"

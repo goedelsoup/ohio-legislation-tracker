@@ -69,11 +69,13 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one-or-more",
       "direction": "out",
       "relationship": "contests",
       "target": "bill"
     },
     {
+      "cardinality": "one-or-more",
       "direction": "out",
       "relationship": "contests",
       "target": "code-change"
@@ -104,6 +106,7 @@
       "target": "organization"
     },
     {
+      "cardinality": "zero-or-one",
       "direction": "out",
       "relationship": "heard-in",
       "target": "organization"

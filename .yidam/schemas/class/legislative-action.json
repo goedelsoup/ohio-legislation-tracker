@@ -66,6 +66,7 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "acts-on",
       "target": "bill"

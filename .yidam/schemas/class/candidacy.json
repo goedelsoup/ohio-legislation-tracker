@@ -74,11 +74,13 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "run-by",
       "target": "legislator"
     },
     {
+      "cardinality": "zero-or-one",
       "direction": "out",
       "relationship": "for-term-in",
       "target": "general-assembly"

@@ -36,11 +36,13 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "made-by",
       "target": "bill-version"
     },
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "modifies",
       "target": "code-section"

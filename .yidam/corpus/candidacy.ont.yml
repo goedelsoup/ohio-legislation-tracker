@@ -41,10 +41,12 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: run-by
+    cardinality: one
     target: legislator
     direction: out
     description: The member, sitting or former, who ran.
   - relationship: for-term-in
+    cardinality: zero-or-one
     target: general-assembly
     direction: out
     description: The assembly the seat sought sits in, for a legislative seat.

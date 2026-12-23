@@ -28,6 +28,7 @@ interval:
 edge_policy: exhaustive
 edges:
   - relationship: holds
+    cardinality: one
     target: organization
     direction: out
     description: The office held. One holder at a time, over took_office to left_office.

@@ -24,9 +24,12 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: version-of
+    cardinality: one
     target: bill
     direction: out
     description: The bill this is a text of.
   - relationship: supersedes
+    cardinality: zero-or-one
+    acyclic: true
     target: bill-version
     description: The earlier text of the same bill this one replaced.

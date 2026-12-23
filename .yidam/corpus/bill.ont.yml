@@ -45,6 +45,7 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: introduced-in
+    cardinality: one
     target: general-assembly
     direction: out
     description: The General Assembly the measure was introduced in.

@@ -19,6 +19,7 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: constituted-in
+    cardinality: one
     target: general-assembly
     direction: out
     description: The assembly the committee exists in.

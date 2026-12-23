@@ -39,11 +39,14 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "version-of",
       "target": "bill"
     },
     {
+      "acyclic": true,
+      "cardinality": "zero-or-one",
       "direction": "",
       "relationship": "supersedes",
       "target": "bill-version"

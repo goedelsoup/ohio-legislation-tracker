@@ -16,10 +16,12 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: made-by
+    cardinality: one
     target: bill-version
     direction: out
     description: The bill text that makes this edit.
   - relationship: modifies
+    cardinality: one
     target: code-section
     direction: out
     description: The section edited.

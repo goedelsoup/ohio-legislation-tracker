@@ -90,6 +90,7 @@
   "type": "object",
   "x-yidam-edges": [
     {
+      "cardinality": "one",
       "direction": "out",
       "relationship": "introduced-in",
       "target": "general-assembly"

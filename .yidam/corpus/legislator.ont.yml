@@ -22,6 +22,7 @@ properties:
 edge_policy: exhaustive
 edges:
   - relationship: serves-in
+    cardinality: one-or-more
     target: general-assembly
     direction: out
     description: An assembly in which this person held the seat.

@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_s_finance_1/meetings/cmte_s_finance_1_2025-05-27-0900_486/testimony/8105/senate_finance_committee_grit_testimony_.pdf
+artifacts:
+  - sha256: ef5a7ea8179e55abccbcf53fe2819ffe65ece2f6865bd9d4b2bda5a373e2dc18
+    bytes: 200378
+    media_type: application/pdf
+    retrieved: 2026-12-23
+    from: 0
 ---
 
 Drafted, not yet read.

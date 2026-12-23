@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B17001&geo_ids=05000US39003,04000US39,01000US,05000US39009,05000US39079,05000US39131
+artifacts:
+  - sha256: a46d82bed0dcac6dc8eb993ab43f8566cd8c2cba06160c46fc38f17f537e1bb5
+    bytes: 17063
+    media_type: application/json
+    retrieved: 2026-12-23
+    from: 0
 ---
 
 Drafted, not yet read.

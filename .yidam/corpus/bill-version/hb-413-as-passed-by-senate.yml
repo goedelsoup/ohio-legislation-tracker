@@ -11,9 +11,9 @@ description: |
   of December 16, and the bill [went to the
   governor](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
   ([verified] — [LIS measure records](../../catalog/lis-136-measure-records.md), read
-  2026-12-23). Whether it becomes law is [open]. LIS now holds a concurred and an enrolled
-  version, neither read here against this one [open]. The Governor's line-item veto reaches the
-  appropriation items [inference].
+  2026-12-23). Whether it becomes law is [open]. The [enrolled text](hb-413-as-enrolled.yml) is
+  this one word for word ([verified] — [comparison](../../catalog/lis-136-hb413-08-en.md)). The
+  Governor's line-item veto reaches the appropriation items [inference].
 
   Eighteen code changes are mapped here, the ones that land on a local government:
 
@@ -77,14 +77,15 @@ description: |
     vending exemption from the first month after the effective date; the tax increment financing
     changes for ordinances and resolutions adopted on or after the effective date.
 
-  - **Capital items in Allen County** appear in the SB 450 and HB 730 sections the bill reprints:
-    for Ohio State's Lima campus, Science Building $1,000,000, Galvin Hall Phase 2 $300,000,
-    Elevator Upgrades $250,000 and Fire System Upgrades $450,000; Lima Town Square Park
-    $1,300,000; City of Lima Parks and Recreation Improvements $1,250,000; Greater Lima Region
-    Park Playground $100,000 and its Amphitheater Concession Stand $100,000; Lima Schoonover
-    Observatory Improvements $100,000; Allen County Memorial Hall Improvements $1,000,000. The
-    Senate text does not mark what it adds, so whether any of these is new or only restated from
-    the enacted capital acts is [open].
+  - **Capital items in Allen County** appear in the SB 450 and HB 730 sections the bill
+    reprints: for Ohio State's Lima campus, Science Building $1,000,000, Galvin Hall Phase 2
+    $300,000, Elevator Upgrades $250,000 and Fire System Upgrades $450,000; Lima Town Square
+    Park $1,300,000; City of Lima Parks and Recreation Improvements $1,250,000; Greater Lima
+    Region Park Playground $100,000 and its Amphitheater Concession Stand $100,000; Lima
+    Schoonover Observatory Improvements $100,000; Allen County Memorial Hall Improvements
+    $1,000,000. All ten are restated from the enacted capital acts, not new: LIS's marked-up
+    text shows what these sections add and strike, and marks none of them ([verified] —
+    [enrolled text](../../catalog/lis-136-hb413-08-en.md)).
 
   LSC totals the bill's appropriations at $97,900,000, of which $52,150,000 is GRF ([verified] —
   [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)). That note

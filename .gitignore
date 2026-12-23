@@ -81,6 +81,9 @@ dist/
 # the index in git, and `.yidam/index.lock` is the only part that travels (#895).
 .yidam/index/
 
+# `yidam embed`'s records, one per node and catalog source: the other half of the same build.
+.yidam/embeddings/
+
 # `yidam export --format bundle` output. Built by `release.yml` and attached to the release as
 # `bundle.yiz`; consumers fetch it from there, never from the tree.
 .yidam/bundle.yiz

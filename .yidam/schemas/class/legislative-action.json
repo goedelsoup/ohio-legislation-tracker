@@ -24,7 +24,6 @@
             "amended",
             "substituted",
             "reported",
-            "floor-vote",
             "passed",
             "concurred",
             "conference-report",
@@ -79,6 +78,21 @@
     {
       "direction": "out",
       "relationship": "taken-by",
+      "target": "legislator"
+    },
+    {
+      "direction": "out",
+      "relationship": "taken-by",
+      "target": "official"
+    },
+    {
+      "direction": "out",
+      "relationship": "yea-by",
+      "target": "legislator"
+    },
+    {
+      "direction": "out",
+      "relationship": "nay-by",
       "target": "legislator"
     },
     {

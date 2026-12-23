@@ -39,6 +39,10 @@ properties:
   direction: neutral
   claim_tag: inference
 links:
+  - target: ../code-change/hb-413-passed-senate-amends-5705-31.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
   - target: ../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml
     relationship: arises-from
     claim_tag: inference

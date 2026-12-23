@@ -22,6 +22,13 @@ description: |
   center) are of kinds the list does not name and fall outside it [inference]; they are reached
   only by the Auditor's [data requests](hb-413-auditor-data-requests-and-distress-funding.yml).
 
+  **What the rest of the database text adds.** The public could search, filter and download what
+  is sent ([113.83](../code-change/hb-413-passed-senate-enacts-113-83.yml)). Confidential
+  records are kept out, and a subdivision and its employees are not liable if one is disclosed
+  there ([113.84](../code-change/hb-413-passed-senate-enacts-113-84.yml)) [verified]. The state
+  database becomes state-only, and its yearly and then six-monthly schedule binds state entities
+  alone ([113.71](../code-change/hb-413-passed-senate-amends-113-71.yml)) [verified].
+
   **What it costs.** LSC gives no figure: the cost "is difficult to estimate and would vary by
   subdivision" ([revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md))
   [verified]. Nothing here estimates one. What drives it is not yet written: the kinds of
@@ -47,6 +54,14 @@ properties:
   direction: burden
   claim_tag: inference
 links:
+  - target: ../code-change/hb-413-passed-senate-enacts-113-83.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-enacts-113-84.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
   - target: ../code-change/hb-413-passed-senate-enacts-113-81.yml
     relationship: arises-from
     claim_tag: inference

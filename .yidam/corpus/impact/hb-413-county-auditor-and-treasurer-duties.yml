@@ -16,8 +16,12 @@ description: |
     tax year 2026 inside-millage rates by taxing unit, tax year 2025 collections and the 2026
     reductions ([As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section
     31) [verified].
-  - Each year from tax year 2026, the auditor certifies the number, total value and median of
-    inflation cap credits by school district ([revised LSC
+  - By December 1 each year, the auditor certifies the number, total value and median of
+    inflation cap credits by school district and joint vocational district, then again for each
+    of three classes of property; by February 1, every inside-millage rate in the county by
+    taxing unit, with the taxes charged and the credit given
+    ([323.08](../code-change/hb-413-passed-senate-amends-323-08.yml)) [verified]. LSC dates the
+    credit certification from tax year 2026 ([revised LSC
     note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
   - The treasurer's tax bill states the effective rate in mills and as a percentage of true value
     ([323.131](../code-change/hb-413-passed-senate-amends-323-131.yml)), and the auditor adds the
@@ -28,6 +32,10 @@ description: |
     2027, and the state reimbursing from the GRF ([As Passed by the
     Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 25; [revised LSC
     note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
+
+  One change eases the load: the auditor has ninety days, not sixty, to begin a reassessment the
+  Tax Commissioner orders ([5715.34](../code-change/hb-413-passed-senate-amends-5715-34.yml))
+  [verified].
 
   LSC puts the cost of the certifications and the bill and ballot changes at minimal and the local
   effect of the homestead refund at negligible ([revised LSC
@@ -45,6 +53,14 @@ properties:
   direction: burden
   claim_tag: inference
 links:
+  - target: ../code-change/hb-413-passed-senate-amends-323-08.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5715-34.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
   - target: ../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml
     relationship: arises-from
     claim_tag: inference

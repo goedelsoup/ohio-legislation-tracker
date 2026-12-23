@@ -19,8 +19,11 @@ description: |
   The cost falls on the Tax Commissioner, not the district [inference]. Whether printing a dollar
   figure helps or hurts a renewal is [open].
 
-  - [open] The bill also amends 5748.02, 5748.021 and 5748.08, which were not compared with
-    current law.
+  - The same estimate runs through the rest of the process: the Commissioner's certification and
+    the board's resolution ([5748.02](../code-change/hb-413-passed-senate-amends-5748-02.yml)),
+    a replacement tax ([5748.021](../code-change/hb-413-passed-senate-amends-5748-021.yml)) and
+    a combined income tax and bond question
+    ([5748.08](../code-change/hb-413-passed-senate-amends-5748-08.yml)) [verified].
   - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
     text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
     16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
@@ -31,6 +34,18 @@ properties:
   direction: neutral
   claim_tag: inference
 links:
+  - target: ../code-change/hb-413-passed-senate-amends-5748-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5748-021.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5748-08.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
   - target: ../code-change/hb-413-passed-senate-amends-5748-03.yml
     relationship: arises-from
     claim_tag: inference

@@ -15,7 +15,7 @@ description: |
   this one word for word ([verified] — [comparison](../../catalog/lis-136-hb413-08-en.md)). The
   Governor's line-item veto reaches the appropriation items [inference].
 
-  Eighteen code changes are mapped here, the ones that land on a local government:
+  Fifty-one code changes are mapped here. Eighteen land directly on a local government:
 
   - **Expenditure database and audit data.** Amends
     [113.77](../code-change/hb-413-passed-senate-amends-113-77.yml); enacts
@@ -43,13 +43,59 @@ description: |
 
   - **Sales tax.** Amends [5739.02](../code-change/hb-413-passed-senate-amends-5739-02.yml).
 
-  Not mapped, though they bear on local governments [inference]: the rest of the database sections
-  (113.70 to 113.76, 113.78, 113.83, 113.84), 117.60, 323.08, 323.155, 323.158, 5705.31, 5715.34,
-  4503.06, 718.09, 718.10, 718.90, the school foundation sections 3317.022, 3317.29 and 3317.31,
-  the school facilities sections 3318.70 and 3318.71, the school district income tax sections
-  5748.02, 5748.021 and 5748.08, and 6111.021 to 6111.024 and 128.46. They were not compared with
-  current law. The remaining sections — state income and business taxes, state agencies, higher
-  education, licensing — are out of scope.
+  Thirty-three more were read on 2026-12-23 from LIS's marked-up text and checked against the
+  sections in force. Most conform other sections to the changes above; the ones that add
+  something of their own to a local government are 323.08, 5715.34, 113.84 and the 5748 sections
+  [inference]:
+
+  - **Rest of the database text.**
+    [113.70](../code-change/hb-413-passed-senate-amends-113-70.yml),
+    [113.71](../code-change/hb-413-passed-senate-amends-113-71.yml),
+    [113.72](../code-change/hb-413-passed-senate-amends-113-72.yml),
+    [113.73](../code-change/hb-413-passed-senate-amends-113-73.yml),
+    [113.74](../code-change/hb-413-passed-senate-amends-113-74.yml),
+    [113.75](../code-change/hb-413-passed-senate-amends-113-75.yml),
+    [113.76](../code-change/hb-413-passed-senate-amends-113-76.yml),
+    [113.78](../code-change/hb-413-passed-senate-enacts-113-78.yml),
+    [113.83](../code-change/hb-413-passed-senate-enacts-113-83.yml),
+    [113.84](../code-change/hb-413-passed-senate-enacts-113-84.yml),
+    [117.60](../code-change/hb-413-passed-senate-enacts-117-60.yml).
+
+  - **Rest of the property tax text.**
+    [323.08](../code-change/hb-413-passed-senate-amends-323-08.yml),
+    [323.155](../code-change/hb-413-passed-senate-amends-323-155.yml),
+    [323.158](../code-change/hb-413-passed-senate-amends-323-158.yml),
+    [5705.31](../code-change/hb-413-passed-senate-amends-5705-31.yml),
+    [5715.34](../code-change/hb-413-passed-senate-amends-5715-34.yml),
+    [4503.06](../code-change/hb-413-passed-senate-amends-4503-06.yml).
+
+  - **Rest of the income tax text.**
+    [718.09](../code-change/hb-413-passed-senate-amends-718-09.yml),
+    [718.10](../code-change/hb-413-passed-senate-amends-718-10.yml),
+    [718.90](../code-change/hb-413-passed-senate-amends-718-90.yml),
+    [5748.02](../code-change/hb-413-passed-senate-amends-5748-02.yml),
+    [5748.021](../code-change/hb-413-passed-senate-amends-5748-021.yml),
+    [5748.08](../code-change/hb-413-passed-senate-amends-5748-08.yml).
+
+  - **School funding and facilities.**
+    [3317.022](../code-change/hb-413-passed-senate-amends-3317-022.yml),
+    [3317.29](../code-change/hb-413-passed-senate-amends-3317-29.yml),
+    [3317.31](../code-change/hb-413-passed-senate-amends-3317-31.yml),
+    [3318.70](../code-change/hb-413-passed-senate-amends-3318-70.yml),
+    [3318.71](../code-change/hb-413-passed-senate-amends-3318-71.yml).
+
+  - **Isolated wetland permits.**
+    [6111.021](../code-change/hb-413-passed-senate-amends-6111-021.yml),
+    [6111.022](../code-change/hb-413-passed-senate-amends-6111-022.yml),
+    [6111.023](../code-change/hb-413-passed-senate-amends-6111-023.yml),
+    [6111.024](../code-change/hb-413-passed-senate-amends-6111-024.yml).
+
+  - **9-1-1 charge assessments.**
+    [128.46](../code-change/hb-413-passed-senate-amends-128-46.yml).
+
+  The other sixty-six sections the title names — state income and business taxes, state
+  agencies, higher education, licensing — were set aside by subject as out of scope and not
+  read.
 
   Uncodified sections have no code section to change and are recorded here [verified]:
 

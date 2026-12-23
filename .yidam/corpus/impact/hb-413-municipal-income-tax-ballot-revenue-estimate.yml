@@ -15,7 +15,11 @@ description: |
   voters, and the census found no source for any Allen County municipality's income tax rate, or
   for whether each village levies one at all.
 
-  - [open] The bill also amends 718.09 and 718.10, which were not compared with current law.
+  - The same estimate applies where one municipality
+    ([718.09](../code-change/hb-413-passed-senate-amends-718-09.yml)) or a group
+    ([718.10](../code-change/hb-413-passed-senate-amends-718-10.yml)) levies an income tax
+    shared with a school district [verified]. Whether any Allen County municipality does so was
+    not read [open].
   - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
     text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
     16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
@@ -26,6 +30,14 @@ properties:
   direction: neutral
   claim_tag: inference
 links:
+  - target: ../code-change/hb-413-passed-senate-amends-718-09.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-718-10.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
   - target: ../code-change/hb-413-passed-senate-amends-718-04.yml
     relationship: arises-from
     claim_tag: inference

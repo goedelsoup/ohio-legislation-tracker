@@ -63,10 +63,6 @@ links:
     relationship: defended-by
     claim_tag: verified
     source: courtlistener-rice-v-schell-doc-46
-  - target: ../organization/us-district-court-southern-district-of-ohio.yml
-    relationship: heard-in
-    claim_tag: verified
-    source: courtlistener-rice-v-schell-doc-46
   - target: ../organization/us-court-of-appeals-sixth-circuit.yml
     relationship: heard-in
     claim_tag: verified

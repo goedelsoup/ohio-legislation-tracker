@@ -1,0 +1,57 @@
+class: impact
+label: "Allen County governments could lose their gatekeeping role in the state single-family housing tax credit, and its yearly $50 million, under HB 413"
+description: |
+  Only a unit of government may now own a project that earns the state's single-family housing
+  credit: a county, township, city or village, regional planning commission, land bank, port
+  authority or like body. The bill lets Ohio housing nonprofits apply on their own
+  ([175.17](../code-change/hb-413-passed-senate-amends-175-17.yml)) [verified].
+
+  **The money.** The bill strikes the $50 million a year the program may reserve, leaving
+  unreserved carryover and returned credits, from fiscal year 2028 ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 30) [verified]. Reservations
+  could be made until June 30, 2029 rather than 2027 [verified]. A government planning a project
+  would have two more years to apply, for a pool that is no longer refilled [inference]. How
+  much is left to carry over was not read [open].
+
+  **The terms.** The credit is capped at thirty-five per cent of development cost, buyers are
+  held to seven years rather than ten, and the owner no longer has to service the homes through
+  that time [verified]. The last of these lightens the load on a local government that owns a
+  project [inference].
+
+  **Who it reaches in Allen County.** The county, its two cities and its port authority are each
+  a kind of body the section names [verified]. The county, the City of Lima and the port
+  authority are linked as examples. Whether any has used or sought the credit was not read
+  [open].
+
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
+properties:
+  affected: Counties, townships, municipalities, land banks and port authorities that own single-family housing projects, housing nonprofits, and income-limited home buyers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-175-17.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../organization/port-authority-of-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../impact.ont.yml
+    relationship: instance-of

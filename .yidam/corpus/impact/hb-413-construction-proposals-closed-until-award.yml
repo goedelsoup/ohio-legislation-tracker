@@ -1,0 +1,46 @@
+class: impact
+label: "Allen County public offices would keep construction manager, design and design-build proposals from public view until a contract is awarded under HB 413"
+description: |
+  Proposals a public office takes for a construction manager at risk, for design services or for
+  a design-build firm would not be public records until the contract is awarded
+  ([9.28](../code-change/hb-413-passed-senate-amends-9-28.yml)) [verified]. If every proposal is
+  rejected and the job is to be rebid, both rounds stay closed until the second award
+  [verified].
+
+  **Who it reaches in Allen County.** Every political subdivision that builds this way
+  [inference]. The county and the City of Lima are linked as examples. Which of them has such a
+  project under way was not read [open].
+
+  **Which way it runs.** An office can negotiate without rivals seeing each other's prices, and
+  a resident or reporter cannot see the proposals until the choice is made [inference]. The
+  records open once the contract is awarded [verified], so the public's view is delayed and not
+  ended.
+
+  - [open] Whether another section already keeps some of these proposals closed was not checked.
+
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
+properties:
+  affected: Public offices that hire construction managers, designers or design-build firms, the firms that compete, and the public asking for the records
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-9-28.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../impact.ont.yml
+    relationship: instance-of

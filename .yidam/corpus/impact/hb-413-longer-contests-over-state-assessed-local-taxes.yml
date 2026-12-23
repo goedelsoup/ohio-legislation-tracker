@@ -1,0 +1,94 @@
+class: impact
+label: "Contested sales, income and utility property taxes owed to Allen County governments could take longer to settle under HB 413, and the county auditor would have longer to appeal"
+description: |
+  The state assesses several taxes that local governments live on, and the bill gives everyone
+  more time to contest them: ninety days, not sixty, for determinations issued on or after July
+  1, 2027 ([As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section
+  33) [verified].
+
+  - **Sales tax** ([5739.13](../code-change/hb-413-passed-senate-amends-5739-13.yml)), the
+    county and transit authority shares included [verified]. The county levies 1.00 percent and
+    the transit authority 0.10 percent ([Taxation sales tax
+    table](../../catalog/odt-sales-tax-rate-map-2025-10.md)) [verified].
+
+  - **School district income tax**
+    ([5747.13](../code-change/hb-413-passed-senate-amends-5747-13.yml)) [verified], which [six
+    Allen County districts](hb-413-school-district-income-tax-ballot-revenue-estimate.yml) levy.
+
+  - **Public utility property**
+    ([5727.47](../code-change/hb-413-passed-senate-amends-5727-47.yml)) [verified]. Utility
+    property was $273,765,160 of the county's $2,483,369,120 in assessed value behind 2024
+    receipts ([county's 2024 audit](../../catalog/allen-county-audit-2024.md)) [verified:
+    1,614,790 + 272,150,370], about 11 percent [inference], so a contested utility value matters
+    here.
+
+  - **Municipal income tax of electric and telephone companies**
+    ([5745.12](../code-change/hb-413-passed-senate-amends-5745-12.yml)) [verified].
+
+  A taxpayer could also ask the Tax Commissioner to reconsider a final determination
+  ([5703.60](../code-change/hb-413-passed-senate-amends-5703-60.yml)) before appealing
+  [verified], which adds a step [inference]. Interest would stop running a year into a petition,
+  for petitions filed after December 31, 2028, except on utility property [verified].
+
+  **What the local side gains.** The county auditor has ninety days to appeal a decision that
+  mainly affects the county's undivided tax funds, and a school district has the same to appeal
+  an exemption it opposed ([5717.02](../code-change/hb-413-passed-senate-amends-5717-02.yml));
+  the auditor also has ninety days to ask for reconsideration of a pollution control exemption
+  ([5709.22](../code-change/hb-413-passed-senate-amends-5709-22.yml)) [verified].
+
+  The effect is one of timing, and only on assessments that are contested [inference]. How much
+  Allen County money is in dispute in a year was not read [open], and nothing read prices the
+  delay.
+
+  - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
+    text](../bill-version/hb-413-as-passed-by-senate.yml) on [December
+    16](../legislative-action/hb-413-house-concurrence-2026-12-16.yml), and the bill [went to
+    him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
+    [verified]. Whether it becomes law is not settled.
+properties:
+  affected: Counties, transit authorities, school districts and municipalities whose taxes the state assesses, county auditors, and taxpayers who contest an assessment
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-5739-13.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5747-13.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5727-47.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5745-12.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5703-60.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5717-02.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../code-change/hb-413-passed-senate-amends-5709-22.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-audit-2024
+  - target: ../organization/allen-county-regional-transit-authority.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: odt-sales-tax-rate-map-2025-10
+  - target: ../impact.ont.yml
+    relationship: instance-of

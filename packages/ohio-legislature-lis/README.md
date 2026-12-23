@@ -29,7 +29,7 @@ rule and the crosswalk move with it: they are data and rules, not Python.
 
 ```sh
 export PATH="$PWD/.yidam/bin:$PATH"
-yidam catalog-fetch lis-136-legislation-list         # the universe, 7-day TTL
+yidam catalog fetch lis-136-legislation-list         # the universe, 7-day TTL
 python3 -I packages/ohio-legislature-lis/ohio_legislature_lis/fetch.py --ga 136 \
     --list "$(yidam vault path <list sha256>)" --out <scratch dir> --workers 3
 yidam vault put <scratch dir>/lis-136-measure-records.json   # add the artifact to the catalog entry

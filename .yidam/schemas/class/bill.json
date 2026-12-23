@@ -15,6 +15,11 @@
           "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
           "type": "string"
         },
+        "lis_path": {
+          "description": "The measure's resource path in the Ohio Legislative Information System API, as LIS writes\nit (/api/v2/general_assembly_136/legislation/hb3/). Unlike `number`, it names one measure in\none General Assembly, which is what the `yidam due` coverage clock matches on.\n",
+          "minLength": 1,
+          "type": "string"
+        },
         "measure_type": {
           "description": "What kind of measure this is.",
           "enum": [
@@ -53,6 +58,7 @@
             "reported",
             "passed-originating-chamber",
             "in-second-chamber",
+            "awaiting-concurrence",
             "passed-both-chambers",
             "in-conference",
             "sent-to-governor",

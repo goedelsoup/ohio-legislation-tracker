@@ -62,6 +62,11 @@
             "description": "Whether these bytes may leave this machine at all. A licensing fact about the source, which overrides `vault` — a route is edited casually and a licence is not something that edit may undo.",
             "type": "boolean"
           },
+          "resource": {
+            "description": "Which of the resources at `from` these bytes are, when that origin serves more than one: the query an API was asked, the file a download page listed. A new digest is a new version only of a record with the same origin and resource.",
+            "minLength": 1,
+            "type": "string"
+          },
           "retrieved": {
             "description": "YYYY-MM-DD. When these bytes were obtained — distinct from the entry's own `retrieved:`, which is about the record.",
             "type": "string"
@@ -73,7 +78,7 @@
           },
           "text": {
             "additionalProperties": false,
-            "description": "A text reading as entries before #1318 recorded it. Read still; `catalog-extract` now writes `readings:`.",
+            "description": "A text reading as entries before #1318 recorded it. Read still; `catalog extract` now writes `readings:`.",
             "properties": {
               "extractor": {
                 "minLength": 1,
@@ -106,6 +111,11 @@
       "items": {
         "additionalProperties": false,
         "properties": {
+          "commit": {
+            "description": "Optional, on a `file` location. The commit the file was read at, in full (40 hex digits); `value` is then a path from the repository's top level. RFC-0051.",
+            "pattern": "^[0-9a-f]{7,40}$",
+            "type": "string"
+          },
           "description": {
             "type": "string"
           },
@@ -117,6 +127,16 @@
               "file",
               "identifier"
             ],
+            "type": "string"
+          },
+          "repo": {
+            "description": "Optional, with `commit`. A dependency name in `.yidam/tonpa.toml`; absent means this repository.",
+            "minLength": 1,
+            "type": "string"
+          },
+          "symbol": {
+            "description": "Optional, with `commit`. A `::`- or `.`-separated path whose last segment must occur as a word in the file at `commit`.",
+            "minLength": 1,
             "type": "string"
           },
           "value": {
@@ -153,14 +173,6 @@
         "other"
       ],
       "type": "string"
-    },
-    "used-by": {
-      "description": "Optional. Corpus nodes known to draw on this source. Declaring one asserts it is current; the citations are authoritative.",
-      "items": {
-        "minLength": 1,
-        "type": "string"
-      },
-      "type": "array"
     }
   },
   "required": [

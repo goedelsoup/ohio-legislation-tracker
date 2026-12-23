@@ -10,6 +10,11 @@
     "properties": {
       "additionalProperties": false,
       "properties": {
+        "case_number": {
+          "description": "The docket number in the forum now hearing it, for litigation.",
+          "minLength": 1,
+          "type": "string"
+        },
         "challenge_type": {
           "description": "What kind of challenge this is.",
           "enum": [
@@ -21,13 +26,18 @@
           "minLength": 1,
           "type": "string"
         },
+        "decided": {
+          "description": "The date of the ruling, vote or certification that ended it; absent while pending.",
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
+          "type": "string"
+        },
         "filed": {
           "description": "The date the challenge was filed or initiated.",
           "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
           "type": "string"
         },
         "forum": {
-          "description": "Where it is decided (a court by name, the ballot, the General Assembly).",
+          "description": "Where it is decided, by name only (a court, the ballot, the General Assembly); a court is also a heard-in edge.",
           "minLength": 1,
           "type": "string"
         },
@@ -67,6 +77,36 @@
       "direction": "out",
       "relationship": "contests",
       "target": "code-change"
+    },
+    {
+      "direction": "out",
+      "relationship": "brought-by",
+      "target": "organization"
+    },
+    {
+      "direction": "out",
+      "relationship": "brought-by",
+      "target": "legislator"
+    },
+    {
+      "direction": "out",
+      "relationship": "defended-by",
+      "target": "organization"
+    },
+    {
+      "direction": "out",
+      "relationship": "defended-by",
+      "target": "official"
+    },
+    {
+      "direction": "out",
+      "relationship": "supported-by",
+      "target": "organization"
+    },
+    {
+      "direction": "out",
+      "relationship": "heard-in",
+      "target": "organization"
     }
   ]
 }

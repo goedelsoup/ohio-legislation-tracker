@@ -197,5 +197,7 @@ def next_date(record, stage, as_of):
 
 def compatible(authored, computed):
     """An authored stage the source cannot contradict: `effective` is later than `enacted`
-    when the record carries no effective date, and `in-committee` covers `introduced`."""
-    return (authored, computed) in {("effective", "enacted"), ("in-committee", "introduced")}
+    when the record carries no effective date, `in-committee` covers `introduced`, and
+    `sent-to-governor` follows `passed-both-chambers`: LIS lists no presentment as an action."""
+    return (authored, computed) in {("effective", "enacted"), ("in-committee", "introduced"),
+                                    ("sent-to-governor", "passed-both-chambers")}

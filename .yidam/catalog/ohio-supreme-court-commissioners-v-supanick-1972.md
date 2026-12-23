@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://hallapproved.com/oh/cases/supreme/1972/6865049/
+artifacts:
+  - sha256: ff24743cc0f4e09625d0384779afb13875f64a7c42743360f6c63a52ec3dbe7f
+    bytes: 14815
+    media_type: text/html
+    retrieved: 2026-12-23
+    from: 0
 ---
 
 Drafted, not yet read.

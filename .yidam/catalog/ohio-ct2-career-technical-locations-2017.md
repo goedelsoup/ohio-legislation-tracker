@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://dam.assets.ohio.gov/image/upload/transfercredit.ohio.gov/files/transfer/CT2/CareerTechInst.pdf
+artifacts:
+  - sha256: 4e029d2ec7718d47d0052a30807aa56bdf009ae94b3db142c1c663bf3b52e58a
+    bytes: 607498
+    media_type: application/pdf
+    retrieved: 2026-12-23
+    from: 0
 ---
 
 A directory of career-technical schools on the state's credit transfer site, read 2026-12-23.

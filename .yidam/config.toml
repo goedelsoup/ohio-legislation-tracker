@@ -43,6 +43,10 @@ phases_after = 14
 # discharges it.
 superseded_after = 14
 
+# Corpus-touching commits since the last decision record marked `reviews: ontology` before the
+# classes are due another read. Decision ontology-clock-2026-12 says why 150.
+ontology_after = 150
+
 # The universe this corpus is meant to cover, read against the class that should cover it
 # (yidam#1491, cli 0.26.0). Each table names a catalog entry whose newest artifact enumerates
 # identifiers, the class, and the property carrying the identifier; matching ignores case and
@@ -56,6 +60,14 @@ source   = "lis-136-measure-records"
 select   = "$.*.record[0].versions"
 class    = "bill"
 property = "lis_path"
+
+# The next date each bill is owed a look: a signing deadline or an effective date. A past date
+# stays owed until a commit moves or removes it, so this reads `next_date` and never a
+# recorded fact such as `action_date` (decision deadline-clock-2026-12).
+[[due.dates]]
+class    = "bill"
+property = "next_date"
+within   = 14
 
 # Clocks this corpus examined and does not want, each naming the record that argues it.
 # Unset and declined are different states and only one of them was a choice: without this,

@@ -1,0 +1,38 @@
+id: deadline-clock-2026-12
+summary: Add an optional `next_date` to bill and declare the `dates` clock over it, fourteen days ahead
+amends: ontology
+context: |
+  `yidam due` gained a clock for a date a node carries (cli 0.31). The dates that matter here,
+  the governor's ten-day deadline and the day an act takes effect, were written only in prose.
+  On 2026-12-23 the corpus held 25 bills passed by both chambers and 25 enacted and not yet in
+  effect, and nothing said when any of them was owed another look.
+
+  A trial over `legislative-action.action_date` reported all 164 actions as owed. The clock
+  keeps a past date owed until a commit moves or removes it, and an action's date is a fact
+  that never moves.
+
+  The elector approved the clock on 2026-12-23 ("Adopt the batch").
+decision: |
+  `bill.ont.yml` declares `next_date` (date, optional): the next date on which the bill's
+  standing is due to change, by a source or a count the bill's prose gives.
+  `.yidam/config.toml` declares `[[due.dates]]` over it with `within = 14`.
+
+  When the date passes, read the source, then move `next_date` to the following one or remove it.
+  A bill with no known next date carries none.
+rationale: |
+  **A date to act on, not a record.** The lasting fact stays in the prose and on the
+  `legislative-action` node. `next_date` is the one property here meant to be deleted, which is
+  what the clock's discharge rule needs.
+
+  **On `bill`, not on `legislative-action`.** An action is a step already taken. A deadline or an
+  effective date ahead has not happened, and a node for it would assert that it had.
+
+  **One property for every kind of deadline.** Only the nearest date matters to a clock. Which
+  kind it is, the prose says.
+
+  **Fourteen days** matches `phases_after` and `superseded_after`, and is longer than the
+  governor's ten-day window, so a deadline is owed a look from the day it is recorded.
+
+  **Hand-authored bills only, for now.** The LIS extractor writes most bills, and a hand edit to
+  one would stop the extractor refreshing it (extraction-authorship-2026-11). SB 214 and HB 249
+  start the clock. Having the extractor write `next_date` is a separate change.

@@ -1,0 +1,23 @@
+id: ontology-clock-2026-12
+summary: Declare the `ontology` clock at 150 corpus commits
+context: |
+  `yidam due` gained a clock for an ontology nobody has reviewed (cli 0.34). It counts corpus
+  commits since the last decision record marked `reviews: ontology`. The last full review here
+  was ontology-review-2026-11, on 2026-11-04. It predates the marker, and about 430 corpus
+  commits had landed since the first class file by 2026-12-23.
+
+  The elector approved the clock on 2026-12-23 ("Adopt the batch").
+decision: |
+  [due] in .yidam/config.toml:
+    ontology_after = 150   corpus-touching commits
+rationale: |
+  **150 commits** is about twelve phases at the pace due-clocks-2026-11 measured. A review reads
+  every class against its instances, so it should come round less often than an open question,
+  which is owed a look at 100.
+
+  **It is due from the day it is declared, and that is right.** This record is not marked as a
+  review, because no review was done. The earlier review is not marked after the fact either:
+  the clock would then count from a commit that read nothing.
+
+  `yidam fit` gives the starting list: unused edges and properties on challenge, organization
+  and bill-version. Whether uncodified law needs a class is another (edge-bounds-2026-12).

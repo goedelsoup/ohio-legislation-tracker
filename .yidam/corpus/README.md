@@ -78,6 +78,7 @@ Sorted by: kind, then alphabetically.
 | [hb-1048-136th.yml](bill/hb-1048-136th.yml) | bill | HB 1048 (136th GA) — Create the Ohio Education Endowment Pilot Program | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-1049-136th.yml](bill/hb-1049-136th.yml) | bill | HB 1049 (136th GA) — Establish Medicaid Integrity Center of Excellence | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-105-136th.yml](bill/hb-105-136th.yml) | bill | HB 105 (136th GA) — Revise non-recourse litigation funding agreement regulations | 30 | — | 28v / 0i / 0o | 135 |
+| [hb-1050-136th.yml](bill/hb-1050-136th.yml) | bill | HB 1050 (136th GA) — Allow the state to impose the death penalty by firing squad | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-106-136th.yml](bill/hb-106-136th.yml) | bill | HB 106 (136th GA) — Enact Alyssa's Law | 9 | — | 7v / 0i / 0o | 51 |
 | [hb-107-136th.yml](bill/hb-107-136th.yml) | bill | HB 107 (136th GA) — Enact the Platinum Providers Act | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-108-136th.yml](bill/hb-108-136th.yml) | bill | HB 108 (136th GA) — Enact the Self-Defense Protection Act | 3 | — | 1v / 0i / 0o | 27 |
@@ -99,12 +100,12 @@ Sorted by: kind, then alphabetically.
 | [hb-122-136th.yml](bill/hb-122-136th.yml) | bill | HB 122 (136th GA) — Create tax credit for employers providing organ donors paid leave | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-123-136th.yml](bill/hb-123-136th.yml) | bill | HB 123 (136th GA) — Modify procedures for filling vacancies in local elected offices | 9 | — | 7v / 0i / 0o | 51 |
 | [hb-124-136th.yml](bill/hb-124-136th.yml) | bill | HB 124 (136th GA) — Modify process for property tax sales-assessment ratio studies | 70 | — | 68v / 0i / 0o | 295 |
-| [hb-125-136th.yml](bill/hb-125-136th.yml) | bill | HB 125 (136th GA) — Regards excused school absences for 4-H and FFA programs | 50 | — | 48v / 0i / 0o | 215 |
+| [hb-125-136th.yml](bill/hb-125-136th.yml) | bill | HB 125 (136th GA) — Regards excused school absences for 4-H and FFA programs | 50 | — | 48v / 0i / 0o | 216 |
 | [hb-126-136th.yml](bill/hb-126-136th.yml) | bill | HB 126 (136th GA) — Prohibit certain public nuisance actions | 7 | — | 5v / 0i / 0o | 43 |
-| [hb-127-136th.yml](bill/hb-127-136th.yml) | bill | HB 127 (136th GA) — Permit schools to withhold directory information | 56 | — | 54v / 0i / 0o | 239 |
+| [hb-127-136th.yml](bill/hb-127-136th.yml) | bill | HB 127 (136th GA) — Permit schools to withhold directory information | 48 | — | 46v / 0i / 0o | 207 |
 | [hb-128-136th.yml](bill/hb-128-136th.yml) | bill | HB 128 (136th GA) — Enact the Reproductive Care Act | 12 | — | 10v / 0i / 0o | 63 |
 | [hb-129-136th.yml](bill/hb-129-136th.yml) | bill | HB 129 (136th GA) — Limit ability to reallocate certain school property tax millage | 37 | — | 35v / 0i / 0o | 163 |
-| [hb-13-136th.yml](bill/hb-13-136th.yml) | bill | HB 13 (136th GA) — Designate Roy Rogers Day | 63 | — | 61v / 0i / 0o | 267 |
+| [hb-13-136th.yml](bill/hb-13-136th.yml) | bill | HB 13 (136th GA) — Designate Roy Rogers Day | 63 | — | 61v / 0i / 0o | 268 |
 | [hb-130-136th.yml](bill/hb-130-136th.yml) | bill | HB 130 (136th GA) — Regards Medicaid Estate Recovery Program notification requirement | 57 | — | 55v / 0i / 0o | 243 |
 | [hb-131-136th.yml](bill/hb-131-136th.yml) | bill | HB 131 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 77 | — | 75v / 0i / 0o | 323 |
 | [hb-132-136th.yml](bill/hb-132-136th.yml) | bill | HB 132 (136th GA) — Enact Philip Wigal's Law | 79 | — | 77v / 0i / 0o | 331 |
@@ -140,13 +141,13 @@ Sorted by: kind, then alphabetically.
 | [hb-16-136th.yml](bill/hb-16-136th.yml) | bill | HB 16 (136th GA) — Prohibit certain restrictions on display of political yard signs | 11 | — | 9v / 0i / 0o | 59 |
 | [hb-160-136th.yml](bill/hb-160-136th.yml) | bill | HB 160 (136th GA) — Revise liquor control, hemp, and adult-use marijuana laws | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-161-136th.yml](bill/hb-161-136th.yml) | bill | HB 161 (136th GA) — Extend sales, use and local lodging taxes to short-term rentals | 6 | — | 4v / 0i / 0o | 39 |
-| [hb-162-136th.yml](bill/hb-162-136th.yml) | bill | HB 162 (136th GA) — Enact the My Child-My Chart Act | 51 | — | 49v / 0i / 0o | 219 |
+| [hb-162-136th.yml](bill/hb-162-136th.yml) | bill | HB 162 (136th GA) — Enact the My Child-My Chart Act | 51 | — | 49v / 0i / 0o | 220 |
 | [hb-163-136th.yml](bill/hb-163-136th.yml) | bill | HB 163 (136th GA) — Enact the Enhanced Cybersecurity for SNAP Act of 2025 | 68 | — | 66v / 0i / 0o | 287 |
 | [hb-164-136th.yml](bill/hb-164-136th.yml) | bill | HB 164 (136th GA) — Reinstate the Joint Education Oversight Committee | 11 | — | 9v / 0i / 0o | 59 |
 | [hb-165-136th.yml](bill/hb-165-136th.yml) | bill | HB 165 (136th GA) — Regards implicit bias training for licensed educators | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-166-136th.yml](bill/hb-166-136th.yml) | bill | HB 166 (136th GA) — Designate Harriet Tubman Day | 75 | — | 73v / 0i / 0o | 315 |
 | [hb-167-136th.yml](bill/hb-167-136th.yml) | bill | HB 167 (136th GA) — Authorize tax credits for certain child care expenditures | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-168-136th.yml](bill/hb-168-136th.yml) | bill | HB 168 (136th GA) — Regards motivation or purpose to commit criminal child enticement | 76 | 1v / 0i / 0o | 74v / 0i / 0o | 325 |
+| [hb-168-136th.yml](bill/hb-168-136th.yml) | bill | HB 168 (136th GA) — Regards motivation or purpose to commit criminal child enticement | 76 | 2v / 0i / 0o | 74v / 0i / 0o | 330 |
 | [hb-169-136th.yml](bill/hb-169-136th.yml) | bill | HB 169 (136th GA) — Designate International Women's Day in Ohio | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-17-136th.yml](bill/hb-17-136th.yml) | bill | HB 17 (136th GA) — Regards tax classification of certain storage condominiums | 12 | — | 10v / 0i / 0o | 63 |
 | [hb-170-136th.yml](bill/hb-170-136th.yml) | bill | HB 170 (136th GA) — Establish process to regulate carbon capture, storage technology | 29 | — | 27v / 0i / 0o | 131 |
@@ -155,7 +156,7 @@ Sorted by: kind, then alphabetically.
 | [hb-173-136th.yml](bill/hb-173-136th.yml) | bill | HB 173 (136th GA) — Regards entities providing behind-the-meter utility services | 12 | — | 10v / 0i / 0o | 63 |
 | [hb-174-136th.yml](bill/hb-174-136th.yml) | bill | HB 174 (136th GA) — Enact the No Hungry Families Act | 17 | — | 15v / 0i / 0o | 83 |
 | [hb-175-136th.yml](bill/hb-175-136th.yml) | bill | HB 175 (136th GA) — Designate the Heartland Highway | 8 | — | 6v / 0i / 0o | 47 |
-| [hb-176-136th.yml](bill/hb-176-136th.yml) | bill | HB 176 (136th GA) — Establish a universal regulatory sandbox program | 45 | — | 43v / 0i / 0o | 195 |
+| [hb-176-136th.yml](bill/hb-176-136th.yml) | bill | HB 176 (136th GA) — Establish a universal regulatory sandbox program | 34 | — | 32v / 0i / 0o | 151 |
 | [hb-177-136th.yml](bill/hb-177-136th.yml) | bill | HB 177 (136th GA) — Allow motion for new trial, other relief based on new evidence | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-178-136th.yml](bill/hb-178-136th.yml) | bill | HB 178 (136th GA) — Establish a supplemental benefit allotment for SNAP recipients | 23 | — | 21v / 0i / 0o | 107 |
 | [hb-179-136th.yml](bill/hb-179-136th.yml) | bill | HB 179 (136th GA) — Create property tax reduction statewide screening system | 3 | — | 1v / 0i / 0o | 27 |
@@ -168,7 +169,7 @@ Sorted by: kind, then alphabetically.
 | [hb-185-136th.yml](bill/hb-185-136th.yml) | bill | HB 185 (136th GA) — Regards an individual's persona usage; prohibit certain deepfakes | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-186-136th.yml](bill/hb-186-136th.yml) | bill | HB 186 (136th GA) — Regards school district property taxes, school funding formula | 52 | — | 50v / 0i / 0o | 223 |
 | [hb-187-136th.yml](bill/hb-187-136th.yml) | bill | HB 187 (136th GA) — Require school districts to provide a moment of silence each day | 18 | — | 16v / 0i / 0o | 87 |
-| [hb-188-136th.yml](bill/hb-188-136th.yml) | bill | HB 188 (136th GA) — Create the Ohio Israel Trade and Innovation Partnership | 53 | — | 51v / 0i / 0o | 227 |
+| [hb-188-136th.yml](bill/hb-188-136th.yml) | bill | HB 188 (136th GA) — Create the Ohio Israel Trade and Innovation Partnership | 47 | — | 45v / 0i / 0o | 203 |
 | [hb-189-136th.yml](bill/hb-189-136th.yml) | bill | HB 189 (136th GA) — Regards statewide school behavioral threat management process | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-19-136th.yml](bill/hb-19-136th.yml) | bill | HB 19 (136th GA) — Regards underage possession or consumption of alcohol | 13 | — | 11v / 0i / 0o | 67 |
 | [hb-190-136th.yml](bill/hb-190-136th.yml) | bill | HB 190 (136th GA) — Given Name Act | 5 | 6v / 3i / 0o | 2v / 0i / 0o | 75 |
@@ -239,8 +240,8 @@ Sorted by: kind, then alphabetically.
 | [hb-249-136th.yml](bill/hb-249-136th.yml) | bill | HB 249 (136th GA) — Indecent Exposure Modernization Act | 5 | 25v / 8i / 0o | 2v / 0i / 0o | 174 |
 | [hb-25-136th.yml](bill/hb-25-136th.yml) | bill | HB 25 (136th GA) — Establish the Foster-to-College Scholarship Program | 65 | — | 63v / 0i / 0o | 275 |
 | [hb-250-136th.yml](bill/hb-250-136th.yml) | bill | HB 250 (136th GA) — Enact the Ohio Anti-Corruption Act | 19 | — | 17v / 0i / 0o | 91 |
-| [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 143 |
-| [hb-252-136th.yml](bill/hb-252-136th.yml) | bill | HB 252 (136th GA) — Modify offenses of burglary, breaking and entering, and trespass | 33 | — | 31v / 0i / 0o | 147 |
+| [hb-251-136th.yml](bill/hb-251-136th.yml) | bill | HB 251 (136th GA) — Regards drone use by law enforcement; aviation facilities | 32 | — | 30v / 0i / 0o | 144 |
+| [hb-252-136th.yml](bill/hb-252-136th.yml) | bill | HB 252 (136th GA) — Modify offenses of burglary, breaking and entering, and trespass | 33 | — | 31v / 0i / 0o | 148 |
 | [hb-253-136th.yml](bill/hb-253-136th.yml) | bill | HB 253 (136th GA) — License advanced practice respiratory therapists | 23 | — | 21v / 0i / 0o | 107 |
 | [hb-254-136th.yml](bill/hb-254-136th.yml) | bill | HB 254 (136th GA) — Increase education, awareness of Alzheimer's disease and dementia | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-255-136th.yml](bill/hb-255-136th.yml) | bill | HB 255 (136th GA) — Create the Ohio Sports Commission | 32 | — | 30v / 0i / 0o | 143 |
@@ -249,7 +250,7 @@ Sorted by: kind, then alphabetically.
 | [hb-258-136th.yml](bill/hb-258-136th.yml) | bill | HB 258 (136th GA) — Require notice before driver's license expires, instead of after | 29 | — | 27v / 0i / 0o | 131 |
 | [hb-259-136th.yml](bill/hb-259-136th.yml) | bill | HB 259 (136th GA) — Designate Captain Joshua Michael McClimans Memorial Highway | 67 | — | 65v / 0i / 0o | 283 |
 | [hb-26-136th.yml](bill/hb-26-136th.yml) | bill | HB 26 (136th GA) — Enact Protecting Ohio Communities Act | 17 | — | 15v / 0i / 0o | 83 |
-| [hb-260-136th.yml](bill/hb-260-136th.yml) | bill | HB 260 (136th GA) — Regards courts and court procedures | 25 | — | 23v / 0i / 0o | 115 |
+| [hb-260-136th.yml](bill/hb-260-136th.yml) | bill | HB 260 (136th GA) — Regards courts and court procedures | 20 | — | 18v / 0i / 0o | 95 |
 | [hb-261-136th.yml](bill/hb-261-136th.yml) | bill | HB 261 (136th GA) — Increase the amount of the standard homestead exemption | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-262-136th.yml](bill/hb-262-136th.yml) | bill | HB 262 (136th GA) — designate Natural Family Month | 5 | 6v / 3i / 1o | 2v / 0i / 0o | 59 |
 | [hb-263-136th.yml](bill/hb-263-136th.yml) | bill | HB 263 (136th GA) — Cap cost sharing for prescription insulin drugs, diabetes devices | 25 | — | 23v / 0i / 0o | 115 |
@@ -320,7 +321,7 @@ Sorted by: kind, then alphabetically.
 | [hb-321-136th.yml](bill/hb-321-136th.yml) | bill | HB 321 (136th GA) — Revise Unemployment Compensation Law | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-322-136th.yml](bill/hb-322-136th.yml) | bill | HB 322 (136th GA) — Enact the Ohio Fitness Test Act | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-323-136th.yml](bill/hb-323-136th.yml) | bill | HB 323 (136th GA) — Require employers to report sexual assault re: minor employees | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-324-136th.yml](bill/hb-324-136th.yml) | bill | HB 324 (136th GA) — Enact the Patient Protection Act | 34 | 1v / 0i / 0o | 32v / 0i / 0o | 157 |
+| [hb-324-136th.yml](bill/hb-324-136th.yml) | bill | HB 324 (136th GA) — Enact the Patient Protection Act | 34 | 2v / 0i / 0o | 32v / 0i / 0o | 162 |
 | [hb-325-136th.yml](bill/hb-325-136th.yml) | bill | HB 325 (136th GA) — Designate Marshal Teddy Ray Holcomb Memorial Highway | 59 | — | 57v / 0i / 0o | 251 |
 | [hb-326-136th.yml](bill/hb-326-136th.yml) | bill | HB 326 (136th GA) — Regards the Classic Learning Test entrance exam | 29 | — | 27v / 0i / 0o | 131 |
 | [hb-327-136th.yml](bill/hb-327-136th.yml) | bill | HB 327 (136th GA) — P.R.I.D.E. Act (repeal of HB 68's sections) | 7 | 4v / 2i / 0o | 2v / 0i / 0o | 59 |
@@ -345,7 +346,7 @@ Sorted by: kind, then alphabetically.
 | [hb-344-136th.yml](bill/hb-344-136th.yml) | bill | HB 344 (136th GA) — Regards electronic instant bingo, lottery terminals; levy a tax | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-345-136th.yml](bill/hb-345-136th.yml) | bill | HB 345 (136th GA) — Increase the penalties for voyeurism | 35 | — | 33v / 0i / 0o | 155 |
 | [hb-346-136th.yml](bill/hb-346-136th.yml) | bill | HB 346 (136th GA) — Enact V.J.'s Law | 37 | — | 35v / 0i / 0o | 163 |
-| [hb-347-136th.yml](bill/hb-347-136th.yml) | bill | HB 347 (136th GA) — Enact SHE WINS Act | 51 | 1v / 0i / 0o | 49v / 0i / 0o | 225 |
+| [hb-347-136th.yml](bill/hb-347-136th.yml) | bill | HB 347 (136th GA) — Enact SHE WINS Act | 51 | 2v / 0i / 0o | 49v / 0i / 0o | 230 |
 | [hb-348-136th.yml](bill/hb-348-136th.yml) | bill | HB 348 (136th GA) — Regards duty to carry a concealed handgun license, notify police | 23 | — | 21v / 0i / 0o | 107 |
 | [hb-349-136th.yml](bill/hb-349-136th.yml) | bill | HB 349 (136th GA) — Enact the Consumer Protection Call Center Act | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-35-136th.yml](bill/hb-35-136th.yml) | bill | HB 35 (136th GA) — Designate the Al Oliver Highway | 12 | — | 10v / 0i / 0o | 63 |
@@ -373,7 +374,7 @@ Sorted by: kind, then alphabetically.
 | [hb-37-136th.yml](bill/hb-37-136th.yml) | bill | HB 37 (136th GA) — Designate Detective Rex Emrick Memorial Highway | 49 | — | 47v / 0i / 0o | 211 |
 | [hb-370-136th.yml](bill/hb-370-136th.yml) | bill | HB 370 (136th GA) — Enact the Ohio Prenatal Equal Protection Act | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-371-136th.yml](bill/hb-371-136th.yml) | bill | HB 371 (136th GA) — Make elected officials mandatory child abuse, neglect reporters | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-372-136th.yml](bill/hb-372-136th.yml) | bill | HB 372 (136th GA) — Enact the Larry Henderson Act | 66 | — | 64v / 0i / 0o | 279 |
+| [hb-372-136th.yml](bill/hb-372-136th.yml) | bill | HB 372 (136th GA) — Enact the Larry Henderson Act | 66 | — | 64v / 0i / 0o | 280 |
 | [hb-373-136th.yml](bill/hb-373-136th.yml) | bill | HB 373 (136th GA) — Enact the Universal Background Checks Act | 28 | — | 26v / 0i / 0o | 127 |
 | [hb-374-136th.yml](bill/hb-374-136th.yml) | bill | HB 374 (136th GA) — Regards prescription drug readers for visually impaired patients | 24 | — | 22v / 0i / 0o | 111 |
 | [hb-375-136th.yml](bill/hb-375-136th.yml) | bill | HB 375 (136th GA) — Establish a small district magnet community school pilot program | 3 | — | 1v / 0i / 0o | 27 |
@@ -400,7 +401,7 @@ Sorted by: kind, then alphabetically.
 | [hb-394-136th.yml](bill/hb-394-136th.yml) | bill | HB 394 (136th GA) — Enact the Student Choice Grant Program | 7 | — | 5v / 0i / 0o | 43 |
 | [hb-395-136th.yml](bill/hb-395-136th.yml) | bill | HB 395 (136th GA) — Require ODJFS online process to report job interview no-shows | 9 | — | 7v / 0i / 0o | 51 |
 | [hb-396-136th.yml](bill/hb-396-136th.yml) | bill | HB 396 (136th GA) — Expand the Address Confidentiality Program | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-397-136th.yml](bill/hb-397-136th.yml) | bill | HB 397 (136th GA) — Expand allowable uses of profits from jail commissary funds | 20 | — | 18v / 0i / 0o | 95 |
+| [hb-397-136th.yml](bill/hb-397-136th.yml) | bill | HB 397 (136th GA) — Expand allowable uses of profits from jail commissary funds | 20 | — | 18v / 0i / 0o | 96 |
 | [hb-398-136th.yml](bill/hb-398-136th.yml) | bill | HB 398 (136th GA) — Revise the law governing emergency medical technicians | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-399-136th.yml](bill/hb-399-136th.yml) | bill | HB 399 (136th GA) — Prohibit oil and gas removal from under Lake Erie or a state park | 11 | — | 9v / 0i / 0o | 59 |
 | [hb-4-136th.yml](bill/hb-4-136th.yml) | bill | HB 4 (136th GA) — Designate Ohio Stillbirth Prevention Day | 105 | — | 103v / 0i / 0o | 435 |
@@ -419,7 +420,7 @@ Sorted by: kind, then alphabetically.
 | [hb-410-136th.yml](bill/hb-410-136th.yml) | bill | HB 410 (136th GA) — Prohibit Medicaid funds for certain abortion providers | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-411-136th.yml](bill/hb-411-136th.yml) | bill | HB 411 (136th GA) — Revise the law governing juvenile drivers | 5 | — | 3v / 0i / 0o | 35 |
 | [hb-412-136th.yml](bill/hb-412-136th.yml) | bill | HB 412 (136th GA) — Allow village to contract with county prosecutor | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-413-136th.yml](bill/hb-413-136th.yml) | bill | HB 413 (136th GA) — Regards Ohio State, Local Government Expenditure Databases | 38 | — | 36v / 0i / 0o | 167 |
+| [hb-413-136th.yml](bill/hb-413-136th.yml) | bill | HB 413 (136th GA) — Regards Ohio State, Local Government Expenditure Databases | 35 | — | 33v / 0i / 0o | 155 |
 | [hb-414-136th.yml](bill/hb-414-136th.yml) | bill | HB 414 (136th GA) — Designate Navy Seaman Jadwisiak Memorial Highway | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-415-136th.yml](bill/hb-415-136th.yml) | bill | HB 415 (136th GA) — Enact CROWN Act regarding discrimination based on hair | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-416-136th.yml](bill/hb-416-136th.yml) | bill | HB 416 (136th GA) — Designate Police Officer Phillip Wagner Memorial Highway | 79 | — | 77v / 0i / 0o | 331 |
@@ -488,9 +489,9 @@ Sorted by: kind, then alphabetically.
 | [hb-473-136th.yml](bill/hb-473-136th.yml) | bill | HB 473 (136th GA) — Bar public employer from paying employee retirement contributions | 7 | — | 5v / 0i / 0o | 43 |
 | [hb-474-136th.yml](bill/hb-474-136th.yml) | bill | HB 474 (136th GA) — Enact the Ohio Dementia Care Training Act for Nurse Aides | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-475-136th.yml](bill/hb-475-136th.yml) | bill | HB 475 (136th GA) — Regards municipal cybersecurity, private cybersecurity contracts | 12 | — | 10v / 0i / 0o | 63 |
-| [hb-476-136th.yml](bill/hb-476-136th.yml) | bill | HB 476 (136th GA) — Authorize online raffles under the Charitable Gaming Law | 42 | — | 40v / 0i / 0o | 183 |
+| [hb-476-136th.yml](bill/hb-476-136th.yml) | bill | HB 476 (136th GA) — Authorize online raffles under the Charitable Gaming Law | 36 | — | 34v / 0i / 0o | 159 |
 | [hb-477-136th.yml](bill/hb-477-136th.yml) | bill | HB 477 (136th GA) — Require state agencies compensate AG for legal representation | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-478-136th.yml](bill/hb-478-136th.yml) | bill | HB 478 (136th GA) — Create jury tampering offense; revise court intimidation offenses | 50 | — | 48v / 0i / 0o | 215 |
+| [hb-478-136th.yml](bill/hb-478-136th.yml) | bill | HB 478 (136th GA) — Create jury tampering offense; revise court intimidation offenses | 50 | — | 48v / 0i / 0o | 216 |
 | [hb-479-136th.yml](bill/hb-479-136th.yml) | bill | HB 479 (136th GA) — Regards physician supervision of imaging contrast administration | 45 | — | 43v / 0i / 0o | 195 |
 | [hb-48-136th.yml](bill/hb-48-136th.yml) | bill | HB 48 (136th GA) — Modify tax deductions for 529 plan and ABLE account contributions | 74 | — | 72v / 0i / 0o | 311 |
 | [hb-480-136th.yml](bill/hb-480-136th.yml) | bill | HB 480 (136th GA) — Revise the Unclaimed Funds Law | 14 | — | 12v / 0i / 0o | 71 |
@@ -498,8 +499,8 @@ Sorted by: kind, then alphabetically.
 | [hb-482-136th.yml](bill/hb-482-136th.yml) | bill | HB 482 (136th GA) — Designate Bill Powell Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-483-136th.yml](bill/hb-483-136th.yml) | bill | HB 483 (136th GA) — Allow partial property tax deferral for eligible homeowners | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-484-136th.yml](bill/hb-484-136th.yml) | bill | HB 484 (136th GA) — Create Workforce Investment Now (WIN) Child Care pilot program | 14 | — | 12v / 0i / 0o | 71 |
-| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 20v / 5i / 1o | 1v / 0i / 0o | 146 |
-| [hb-486-136th.yml](bill/hb-486-136th.yml) | bill | HB 486 (136th GA) — Enact the Charlie Kirk American Heritage Act | 48 | — | 46v / 0i / 0o | 207 |
+| [hb-485-136th.yml](bill/hb-485-136th.yml) | bill | HB 485 (136th GA) — the Baby Olivia Act | 4 | 21v / 4i / 1o | 1v / 0i / 0o | 148 |
+| [hb-486-136th.yml](bill/hb-486-136th.yml) | bill | HB 486 (136th GA) — Enact the Charlie Kirk American Heritage Act | 48 | — | 46v / 0i / 0o | 208 |
 | [hb-487-136th.yml](bill/hb-487-136th.yml) | bill | HB 487 (136th GA) — Create a repeat drug offender specification | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-488-136th.yml](bill/hb-488-136th.yml) | bill | HB 488 (136th GA) — Require amusement parks provide real-time ride operation status | 5 | — | 3v / 0i / 0o | 35 |
 | [hb-489-136th.yml](bill/hb-489-136th.yml) | bill | HB 489 (136th GA) — Eliminate state contract requirement re: jurisdictional boycott | 4 | — | 2v / 0i / 0o | 31 |
@@ -519,7 +520,7 @@ Sorted by: kind, then alphabetically.
 | [hb-500-136th.yml](bill/hb-500-136th.yml) | bill | HB 500 (136th GA) — Designate a school JROTC program as a career-technical ed program | 52 | — | 50v / 0i / 0o | 223 |
 | [hb-501-136th.yml](bill/hb-501-136th.yml) | bill | HB 501 (136th GA) — Modify and rename the wrongful incarceration law | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-502-136th.yml](bill/hb-502-136th.yml) | bill | HB 502 (136th GA) — Appropriate funds for SNAP, TANF, WIC upon lapse in federal funds | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-503-136th.yml](bill/hb-503-136th.yml) | bill | HB 503 (136th GA) — Regards voter approval of municipal income tax reciprocity credit | 26 | — | 24v / 0i / 0o | 119 |
+| [hb-503-136th.yml](bill/hb-503-136th.yml) | bill | HB 503 (136th GA) — Regards voter approval of municipal income tax reciprocity credit | 26 | — | 24v / 0i / 0o | 120 |
 | [hb-504-136th.yml](bill/hb-504-136th.yml) | bill | HB 504 (136th GA) — Enact the Calculated Adjustments for Property Surges (CAPS) Act | 7 | — | 5v / 0i / 0o | 43 |
 | [hb-505-136th.yml](bill/hb-505-136th.yml) | bill | HB 505 (136th GA) — Restrict use of crowdfunding money for other purposes | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-506-136th.yml](bill/hb-506-136th.yml) | bill | HB 506 (136th GA) — Designate George Walker Memorial Highway | 6 | — | 4v / 0i / 0o | 39 |
@@ -536,7 +537,7 @@ Sorted by: kind, then alphabetically.
 | [hb-516-136th.yml](bill/hb-516-136th.yml) | bill | HB 516 (136th GA) — Designate 83rd Ohio Division Memorial Highway | 10 | — | 8v / 0i / 0o | 55 |
 | [hb-517-136th.yml](bill/hb-517-136th.yml) | bill | HB 517 (136th GA) — Regards special assessments for shade trees | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-518-136th.yml](bill/hb-518-136th.yml) | bill | HB 518 (136th GA) — Regards truancy, contributing to delinquency of a child | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-519-136th.yml](bill/hb-519-136th.yml) | bill | HB 519 (136th GA) — Prohibit specified actions with intent to steal a motor vehicle | 54 | — | 52v / 0i / 0o | 231 |
+| [hb-519-136th.yml](bill/hb-519-136th.yml) | bill | HB 519 (136th GA) — Prohibit specified actions with intent to steal a motor vehicle | 54 | — | 52v / 0i / 0o | 232 |
 | [hb-52-136th.yml](bill/hb-52-136th.yml) | bill | HB 52 (136th GA) — Revise the practice of certified registered nurse anesthetists | 71 | — | 69v / 0i / 0o | 299 |
 | [hb-520-136th.yml](bill/hb-520-136th.yml) | bill | HB 520 (136th GA) — Establish Blue Ribbon Comm. in each county to improve efficiency | 6 | — | 4v / 0i / 0o | 39 |
 | [hb-521-136th.yml](bill/hb-521-136th.yml) | bill | HB 521 (136th GA) — Enact the Ohio Nurse Workforce and Safe Patient Act | 4 | — | 2v / 0i / 0o | 31 |
@@ -551,7 +552,7 @@ Sorted by: kind, then alphabetically.
 | [hb-53-136th.yml](bill/hb-53-136th.yml) | bill | HB 53 (136th GA) — Designate John Rankin Day | 15 | — | 13v / 0i / 0o | 75 |
 | [hb-530-136th.yml](bill/hb-530-136th.yml) | bill | HB 530 (136th GA) — Establish the Long-term Care Workforce Study Commission | 33 | — | 31v / 0i / 0o | 147 |
 | [hb-531-136th.yml](bill/hb-531-136th.yml) | bill | HB 531 (136th GA) — Enact the School Chaplain Act | 15 | — | 13v / 0i / 0o | 75 |
-| [hb-532-136th.yml](bill/hb-532-136th.yml) | bill | HB 532 (136th GA) — Regards custody of children who cannot be released to a parent | 38 | — | 36v / 0i / 0o | 167 |
+| [hb-532-136th.yml](bill/hb-532-136th.yml) | bill | HB 532 (136th GA) — Regards custody of children who cannot be released to a parent | 38 | — | 36v / 0i / 0o | 168 |
 | [hb-533-136th.yml](bill/hb-533-136th.yml) | bill | HB 533 (136th GA) — Revise list of vehicles that can commit vehicular homicide | 39 | — | 37v / 0i / 0o | 171 |
 | [hb-534-136th.yml](bill/hb-534-136th.yml) | bill | HB 534 (136th GA) — Provide for the licensure of debt services providers | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-535-136th.yml](bill/hb-535-136th.yml) | bill | HB 535 (136th GA) — Regards hospital-wide nursing care comm., nursing staffing plans | 3 | — | 1v / 0i / 0o | 27 |
@@ -603,7 +604,7 @@ Sorted by: kind, then alphabetically.
 | [hb-577-136th.yml](bill/hb-577-136th.yml) | bill | HB 577 (136th GA) — Require photo ID for absent voting; revise voter registration law | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-578-136th.yml](bill/hb-578-136th.yml) | bill | HB 578 (136th GA) — Require tick-related disease reporting to Department of Health | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-579-136th.yml](bill/hb-579-136th.yml) | bill | HB 579 (136th GA) — Regulate the use of artificial intelligence by health insurers | 3 | — | 1v / 0i / 0o | 27 |
-| [hb-58-136th.yml](bill/hb-58-136th.yml) | bill | HB 58 (136th GA) — Create recovery housing residences certificate of need program | 71 | 1v / 0i / 0o | 69v / 0i / 0o | 305 |
+| [hb-58-136th.yml](bill/hb-58-136th.yml) | bill | HB 58 (136th GA) — Create recovery housing residences certificate of need program | 71 | 2v / 0i / 0o | 69v / 0i / 0o | 311 |
 | [hb-580-136th.yml](bill/hb-580-136th.yml) | bill | HB 580 (136th GA) — Designate PFC Francis Guillozet Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-581-136th.yml](bill/hb-581-136th.yml) | bill | HB 581 (136th GA) — Regards specified Medicaid disability, Ohio WorkAbility Programs | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-582-136th.yml](bill/hb-582-136th.yml) | bill | HB 582 (136th GA) — Regards embalmers, funeral directors, and crematories | 34 | — | 32v / 0i / 0o | 151 |
@@ -631,7 +632,7 @@ Sorted by: kind, then alphabetically.
 | [hb-600-136th.yml](bill/hb-600-136th.yml) | bill | HB 600 (136th GA) — Designate PFC Wetzel Eldridge USMC Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-601-136th.yml](bill/hb-601-136th.yml) | bill | HB 601 (136th GA) — Revise the Election Law | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-602-136th.yml](bill/hb-602-136th.yml) | bill | HB 602 (136th GA) — Limit the types of flags that a state agency may display | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-603-136th.yml](bill/hb-603-136th.yml) | bill | HB 603 (136th GA) — Prohibit certain clauses from conservancy district contracts | 21 | — | 19v / 0i / 0o | 99 |
+| [hb-603-136th.yml](bill/hb-603-136th.yml) | bill | HB 603 (136th GA) — Prohibit certain clauses from conservancy district contracts | 19 | — | 17v / 0i / 0o | 91 |
 | [hb-604-136th.yml](bill/hb-604-136th.yml) | bill | HB 604 (136th GA) — Modify the laws related to transportation network companies | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-605-136th.yml](bill/hb-605-136th.yml) | bill | HB 605 (136th GA) — Codify the Spearin doctrine in public construction contracts | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-606-136th.yml](bill/hb-606-136th.yml) | bill | HB 606 (136th GA) — Designate Marjorie Whiteman Memorial Highway | 3 | — | 1v / 0i / 0o | 27 |
@@ -670,7 +671,7 @@ Sorted by: kind, then alphabetically.
 | [hb-636-136th.yml](bill/hb-636-136th.yml) | bill | HB 636 (136th GA) — Enact the Auto Insurance Transparency Act | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-637-136th.yml](bill/hb-637-136th.yml) | bill | HB 637 (136th GA) — Regards use of recycled asphalt roofing shingles for construction | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-638-136th.yml](bill/hb-638-136th.yml) | bill | HB 638 (136th GA) — Designate President Donald Trump Freedom Highway | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-639-136th.yml](bill/hb-639-136th.yml) | bill | HB 639 (136th GA) — Create defense to nuisance claims re: racing facilities | 36 | — | 34v / 0i / 0o | 159 |
+| [hb-639-136th.yml](bill/hb-639-136th.yml) | bill | HB 639 (136th GA) — Create defense to nuisance claims re: racing facilities | 35 | — | 33v / 0i / 0o | 155 |
 | [hb-64-136th.yml](bill/hb-64-136th.yml) | bill | HB 64 (136th GA) — Revise age for discounted hunting, fishing licenses and permits | 100 | — | 98v / 0i / 0o | 415 |
 | [hb-640-136th.yml](bill/hb-640-136th.yml) | bill | HB 640 (136th GA) — Revise the law governing household sewage treatment systems | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-641-136th.yml](bill/hb-641-136th.yml) | bill | HB 641 (136th GA) — Enact the Trails and Tails Act | 3 | — | 1v / 0i / 0o | 27 |
@@ -726,7 +727,7 @@ Sorted by: kind, then alphabetically.
 | [hb-686-136th.yml](bill/hb-686-136th.yml) | bill | HB 686 (136th GA) — Enact the Parker Kahle Act | 34 | — | 32v / 0i / 0o | 151 |
 | [hb-687-136th.yml](bill/hb-687-136th.yml) | bill | HB 687 (136th GA) — Regards staffing in athletic facilities with AED, CPR training | 5 | — | 3v / 0i / 0o | 35 |
 | [hb-688-136th.yml](bill/hb-688-136th.yml) | bill | HB 688 (136th GA) — Prohibit employment application question re: criminal background | 4 | — | 2v / 0i / 0o | 31 |
-| [hb-689-136th.yml](bill/hb-689-136th.yml) | bill | HB 689 (136th GA) — Align and modernize fingerprinting and disposition reporting | 37 | — | 35v / 0i / 0o | 163 |
+| [hb-689-136th.yml](bill/hb-689-136th.yml) | bill | HB 689 (136th GA) — Align and modernize fingerprinting and disposition reporting | 28 | — | 26v / 0i / 0o | 127 |
 | [hb-69-136th.yml](bill/hb-69-136th.yml) | bill | HB 69 (136th GA) — Regards taxpayer deduction for depreciation, enhanced expensing | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-690-136th.yml](bill/hb-690-136th.yml) | bill | HB 690 (136th GA) — Establish penalties for failing to obey a school crossing guard | 5 | — | 3v / 0i / 0o | 35 |
 | [hb-691-136th.yml](bill/hb-691-136th.yml) | bill | HB 691 (136th GA) — Enact the Community and Police Protection Act | 26 | — | 24v / 0i / 0o | 119 |
@@ -909,7 +910,7 @@ Sorted by: kind, then alphabetically.
 | [hb-85-136th.yml](bill/hb-85-136th.yml) | bill | HB 85 (136th GA) — Require DAS conduct a study of the state's real property holdings | 3 | — | 1v / 0i / 0o | 27 |
 | [hb-850-136th.yml](bill/hb-850-136th.yml) | bill | HB 850 (136th GA) — Temporarily reduce motor fuel tax rates | 13 | — | 11v / 0i / 0o | 67 |
 | [hb-851-136th.yml](bill/hb-851-136th.yml) | bill | HB 851 (136th GA) — Enact the Paul Payne Safe Zone Act | 10 | — | 8v / 0i / 0o | 55 |
-| [hb-852-136th.yml](bill/hb-852-136th.yml) | bill | HB 852 (136th GA) — Require appointed police chief to complete officer basic training | 34 | — | 32v / 0i / 0o | 151 |
+| [hb-852-136th.yml](bill/hb-852-136th.yml) | bill | HB 852 (136th GA) — Require appointed police chief to complete officer basic training | 34 | — | 32v / 0i / 0o | 152 |
 | [hb-853-136th.yml](bill/hb-853-136th.yml) | bill | HB 853 (136th GA) — Regards power siting board and natural gas fuel cell facilities | 4 | — | 2v / 0i / 0o | 31 |
 | [hb-854-136th.yml](bill/hb-854-136th.yml) | bill | HB 854 (136th GA) — Provide tuition-free public higher education; levy taxes | 8 | — | 6v / 0i / 0o | 47 |
 | [hb-855-136th.yml](bill/hb-855-136th.yml) | bill | HB 855 (136th GA) — Enact the Ohio Safe Homes Act | 23 | — | 21v / 0i / 0o | 107 |
@@ -1086,7 +1087,7 @@ Sorted by: kind, then alphabetically.
 | [sb-10-136th.yml](bill/sb-10-136th.yml) | bill | SB 10 (136th GA) — Revise non-recourse litigation funding agreement regulations | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-100-136th.yml](bill/sb-100-136th.yml) | bill | SB 100 (136th GA) — Exclude certain agricultural entities from insurance regulations | 89 | — | 87v / 0i / 0o | 371 |
 | [sb-101-136th.yml](bill/sb-101-136th.yml) | bill | SB 101 (136th GA) — Regards recording of certain real property documents | 34 | — | 32v / 0i / 0o | 151 |
-| [sb-102-136th.yml](bill/sb-102-136th.yml) | bill | SB 102 (136th GA) — Enact the Gus Frangos Act | 17 | — | 15v / 0i / 0o | 83 |
+| [sb-102-136th.yml](bill/sb-102-136th.yml) | bill | SB 102 (136th GA) — Enact the Gus Frangos Act | 31 | — | 29v / 0i / 0o | 139 |
 | [sb-103-136th.yml](bill/sb-103-136th.yml) | bill | SB 103 (136th GA) — Allow alternative rate plans for certain natural gas companies | 60 | — | 58v / 0i / 0o | 255 |
 | [sb-104-135th.yml](bill/sb-104-135th.yml) | bill | SB 104 (135th GA) — College Credit Plus; Protect All Students Act | 9 | 5v / 1i / 0o | 6v / 0i / 0o | 81 |
 | [sb-104-136th.yml](bill/sb-104-136th.yml) | bill | SB 104 (136th GA) — Regards local regulation, taxing of short-term rental properties | 3 | — | 1v / 0i / 0o | 27 |
@@ -1097,7 +1098,7 @@ Sorted by: kind, then alphabetically.
 | [sb-109-136th.yml](bill/sb-109-136th.yml) | bill | SB 109 (136th GA) — Provide no-cost breakfast and lunch to students | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-11-136th.yml](bill/sb-11-136th.yml) | bill | SB 11 (136th GA) — Prohibit post-employment agreement restraining career or business | 5 | — | 3v / 0i / 0o | 35 |
 | [sb-110-136th.yml](bill/sb-110-136th.yml) | bill | SB 110 (136th GA) — Modify tax credits under the rural business growth program | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 25 | — | 23v / 0i / 0o | 115 |
+| [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 57 | — | 55v / 0i / 0o | 243 |
 | [sb-112-136th.yml](bill/sb-112-136th.yml) | bill | SB 112 (136th GA) — Establish appointment procedures for constitutional convention | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 22v / 9i / 2o | 2v / 0i / 0o | 154 |
 | [sb-114-136th.yml](bill/sb-114-136th.yml) | bill | SB 114 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 100 | — | 98v / 0i / 0o | 415 |
@@ -1105,9 +1106,9 @@ Sorted by: kind, then alphabetically.
 | [sb-116-136th.yml](bill/sb-116-136th.yml) | bill | SB 116 (136th GA) — Reduce tangible personal property tax for pipe-line companies | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-117-136th.yml](bill/sb-117-136th.yml) | bill | SB 117 (136th GA) — Regulate the provision of earned wage access services | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-118-136th.yml](bill/sb-118-136th.yml) | bill | SB 118 (136th GA) — Regards lien limits for unpaid water, sewer, disposal services | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-119-136th.yml](bill/sb-119-136th.yml) | bill | SB 119 (136th GA) — Designate the Freedom Parkway | 22 | — | 20v / 0i / 0o | 103 |
+| [sb-119-136th.yml](bill/sb-119-136th.yml) | bill | SB 119 (136th GA) — Designate the Freedom Parkway | 58 | — | 56v / 0i / 0o | 247 |
 | [sb-12-136th.yml](bill/sb-12-136th.yml) | bill | SB 12 (136th GA) — Regards community foundation charitable and institutional funds | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-120-136th.yml](bill/sb-120-136th.yml) | bill | SB 120 (136th GA) — Establish the Urban Farmer Youth Initiative Pilot Program | 34 | — | 32v / 0i / 0o | 151 |
+| [sb-120-136th.yml](bill/sb-120-136th.yml) | bill | SB 120 (136th GA) — Establish the Urban Farmer Youth Initiative Pilot Program | 53 | — | 51v / 0i / 0o | 227 |
 | [sb-121-136th.yml](bill/sb-121-136th.yml) | bill | SB 121 (136th GA) — Designate Counseling Awareness Month | 10 | — | 8v / 0i / 0o | 55 |
 | [sb-122-136th.yml](bill/sb-122-136th.yml) | bill | SB 122 (136th GA) — Regards local authority for agricultural land zoning resolutions | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-123-136th.yml](bill/sb-123-136th.yml) | bill | SB 123 (136th GA) — Prohibit law enforcement from charging fees for certain videos | 4 | — | 2v / 0i / 0o | 31 |
@@ -1135,13 +1136,13 @@ Sorted by: kind, then alphabetically.
 | [sb-143-136th.yml](bill/sb-143-136th.yml) | bill | SB 143 (136th GA) — Prohibit employment application question re: criminal background | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-144-136th.yml](bill/sb-144-136th.yml) | bill | SB 144 (136th GA) — Regards educator license grade bands | 16 | — | 14v / 0i / 0o | 79 |
 | [sb-145-136th.yml](bill/sb-145-136th.yml) | bill | SB 145 (136th GA) — Rename the Department of Development; modify the housing law | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-146-136th.yml](bill/sb-146-136th.yml) | bill | SB 146 (136th GA) — Codify the common law action for piercing the corporate veil | 16 | — | 14v / 0i / 0o | 79 |
+| [sb-146-136th.yml](bill/sb-146-136th.yml) | bill | SB 146 (136th GA) — Codify the common law action for piercing the corporate veil | 17 | — | 15v / 0i / 0o | 83 |
 | [sb-147-136th.yml](bill/sb-147-136th.yml) | bill | SB 147 (136th GA) — Revise solid waste and construction and demolition debris laws | 28 | — | 26v / 0i / 0o | 127 |
 | [sb-148-136th.yml](bill/sb-148-136th.yml) | bill | SB 148 (136th GA) — Designate Specialist Lloyd Andrew Sellers Memorial Highway | 71 | — | 69v / 0i / 0o | 299 |
 | [sb-149-136th.yml](bill/sb-149-136th.yml) | bill | SB 149 (136th GA) — Enter into the Respiratory Care Interstate Compact | 14 | — | 12v / 0i / 0o | 71 |
 | [sb-15-136th.yml](bill/sb-15-136th.yml) | bill | SB 15 (136th GA) — Allow port authorities to establish a Common Bond Fund Program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-150-136th.yml](bill/sb-150-136th.yml) | bill | SB 150 (136th GA) — Increase sports gaming tax; allocate for athletics, sports venues | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-151-136th.yml](bill/sb-151-136th.yml) | bill | SB 151 (136th GA) — Allow certain natural gas suppliers to offer carbon offsets | 27 | — | 25v / 0i / 0o | 123 |
+| [sb-151-136th.yml](bill/sb-151-136th.yml) | bill | SB 151 (136th GA) — Allow certain natural gas suppliers to offer carbon offsets | 27 | — | 25v / 0i / 0o | 124 |
 | [sb-152-136th.yml](bill/sb-152-136th.yml) | bill | SB 152 (136th GA) — Allow wild animal rehab facility to get euthanasia drug permit | 34 | — | 32v / 0i / 0o | 151 |
 | [sb-153-136th.yml](bill/sb-153-136th.yml) | bill | SB 153 (136th GA) — Require citizenship verification before an elector may vote | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-154-136th.yml](bill/sb-154-136th.yml) | bill | SB 154 (136th GA) — Regards long-term care facility resident’s room monitoring | 7 | — | 5v / 0i / 0o | 43 |
@@ -1166,7 +1167,7 @@ Sorted by: kind, then alphabetically.
 | [sb-171-136th.yml](bill/sb-171-136th.yml) | bill | SB 171 (136th GA) — Enact the Public Access to Professional Sports Act | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-172-136th.yml](bill/sb-172-136th.yml) | bill | SB 172 (136th GA) — Specify persons unlawfully present are not privileged from arrest | 9 | — | 7v / 0i / 0o | 51 |
 | [sb-173-136th.yml](bill/sb-173-136th.yml) | bill | SB 173 (136th GA) — Regards school district territory annexations | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-174-136th.yml](bill/sb-174-136th.yml) | bill | SB 174 (136th GA) — Regards allocation of parenting responsibilities | 9 | — | 7v / 0i / 0o | 51 |
+| [sb-174-136th.yml](bill/sb-174-136th.yml) | bill | SB 174 (136th GA) — Regards allocation of parenting responsibilities | 26 | — | 24v / 0i / 0o | 119 |
 | [sb-175-136th.yml](bill/sb-175-136th.yml) | bill | SB 175 (136th GA) — Establish age verification, parental consent for apps, developers | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-176-136th.yml](bill/sb-176-136th.yml) | bill | SB 176 (136th GA) — Enact the Digital Fair Repair Act | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-177-136th.yml](bill/sb-177-136th.yml) | bill | SB 177 (136th GA) — Create Workforce Investment Now (WIN) for Child Care pilot | 4 | — | 2v / 0i / 0o | 31 |
@@ -1174,7 +1175,7 @@ Sorted by: kind, then alphabetically.
 | [sb-179-136th.yml](bill/sb-179-136th.yml) | bill | SB 179 (136th GA) — Verify veteran status of imprisoned individuals | 85 | — | 83v / 0i / 0o | 355 |
 | [sb-18-136th.yml](bill/sb-18-136th.yml) | bill | SB 18 (136th GA) — Designate Cardiovascular Health Awareness Day | 73 | — | 71v / 0i / 0o | 307 |
 | [sb-180-136th.yml](bill/sb-180-136th.yml) | bill | SB 180 (136th GA) — Prohibit purchase of drones made by a covered foreign entity | 5 | — | 3v / 0i / 0o | 35 |
-| [sb-181-136th.yml](bill/sb-181-136th.yml) | bill | SB 181 (136th GA) — Regards limestone, dolomite mining; increase severance taxes | 20 | — | 18v / 0i / 0o | 95 |
+| [sb-181-136th.yml](bill/sb-181-136th.yml) | bill | SB 181 (136th GA) — Regards limestone, dolomite mining; increase severance taxes | 20 | — | 18v / 0i / 0o | 96 |
 | [sb-182-136th.yml](bill/sb-182-136th.yml) | bill | SB 182 (136th GA) — Designate John E. Gallagher Way | 21 | — | 19v / 0i / 0o | 99 |
 | [sb-183-136th.yml](bill/sb-183-136th.yml) | bill | SB 183 (136th GA) — Require certain construction industry employers to use E-verify | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-184-136th.yml](bill/sb-184-136th.yml) | bill | SB 184 (136th GA) — Create residential development districts, housing grant program | 3 | — | 1v / 0i / 0o | 27 |
@@ -1198,7 +1199,7 @@ Sorted by: kind, then alphabetically.
 | [sb-20-136th.yml](bill/sb-20-136th.yml) | bill | SB 20 (136th GA) — Designate Ohio Stroke Awareness Week | 93 | — | 91v / 0i / 0o | 387 |
 | [sb-200-136th.yml](bill/sb-200-136th.yml) | bill | SB 200 (136th GA) — Create Ohio Israel Trade and Innovation Partnership | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-201-136th.yml](bill/sb-201-136th.yml) | bill | SB 201 (136th GA) — Revise milk inspection fees, agricultural commodity handler law | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-202-136th.yml](bill/sb-202-136th.yml) | bill | SB 202 (136th GA) — Enact the Chief Steven DiSario Act | 45 | — | 43v / 0i / 0o | 195 |
+| [sb-202-136th.yml](bill/sb-202-136th.yml) | bill | SB 202 (136th GA) — Enact the Chief Steven DiSario Act | 45 | — | 43v / 0i / 0o | 196 |
 | [sb-203-136th.yml](bill/sb-203-136th.yml) | bill | SB 203 (136th GA) — Require political subdivisions to adopt a cybersecurity program | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-204-136th.yml](bill/sb-204-136th.yml) | bill | SB 204 (136th GA) — Allow suppression of eviction records in certain circumstances | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-205-136th.yml](bill/sb-205-136th.yml) | bill | SB 205 (136th GA) — Authorize an income tax credit for family caregiving expenses | 3 | — | 1v / 0i / 0o | 27 |
@@ -1215,21 +1216,21 @@ Sorted by: kind, then alphabetically.
 | [sb-215-136th.yml](bill/sb-215-136th.yml) | bill | SB 215 (136th GA) — Modify homestead exemption calculation, eligibility criteria | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-216-136th.yml](bill/sb-216-136th.yml) | bill | SB 216 (136th GA) — Designate Clarence "Sonny" Smith, Jr. Memorial Highway. | 15 | — | 13v / 0i / 0o | 75 |
 | [sb-217-136th.yml](bill/sb-217-136th.yml) | bill | SB 217 (136th GA) — Authorize conveyance of state-owned land. | 26 | — | 24v / 0i / 0o | 119 |
-| [sb-218-136th.yml](bill/sb-218-136th.yml) | bill | SB 218 (136th GA) — Exempt armed forces-certified child care provider from licensure | 58 | 1v / 0i / 0o | 56v / 0i / 0o | 253 |
+| [sb-218-136th.yml](bill/sb-218-136th.yml) | bill | SB 218 (136th GA) — Exempt armed forces-certified child care provider from licensure | 58 | 2v / 0i / 0o | 56v / 0i / 0o | 258 |
 | [sb-219-136th.yml](bill/sb-219-136th.yml) | bill | SB 219 (136th GA) — Revise the law governing oil and gas wells | 31 | — | 29v / 0i / 0o | 139 |
 | [sb-22-136th.yml](bill/sb-22-136th.yml) | bill | SB 22 (136th GA) — Authorize tax credit or rebate for certain homeowners, renters | 8 | — | 6v / 0i / 0o | 47 |
 | [sb-220-136th.yml](bill/sb-220-136th.yml) | bill | SB 220 (136th GA) — Establish paramedicine programs; require insurance coverage | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-221-136th.yml](bill/sb-221-136th.yml) | bill | SB 221 (136th GA) — Create the Equality Ohio license plate | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-222-136th.yml](bill/sb-222-136th.yml) | bill | SB 222 (136th GA) — Require audit, action plan-Aged, Blind, Disabled Medicaid group | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-223-136th.yml](bill/sb-223-136th.yml) | bill | SB 223 (136th GA) — Require ODNR discount program for veterans, service members | 92 | — | 90v / 0i / 0o | 383 |
-| [sb-224-136th.yml](bill/sb-224-136th.yml) | bill | SB 224 (136th GA) — Make changes to the telemarketing law | 20 | — | 18v / 0i / 0o | 95 |
-| [sb-225-136th.yml](bill/sb-225-136th.yml) | bill | SB 225 (136th GA) — Expand the Address Confidentiality Program | 11 | — | 9v / 0i / 0o | 59 |
+| [sb-224-136th.yml](bill/sb-224-136th.yml) | bill | SB 224 (136th GA) — Make changes to the telemarketing law | 25 | — | 23v / 0i / 0o | 115 |
+| [sb-225-136th.yml](bill/sb-225-136th.yml) | bill | SB 225 (136th GA) — Expand the Address Confidentiality Program | 41 | — | 39v / 0i / 0o | 179 |
 | [sb-226-136th.yml](bill/sb-226-136th.yml) | bill | SB 226 (136th GA) — Regards use of light-based medical devices for hair removal | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-227-136th.yml](bill/sb-227-136th.yml) | bill | SB 227 (136th GA) — Cap cost sharing for prescription insulin drugs | 8 | — | 6v / 0i / 0o | 47 |
 | [sb-228-136th.yml](bill/sb-228-136th.yml) | bill | SB 228 (136th GA) — Create the Lifetown license plate | 14 | — | 12v / 0i / 0o | 71 |
 | [sb-229-136th.yml](bill/sb-229-136th.yml) | bill | SB 229 (136th GA) — Create the Law Enforcement Purple Heart license plate | 23 | — | 21v / 0i / 0o | 107 |
 | [sb-23-136th.yml](bill/sb-23-136th.yml) | bill | SB 23 (136th GA) — Revise the Alcohol Franchise Law | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-230-136th.yml](bill/sb-230-136th.yml) | bill | SB 230 (136th GA) — Authorize pharmacists to test, treat certain health conditions | 11 | — | 9v / 0i / 0o | 59 |
+| [sb-230-136th.yml](bill/sb-230-136th.yml) | bill | SB 230 (136th GA) — Authorize pharmacists to test, treat certain health conditions | 41 | — | 39v / 0i / 0o | 179 |
 | [sb-231-136th.yml](bill/sb-231-136th.yml) | bill | SB 231 (136th GA) — Establish community energy program and pilot program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-232-136th.yml](bill/sb-232-136th.yml) | bill | SB 232 (136th GA) — Revise the law governing high volume dog breeders | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-233-136th.yml](bill/sb-233-136th.yml) | bill | SB 233 (136th GA) — Create the Ohio Local and Organic Food and Farm Task Force | 3 | — | 1v / 0i / 0o | 27 |
@@ -1249,7 +1250,7 @@ Sorted by: kind, then alphabetically.
 | [sb-246-136th.yml](bill/sb-246-136th.yml) | bill | SB 246 (136th GA) — Prohibit terminating electric, gas service to certain households | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-247-136th.yml](bill/sb-247-136th.yml) | bill | SB 247 (136th GA) — Designate the buckeye as the state candy | 23 | — | 21v / 0i / 0o | 107 |
 | [sb-248-136th.yml](bill/sb-248-136th.yml) | bill | SB 248 (136th GA) — Designate Sikh Awareness Month | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-249-136th.yml](bill/sb-249-136th.yml) | bill | SB 249 (136th GA) — Authorize dispensing of ivermectin without a prescription | 15 | — | 13v / 0i / 0o | 75 |
+| [sb-249-136th.yml](bill/sb-249-136th.yml) | bill | SB 249 (136th GA) — Authorize dispensing of ivermectin without a prescription | 33 | — | 31v / 0i / 0o | 147 |
 | [sb-25-136th.yml](bill/sb-25-136th.yml) | bill | SB 25 (136th GA) — Prohibit sun lamp tanning services to individuals under age 16 | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-250-136th.yml](bill/sb-250-136th.yml) | bill | SB 250 (136th GA) — Enact the Promised Land Act | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-251-136th.yml](bill/sb-251-136th.yml) | bill | SB 251 (136th GA) — Designate Ohio State Highway Patrol Lt. Vance M. Andrews Mem Hwy | 19 | — | 17v / 0i / 0o | 91 |
@@ -1284,7 +1285,7 @@ Sorted by: kind, then alphabetically.
 | [sb-278-136th.yml](bill/sb-278-136th.yml) | bill | SB 278 (136th GA) — Permit monetary damages against municipal corps with gun controls | 66 | 5v / 1i / 0o | 64v / 0i / 0o | 303 |
 | [sb-279-136th.yml](bill/sb-279-136th.yml) | bill | SB 279 (136th GA) — Ban discouraging, barring law enforcement from carrying off duty | 18 | — | 16v / 0i / 0o | 87 |
 | [sb-28-136th.yml](bill/sb-28-136th.yml) | bill | SB 28 (136th GA) — Levy a tax on certain high-volume landlords | 7 | — | 5v / 0i / 0o | 43 |
-| [sb-280-136th.yml](bill/sb-280-136th.yml) | bill | SB 280 (136th GA) — Allow registration of a humvee as a historical motor vehicle | 13 | — | 11v / 0i / 0o | 67 |
+| [sb-280-136th.yml](bill/sb-280-136th.yml) | bill | SB 280 (136th GA) — Allow registration of a humvee as a historical motor vehicle | 47 | — | 45v / 0i / 0o | 203 |
 | [sb-281-136th.yml](bill/sb-281-136th.yml) | bill | SB 281 (136th GA) — Allow county comm to award a franchise for public transit system | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-282-136th.yml](bill/sb-282-136th.yml) | bill | SB 282 (136th GA) — Create the American Motorcyclist Association license plate | 17 | — | 15v / 0i / 0o | 83 |
 | [sb-283-136th.yml](bill/sb-283-136th.yml) | bill | SB 283 (136th GA) — Modify the law governing self-service storage facilities | 3 | — | 1v / 0i / 0o | 27 |
@@ -1313,8 +1314,8 @@ Sorted by: kind, then alphabetically.
 | [sb-303-136th.yml](bill/sb-303-136th.yml) | bill | SB 303 (136th GA) — Allow 18-21 year olds to purchase a handgun from a federal dealer | 5 | — | 3v / 0i / 0o | 35 |
 | [sb-304-136th.yml](bill/sb-304-136th.yml) | bill | SB 304 (136th GA) — Regards lienholder duty for motor vehicle towing, storage charges | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-305-136th.yml](bill/sb-305-136th.yml) | bill | SB 305 (136th GA) — Appropriate funds for SNAP, TANF, WIC upon lapse in federal funds | 11 | — | 9v / 0i / 0o | 59 |
-| [sb-306-136th.yml](bill/sb-306-136th.yml) | bill | SB 306 (136th GA) — Regards insurance transactions, plans, and policies | 18 | — | 16v / 0i / 0o | 87 |
-| [sb-307-136th.yml](bill/sb-307-136th.yml) | bill | SB 307 (136th GA) — Allow tax increment financing for police, firefighting facilities | 23 | — | 21v / 0i / 0o | 107 |
+| [sb-306-136th.yml](bill/sb-306-136th.yml) | bill | SB 306 (136th GA) — Regards insurance transactions, plans, and policies | 18 | — | 16v / 0i / 0o | 88 |
+| [sb-307-136th.yml](bill/sb-307-136th.yml) | bill | SB 307 (136th GA) — Allow tax increment financing for police, firefighting facilities | 41 | — | 39v / 0i / 0o | 179 |
 | [sb-308-136th.yml](bill/sb-308-136th.yml) | bill | SB 308 (136th GA) — Expand State Highway Patrol jurisdiction; candidate security | 9 | — | 7v / 0i / 0o | 51 |
 | [sb-309-136th.yml](bill/sb-309-136th.yml) | bill | SB 309 (136th GA) — Enact the Abortion Pill Provider Liability Education (APPLE) Act | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-31-136th.yml](bill/sb-31-136th.yml) | bill | SB 31 (136th GA) — Replace interstate construction requirement with a traffic study | 3 | — | 1v / 0i / 0o | 27 |
@@ -1329,19 +1330,19 @@ Sorted by: kind, then alphabetically.
 | [sb-318-136th.yml](bill/sb-318-136th.yml) | bill | SB 318 (136th GA) — Allow law enforcement to provide certain school resource services | 23 | — | 21v / 0i / 0o | 107 |
 | [sb-319-136th.yml](bill/sb-319-136th.yml) | bill | SB 319 (136th GA) — Regards adult protective services provided by county JFS | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-32-136th.yml](bill/sb-32-136th.yml) | bill | SB 32 (136th GA) — Establish the Child Care Cred Program | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-320-136th.yml](bill/sb-320-136th.yml) | bill | SB 320 (136th GA) — Enter into the Athletic Trainer Compact | 22 | — | 20v / 0i / 0o | 103 |
-| [sb-321-136th.yml](bill/sb-321-136th.yml) | bill | SB 321 (136th GA) — Regards carrying of firearms by certain special police officers | 32 | — | 30v / 0i / 0o | 143 |
+| [sb-320-136th.yml](bill/sb-320-136th.yml) | bill | SB 320 (136th GA) — Enter into the Athletic Trainer Compact | 46 | — | 44v / 0i / 0o | 199 |
+| [sb-321-136th.yml](bill/sb-321-136th.yml) | bill | SB 321 (136th GA) — Regards carrying of firearms by certain special police officers | 55 | — | 53v / 0i / 0o | 235 |
 | [sb-322-136th.yml](bill/sb-322-136th.yml) | bill | SB 322 (136th GA) — Dissolve academic distress comms; require student support teams | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-323-136th.yml](bill/sb-323-136th.yml) | bill | SB 323 (136th GA) — Provide for the natural organic reduction of remains | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-324-136th.yml](bill/sb-324-136th.yml) | bill | SB 324 (136th GA) — Revise X-ray machine operator and radiation technician law | 12 | — | 10v / 0i / 0o | 63 |
 | [sb-325-136th.yml](bill/sb-325-136th.yml) | bill | SB 325 (136th GA) — Authorize CAT exclusion for contractor payments to subcontractors | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-326-136th.yml](bill/sb-326-136th.yml) | bill | SB 326 (136th GA) — Require students complete a high school computer science course | 18 | — | 16v / 0i / 0o | 87 |
 | [sb-327-136th.yml](bill/sb-327-136th.yml) | bill | SB 327 (136th GA) — Enact PEACE Act | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-328-136th.yml](bill/sb-328-136th.yml) | bill | SB 328 (136th GA) — Regards Education and Workforce Return on Investment Initiative | 29 | — | 27v / 0i / 0o | 131 |
+| [sb-328-136th.yml](bill/sb-328-136th.yml) | bill | SB 328 (136th GA) — Regards Education and Workforce Return on Investment Initiative | 29 | — | 27v / 0i / 0o | 132 |
 | [sb-329-136th.yml](bill/sb-329-136th.yml) | bill | SB 329 (136th GA) — Prohibit road surface application of brine from oil, gas wells | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-33-136th.yml](bill/sb-33-136th.yml) | bill | SB 33 (136th GA) — Allow employers to post certain labor law notices on the internet | 31 | — | 29v / 0i / 0o | 139 |
 | [sb-330-136th.yml](bill/sb-330-136th.yml) | bill | SB 330 (136th GA) — Enact the Student Wellness Act | 6 | — | 4v / 0i / 0o | 39 |
-| [sb-331-136th.yml](bill/sb-331-136th.yml) | bill | SB 331 (136th GA) — Allow certain public hospitality employees to accept gratuities | 19 | — | 17v / 0i / 0o | 91 |
+| [sb-331-136th.yml](bill/sb-331-136th.yml) | bill | SB 331 (136th GA) — Allow certain public hospitality employees to accept gratuities | 39 | — | 37v / 0i / 0o | 171 |
 | [sb-332-136th.yml](bill/sb-332-136th.yml) | bill | SB 332 (136th GA) — Dissolve academic distress comms; require student support teams | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-333-136th.yml](bill/sb-333-136th.yml) | bill | SB 333 (136th GA) — Establish the Statewide Youth Council in the Governor’s Office | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-334-136th.yml](bill/sb-334-136th.yml) | bill | SB 334 (136th GA) — Designate Officer Jacob J. Derbin Memorial Highway | 18 | — | 16v / 0i / 0o | 87 |
@@ -1351,7 +1352,7 @@ Sorted by: kind, then alphabetically.
 | [sb-338-136th.yml](bill/sb-338-136th.yml) | bill | SB 338 (136th GA) — Create the Digital Safety for Children Office | 5 | — | 3v / 0i / 0o | 35 |
 | [sb-339-136th.yml](bill/sb-339-136th.yml) | bill | SB 339 (136th GA) — Create the Dayton Dragons license plate | 7 | — | 5v / 0i / 0o | 43 |
 | [sb-34-136th.yml](bill/sb-34-136th.yml) | bill | SB 34 (136th GA) — Historical Educational Displays Act (founding documents, incl. the Ten Commandments) | 4 | 8v / 4i / 1o | 1v / 0i / 0o | 91 |
-| [sb-340-136th.yml](bill/sb-340-136th.yml) | bill | SB 340 (136th GA) — Require elector approval for a municipal traffic camera program | 15 | — | 13v / 0i / 0o | 75 |
+| [sb-340-136th.yml](bill/sb-340-136th.yml) | bill | SB 340 (136th GA) — Require elector approval for a municipal traffic camera program | 36 | — | 34v / 0i / 0o | 159 |
 | [sb-341-136th.yml](bill/sb-341-136th.yml) | bill | SB 341 (136th GA) — Repeal law that authorizes a person who is 17 to marry | 11 | — | 9v / 0i / 0o | 59 |
 | [sb-342-136th.yml](bill/sb-342-136th.yml) | bill | SB 342 (136th GA) — Prohibit certain clauses from conservancy district contracts | 9 | — | 7v / 0i / 0o | 51 |
 | [sb-343-136th.yml](bill/sb-343-136th.yml) | bill | SB 343 (136th GA) — Regards workers' compensation coverage-urban search and rescue | 15 | — | 13v / 0i / 0o | 75 |
@@ -1366,10 +1367,10 @@ Sorted by: kind, then alphabetically.
 | [sb-351-136th.yml](bill/sb-351-136th.yml) | bill | SB 351 (136th GA) — Allow deployed service member to attend public meetings virtually | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-352-136th.yml](bill/sb-352-136th.yml) | bill | SB 352 (136th GA) — Regards behavioral health screenings in the perinatal period | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-353-136th.yml](bill/sb-353-136th.yml) | bill | SB 353 (136th GA) — Regards regulation of internal affairs of domestic corporations | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-354-136th.yml](bill/sb-354-136th.yml) | bill | SB 354 (136th GA) — Enact the Interstate Podiatric Medical Licensure Compact | 15 | — | 13v / 0i / 0o | 75 |
+| [sb-354-136th.yml](bill/sb-354-136th.yml) | bill | SB 354 (136th GA) — Enact the Interstate Podiatric Medical Licensure Compact | 30 | — | 28v / 0i / 0o | 135 |
 | [sb-355-136th.yml](bill/sb-355-136th.yml) | bill | SB 355 (136th GA) — Expand the offense of aggravated menacing re: certain workers | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-356-136th.yml](bill/sb-356-136th.yml) | bill | SB 356 (136th GA) — Temporarily increase the amount of the homestead exemptions | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-357-136th.yml](bill/sb-357-136th.yml) | bill | SB 357 (136th GA) — Expand violent offender database; revise database availability | 27 | — | 25v / 0i / 0o | 123 |
+| [sb-357-136th.yml](bill/sb-357-136th.yml) | bill | SB 357 (136th GA) — Expand violent offender database; revise database availability | 54 | — | 52v / 0i / 0o | 231 |
 | [sb-358-136th.yml](bill/sb-358-136th.yml) | bill | SB 358 (136th GA) — Create the Blackout license plate | 14 | — | 12v / 0i / 0o | 71 |
 | [sb-359-136th.yml](bill/sb-359-136th.yml) | bill | SB 359 (136th GA) — Modify tax enforcement authority and sales tax exemption | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-36-136th.yml](bill/sb-36-136th.yml) | bill | SB 36 (136th GA) — Revise the law governing the practice of optometry | 4 | — | 2v / 0i / 0o | 31 |
@@ -1377,8 +1378,8 @@ Sorted by: kind, then alphabetically.
 | [sb-361-136th.yml](bill/sb-361-136th.yml) | bill | SB 361 (136th GA) — Prohibit the use of eminent domain for recreational trails | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-362-136th.yml](bill/sb-362-136th.yml) | bill | SB 362 (136th GA) — Establish the Ohio Defense and Space Commission | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-363-136th.yml](bill/sb-363-136th.yml) | bill | SB 363 (136th GA) — Designate William 'Bill' Burgett Memorial Highway | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-364-136th.yml](bill/sb-364-136th.yml) | bill | SB 364 (136th GA) — Designate Cleveland Police Officer Jamieson Ritter Memorial Hwy | 69 | — | 67v / 0i / 0o | 291 |
-| [sb-365-136th.yml](bill/sb-365-136th.yml) | bill | SB 365 (136th GA) — Designate Trooper Nicholas P. Cayton Memorial Highway | 63 | 1v / 0i / 0o | 61v / 0i / 0o | 273 |
+| [sb-364-136th.yml](bill/sb-364-136th.yml) | bill | SB 364 (136th GA) — Designate Cleveland Police Officer Jamieson Ritter Memorial Hwy | 69 | — | 67v / 0i / 0o | 292 |
+| [sb-365-136th.yml](bill/sb-365-136th.yml) | bill | SB 365 (136th GA) — Designate Trooper Nicholas P. Cayton Memorial Highway | 63 | 2v / 0i / 0o | 61v / 0i / 0o | 278 |
 | [sb-366-136th.yml](bill/sb-366-136th.yml) | bill | SB 366 (136th GA) — Require some delinquent property tax payments upon lot transfer | 5 | — | 3v / 0i / 0o | 35 |
 | [sb-367-136th.yml](bill/sb-367-136th.yml) | bill | SB 367 (136th GA) — Allow a sales and use tax exemption for certain projects | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-368-136th.yml](bill/sb-368-136th.yml) | bill | SB 368 (136th GA) — Regards institutional violation of an endowment agreement | 3 | — | 1v / 0i / 0o | 27 |
@@ -1409,12 +1410,12 @@ Sorted by: kind, then alphabetically.
 | [sb-390-136th.yml](bill/sb-390-136th.yml) | bill | SB 390 (136th GA) — Revise law governing nursing facilities in the Medicaid program | 5 | — | 3v / 0i / 0o | 35 |
 | [sb-391-136th.yml](bill/sb-391-136th.yml) | bill | SB 391 (136th GA) — Regards compensation for Senate-confirmed Governor appointees | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-392-136th.yml](bill/sb-392-136th.yml) | bill | SB 392 (136th GA) — Regards concealed weapons license, weapon types, carry locations | 10 | — | 8v / 0i / 0o | 55 |
-| [sb-393-136th.yml](bill/sb-393-136th.yml) | bill | SB 393 (136th GA) — Regards sexually oriented offenses involving juveniles, animals | 21 | — | 19v / 0i / 0o | 99 |
+| [sb-393-136th.yml](bill/sb-393-136th.yml) | bill | SB 393 (136th GA) — Regards sexually oriented offenses involving juveniles, animals | 55 | — | 53v / 0i / 0o | 235 |
 | [sb-394-136th.yml](bill/sb-394-136th.yml) | bill | SB 394 (136th GA) — Require courts to supply electronic notification of hearings | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-395-136th.yml](bill/sb-395-136th.yml) | bill | SB 395 (136th GA) — Implement top-three primary, consensus general election system | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-396-136th.yml](bill/sb-396-136th.yml) | bill | SB 396 (136th GA) — Establish family and medical leave insurance benefits | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-397-136th.yml](bill/sb-397-136th.yml) | bill | SB 397 (136th GA) — Enact the JobsOhio Transparency Act | 3 | — | 1v / 0i / 0o | 27 |
-| [sb-398-136th.yml](bill/sb-398-136th.yml) | bill | SB 398 (136th GA) — Create the Adopt a Trail Program | 24 | — | 22v / 0i / 0o | 111 |
+| [sb-398-136th.yml](bill/sb-398-136th.yml) | bill | SB 398 (136th GA) — Create the Adopt a Trail Program | 56 | — | 54v / 0i / 0o | 239 |
 | [sb-399-136th.yml](bill/sb-399-136th.yml) | bill | SB 399 (136th GA) — Modify Attorney General's Charitable Gaming Law authority | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-4-136th.yml](bill/sb-4-136th.yml) | bill | SB 4 (136th GA) — Create Election Integrity Unit; revise election law prosecution | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-40-136th.yml](bill/sb-40-136th.yml) | bill | SB 40 (136th GA) — Authorize tax credit for pregnancy resource center donations | 6 | — | 4v / 0i / 0o | 39 |
@@ -1442,7 +1443,7 @@ Sorted by: kind, then alphabetically.
 | [sb-42-136th.yml](bill/sb-42-136th.yml) | bill | SB 42 (136th GA) — Authorize residential stability zones with property tax exemption | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-420-136th.yml](bill/sb-420-136th.yml) | bill | SB 420 (136th GA) — Regards JobsOhio public records, open meetings, performance audit | 3 | — | 1v / 0i / 0o | 27 |
 | [sb-421-136th.yml](bill/sb-421-136th.yml) | bill | SB 421 (136th GA) — Increase time period to bring civil action for sex offense victim | 18 | — | 16v / 0i / 0o | 87 |
-| [sb-422-136th.yml](bill/sb-422-136th.yml) | bill | SB 422 (136th GA) — Prohibit certain offenders from school or child care premises | 21 | — | 19v / 0i / 0o | 99 |
+| [sb-422-136th.yml](bill/sb-422-136th.yml) | bill | SB 422 (136th GA) — Prohibit certain offenders from school or child care premises | 53 | — | 51v / 0i / 0o | 227 |
 | [sb-423-136th.yml](bill/sb-423-136th.yml) | bill | SB 423 (136th GA) — Regards employment status of health care workers for certain laws | 10 | — | 8v / 0i / 0o | 55 |
 | [sb-424-136th.yml](bill/sb-424-136th.yml) | bill | SB 424 (136th GA) — Regards new community authorities | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-425-136th.yml](bill/sb-425-136th.yml) | bill | SB 425 (136th GA) — Establish the violent crime reduction grant program | 3 | — | 1v / 0i / 0o | 27 |
@@ -1580,6 +1581,7 @@ Sorted by: kind, then alphabetically.
 | [sb-99-136th.yml](bill/sb-99-136th.yml) | bill | SB 99 (136th GA) — Revise Public Utilities Commission nominating council and process | 7 | — | 5v / 0i / 0o | 43 |
 | [sjr-1-136th.yml](bill/sjr-1-136th.yml) | bill | SJR 1 (136th GA) — CA: Increase the membership of the General Assembly | 3 | — | 1v / 0i / 0o | 27 |
 | [sjr-10-136th.yml](bill/sjr-10-136th.yml) | bill | SJR 10 (136th GA) — CA: Require identification to vote | 51 | — | 49v / 0i / 0o | 219 |
+| [sjr-11-136th.yml](bill/sjr-11-136th.yml) | bill | SJR 11 (136th GA) — CA: Increase GA membership; revise redistricting standards | 3 | — | 1v / 0i / 0o | 27 |
 | [sjr-2-136th.yml](bill/sjr-2-136th.yml) | bill | SJR 2 (136th GA) — CA: Modify process for statutes proposed by initiative petition | 3 | — | 1v / 0i / 0o | 27 |
 | [sjr-3-136th.yml](bill/sjr-3-136th.yml) | bill | SJR 3 (136th GA) — Apply to Congress: Constitutional Convention for certain purposes | 5 | — | 3v / 0i / 0o | 35 |
 | [sjr-4-136th.yml](bill/sjr-4-136th.yml) | bill | SJR 4 (136th GA) — CA: Authorize bonds to refund school debt; create education fund | 3 | — | 1v / 0i / 0o | 27 |

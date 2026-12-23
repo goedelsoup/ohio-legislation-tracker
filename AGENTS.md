@@ -168,6 +168,18 @@ A misspelled class or relationship is **rejected with the near miss named**, nev
 an empty result. `mise run ci` never sees a wrong query, so this is the only thing that will
 tell you.
 
+To read a node, use the command line rather than the file. `yidam show <class>/<slug>`
+prints its label, description and links, and `--select` narrows it to the
+fields you name, such as `properties.<name>` or `body`. `yidam claims --node
+<class>/<slug>` lists what it asserts and at which standing. Open the YAML
+to edit it.
+
+**Every session runs the loop, whatever agent runs the session.** Open with
+`yidam cycle --brief --record`: what moved since the last round, and the next act. Take the
+first `next` act of kind `tool`, verify with `yidam lint`, and close with
+`yidam cycle --since-last --record`. Where `.claude/settings.json` runs the loop's hooks,
+Claude Code does the opening and closing steps for you.
+
 [Reading the corpus](.yidam/.vendor/prelude/guidelines/reading-the-corpus.md) has the full
 surface and the worked examples.
 

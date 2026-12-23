@@ -153,7 +153,13 @@ description: |
 
   - **Section 27.** For twelve months, the owner of property a township acquired by a deed
     recorded in 2009 may ask for it to be exempted and its unpaid taxes, penalties and interest
-    cancelled. Whether any Allen County township holds such property is [open].
+    cancelled. [HB 990](../bill/hb-990-136th.yml), still in committee, [makes the same
+    offer](../../catalog/lis-136-hb990-00-in.md) by itself. No Allen County township appears to
+    have a use for it [inference]: in the county's [October 2026 parcel
+    file](../../catalog/allen-county-parcel-extract-2026-10-08.md), none of the 294 entries tied
+    to a township has a 2009 transfer date, and none owes delinquent tax [verified]. The file
+    shows only the latest transfer, so whether a township recorded a 2009 deed for land it has
+    since sold or re-recorded is [open].
 
   - **Section 31.** The taxpayer stability credit starts with tax year 2027 and county auditors
     certify inside-millage data within thirty days of the effective date.

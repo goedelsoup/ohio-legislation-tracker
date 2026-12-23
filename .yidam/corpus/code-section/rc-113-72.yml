@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.72 — Expenditure information required for database"
+description: |
+  Lists what the database shows for each expenditure: amount, date, supplier and state entity
+  ([verified] — [RC 113.72](../../catalog/orc-113-72.md)).
+properties:
+  section_number: "113.72"
+  chapter: "113"
+  heading: "Expenditure information required for database"
+  current_as_of: 2021-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

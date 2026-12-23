@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 113.72"
+description: |
+  Adds the same four facts for each revenue: amount, date received, source and receiving state
+  entity [verified]. State entities only [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 113.72](../../catalog/orc-113-72.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-72.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

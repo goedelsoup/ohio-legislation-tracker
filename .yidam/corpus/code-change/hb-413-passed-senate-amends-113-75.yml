@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 113.75"
+description: |
+  Conforming: strikes "and local" from the database's name [verified]. The matching shield for
+  local bodies is the new [113.84](hb-413-passed-senate-enacts-113-84.yml).
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 113.75](../../catalog/orc-113-75.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-75.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

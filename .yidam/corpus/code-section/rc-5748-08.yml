@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5748.08 — Income tax and bond issue submitted as one question on ballot"
+description: |
+  Lets a school board put an income tax and a bond issue to voters as one question ([verified] —
+  [RC 5748.08](../../catalog/orc-5748-08.md)).
+properties:
+  section_number: "5748.08"
+  chapter: "5748"
+  heading: "Income tax and bond issue submitted as one question on ballot"
+  current_as_of: 2026-01-01
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

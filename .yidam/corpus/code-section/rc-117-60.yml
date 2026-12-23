@@ -1,0 +1,14 @@
+class: code-section
+label: "RC 117.60 — Office of government data analytics, transparency, and accountability"
+description: |
+  Not in the Revised Code. [HB 413](../bill/hb-413-136th.yml) as the Senate passed it would
+  enact it ([verified] — [enrolled text](../../catalog/lis-136-hb413-08-en.md)).
+properties:
+  section_number: "117.60"
+  chapter: "117"
+  heading: "Office of government data analytics, transparency, and accountability"
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

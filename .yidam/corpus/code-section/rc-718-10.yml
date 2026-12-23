@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 718.10 — Election on tax levy dividing revenue between group of municipal corporations and school district"
+description: |
+  Lets a group of municipalities that together share a school district's territory levy an
+  income tax and share it with the district ([verified] — [RC
+  718.10](../../catalog/orc-718-10.md)).
+properties:
+  section_number: "718.10"
+  chapter: "718"
+  heading: "Election on tax levy dividing revenue between group of municipal corporations and school district"
+  current_as_of: 2015-03-23
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

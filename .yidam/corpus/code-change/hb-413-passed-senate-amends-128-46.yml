@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 128.46"
+description: |
+  A seller assessed for unpaid 9-1-1 charges has ninety days instead of sixty to petition, and
+  interest on what is unpaid starts after ninety [verified]. For assessments issued on or after
+  July 1, 2027 ([verified] — Section 33). It binds the companies that collect the charge, not
+  the counties the charge supports [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 128.46](../../catalog/orc-128-46.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-128-46.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

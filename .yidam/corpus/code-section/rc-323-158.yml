@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 323.158 — Partial real property tax exemption"
+description: |
+  Lets a county with a major league team in 1996 and a sales tax its voters approved that year
+  grant homesteads a partial property tax exemption ([verified] — [RC
+  323.158](../../catalog/orc-323-158.md)).
+properties:
+  section_number: "323.158"
+  chapter: "323"
+  heading: "Partial real property tax exemption"
+  current_as_of: 2026-03-20
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

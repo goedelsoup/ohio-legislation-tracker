@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5748.08"
+description: |
+  The combined income tax and bond question states the income tax's first-year revenue, and the
+  bond's property tax rate as a percentage of the county's market value beside mills and
+  dollars; the election notice says the same [verified]. For elections on or after November 1,
+  2028 ([verified] — Section 28).
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 5748.08](../../catalog/orc-5748-08.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5748-08.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

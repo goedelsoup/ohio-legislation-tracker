@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 323.158"
+description: |
+  Conforming: the auditor applies the new [319.305
+  credit](hb-413-passed-senate-amends-and-renumbers-5705-316.yml) before this exemption
+  [verified]. The section reaches only a county with a major league team in 1996 [verified], so
+  not Allen County [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 323.158](../../catalog/orc-323-158.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-323-158.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.74 — Public comment"
+description: |
+  Has the Treasurer coordinate public comment on the database within a year of its start
+  ([verified] — [RC 113.74](../../catalog/orc-113-74.md)).
+properties:
+  section_number: "113.74"
+  chapter: "113"
+  heading: "Public comment"
+  current_as_of: 2021-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

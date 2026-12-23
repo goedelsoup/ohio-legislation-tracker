@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 718.90 — Assessments against taxpayer"
+description: |
+  Sets out assessment and appeal where the state administers the municipal net profit tax
+  ([verified] — [RC 718.90](../../catalog/orc-718-90.md)).
+properties:
+  section_number: "718.90"
+  chapter: "718"
+  heading: "Assessments against taxpayer"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

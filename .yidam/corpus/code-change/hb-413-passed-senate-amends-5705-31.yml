@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5705.31"
+description: |
+  Strikes the exception "or as required in section 5705.316". The commission is again without
+  discretion to reduce a minimum levy except as the section's own divisions allow [verified]. It
+  follows from turning the inside-millage rate cut into a
+  [credit](hb-413-passed-senate-amends-and-renumbers-5705-316.yml): the rate stays and the
+  taxpayer's bill is reduced instead [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 5705.31](../../catalog/orc-5705-31.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5705-31.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

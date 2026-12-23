@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5748.02"
+description: |
+  The Tax Commissioner also certifies the total revenue the tax would raise in its first year at
+  the rounded rate, and the board's resolution states it. Where the board offers to cut a
+  property tax levy in exchange, the rates are also expressed "as a percentage of the county's
+  market value" [verified]. For elections on or after November 1, 2028 ([verified] — Section
+  28). The ballot itself is in [5748.03](hb-413-passed-senate-amends-5748-03.yml).
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 5748.02](../../catalog/orc-5748-02.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5748-02.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

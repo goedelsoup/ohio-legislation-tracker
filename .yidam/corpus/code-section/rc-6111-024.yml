@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 6111.024 — Proposed filling of wetland subject to level three review"
+description: |
+  Sets review of the largest and highest-quality isolated wetland fills, with a decision due in
+  180 days ([verified] — [RC 6111.024](../../catalog/orc-6111-024.md)).
+properties:
+  section_number: "6111.024"
+  chapter: "6111"
+  heading: "Proposed filling of wetland subject to level three review"
+  current_as_of: 2012-09-05
+links:
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 6111.021 — General and individual isolated wetland permits"
+description: |
+  Provides for general and individual state permits to fill isolated wetlands ([verified] — [RC
+  6111.021](../../catalog/orc-6111-021.md)).
+properties:
+  section_number: "6111.021"
+  chapter: "6111"
+  heading: "General and individual isolated wetland permits"
+  current_as_of: 2001-07-17
+links:
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

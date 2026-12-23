@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.75 — Confidential and non-public records"
+description: |
+  Keeps confidential and non-public records out of the database and shields those who supply it
+  from liability ([verified] — [RC 113.75](../../catalog/orc-113-75.md)).
+properties:
+  section_number: "113.75"
+  chapter: "113"
+  heading: "Confidential and non-public records"
+  current_as_of: 2021-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

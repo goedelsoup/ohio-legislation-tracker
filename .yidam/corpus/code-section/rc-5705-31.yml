@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 5705.31 — Approval of levies by budget commission - minimum levy"
+description: |
+  Has the county budget commission approve certain levies without change, including a guaranteed
+  minimum levy inside the ten-mill limit ([verified] — [RC
+  5705.31](../../catalog/orc-5705-31.md)).
+properties:
+  section_number: "5705.31"
+  chapter: "5705"
+  heading: "Approval of levies by budget commission - minimum levy"
+  current_as_of: 2026-09-23
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

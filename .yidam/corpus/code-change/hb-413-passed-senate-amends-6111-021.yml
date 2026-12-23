@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 6111.021"
+description: |
+  The director of environmental protection must set up "both a standard review process and an
+  expedited review process" for isolated wetland permits [verified]. The marked text states no
+  fee and no test for who gets the faster one [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 6111.021](../../catalog/orc-6111-021.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-6111-021.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

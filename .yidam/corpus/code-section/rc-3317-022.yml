@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 3317.022 — Formulas for state operating funds to school districts, schools, and scholarships"
+description: |
+  Computes and distributes state core foundation aid to school districts, community and STEM
+  schools and scholarship units ([verified] — [RC 3317.022](../../catalog/orc-3317-022.md)).
+properties:
+  section_number: "3317.022"
+  chapter: "3317"
+  heading: "Formulas for state operating funds to school districts, schools, and scholarships"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

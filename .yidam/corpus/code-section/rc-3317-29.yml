@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 3317.29 — Quality independent STEM school support program"
+description: |
+  Pays designated independent STEM schools up to $3,000 or $2,250 a student ([verified] — [RC
+  3317.29](../../catalog/orc-3317-29.md)).
+properties:
+  section_number: "3317.29"
+  chapter: "3317"
+  heading: "Quality independent STEM school support program"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

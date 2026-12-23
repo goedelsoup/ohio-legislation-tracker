@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 5715.34 — Duty of county auditor to make reassessment"
+description: |
+  Has the county auditor begin a reassessment the Tax Commissioner orders, and lets the
+  Commissioner act if the auditor does not ([verified] — [RC
+  5715.34](../../catalog/orc-5715-34.md)).
+properties:
+  section_number: "5715.34"
+  chapter: "5715"
+  heading: "Duty of county auditor to make reassessment"
+  current_as_of: 2023-10-03
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

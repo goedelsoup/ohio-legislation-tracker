@@ -1,0 +1,30 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 323.08"
+description: |
+  Gives the county auditor two yearly certifications to the Tax Commissioner [verified]:
+
+  - **By December 1:** the number, total and median of
+    [319.303](hb-413-passed-senate-amends-319-303.yml) reductions applied that year, by school
+    district and joint vocational district, then again for each of three classes of property.
+    The Commissioner publishes a statewide schedule by February 1, with the state payments made
+    to each district.
+
+  - **By February 1:** every inside-millage rate in the county by taxing unit, the taxes charged
+    from it, and the reduction from the [319.305
+    credit](hb-413-passed-senate-amends-and-renumbers-5705-316.yml). The Commissioner publishes
+    by March 1.
+
+  It also defines "inside millage" and restates "effective tax rate" as the rate after 319.301
+  reductions "but before any other reductions" [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 323.08](../../catalog/orc-323-08.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-323-08.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

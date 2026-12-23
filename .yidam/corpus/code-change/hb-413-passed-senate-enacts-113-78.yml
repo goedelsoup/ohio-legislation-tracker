@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 113.78"
+description: |
+  The state database must include a searchable operating budget for each state entity, for
+  fiscal years beginning after the effective date [verified]. Nothing in it reaches a political
+  subdivision [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-78.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

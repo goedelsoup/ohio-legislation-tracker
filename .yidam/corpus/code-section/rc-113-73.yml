@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.73 — Required features of expenditure database"
+description: |
+  Lists the features the database must have, among them a searchable record of state and school
+  district employee salaries ([verified] — [RC 113.73](../../catalog/orc-113-73.md)).
+properties:
+  section_number: "113.73"
+  chapter: "113"
+  heading: "Required features of expenditure database"
+  current_as_of: 2023-10-03
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

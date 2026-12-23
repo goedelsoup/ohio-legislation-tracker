@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 113.83"
+description: |
+  The local database must let users search, filter and download [verified]. It requires no
+  particular data field, unlike [113.72](hb-413-passed-senate-amends-113-72.yml) for the state
+  database, so what a subdivision must report is left to the Treasurer's
+  [rules](hb-413-passed-senate-enacts-113-82.yml) [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-83.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

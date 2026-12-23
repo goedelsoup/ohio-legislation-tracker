@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 128.46 — Filing returns; remitting charges and fees; subscriber liability; audit and assessment"
+description: |
+  Sets out assessment and appeal for the wireless 9-1-1 charge ([verified] — [RC
+  128.46](../../catalog/orc-128-46.md)).
+properties:
+  section_number: "128.46"
+  chapter: "128"
+  heading: "Filing returns; remitting charges and fees; subscriber liability; audit and assessment"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 3318.70 — Funding to assist STEM schools in the acquisition of classroom facilities"
+description: |
+  Has the facilities construction commission help STEM schools pay for classroom buildings,
+  matched by the school ([verified] — [RC 3318.70](../../catalog/orc-3318-70.md)).
+properties:
+  section_number: "3318.70"
+  chapter: "3318"
+  heading: "Funding to assist STEM schools in the acquisition of classroom facilities"
+  current_as_of: 2023-04-06
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

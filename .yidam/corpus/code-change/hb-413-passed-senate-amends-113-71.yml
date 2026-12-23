@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 113.71"
+description: |
+  Renames it the Ohio state government expenditure database and adds revenue. State entities
+  provide expenditure and revenue information "at least annually" and, beginning five years
+  after the effective date, "at least every six months"; the Treasurer updates on the same
+  schedule [verified]. The schedule binds state entities. The text sets none for political
+  subdivisions [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 113.71](../../catalog/orc-113-71.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-71.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

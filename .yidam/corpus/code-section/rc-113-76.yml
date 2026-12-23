@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.76 — State entity web site links to database"
+description: |
+  Has each state entity link to the database from its web site ([verified] — [RC
+  113.76](../../catalog/orc-113-76.md)).
+properties:
+  section_number: "113.76"
+  chapter: "113"
+  heading: "State entity web site links to database"
+  current_as_of: 2021-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

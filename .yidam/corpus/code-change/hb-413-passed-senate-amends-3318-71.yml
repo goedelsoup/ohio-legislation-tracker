@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 3318.71"
+description: |
+  The same twenty-year wait, growth exception and five-year allowance as
+  [3318.70](hb-413-passed-senate-amends-3318-70.yml), for a qualifying partnership [verified].
+  That is a group of districts in two adjacent counties of 40,000 to 50,000 people, one on the
+  state line [verified], so no Allen County district [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 3318.71](../../catalog/orc-3318-71.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3318-71.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,21 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 113.70"
+description: |
+  Narrows the old database to the state. "Political subdivision" stops being a list and becomes
+  "a body corporate and politic responsible for governmental activities in a geographic area
+  smaller than the state"; the definitions of public library and school district go, and
+  "revenue" is defined for state entities only [verified]. The nine-kind list moves to the new
+  local database's own [definitions](hb-413-passed-senate-enacts-113-80.yml), so the mandate on
+  local bodies reads from there and not from here [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 113.70](../../catalog/orc-113-70.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-70.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

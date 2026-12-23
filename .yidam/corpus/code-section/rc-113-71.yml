@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 113.71 — State and local government expenditure database"
+description: |
+  Has the Treasurer of State keep the Ohio state and local government expenditure database, with
+  state entities supplying it from existing resources ([verified] — [RC
+  113.71](../../catalog/orc-113-71.md)).
+properties:
+  section_number: "113.71"
+  chapter: "113"
+  heading: "State and local government expenditure database"
+  current_as_of: 2021-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,22 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 117.60"
+description: |
+  Creates the office inside the Auditor of State's. It collects and analyzes fiscal data "from
+  public offices subject to audit", uses "automated auditing technologies, artificial
+  intelligence, and other analytical tools" to look for fraud, waste and irregularities, and
+  publishes government financial data and its findings [verified]. The offices of elected
+  statewide officers are excluded from "public office" here and in
+  [117.61](hb-413-passed-senate-enacts-117-61.yml), which holds the power to demand records
+  [verified]. So the scrutiny falls on local offices and state agencies, and not on the
+  statewide officers themselves [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-117-60.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

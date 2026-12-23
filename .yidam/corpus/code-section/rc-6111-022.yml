@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 6111.022 — Proposed filling of wetland subject to level one review"
+description: |
+  Authorizes small isolated wetland fills under a general permit unless the director objects
+  within thirty days of notice ([verified] — [RC 6111.022](../../catalog/orc-6111-022.md)).
+properties:
+  section_number: "6111.022"
+  chapter: "6111"
+  heading: "Proposed filling of wetland subject to level one review"
+  current_as_of: 2012-09-05
+links:
+  - target: ../issue-area/environment.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

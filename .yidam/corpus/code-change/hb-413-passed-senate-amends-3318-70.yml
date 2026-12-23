@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 3318.70"
+description: |
+  Bars conditional approval of a second project for a STEM school until twenty years after its
+  first was approved, unless the new one is "aimed at supporting growth for additional students
+  and grades". A school whose second project has begun its first phase may stay eligible under
+  the original guidelines for five years, with that spending counted as match [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 3318.70](../../catalog/orc-3318-70.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3318-70.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

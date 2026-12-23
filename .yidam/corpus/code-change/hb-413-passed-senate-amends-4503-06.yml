@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 4503.06"
+description: |
+  Adds the [319.305 credit](hb-413-passed-senate-amends-and-renumbers-5705-316.yml) to the
+  reductions carried over to manufactured home tax, and has the bill for homes taxed under
+  division (D)(1) state the rate "both in mills and as a percentage of true value" [verified],
+  as [323.131](hb-413-passed-senate-amends-323-131.yml) does for real property.
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 4503.06](../../catalog/orc-4503-06.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-4503-06.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

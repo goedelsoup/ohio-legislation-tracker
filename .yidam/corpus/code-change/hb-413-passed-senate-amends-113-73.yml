@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 113.73"
+description: |
+  Extends search, filters and totals to revenue, and strikes "and school district" from the
+  salary feature, leaving "state employee salary and employment information" [verified]. School
+  district salaries are no longer a required feature of this database, and the [local database's
+  feature list](hb-413-passed-senate-enacts-113-83.yml) does not name salaries [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 113.73](../../catalog/orc-113-73.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-73.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

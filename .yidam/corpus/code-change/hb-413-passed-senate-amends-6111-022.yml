@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 6111.022"
+description: |
+  On expedited review the director has fifteen days, not thirty, to object to a level one fill;
+  if none comes, the filling is authorized [verified]. A county, township or developer filling a
+  small isolated wetland could start two weeks sooner [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 6111.022](../../catalog/orc-6111-022.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-6111-022.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 3317.31"
+description: |
+  Changes how the money moves and not how much. From fiscal year 2028 STEM schools receive it
+  through [3317.022](hb-413-passed-senate-amends-3317-022.yml); community schools are still paid
+  under this section [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 3317.31](../../catalog/orc-3317-31.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3317-31.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

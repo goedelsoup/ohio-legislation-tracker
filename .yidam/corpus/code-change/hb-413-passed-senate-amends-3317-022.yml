@@ -1,0 +1,21 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 3317.022"
+description: |
+  From fiscal year 2028, routes the STEM school quality payment
+  ([3317.29](hb-413-passed-senate-amends-3317-29.yml)) and STEM facilities payment
+  ([3317.31](hb-413-passed-senate-amends-3317-31.yml)) through the community and STEM school
+  unit, and corrects a cross-reference from (A)(17)(a) to (A)(11)(a) [verified]. The marked text
+  changes no formula for a city, local, exempted village or joint vocational district
+  [verified].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 3317.022](../../catalog/orc-3317-022.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-3317-022.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

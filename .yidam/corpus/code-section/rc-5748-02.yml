@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5748.02 — School district income tax proposal and election"
+description: |
+  Sets the steps by which a school board proposes a school district income tax ([verified] — [RC
+  5748.02](../../catalog/orc-5748-02.md)).
+properties:
+  section_number: "5748.02"
+  chapter: "5748"
+  heading: "School district income tax proposal and election"
+  current_as_of: 2026-01-01
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

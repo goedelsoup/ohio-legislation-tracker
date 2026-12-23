@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 718.90"
+description: |
+  A taxpayer has ninety days instead of sixty to petition for reassessment, and interest on an
+  unpaid assessment starts after ninety days, not sixty [verified]. For assessments issued on or
+  after July 1, 2027 ([verified] — Section 33). Municipalities whose net profit tax the state
+  collects could wait up to thirty days longer for contested money [inference].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 718.90](../../catalog/orc-718-90.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-718-90.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

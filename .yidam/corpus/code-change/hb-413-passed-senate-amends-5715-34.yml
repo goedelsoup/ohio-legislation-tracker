@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5715.34"
+description: |
+  Gives the county auditor ninety days instead of sixty to begin an ordered reassessment, in all
+  three places the limit appears [verified]. Section 33 lists this section among those that
+  apply to "assessments, refund denials, and final determinations issued on or after July 1,
+  2027" [verified]; a reassessment order is none of those by name, so when the longer limit
+  starts is [open].
+
+  Read from the [enrolled text](../../catalog/lis-136-hb413-08-en.md), the same as this version,
+  whose marked changes sit on the text of [RC 5715.34](../../catalog/orc-5715-34.md) in force.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5715-34.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

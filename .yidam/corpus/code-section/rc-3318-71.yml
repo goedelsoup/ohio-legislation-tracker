@@ -1,0 +1,16 @@
+class: code-section
+label: "RC 3318.71 — Guidelines for acquisition of classroom facilities to be used for a joint science, technology, engineering, and mathematics education programs"
+description: |
+  Has the facilities construction commission help a partnership of districts in two adjacent
+  counties, one bordering another state, build a joint STEM facility ([verified] — [RC
+  3318.71](../../catalog/orc-3318-71.md)).
+properties:
+  section_number: "3318.71"
+  chapter: "3318"
+  heading: "Guidelines for acquisition of classroom facilities to be used for a joint science, technology, engineering, and mathematics education programs"
+  current_as_of: 2017-09-29
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

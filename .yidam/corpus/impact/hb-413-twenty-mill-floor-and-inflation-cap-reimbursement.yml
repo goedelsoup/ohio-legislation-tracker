@@ -1,5 +1,5 @@
 class: impact
-label: "Allen County school districts at the 20-mill floor would see the floor recalculated and a one-time state reimbursement in FY 2028 under HB 413"
+label: "Allen County school districts at the 20-mill floor would see the floor recalculated, and a reimbursement HB 186 promised them funded, under HB 413"
 description: |
   Two things in the Senate's HB 413 land on school districts at the twenty-mill floor.
 
@@ -14,25 +14,32 @@ description: |
   [inference]. Neither LSC nor this corpus works out the direction or the size for any district
   [open].
 
-  **A one-time reimbursement.** By August 1, 2027 the Tax Commissioner calculates what each
-  district lost to the inflation cap credit for tax year 2026, and the state pays it from Fund
-  7108 by August 15, 2027, in fiscal year 2028 ([As Passed by the
-  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 23) [verified]. The fund's
-  balance is $0 and LSC cannot estimate the transfer; it is "plausibly in the tens of millions"
-  statewide ([revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md))
-  [verified]. It is paid once [verified].
+  **Money for a one-time reimbursement.** HB 186 already has the Tax Commissioner calculate by
+  August 1, 2027 what each district lost to the inflation cap credit for tax year 2026, and the
+  state pay it by August 15, 2027, in fiscal year 2028. It names no source for that payment
+  ([revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)). HB 413 supplies
+  one: a transfer from the General Revenue Fund into Fund 7108 ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 23; [enrolled
+  text](../../catalog/lis-136-hb413-08-en.md), whose marks show the transfer as the only new
+  part) [verified]. So the bill funds a payment districts were already promised, and does not
+  create it [inference]. The fund's balance is $0 and LSC cannot estimate the transfer; it is
+  "plausibly in the tens of millions" statewide ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. It is paid once
+  [verified].
 
-  **Who it reaches in Allen County.** The twelve school districts with a tax set in the county are
-  linked, each as [open]: the effect reaches a district only if it is at the floor, and no source
-  read says which are. The [Allen County rate
+  **Who it reaches in Allen County.** The twelve school districts with a tax set in the county
+  are linked, each as [open]: the effect reaches a district only if it is at the floor, and no
+  source read says which are. The [Allen County rate
   table](../../catalog/allen-county-auditor-tax-rates-2025.md) gives each district's full rate
-  (29.650 mills at Columbus Grove to 47.400 at Delphos) without splitting current-expense millage
-  from the rest [verified]. As a base rate, 477 districts were at the floor in tax year 2024,
-  including 229 of 234 rural districts and 174 of 199 small-town ones ([LSC floor
+  (29.650 mills at Columbus Grove to 47.400 at Delphos) without splitting current-expense
+  millage from the rest [verified]. As a base rate, 477 districts were at the floor in tax year
+  2024, including 229 of 234 rural districts and 174 of 199 small-town ones ([LSC floor
   brief](../../catalog/lsc-property-tax-millage-floors-2025.md)) [verified]; most Allen County
   districts are of those two kinds [inference], so most are more likely at the floor than not
-  [inference]. The Apollo joint vocational district has a two-mill floor of its own [verified] and
-  is not linked; whether the reimbursement reaches it is [open].
+  [inference]. The Apollo joint vocational district has a two-mill floor of its own [verified]
+  and is linked for the reimbursement alone: Section 23 covers "each school district or joint
+  vocational school district" with property subject to the credit [verified]. Whether Apollo
+  lost anything to it is [open].
 
   No Allen County dollar figure is given. The statewide amount is itself unknown, so there is
   nothing to apportion.
@@ -43,7 +50,7 @@ description: |
     him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
     [verified]. Whether it becomes law is not settled.
 properties:
-  affected: City, local and exempted village school districts at the 20-mill floor; in Allen County, whichever of twelve districts are
+  affected: City, local and exempted village school districts at the 20-mill floor; in Allen County, whichever of twelve districts are, and for the reimbursement the Apollo joint vocational district
   direction: mixed
   claim_tag: inference
 links:
@@ -111,5 +118,9 @@ links:
     relationship: exemplified-by
     claim_tag: open
     source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/apollo-joint-vocational-school-district.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-08-en
   - target: ../impact.ont.yml
     relationship: instance-of

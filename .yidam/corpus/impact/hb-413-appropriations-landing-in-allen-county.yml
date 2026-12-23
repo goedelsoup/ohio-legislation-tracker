@@ -1,5 +1,5 @@
 class: impact
-label: "HB 413 would send $250,000 to Apollo Career Center and restates $5.85 million of capital items in Lima and Allen County"
+label: "HB 413 would send $250,000 to Apollo Career Center and restates $7 million of capital items in Lima and Allen County"
 description: |
   These effects come from uncodified sections, which change no Revised Code section; they are
   recorded on the [As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml) node
@@ -22,20 +22,25 @@ description: |
   bill's exact name, "Apollo Career and Technical Center", or ties the school to the Jumpstart
   program.
 
-  **Capital items.** The SB 450 and HB 730 sections the bill reprints carry ten items in the
+  **Capital items.** The SB 450 and HB 730 sections the bill reprints carry twelve items in the
   county: for Ohio State's Lima campus $2,000,000 (1,000,000 + 300,000 + 250,000 + 450,000);
   Lima Town Square Park $1,300,000; City of Lima Parks and Recreation Improvements $1,250,000;
   Greater Lima Region Park $200,000 in two items; Lima Schoonover Observatory $100,000; Allen
-  County Memorial Hall $1,000,000; $5,850,000 in all ([Senate
-  text](../../catalog/lis-136-hb413-06-ps.md)) [verified]. None is new money. LIS's marked-up
-  text shows each line these sections add or strike, and marks none of the ten ([verified] —
-  [enrolled text](../../catalog/lis-136-hb413-08-en.md)); LSC's list of capital changes names
-  none of them either. The bill restates them and changes nothing for them [verified]. The PDF
-  this was first read from shows no marks, which had left the question open.
+  County Memorial Hall $1,000,000; Village of Spencerville Swimming Pool $900,000; Harrod Park
+  Improvements $250,000; $7,000,000 in all ([Senate text](../../catalog/lis-136-hb413-06-ps.md))
+  [verified]. None is new money. LIS's marked-up text shows each line these sections add or
+  strike, and marks none of the twelve ([verified] — [enrolled
+  text](../../catalog/lis-136-hb413-08-en.md)); LSC's list of capital changes names none of them
+  either. The bill restates them and changes nothing for them [verified]. The PDF this was first
+  read from shows no marks, which had left the question open. The Spencerville and Harrod items
+  were missed until the sections were read through on 2026-12-23. A $47,300 item for a "Perry
+  Township Recreation Center" does not say which of the state's Perry Townships it means, and is
+  not counted [open].
 
-  The City of Lima is linked on the parks item that names it [inference]; who receives the Town
-  Square, observatory, Greater Lima Region Park and Memorial Hall items was not read [open], and
-  Ohio State is not a seeded entity.
+  The City of Lima and the Village of Spencerville are linked on the items that name them, and
+  the Village of Harrod on the reading that the park is its own [inference]; who receives the
+  Town Square, observatory, Greater Lima Region Park and Memorial Hall items was not read
+  [open], and Ohio State is not a seeded entity.
 
   - [open] Appropriation items are open to the Governor's line-item veto.
   - [open] All of it is conditional on Governor DeWine. The House concurred in [the Senate's
@@ -44,7 +49,7 @@ description: |
     him](../legislative-action/hb-413-sent-to-governor-2026-12-21.yml) on December 21
     [verified]. Whether it becomes law is not settled.
 properties:
-  affected: Apollo Career Center, the City of Lima, and the owners of the named capital projects
+  affected: Apollo Career Center, the City of Lima, the Villages of Spencerville and Harrod, and the owners of the named capital projects
   direction: benefit
   claim_tag: inference
 links:
@@ -60,5 +65,13 @@ links:
     relationship: exemplified-by
     claim_tag: inference
     source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-spencerville.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
+  - target: ../organization/village-of-harrod.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-08-en
   - target: ../impact.ont.yml
     relationship: instance-of

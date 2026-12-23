@@ -28,10 +28,13 @@ description: |
     percentage to each levy certification from November 2028
     ([5705.171](../code-change/hb-413-passed-senate-enacts-5705-171.yml)) [verified].
   - A one-time homestead refund: where the HB 479 reduction exceeds a homeowner's tax year 2026
-    bill the excess is refunded, the treasurer certifying amounts by March 17 and September 9,
-    2027, and the state reimbursing from the GRF ([As Passed by the
-    Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 25; [revised LSC
-    note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
+    bill, the auditor refunds the excess, and the treasurer adds the refunds to the September 9,
+    2027 certification that HB 479 already requires. The auditor can also charge back a
+    reduction given to a home that did not qualify, sending what is collected to the state ([As
+    Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 25)
+    [verified]. The section pays the county from the Property Tax Relief Fund [verified]; the
+    [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md) says the GRF
+    [verified]. The section governs [inference].
 
   One change eases the load: the auditor has ninety days, not sixty, to begin a reassessment the
   Tax Commissioner orders ([5715.34](../code-change/hb-413-passed-senate-amends-5715-34.yml))

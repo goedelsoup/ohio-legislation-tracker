@@ -44,6 +44,7 @@ properties:
     description: The date the stage was last read from the legislature's record.
   - name: next_date
     type: date
+    required: false
     description: |
       The next date on which the bill's standing is due to change (a signing deadline, an
       effective date), as its prose sources it. `yidam due` reads it; once it passes, move it

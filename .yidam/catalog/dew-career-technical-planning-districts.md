@@ -29,6 +29,8 @@ The state's map and table of career-technical planning districts, read 2026-12-2
 
 - **Why Apollo's county column reads Auglaize.** Its city column reads Lima, which is in Allen
   County.
+- **The exact count.** The list states a total of 91; its counts by type (26, 15, 49 and 2) add
+  to 92. Neither changes that one row is named Apollo.
 - **Private career schools.** The list covers public planning districts only.
 
 ## Currency

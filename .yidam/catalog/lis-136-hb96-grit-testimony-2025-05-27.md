@@ -15,4 +15,20 @@ artifacts:
     from: 0
 ---
 
-Drafted, not yet read.
+## What it establishes
+
+Read 2026-12-23 from the stored artifact.
+
+- **Where GRIT works.** "GRIT represents the 32 Counties of Appalachia, stretching from
+  Clermont to Ashtabula and other 'like' rural counties in the State." Funding since 2019 "has
+  spread to all 32 counties of Appalachian Ohio and several other like counties".
+- **Who runs it.** The witness is Denise Reading, co-founder; the letterhead carries the
+  Future Plans address and telephone number.
+
+## What it does not establish
+
+Which "like" counties are served, or how one is chosen. Allen County is not mentioned.
+
+## Currency
+
+Current as of 2026-12-23.

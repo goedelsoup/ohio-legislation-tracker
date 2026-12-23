@@ -15,4 +15,18 @@ artifacts:
     from: 0
 ---
 
-Drafted, not yet read.
+## What it establishes
+
+Read 2026-12-23 from the stored artifact.
+
+- **Allen County, Ohio (FIPS 39003).** Lima, OH, code 30620, "Metropolitan Statistical Area";
+  the county is marked "Central".
+
+## What it does not establish
+
+Whether the county is rural for any state program. A metropolitan county can hold rural
+townships, and Ohio programs set their own definitions.
+
+## Currency
+
+Current as of 2026-12-23.

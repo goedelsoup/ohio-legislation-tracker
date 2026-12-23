@@ -15,4 +15,20 @@ artifacts:
     from: 0
 ---
 
-Drafted, not yet read.
+## What it establishes
+
+Read 2026-12-23 from the stored artifact.
+
+- **Reach.** Launched in Adams, Brown, Highland, Pike and Scioto counties in 2019, the project
+  "has expanded ambitiously across all 32 Appalachian counties (2025) and 3 neighboring
+  counties".
+
+## What it does not establish
+
+The names of the three neighboring counties. Allen County borders no Appalachian county, so it
+is unlikely to be one. The program's own site, gritohio.org, refused an automated request and
+was not read.
+
+## Currency
+
+Current as of 2026-12-23.

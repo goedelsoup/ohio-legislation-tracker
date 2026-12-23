@@ -1,0 +1,9 @@
+format_version: 1
+phase: hb413-senate-omnibus-text
+type: Extraction
+input:
+  commit: 279d05c373082807322d312906569230acc710b6
+  manifest_sha256: 72774e6993f3523e94f8a1ffed23875f10b8e647207ef9e39cd1d59ff29aead5
+  config_sha256: 1adfe4823fc156641f7f4fab5187e80bf81850d59afd2e5f6d3861099f9082a1
+  kuten: inquiry
+  kuten_revision: 2

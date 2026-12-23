@@ -1,0 +1,72 @@
+class: impact
+label: "Lima, Delphos and the seven Allen County villages would have to state estimated first-year revenue on income tax measures from November 2028 under HB 413"
+description: |
+  A municipal income tax ordinance would have to state the revenue the municipality estimates the
+  tax would raise in its first year, and the ballot for a rate above one percent would read
+  "estimated to collect $_____ for the first year it is levied"
+  ([718.04](../code-change/hb-413-passed-senate-amends-718-04.yml)) [verified], for elections on
+  or after November 1, 2028 ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 28) [verified]. The estimate is
+  the municipality's own to make [inference]; LSC treats the cost as minimal ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified].
+
+  **Who it reaches in Allen County.** The two cities and seven villages are linked, each as
+  [open]. The rule bites when a municipality next puts an income tax above one percent to its
+  voters, and the census found no source for any Allen County municipality's income tax rate, or
+  for whether each village levies one at all.
+
+  - [open] The bill also amends 718.09 and 718.10, which were not compared with current law.
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Municipal corporations that levy or propose an income tax; in Allen County two cities and seven villages
+  direction: neutral
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-718-04.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/city-of-delphos.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-bluffton.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-beaverdam.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-cairo.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-elida.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-harrod.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-lafayette.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../organization/village-of-spencerville.yml
+    relationship: exemplified-by
+    claim_tag: open
+    source: lis-136-hb413-06-ps
+  - target: ../impact.ont.yml
+    relationship: instance-of

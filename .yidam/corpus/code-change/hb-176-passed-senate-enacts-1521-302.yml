@@ -1,0 +1,16 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1521.302"
+description: |
+  Owners report quarterly: documentation of best practices, total daily consumptive use by source,
+  and efficiency measures, from site measurements "if reasonably available" and otherwise a
+  coefficient ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). The Chief
+  compiles an annual report to legislative leaders [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1521-302.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

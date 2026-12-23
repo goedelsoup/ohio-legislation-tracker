@@ -1,0 +1,23 @@
+class: issue-area
+label: "Economic development"
+description: |
+  State and local dealings with businesses choosing where to locate: incentives, eligibility for
+  them, and the terms public officials negotiate on. Opened for [HB
+  176](../bill/hb-176-136th.yml), whose Senate version rewrites what the state and its
+  subdivisions may offer a data center. It overlaps [taxation](taxation.yml) where the incentive
+  is a tax exemption.
+links:
+  - target: ../code-section/rc-9-662.yml
+    relationship: includes
+  - target: ../code-section/rc-122-1714.yml
+    relationship: includes
+  - target: ../code-section/rc-122-55.yml
+    relationship: includes
+  - target: ../code-section/rc-4113-25.yml
+    relationship: includes
+  - target: ../code-section/rc-4582-432.yml
+    relationship: includes
+  - target: ../code-section/rc-122-17.yml
+    relationship: includes
+  - target: ../issue-area.ont.yml
+    relationship: instance-of

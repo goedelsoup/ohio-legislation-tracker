@@ -1,0 +1,184 @@
+class: impact
+label: "The 2026 inside-millage rate cuts in Allen County would be restored and replaced by a parcel credit from tax year 2027 under HB 413"
+description: |
+  Current law holds the growth of inside millage to inflation by cutting the rate. HB 413 would
+  leave the authorized rate where the taxing authority set it and give each parcel a credit
+  instead, the taxpayer stability credit ([5705.316, renumbered
+  319.305](../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml)) [verified]. For
+  tax year 2027 the county auditor restores every rate reduced for tax year 2026 and grants the
+  credit, with the 2026 rate as the ceiling ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml), Section 31) [verified].
+
+  **Revenue.** LSC expects no direct change in local property tax revenue, the credit being
+  "equivalent" to the limitation it replaces ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. Taken at that, the
+  direction for a taxing unit is neutral [inference]. Nothing in the text has the state reimburse
+  this credit, so the taxing unit goes on bearing the limit, as it does now [inference].
+
+  **Who it reaches in Allen County.** Every unit that levies inside millage. The [Allen County
+  rate table](../../catalog/allen-county-auditor-tax-rates-2025.md) does not mark which mills are
+  inside the ten-mill limitation [verified], so which entities those are is an inference from
+  kind: the county, the two cities, the seven villages, the twelve townships and the twelve school
+  districts. The county's 2.400-mill general fund rate is the likeliest county example
+  [inference]. Libraries, the park district and the joint vocational district are not linked:
+  whether any of their millage is inside is [open].
+
+  **The indirect effect** runs through the twenty-mill floor and is recorded
+  [separately](hb-413-twenty-mill-floor-and-inflation-cap-reimbursement.yml).
+
+  Unknowns, each [open]: - The inside-millage rate of each Allen County unit and the size of its
+  2026 reduction. The tax year 2026 rates were not read; the table read is tax year 2025. - All of
+  it is conditional: the House has not concurred in the Senate's changes, and if it does not
+  before the 136th General Assembly ends the bill dies ([As Passed by the
+  Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Taxing units levying inside millage and the owners of the parcels they tax; in Allen County the county, cities, villages, townships and school districts
+  direction: neutral
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/city-of-delphos.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-bluffton.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-beaverdam.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-cairo.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-elida.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-harrod.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-lafayette.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/village-of-spencerville.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/amanda-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/american-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/auglaize-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/bath-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/jackson-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/marion-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/monroe-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/perry-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/richland-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/shawnee-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/spencer-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/sugar-creek-township-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/allen-east-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/bath-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/bluffton-exempted-village-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/columbus-grove-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/delphos-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/elida-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/lima-city-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/pandora-gilboa-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/perry-local-school-district-allen-county.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/shawnee-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/spencerville-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../organization/waynesfield-goshen-local-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: allen-county-auditor-tax-rates-2025
+  - target: ../impact.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 9.662"
+description: |
+  A public official or employee "shall not enter into a nondisclosure agreement" that would
+  require violating public records law or that bars discussing official duties, "unless the
+  subject matter that the agreement prohibits is one that is excepted from the open meetings law
+  under section 121.22" or protected by 5703.21; an agreement in violation "is void and
+  unenforceable" ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). What 121.22
+  excepts was not read here, so how much of a site-selection negotiation the exception leaves
+  coverable is [open].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-9-662.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

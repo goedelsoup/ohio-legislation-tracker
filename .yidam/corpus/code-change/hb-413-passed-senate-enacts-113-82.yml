@@ -1,0 +1,22 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate enacts RC 113.82"
+description: |
+  Leaves the substance to rule: the Treasurer adopts Chapter 119 rules "specifying the types of
+  expenditure and revenue information required to be provided, the extent to which such
+  information shall be required, and the manner in which such information shall be provided"
+  ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md)). Division (B): "Political
+  subdivisions shall comply with sections 113.80 to 113.84 of the Revised Code using existing
+  resources" [verified]. No money goes to subdivisions for it; the $2,000,000 appropriated is the
+  Treasurer's ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md), Section 5). What
+  compliance costs a subdivision therefore turns on rules not yet written [inference]. LSC gives
+  no figure: the cost "is difficult to estimate and would vary by subdivision" ([verified] —
+  [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)).
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-82.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

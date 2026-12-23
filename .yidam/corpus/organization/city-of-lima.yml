@@ -1,0 +1,23 @@
+class: organization
+label: "City of Lima"
+description: |
+  A city and the county seat of Allen County [verified] ([county list of cities and
+  villages](../../catalog/allen-county-cities-villages-page.md)).
+
+  - Property tax: the M tax sets of the [rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md) carry a city rate that differs by
+    school district: 3.900 mills in the Lima City School District, 2.200 in Elida, 1.800 in
+    Shawnee, 1.600 in Perry and 1.450 in Bath, tax year 2025 [verified]. That these five sets are
+    Lima's is [inference]: the table labels them only by school district, two of them with Lima's
+    name.
+  - No township millage is charged in those tax sets [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)).
+  - [open] Municipal income tax rate and credit: not in any source read for this census.
+  - Joint ventures with the county: the downtown parking garage and skywalk, and the Lima-Allen
+    County Joint Parking Commission [verified] ([2024
+    audit](../../catalog/allen-county-audit-2024.md), Notes 22 and 23).
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

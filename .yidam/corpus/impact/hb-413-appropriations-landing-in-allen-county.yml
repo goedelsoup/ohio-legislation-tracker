@@ -1,0 +1,52 @@
+class: impact
+label: "HB 413 would send $250,000 to Apollo Career Center and restates $5.85 million of capital items in Lima and Allen County"
+description: |
+  These effects come from uncodified sections, which change no Revised Code section; they are
+  recorded on the [As Passed by the Senate](../bill-version/hb-413-as-passed-by-senate.yml) node
+  and this impact carries no arises-from edge for that reason.
+
+  **Apollo.** Section 11 earmarks $250,000 in FY 2027 of GRF item 195595 to Apollo Career and
+  Technical Center for the Ohio Oil and Gas Career Jumpstart Program; HB 96 had earmarked $133,333
+  in each fiscal year ([revised LSC
+  note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)) [verified]. Whether the $250,000
+  replaces the FY 2027 $133,333 or adds to it, the note does not say in the part read [open]. That
+  the center named is the joint vocational district the county auditor lists as Apollo Career
+  Center is [inference] from the name.
+
+  **Capital items.** The SB 450 and HB 730 sections the bill reprints carry ten items in the
+  county: for Ohio State's Lima campus $2,000,000 (1,000,000 + 300,000 + 250,000 + 450,000); Lima
+  Town Square Park $1,300,000; City of Lima Parks and Recreation Improvements $1,250,000; Greater
+  Lima Region Park $200,000 in two items; Lima Schoonover Observatory $100,000; Allen County
+  Memorial Hall $1,000,000; $5,850,000 in all ([Senate
+  text](../../catalog/lis-136-hb413-06-ps.md)) [verified]. The Senate text does not mark what it
+  adds, and LSC's list of capital changes names none of these, so whether any is new money or only
+  a restatement of the enacted capital acts is [open]. Read cautiously, they are restated and the
+  bill changes nothing for them [inference].
+
+  The City of Lima is linked on the parks item that names it [inference]; who receives the Town
+  Square, observatory, Greater Lima Region Park and Memorial Hall items was not read [open], and
+  Ohio State is not a seeded entity.
+
+  - [open] Appropriation items are open to the Governor's line-item veto.
+  - [open] All of it is conditional: the House has not concurred in the Senate's changes, and if
+    it does not before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-413-as-passed-by-senate.yml)) [open].
+properties:
+  affected: Apollo Career Center, the City of Lima, and the owners of the named capital projects
+  direction: benefit
+  claim_tag: inference
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../organization/apollo-joint-vocational-school-district.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lsc-136-hb413-fiscal-note-revised-sfin
+  - target: ../organization/city-of-lima.yml
+    relationship: exemplified-by
+    claim_tag: inference
+    source: lis-136-hb413-06-ps
+  - target: ../impact.ont.yml
+    relationship: instance-of

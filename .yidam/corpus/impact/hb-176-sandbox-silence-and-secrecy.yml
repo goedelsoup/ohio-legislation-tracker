@@ -1,0 +1,75 @@
+class: impact
+label: "A sandbox applicant could win a waiver before the public learns of it, and over an agency that misses a 30-day clock, under HB 176"
+description: |
+  The division must "Keep confidential the contents of the application and any related information
+  provided by the applicant", and applications "are not public records for the purposes of Chapter
+  149. of the Revised Code" ([1357.05](../code-change/hb-176-passed-senate-enacts-1357-05.yml))
+  [verified]. The advisory committee that recommends admission "is not a public body for the
+  purposes of section 121.22 of the Revised Code"
+  ([1357.03](../code-change/hb-176-passed-senate-enacts-1357-03.yml)) [verified]. An agency has
+  "thirty business days" and one five-day extension to report, and "If an applicable agency fails to
+  deliver a written report as required by this section, the regulatory relief division shall proceed
+  as though the applicable agency does not object"
+  ([1357.06](../code-change/hb-176-passed-senate-enacts-1357-06.yml)) [verified].
+
+  **The attack.** File when the agency is stretched, or file many applications at once: silence
+  counts as consent [inference]. The committee has "Six members who represent business interests"
+  against "Three members who represent state agencies that regulate businesses", plus one legislator
+  from each chamber [verified], and meets outside the open-meetings law. No notice, comment period
+  or hearing precedes an agreement, and nothing gives a competitor or a resident a way to contest
+  one; a denial "is final", and the chapter says nothing about review of an approval [verified, by
+  reading the whole chapter]. One factor the committee weighs is "Whether a competitor to the
+  applicant is or has been a universal regulatory sandbox participant", with no word on which way it
+  cuts [verified]. The annual report to the General Assembly gives "which industry each participant
+  represents", not the laws waived
+  ([1357.04](../code-change/hb-176-passed-senate-enacts-1357-04.yml)) [verified]. After entry,
+  oversight runs on the participant's own reports: it "shall notify the regulatory relief division
+  and each applicable agency of any incidents that result in harm", and the removal clause for
+  failing to do so cites "division (D)(1) of this section", a division that does not exist
+  ([1357.11](../code-change/hb-176-passed-senate-enacts-1357-11.yml)) [verified].
+
+  **Counter-check.** Only applications are taken out of the public-records law; the signed agreement
+  is not, so it can probably be obtained afterwards [inference]. A consumer is told before any
+  transaction that the offering is unlicensed and under test [verified]. A timely agency objection
+  is a veto [verified]. So the secrecy holds before approval and towards people who are not
+  customers — which is when and for whom objecting would matter [inference].
+
+  **What would close it.** Publish applications with trade secrets redacted, and every agreement;
+  treat agency silence as an objection or lengthen the clock; put the committee under section 121.22
+  [inference].
+
+  - [open] Whether a court would hear a third party's challenge to an agreement without a statutory
+    route is not something the text answers.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: The public, competitors of applicants, and the agencies whose rules are waived
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-05.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-03.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-06.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-04.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-1357-11.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/regulatory-policy.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

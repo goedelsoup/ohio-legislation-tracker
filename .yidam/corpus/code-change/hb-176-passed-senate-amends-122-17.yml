@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate amends RC 122.17"
+description: |
+  Inserts a definition of "data center" by use, with no size floor; adds to the first megaproject
+  route that the project "does not involve the acquisition, construction, renovation, expansion,
+  replacement, or repair of a data center"; requires a megaproject supplier on the second branch
+  of that definition to be one that "is not a data center"; and has the tax credit authority meet
+  quarterly ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md); [RC
+  122.17](../../catalog/orc-122-17.md)). Section 3 applies it to agreements made on or after the
+  effective date [verified]. A cross-reference now reads "division (D)(2)(b) or (C)(c)" where the
+  section in force has "(C)" [verified].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-122-17.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

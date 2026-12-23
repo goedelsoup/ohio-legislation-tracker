@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1357.05"
+description: |
+  The applicant shows it is subject to Ohio jurisdiction, which it may do by agreement, gives a
+  "physical or virtual location", describes the offering and its risks, and itself lists the laws
+  it wants waived ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). The Governor
+  "may require" a fee [verified]. Application contents are confidential and "not public records"
+  [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1357-05.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

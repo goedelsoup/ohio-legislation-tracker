@@ -1,0 +1,20 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate amends RC 5739.21"
+description: |
+  Adds division (E): "Qualifying data center tax revenue" — state sales tax "on computer data
+  center equipment, as that term is defined in section 122.175 of the Revised Code, for a data
+  center" — "shall be credited to the property tax reduction fund, which is created in the state
+  treasury", to reimburse the 319.307 credit ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md); [RC 5739.21](../../catalog/orc-5739-21.md)). It
+  reaches equipment at any data center as 122.17 defines one, whether or not it holds a 122.175
+  agreement [inference]. Section 3 applies it to revenue remitted on or after the effective date
+  [verified].
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5739-21.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

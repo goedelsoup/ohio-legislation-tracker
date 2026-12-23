@@ -1,0 +1,17 @@
+class: code-section
+label: "RC 122.17 — Grants to foster job creation"
+description: |
+  The job creation tax credit. A "megaproject" qualifies by either of two routes, one for projects
+  needing "unique sites, extremely robust utility service, and a technically skilled workforce"
+  and one for semiconductor operators; neither mentions data centers ([verified] — [RC
+  122.17](../../catalog/orc-122-17.md)).
+properties:
+  section_number: "122.17"
+  chapter: "122"
+  heading: "Grants to foster job creation"
+  current_as_of: 2023-10-03
+links:
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

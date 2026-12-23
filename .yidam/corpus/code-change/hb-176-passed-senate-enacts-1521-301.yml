@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 1521.301"
+description: |
+  An owner of a data center, or of a major utility facility that solely powers one, "shall
+  accurately measure and report the consumptive use of water" and "shall implement best industry
+  practices for water conservation"; the practices listed are ones that "may" be included
+  ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). No standard, penalty or
+  enforcing officer is named in the section [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-1521-301.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,19 @@
+class: code-section
+label: "RC 5705.316 — Inflation limitation on levies within the ten-mill limitation"
+description: |
+  As in force, in each reappraisal or triennial update year the county budget commission lowers
+  the rate of each levy within the ten-mill limitation — inside millage, levied without a vote —
+  so that the levy's taxes grow by no more than inflation ([verified] — [RC
+  5705.316](../../catalog/orc-5705-316.md)). The limit works on the rate itself.
+properties:
+  section_number: "5705.316"
+  chapter: "5705"
+  heading: "Inflation limitation on levies within the ten-mill limitation"
+  current_as_of: 2026-09-23
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

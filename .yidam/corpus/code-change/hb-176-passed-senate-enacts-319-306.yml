@@ -1,0 +1,18 @@
+class: code-change
+label: "HB 176 (136th) As Passed by the Senate enacts RC 319.306"
+description: |
+  The county auditor applies each enhanced community benefit fund's balance to reduce taxes on
+  owner-occupied homes: first in the municipal corporation or township where the data center is,
+  then in school districts with territory there, then in the rest of the county, pro rata where
+  the money runs short and up to the whole bill where it does not ([verified] — [Senate
+  text](../../catalog/lis-136-hb176-04-ps.md)). Taxing districts are reimbursed for the reduction
+  and receive nothing beyond it [verified].
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/hb-176-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-319-306.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

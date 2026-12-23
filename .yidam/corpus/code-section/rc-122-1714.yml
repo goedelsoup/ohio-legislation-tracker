@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 122.1714 — Prohibited data center owners and operators"
+description: |
+  Not in the Revised Code. [HB 176](../bill/hb-176-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb176-04-ps.md)). It would bar persons on
+  four federal lists from owning or operating a data center.
+properties:
+  section_number: "122.1714"
+  chapter: "122"
+  heading: "Prohibited data center owners and operators"
+links:
+  - target: ../issue-area/economic-development.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

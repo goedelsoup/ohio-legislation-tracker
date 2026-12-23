@@ -1,0 +1,21 @@
+class: bill-version
+label: "HB 413 (136th GA) As Passed by the House"
+description: |
+  Version 04, passed May 20, 2026 ([verified] — [House
+  text](../../catalog/lis-136-hb413-04-ph.md)). Eleven pages and one subject: it amends 113.70 to
+  113.76 and 5501.521, repeals 113.77 and enacts a new 113.77 and 113.80 to 113.84, bringing
+  political subdivisions and the state retirement systems into the Treasurer of State's
+  expenditure database, with $5 million appropriated ([verified] — [LSC
+  analysis](../../catalog/lsc-136-hb413-analysis-ph.md)). LSC's note on the bill as introduced put
+  the Treasurer's cost at about $5 million and called the statewide cost to subdivisions plausibly
+  significant, with about 900 already participating by choice ([verified] — [LSC note as
+  introduced](../../catalog/lsc-136-hb413-fiscal-note-in.md)). Its code changes are not seeded:
+  [the Senate's version](hb-413-as-passed-by-senate.yml) superseded it and is the one assessed.
+properties:
+  version_label: As Passed by the House
+  version_date: 2026-05-20
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: version-of
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

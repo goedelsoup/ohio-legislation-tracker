@@ -1,0 +1,65 @@
+class: impact
+label: "Data-center sales tax would leave the GRF under HB 176 for a homeowner credit that pays only when it can pay every home in Ohio $150"
+description: |
+  "Qualifying data center tax revenue remitted by a data center vendor on or after the effective
+  date of this amendment shall be credited to the property tax reduction fund", that revenue being
+  sales tax "on computer data center equipment, as that term is defined in section 122.175 of the
+  Revised Code, for a data center"
+  ([5739.21](../code-change/hb-176-passed-senate-amends-5739-21.yml)) [verified]. From 2028 the tax
+  commissioner decides each April whether the fund's balance "is sufficient to reduce the real
+  property taxes and manufactured home taxes on each eligible home" in every county's certification
+  "by at least one hundred fifty dollars"; if so, "The reduction shall equal one hundred fifty
+  dollars" ([319.307](../code-change/hb-176-passed-senate-enacts-319-307.yml)) [verified].
+
+  **The finding.** (1) The trigger is statewide and all-or-nothing. If the balance falls short of
+  $150 for every owner-occupied home in Ohio, no one receives anything that year, and the money
+  stays in the fund: the section has no partial credit, no sunset and no return to the General
+  Revenue Fund, and [127.14](../code-change/hb-176-passed-senate-amends-127-14.yml) bars the
+  Controlling Board from transferring it out [verified]. (2) When the trigger is met the credit is a
+  flat $150 however large the balance [verified]. (3) The diversion starts on the effective date and
+  takes sales tax now credited to the GRF, from every purchaser of such equipment for a data center
+  of any size, since the definition used has no floor [inference]. Distributions computed as a share
+  of GRF tax revenue shrink with it [inference]. (4) A vendor has to identify which sales are
+  data-center equipment; the bill names no check on that [inference]. (5) The reimbursement is
+  "credited upon receipt to the county's undivided income tax fund" [verified], which looks like a
+  drafting error for a property-tax fund [inference]. The credit is to appear on bills as the
+  "Temporary State Property Tax Reduction Credit" [verified], and nothing in the section ends it
+  [verified].
+
+  **Counter-check.** Whether the trigger is ever met depends on two numbers the text does not give:
+  the count of owner-occupied homes and the yearly revenue. If revenue is ample the fund works as
+  described and the finding reduces to the flat amount and the drafting points. If it is not, money
+  leaves the GRF and sits [inference]. The only fiscal note predates all of this ([LSC fiscal note,
+  As Reported](../../catalog/lsc-136-hb176-fiscal-note-rs.md)) [verified].
+
+  **What would close it.** A proportional credit when the balance is short, or a return of idle
+  balances after a set period; correct the fund name [inference].
+
+  - [open] Homes × $150 against expected revenue: neither figure is in the catalog.
+
+  - [open] All of it is conditional: LIS shows no House concurrence in the Senate's changes, and if
+    there is none before the 136th General Assembly ends the bill dies ([As Passed by the
+    Senate](../bill-version/hb-176-as-passed-by-senate.yml)) [open].
+properties:
+  affected: The state GRF and the funds fed from it; owner-occupants statewide, who are promised the credit
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/hb-176-passed-senate-amends-5739-21.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-enacts-319-307.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../code-change/hb-176-passed-senate-amends-127-14.yml
+    relationship: arises-from
+    claim_tag: inference
+    source: lis-136-hb176-04-ps
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

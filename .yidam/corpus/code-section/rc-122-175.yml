@@ -1,0 +1,17 @@
+class: code-section
+label: "RC 122.175 — Tax exemption for sale, storage, use, or other consumption of computer data center equipment"
+description: |
+  The tax credit authority "may" agree to a "complete or partial exemption" from sales and use tax
+  on computer data center equipment for a project of at least $100 million, on four findings, the
+  last that the exemption "is a major factor in the applicant's decision" ([verified] — [RC
+  122.175](../../catalog/orc-122-175.md)).
+properties:
+  section_number: "122.175"
+  chapter: "122"
+  heading: "Tax exemption for sale, storage, use, or other consumption of computer data center equipment"
+  current_as_of: 2025-09-30
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

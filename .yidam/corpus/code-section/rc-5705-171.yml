@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5705.171 — Millage expressed as a percentage of true value in election notices and ballots"
+description: |
+  Not in the Revised Code. [HB 413](../bill/hb-413-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md)). It reaches every election
+  notice and ballot that states a property tax millage.
+properties:
+  section_number: "5705.171"
+  chapter: "5705"
+  heading: "Millage expressed as a percentage of true value in election notices and ballots"
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

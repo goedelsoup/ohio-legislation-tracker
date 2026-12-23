@@ -1,0 +1,81 @@
+class: legislative-action
+label: "HB 413 reported as a substitute by Senate Finance, 2026-12-16"
+description: |
+  Senate Finance reported a substitute, favorable passage, 10–3, at 8:20 p.m. on December 16,
+  2026, six and a half months after referral ([verified] —
+  [actions](../../catalog/lis-136-hb413-actions.md)). The substitute is the omnibus: LSC's revised
+  note of the same date describes the bill "with AM4361" as it stood in the committee ([verified]
+  — [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)). It produced
+  version 05, As Reported by Senate Finance, which was not read and is not seeded. What, if
+  anything, the floor changed between version 05 and [the version the Senate
+  passed](../bill-version/hb-413-as-passed-by-senate.yml) is [open].
+
+  - YES: Cirino Jerry, Chavez Brian, Blessing Louis, Brenner Andrew, Lang George, Obrien Sandra,
+    Manchester Susan, Patton Thomas, Romanchuk Mark, Wilkin Shane.
+  - NO: Hicks Hudson Paula, Craig Hearcel, Ingram Catherine.
+properties:
+  action_type: reported
+  action_date: 2026-12-16
+  yeas: 10
+  nays: 3
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: acts-on
+  - target: ../committee/senate-finance-136th.yml
+    relationship: taken-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/jerry-cirino.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/brian-chavez.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/louis-blessing-iii.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/andrew-brenner.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/george-lang.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/sandra-obrien.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/susan-manchester.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/thomas-patton.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/mark-romanchuk.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/shane-wilkin.yml
+    relationship: yea-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/paula-hicks-hudson.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/hearcel-craig.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislator/catherine-ingram.yml
+    relationship: nay-by
+    claim_tag: verified
+    source: lis-136-hb413-actions
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

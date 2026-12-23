@@ -1,0 +1,21 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 113.77"
+description: |
+  Changes the section's cross-reference from 113.70–113.77 to 113.70–113.78 and otherwise leaves
+  it as it is: a political subdivision or state retirement system "may agree" to appear in the
+  state database ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md), compared word
+  for word with [RC 113.77](../../catalog/orc-113-77.md)). The voluntary route into the state
+  database survives beside the [new mandate](hb-413-passed-senate-enacts-113-81.yml) for a
+  separate local one. How the two fit — whether a subdivision that already agreed must now report
+  twice — the text does not say [open]. The House's version would have repealed the section and
+  enacted a new one requiring retirement systems to participate ([verified] — [House
+  text](../../catalog/lis-136-hb413-04-ph.md)); the Senate's does not.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-113-77.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

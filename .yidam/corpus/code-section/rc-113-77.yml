@@ -1,0 +1,17 @@
+class: code-section
+label: "RC 113.77 — Political subdivisions and state retirement systems expenditure information"
+description: |
+  As in force, a political subdivision or state retirement system "may agree" to have its
+  expenditures shown in the state's expenditure database, Ohio Checkbook, and one that agrees
+  provides its information to the Treasurer of State ([verified] — [RC
+  113.77](../../catalog/orc-113-77.md)). Participation is a choice.
+properties:
+  section_number: "113.77"
+  chapter: "113"
+  heading: "Political subdivisions and state retirement systems expenditure information"
+  current_as_of: 2021-09-30
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

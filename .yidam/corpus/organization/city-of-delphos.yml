@@ -1,0 +1,19 @@
+class: organization
+label: "City of Delphos"
+description: |
+  A city in Allen County [verified] ([county list of cities and
+  villages](../../catalog/allen-county-cities-villages-page.md)). Its school district is listed
+  for Allen and Van Wert counties ([Taxation income tax
+  list](../../catalog/odt-school-district-income-tax-rates-2026.md)); that the city itself crosses
+  the county line is [inference] from that and is not stated in a source read here.
+
+  - Property tax: 6.750 mills in the Delphos corporation tax set (D14), tax year 2025, with
+    township millage of 0.200 [verified] ([rate
+    table](../../catalog/allen-county-auditor-tax-rates-2025.md)). Only the Allen County tax set
+    was read.
+  - [open] Municipal income tax rate and credit: not in any source read for this census.
+properties:
+  org_type: local-government
+links:
+  - target: ../organization.ont.yml
+    relationship: instance-of

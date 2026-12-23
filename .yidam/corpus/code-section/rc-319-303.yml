@@ -1,0 +1,21 @@
+class: code-section
+label: "RC 319.303 — Property tax credit for school districts on a millage floor"
+description: |
+  The inflation cap credit. In a school district or joint vocational school district at its
+  millage floor, growth in the district's floor taxes is held to inflation and the difference is
+  credited on the tax bill ([verified] — [RC 319.303](../../catalog/orc-319-303.md)). The district
+  collects that much less [inference].
+properties:
+  section_number: "319.303"
+  chapter: "319"
+  heading: "Property tax credit for school districts on a millage floor"
+  current_as_of: 2026-03-20
+links:
+  - target: rc-319-301.yml
+    relationship: cross-references
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

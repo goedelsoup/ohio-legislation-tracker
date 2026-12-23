@@ -1591,11 +1591,14 @@ Sorted by: kind, then alphabetically.
 | [hb-136-as-introduced.yml](bill-version/hb-136-as-introduced.yml) | bill-version | HB 136 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 20 |
 | [hb-155-as-introduced.yml](bill-version/hb-155-as-introduced.yml) | bill-version | HB 155 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [hb-172-as-introduced.yml](bill-version/hb-172-as-introduced.yml) | bill-version | HB 172 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 21 |
+| [hb-176-as-passed-by-senate.yml](bill-version/hb-176-as-passed-by-senate.yml) | bill-version | HB 176 (136th GA) As Passed by the Senate | 2 | 9v / 2i / 1o | — | 94 |
 | [hb-190-as-introduced.yml](bill-version/hb-190-as-introduced.yml) | bill-version | HB 190 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 41 |
 | [hb-249-as-passed-by-house.yml](bill-version/hb-249-as-passed-by-house.yml) | bill-version | HB 249 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-262-as-introduced.yml](bill-version/hb-262-as-introduced.yml) | bill-version | HB 262 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 15 |
 | [hb-300-as-introduced.yml](bill-version/hb-300-as-introduced.yml) | bill-version | HB 300 (136th GA), As Introduced | 2 | 1v / 0i / 0o | — | 16 |
 | [hb-327-as-introduced.yml](bill-version/hb-327-as-introduced.yml) | bill-version | HB 327 (136th GA), As Introduced | 2 | 2v / 1i / 0o | — | 30 |
+| [hb-413-as-passed-by-house.yml](bill-version/hb-413-as-passed-by-house.yml) | bill-version | HB 413 (136th GA) As Passed by the House | 2 | 3v / 0i / 0o | — | 21 |
+| [hb-413-as-passed-by-senate.yml](bill-version/hb-413-as-passed-by-senate.yml) | bill-version | HB 413 (136th GA) As Passed by the Senate | 3 | 4v / 3i / 2o | — | 97 |
 | [hb-485-as-introduced.yml](bill-version/hb-485-as-introduced.yml) | bill-version | HB 485 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 12 |
 | [hb-485-as-passed-by-house.yml](bill-version/hb-485-as-passed-by-house.yml) | bill-version | HB 485 (136th GA) As Passed by the House | 2 | 1v / 0i / 0o | — | 27 |
 | [hb-485-as-reported-by-house-committee.yml](bill-version/hb-485-as-reported-by-house-committee.yml) | bill-version | HB 485 (136th GA) As Reported by the House Education Committee | 2 | 1v / 0i / 0o | — | 12 |
@@ -1650,6 +1653,49 @@ Sorted by: kind, then alphabetically.
 | [hb-172-introduced-amends-3129-03.yml](code-change/hb-172-introduced-amends-3129-03.yml) | code-change | HB 172 As Introduced amends RC 3129.03 (proposed) | 3 | 1v / 2i / 0o | — | 20 |
 | [hb-172-introduced-amends-3313-473.yml](code-change/hb-172-introduced-amends-3313-473.yml) | code-change | HB 172 As Introduced amends RC 3313.473 (proposed) | 3 | 2v / 3i / 0o | — | 23 |
 | [hb-172-introduced-repeals-5122-04.yml](code-change/hb-172-introduced-repeals-5122-04.yml) | code-change | HB 172 As Introduced repeals RC 5122.04 (proposed) | 3 | 1v / 2i / 0o | — | 17 |
+| [hb-176-passed-senate-amends-122-17.yml](code-change/hb-176-passed-senate-amends-122-17.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 122.17 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-176-passed-senate-amends-122-175.yml](code-change/hb-176-passed-senate-amends-122-175.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 122.175 | 3 | 5v / 1i / 0o | — | 24 |
+| [hb-176-passed-senate-amends-127-14.yml](code-change/hb-176-passed-senate-amends-127-14.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 127.14 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-amends-323-155.yml](code-change/hb-176-passed-senate-amends-323-155.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 323.155 | 3 | 1v / 0i / 0o | — | 14 |
+| [hb-176-passed-senate-amends-3745-015.yml](code-change/hb-176-passed-senate-amends-3745-015.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 3745.015 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-amends-4503-06.yml](code-change/hb-176-passed-senate-amends-4503-06.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 4503.06 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-amends-5705-29.yml](code-change/hb-176-passed-senate-amends-5705-29.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 5705.29 | 3 | 1v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-amends-5739-031.yml](code-change/hb-176-passed-senate-amends-5739-031.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 5739.031 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-amends-5739-12.yml](code-change/hb-176-passed-senate-amends-5739-12.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 5739.12 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-amends-5739-21.yml](code-change/hb-176-passed-senate-amends-5739-21.yml) | code-change | HB 176 (136th) As Passed by the Senate amends RC 5739.21 | 3 | 2v / 1i / 0o | — | 20 |
+| [hb-176-passed-senate-enacts-122-1714.yml](code-change/hb-176-passed-senate-enacts-122-1714.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 122.1714 | 3 | 3v / 0i / 0o | — | 19 |
+| [hb-176-passed-senate-enacts-122-55.yml](code-change/hb-176-passed-senate-enacts-122-55.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 122.55 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-enacts-1357-01.yml](code-change/hb-176-passed-senate-enacts-1357-01.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.01 | 3 | 1v / 0i / 0o | — | 18 |
+| [hb-176-passed-senate-enacts-1357-02.yml](code-change/hb-176-passed-senate-enacts-1357-02.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.02 | 3 | 1v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-1357-03.yml](code-change/hb-176-passed-senate-enacts-1357-03.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.03 | 3 | 2v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-1357-04.yml](code-change/hb-176-passed-senate-enacts-1357-04.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.04 | 3 | 1v / 0i / 0o | — | 14 |
+| [hb-176-passed-senate-enacts-1357-05.yml](code-change/hb-176-passed-senate-enacts-1357-05.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.05 | 3 | 3v / 0i / 0o | — | 17 |
+| [hb-176-passed-senate-enacts-1357-06.yml](code-change/hb-176-passed-senate-enacts-1357-06.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.06 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-176-passed-senate-enacts-1357-07.yml](code-change/hb-176-passed-senate-enacts-1357-07.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.07 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-176-passed-senate-enacts-1357-08.yml](code-change/hb-176-passed-senate-enacts-1357-08.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.08 | 3 | 1v / 1i / 0o | — | 17 |
+| [hb-176-passed-senate-enacts-1357-09.yml](code-change/hb-176-passed-senate-enacts-1357-09.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.09 | 3 | 1v / 0i / 0o | — | 14 |
+| [hb-176-passed-senate-enacts-1357-10.yml](code-change/hb-176-passed-senate-enacts-1357-10.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.10 | 3 | 1v / 1i / 0o | — | 15 |
+| [hb-176-passed-senate-enacts-1357-11.yml](code-change/hb-176-passed-senate-enacts-1357-11.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.11 | 3 | 1v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-1357-12.yml](code-change/hb-176-passed-senate-enacts-1357-12.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1357.12 | 3 | 1v / 0i / 0o | — | 14 |
+| [hb-176-passed-senate-enacts-1521-301.yml](code-change/hb-176-passed-senate-enacts-1521-301.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1521.301 | 3 | 2v / 0i / 0o | — | 17 |
+| [hb-176-passed-senate-enacts-1521-302.yml](code-change/hb-176-passed-senate-enacts-1521-302.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1521.302 | 3 | 2v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-1521-303.yml](code-change/hb-176-passed-senate-enacts-1521-303.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 1521.303 | 3 | 2v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-301-31.yml](code-change/hb-176-passed-senate-enacts-301-31.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 301.31 | 3 | 5v / 0i / 0o | — | 26 |
+| [hb-176-passed-senate-enacts-301-32.yml](code-change/hb-176-passed-senate-enacts-301-32.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 301.32 | 3 | 5v / 0i / 0o | — | 22 |
+| [hb-176-passed-senate-enacts-319-306.yml](code-change/hb-176-passed-senate-enacts-319-306.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 319.306 | 3 | — | — | 18 |
+| [hb-176-passed-senate-enacts-319-307.yml](code-change/hb-176-passed-senate-enacts-319-307.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 319.307 | 3 | 2v / 1i / 0o | — | 18 |
+| [hb-176-passed-senate-enacts-4113-25.yml](code-change/hb-176-passed-senate-enacts-4113-25.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4113.25 | 3 | 2v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-4582-432.yml](code-change/hb-176-passed-senate-enacts-4582-432.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4582.432 | 3 | 2v / 0i / 0o | — | 16 |
+| [hb-176-passed-senate-enacts-4941-01.yml](code-change/hb-176-passed-senate-enacts-4941-01.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4941.01 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-176-passed-senate-enacts-4941-02.yml](code-change/hb-176-passed-senate-enacts-4941-02.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4941.02 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-176-passed-senate-enacts-4941-03.yml](code-change/hb-176-passed-senate-enacts-4941-03.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4941.03 | 3 | 1v / 0i / 0o | — | 18 |
+| [hb-176-passed-senate-enacts-4941-04.yml](code-change/hb-176-passed-senate-enacts-4941-04.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4941.04 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-enacts-4941-05.yml](code-change/hb-176-passed-senate-enacts-4941-05.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4941.05 | 3 | 2v / 0i / 0o | — | 17 |
+| [hb-176-passed-senate-enacts-4941-06.yml](code-change/hb-176-passed-senate-enacts-4941-06.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 4941.06 | 3 | 1v / 0i / 0o | — | 15 |
+| [hb-176-passed-senate-enacts-5709-94.yml](code-change/hb-176-passed-senate-enacts-5709-94.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 5709.94 | 3 | 2v / 0i / 0o | — | 18 |
+| [hb-176-passed-senate-enacts-6111-70.yml](code-change/hb-176-passed-senate-enacts-6111-70.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 6111.70 | 3 | 3v / 0i / 0o | — | 19 |
+| [hb-176-passed-senate-enacts-9-662.yml](code-change/hb-176-passed-senate-enacts-9-662.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 9.662 | 3 | 1v / 0i / 1o | — | 19 |
+| [hb-176-passed-senate-enacts-9-93.yml](code-change/hb-176-passed-senate-enacts-9-93.yml) | code-change | HB 176 (136th) As Passed by the Senate enacts RC 9.93 | 3 | 3v / 0i / 0o | — | 19 |
 | [hb-190-introduced-amends-3313-473.yml](code-change/hb-190-introduced-amends-3313-473.yml) | code-change | HB 190 As Introduced amends RC 3313.473 (proposed) | 3 | 2v / 1i / 0o | — | 24 |
 | [hb-190-introduced-enacts-3313-475.yml](code-change/hb-190-introduced-enacts-3313-475.yml) | code-change | HB 190 (136th) As Introduced enacts RC 3313.475 (proposed) | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 30 |
 | [hb-249-passed-house-amends-2907-09.yml](code-change/hb-249-passed-house-amends-2907-09.yml) | code-change | HB 249 As Passed by the House amends RC 2907.09 (proposed) | 3 | 5v / 1i / 0o | — | 26 |
@@ -1666,6 +1712,24 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-repeals-3319-90.yml](code-change/hb-327-introduced-repeals-3319-90.yml) | code-change | HB 327 As Introduced repeals RC 3319.90 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
 | [hb-327-introduced-repeals-3345-562.yml](code-change/hb-327-introduced-repeals-3345-562.yml) | code-change | HB 327 As Introduced repeals RC 3345.562 (proposed) | 3 | 2v / 0i / 0o | — | 16 |
 | [hb-327-introduced-repeals-3345-90.yml](code-change/hb-327-introduced-repeals-3345-90.yml) | code-change | HB 327 As Introduced repeals RC 3345.90 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-113-77.yml](code-change/hb-413-passed-senate-amends-113-77.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 113.77 | 3 | 2v / 0i / 0o | — | 21 |
+| [hb-413-passed-senate-amends-319-301.yml](code-change/hb-413-passed-senate-amends-319-301.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 319.301 | 3 | 2v / 1i / 0o | — | 22 |
+| [hb-413-passed-senate-amends-319-303.yml](code-change/hb-413-passed-senate-amends-319-303.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 319.303 | 3 | 1v / 1i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-323-131.yml](code-change/hb-413-passed-senate-amends-323-131.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 323.131 | 3 | 2v / 1i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-3735-67.yml](code-change/hb-413-passed-senate-amends-3735-67.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 3735.67 | 3 | 2v / 0i / 0o | — | 18 |
+| [hb-413-passed-senate-amends-5709-40.yml](code-change/hb-413-passed-senate-amends-5709-40.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.40 | 3 | 4v / 2i / 0o | — | 25 |
+| [hb-413-passed-senate-amends-5709-41.yml](code-change/hb-413-passed-senate-amends-5709-41.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.41 | 3 | 1v / 0i / 0o | — | 18 |
+| [hb-413-passed-senate-amends-5709-73.yml](code-change/hb-413-passed-senate-amends-5709-73.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.73 | 3 | 3v / 0i / 0o | — | 20 |
+| [hb-413-passed-senate-amends-5709-78.yml](code-change/hb-413-passed-senate-amends-5709-78.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5709.78 | 3 | 1v / 0i / 0o | — | 16 |
+| [hb-413-passed-senate-amends-5739-02.yml](code-change/hb-413-passed-senate-amends-5739-02.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5739.02 | 3 | 4v / 0i / 0o | — | 21 |
+| [hb-413-passed-senate-amends-5748-03.yml](code-change/hb-413-passed-senate-amends-5748-03.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5748.03 | 3 | 3v / 0i / 0o | — | 17 |
+| [hb-413-passed-senate-amends-718-04.yml](code-change/hb-413-passed-senate-amends-718-04.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 718.04 | 3 | 2v / 0i / 0o | — | 19 |
+| [hb-413-passed-senate-amends-and-renumbers-5705-316.yml](code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml) | code-change | HB 413 (136th) As Passed by the Senate amends RC 5705.316 and renumbers it 319.305 | 3 | 5v / 1i / 0o | — | 28 |
+| [hb-413-passed-senate-enacts-113-80.yml](code-change/hb-413-passed-senate-enacts-113-80.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 113.80 | 3 | 2v / 0i / 0o | — | 19 |
+| [hb-413-passed-senate-enacts-113-81.yml](code-change/hb-413-passed-senate-enacts-113-81.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 113.81 | 3 | 4v / 1i / 0o | — | 22 |
+| [hb-413-passed-senate-enacts-113-82.yml](code-change/hb-413-passed-senate-enacts-113-82.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 113.82 | 3 | 4v / 0i / 0o | — | 22 |
+| [hb-413-passed-senate-enacts-117-61.yml](code-change/hb-413-passed-senate-enacts-117-61.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 117.61 | 3 | 3v / 2i / 0o | — | 22 |
+| [hb-413-passed-senate-enacts-5705-171.yml](code-change/hb-413-passed-senate-enacts-5705-171.yml) | code-change | HB 413 (136th) As Passed by the Senate enacts RC 5705.171 | 3 | 2v / 1i / 0o | — | 19 |
 | [hb-485-passed-house-amends-3301-0718.yml](code-change/hb-485-passed-house-amends-3301-0718.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3301.0718 | 3 | 1v / 2i / 0o | — | 20 |
 | [hb-485-passed-house-amends-3302-07.yml](code-change/hb-485-passed-house-amends-3302-07.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3302.07 | 3 | 1v / 2i / 0o | — | 20 |
 | [hb-485-passed-house-amends-3314-03.yml](code-change/hb-485-passed-house-amends-3314-03.yml) | code-change | HB 485 (136th) As Passed by the House amends RC 3314.03 | 3 | 3v / 2i / 0o | — | 23 |
@@ -1745,13 +1809,40 @@ Sorted by: kind, then alphabetically.
 | [sb-461-introduced-amends-3345-382.yml](code-change/sb-461-introduced-amends-3345-382.yml) | code-change | SB 461 As Introduced amends RC 3345.382 (proposed) | 3 | 1v / 3i / 0o | — | 32 |
 | [sb-70-introduced-amends-4112-01.yml](code-change/sb-70-introduced-amends-4112-01.yml) | code-change | SB 70 As Introduced amends RC 4112.01 (proposed) | 3 | 2v / 0i / 0o | — | 19 |
 | [sb-70-introduced-amends-4112-05.yml](code-change/sb-70-introduced-amends-4112-05.yml) | code-change | SB 70 As Introduced amends RC 4112.05 (proposed) | 3 | — | — | 17 |
+| [rc-113-77.yml](code-section/rc-113-77.yml) | code-section | RC 113.77 — Political subdivisions and state retirement systems expenditure information | 2 | 1v / 0i / 0o | — | 17 |
+| [rc-113-80.yml](code-section/rc-113-80.yml) | code-section | RC 113.80 — Definitions for the local government expenditure database | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-113-81.yml](code-section/rc-113-81.yml) | code-section | RC 113.81 — Ohio local government expenditure database | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-113-82.yml](code-section/rc-113-82.yml) | code-section | RC 113.82 — Rules for the local government expenditure database; existing resources | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-117-61.yml](code-section/rc-117-61.yml) | code-section | RC 117.61 — Auditor of State access to the fiscal data of public offices | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-122-17.yml](code-section/rc-122-17.yml) | code-section | RC 122.17 — Grants to foster job creation | 2 | 1v / 0i / 0o | — | 17 |
+| [rc-122-1714.yml](code-section/rc-122-1714.yml) | code-section | RC 122.1714 — Prohibited data center owners and operators | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-122-175.yml](code-section/rc-122-175.yml) | code-section | RC 122.175 — Tax exemption for sale, storage, use, or other consumption of computer data center equipment | 2 | 1v / 0i / 0o | — | 17 |
+| [rc-122-55.yml](code-section/rc-122-55.yml) | code-section | RC 122.55 — Development resources on data center exemptions | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-123-30.yml](code-section/rc-123-30.yml) | code-section | RC 123.30 — Flag display on state buildings and grounds | 2 | 5v / 1i / 1o | — | 31 |
+| [rc-127-14.yml](code-section/rc-127-14.yml) | code-section | RC 127.14 — Transfer of funds | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-01.yml](code-section/rc-1357-01.yml) | code-section | RC 1357.01 — Universal regulatory sandbox definitions | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-02.yml](code-section/rc-1357-02.yml) | code-section | RC 1357.02 — Universal regulatory sandbox program; regulatory relief division | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-03.yml](code-section/rc-1357-03.yml) | code-section | RC 1357.03 — Universal regulatory sandbox program advisory committee | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-04.yml](code-section/rc-1357-04.yml) | code-section | RC 1357.04 — Annual report on the sandbox program | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-05.yml](code-section/rc-1357-05.yml) | code-section | RC 1357.05 — Application to the sandbox program | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-06.yml](code-section/rc-1357-06.yml) | code-section | RC 1357.06 — Agency and advisory committee review | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-07.yml](code-section/rc-1357-07.yml) | code-section | RC 1357.07 — Sandbox agreements; waiver of laws | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-08.yml](code-section/rc-1357-08.yml) | code-section | RC 1357.08 — Consumer disclosures | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-09.yml](code-section/rc-1357-09.yml) | code-section | RC 1357.09 — End of the demonstration period | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-10.yml](code-section/rc-1357-10.yml) | code-section | RC 1357.10 — Extensions | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-11.yml](code-section/rc-1357-11.yml) | code-section | RC 1357.11 — Records, reports and removal | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1357-12.yml](code-section/rc-1357-12.yml) | code-section | RC 1357.12 — Public suggestions for regulatory reform | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1521-301.yml](code-section/rc-1521-301.yml) | code-section | RC 1521.301 — Data center water use: measurement and conservation | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1521-302.yml](code-section/rc-1521-302.yml) | code-section | RC 1521.302 — Data center quarterly water reports | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-1521-303.yml](code-section/rc-1521-303.yml) | code-section | RC 1521.303 — Data center water rules | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-1533-04.yml](code-section/rc-1533-04.yml) | code-section | RC 1533.04 — Use of suppressor while hunting | 2 | 1v / 0i / 0o | — | 19 |
 | [rc-2907-09.yml](code-section/rc-2907-09.yml) | code-section | RC 2907.09 — Public indecency | 2 | 3v / 1i / 0o | — | 26 |
 | [rc-2907-39.yml](code-section/rc-2907-39.yml) | code-section | RC 2907.39 — Adult entertainment establishments; juveniles | 2 | 3v / 0i / 0o | — | 23 |
 | [rc-2923-11.yml](code-section/rc-2923-11.yml) | code-section | RC 2923.11 — Weapons control definitions | 2 | 1v / 0i / 0o | — | 18 |
 | [rc-2923-12.yml](code-section/rc-2923-12.yml) | code-section | RC 2923.12 — Carrying concealed weapons | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [rc-2923-17.yml](code-section/rc-2923-17.yml) | code-section | RC 2923.17 — Unlawful possession of dangerous ordnance | 4 | 1v / 0i / 0o | 2v / 0i / 0o | 27 |
+| [rc-301-31.yml](code-section/rc-301-31.yml) | code-section | RC 301.31 — Data center community benefit agreements | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-301-32.yml](code-section/rc-301-32.yml) | code-section | RC 301.32 — Enhanced community benefit agreements and the tax on data center peak demand | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3109-054.yml](code-section/rc-3109-054.yml) | code-section | RC 3109.054 — Parental decisions regarding child's gender identity and gender transition | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 30 |
 | [rc-3129-01.yml](code-section/rc-3129-01.yml) | code-section | RC 3129.01 — Definitions | 2 | 5v / 1i / 0o | — | 38 |
 | [rc-3129-02.yml](code-section/rc-3129-02.yml) | code-section | RC 3129.02 — Physician prohibitions | 2 | 3v / 0i / 0o | — | 28 |
@@ -1759,6 +1850,12 @@ Sorted by: kind, then alphabetically.
 | [rc-3129-04.yml](code-section/rc-3129-04.yml) | code-section | RC 3129.04 — Permissible medical treatment | 2 | 2v / 0i / 0o | — | 23 |
 | [rc-3129-05.yml](code-section/rc-3129-05.yml) | code-section | RC 3129.05 — Enforcement | 5 | 3v / 2i / 0o | 3v / 0i / 0o | 44 |
 | [rc-3129-06.yml](code-section/rc-3129-06.yml) | code-section | RC 3129.06 — Medicaid coverage | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
+| [rc-319-301.yml](code-section/rc-319-301.yml) | code-section | RC 319.301 — Determining and certifying tax reduction percentage for carryover property | 3 | 1v / 0i / 0o | — | 19 |
+| [rc-319-303.yml](code-section/rc-319-303.yml) | code-section | RC 319.303 — Property tax credit for school districts on a millage floor | 4 | 1v / 1i / 0o | — | 21 |
+| [rc-319-306.yml](code-section/rc-319-306.yml) | code-section | RC 319.306 — Data center community benefit credit | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-319-307.yml](code-section/rc-319-307.yml) | code-section | RC 319.307 — Temporary state property tax reduction credit | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-323-131.yml](code-section/rc-323-131.yml) | code-section | RC 323.131 — Form and contents of tax bill | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-323-155.yml](code-section/rc-323-155.yml) | code-section | RC 323.155 — Tax bill to reflect reductions | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3301-0718.yml](code-section/rc-3301-0718.yml) | code-section | RC 3301.0718 — Health education standards and curricula | 2 | 4v / 0i / 0o | — | 25 |
 | [rc-3302-07.yml](code-section/rc-3302-07.yml) | code-section | RC 3302.07 — Innovative education pilot program waivers | 2 | 3v / 0i / 0o | — | 23 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 6v / 2i / 0o | — | 46 |
@@ -1808,12 +1905,40 @@ Sorted by: kind, then alphabetically.
 | [rc-3701-13.yml](code-section/rc-3701-13.yml) | code-section | RC 3701.13 — Department of Health powers | 2 | 6v / 3i / 1o | — | 39 |
 | [rc-3702-30.yml](code-section/rc-3702-30.yml) | code-section | RC 3702.30 — Licensing of health care facilities | 2 | 2v / 1i / 1o | — | 26 |
 | [rc-3722-06.yml](code-section/rc-3722-06.yml) | code-section | RC 3722.06 — Hospital licensing rules | 2 | 3v / 1i / 0o | — | 28 |
+| [rc-3735-67.yml](code-section/rc-3735-67.yml) | code-section | RC 3735.67 — Applying for exemption from taxation | 4 | 1v / 0i / 0o | — | 19 |
+| [rc-3745-015.yml](code-section/rc-3745-015.yml) | code-section | RC 3745.015 — Environmental protection fund | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-4112-01.yml](code-section/rc-4112-01.yml) | code-section | RC 4112.01 — Civil rights commission definitions | 2 | 2v / 2i / 0o | — | 39 |
 | [rc-4112-05.yml](code-section/rc-4112-05.yml) | code-section | RC 4112.05 — Filing a charge of unlawful discriminatory practice | 2 | 2v / 1i / 1o | — | 25 |
+| [rc-4113-25.yml](code-section/rc-4113-25.yml) | code-section | RC 4113.25 — Ohio residents in data center construction | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-4117-14.yml](code-section/rc-4117-14.yml) | code-section | RC 4117.14 — Settlement of dispute between exclusive representative and public employer - procedures | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-4117-15.yml](code-section/rc-4117-15.yml) | code-section | RC 4117.15 — Strike - injunction | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
+| [rc-4503-06.yml](code-section/rc-4503-06.yml) | code-section | RC 4503.06 — Manufactured or mobile home tax | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4582-432.yml](code-section/rc-4582-432.yml) | code-section | RC 4582.432 — Port authority capital leasebacks for data centers | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4941-01.yml](code-section/rc-4941-01.yml) | code-section | RC 4941.01 — Data center electric service definitions | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4941-02.yml](code-section/rc-4941-02.yml) | code-section | RC 4941.02 — Electricity supply for large new data centers | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4941-03.yml](code-section/rc-4941-03.yml) | code-section | RC 4941.03 — Allocation of electric service costs to data centers | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4941-04.yml](code-section/rc-4941-04.yml) | code-section | RC 4941.04 — Data center tariffs | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4941-05.yml](code-section/rc-4941-05.yml) | code-section | RC 4941.05 — Existing data centers | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-4941-06.yml](code-section/rc-4941-06.yml) | code-section | RC 4941.06 — Public Utilities Commission rules on data centers | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |
+| [rc-5705-171.yml](code-section/rc-5705-171.yml) | code-section | RC 5705.171 — Millage expressed as a percentage of true value in election notices and ballots | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-5705-29.yml](code-section/rc-5705-29.yml) | code-section | RC 5705.29 — Contents of tax budget - contingency reserve balance - spending reserve | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-5705-316.yml](code-section/rc-5705-316.yml) | code-section | RC 5705.316 — Inflation limitation on levies within the ten-mill limitation | 3 | 1v / 0i / 0o | — | 19 |
+| [rc-5709-40.yml](code-section/rc-5709-40.yml) | code-section | RC 5709.40 — Declaration that improvements constitute public purpose - blighted areas | 3 | 1v / 0i / 0o | — | 20 |
+| [rc-5709-41.yml](code-section/rc-5709-41.yml) | code-section | RC 5709.41 — Declaration that improvements constitute public purpose | 4 | 1v / 0i / 0o | — | 19 |
+| [rc-5709-73.yml](code-section/rc-5709-73.yml) | code-section | RC 5709.73 — Exemption for increase in property value due to public infrastructure improvement | 4 | 1v / 0i / 0o | — | 18 |
+| [rc-5709-78.yml](code-section/rc-5709-78.yml) | code-section | RC 5709.78 — Exemption for increase in property value due to county public infrastructure improvement | 4 | 1v / 0i / 0o | — | 18 |
+| [rc-5709-94.yml](code-section/rc-5709-94.yml) | code-section | RC 5709.94 — Limits on local property tax exemptions for data centers | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-5739-02.yml](code-section/rc-5739-02.yml) | code-section | RC 5739.02 — Levy of sales tax - purpose - rate - exemptions | 2 | 1v / 1i / 0o | — | 17 |
+| [rc-5739-031.yml](code-section/rc-5739-031.yml) | code-section | RC 5739.031 — Direct payment permits | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-5739-12.yml](code-section/rc-5739-12.yml) | code-section | RC 5739.12 — Monthly return by vendor - reconciliation return | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-5739-21.yml](code-section/rc-5739-21.yml) | code-section | RC 5739.21 — Crediting of funds | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-5748-03.yml](code-section/rc-5748-03.yml) | code-section | RC 5748.03 — Ballot form | 3 | 1v / 0i / 0o | — | 17 |
+| [rc-6111-70.yml](code-section/rc-6111-70.yml) | code-section | RC 6111.70 — Data center wastewater monitoring | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-718-04.yml](code-section/rc-718-04.yml) | code-section | RC 718.04 — Authority for tax on income and withholding tax | 3 | 1v / 0i / 0o | — | 18 |
 | [rc-9-05.yml](code-section/rc-9-05.yml) | code-section | RC 9.05 — Sex recognition policy | 2 | 4v / 2i / 1o | — | 46 |
+| [rc-9-662.yml](code-section/rc-9-662.yml) | code-section | RC 9.662 — Nondisclosure agreements by public officials and employees | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-9-93.yml](code-section/rc-9-93.yml) | code-section | RC 9.93 — Data center infrastructure costs | 2 | 1v / 0i / 0o | — | 15 |
 | [house-children-human-services-136th.yml](committee/house-children-human-services-136th.yml) | committee | House Children and Human Services Committee (136th GA) | 2 | 1v / 1i / 0o | — | 26 |
 | [house-community-revitalization-136th.yml](committee/house-community-revitalization-136th.yml) | committee | House Community Revitalization Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
 | [house-education-136th.yml](committee/house-education-136th.yml) | committee | House Education Committee (136th GA) | 2 | 3v / 0i / 0o | — | 35 |
@@ -1828,6 +1953,7 @@ Sorted by: kind, then alphabetically.
 | [senate-armed-services-136th.yml](committee/senate-armed-services-136th.yml) | committee | Senate Armed Services, Veterans Affairs and Public Safety Committee (136th GA) | 2 | 4v / 1i / 0o | — | 28 |
 | [senate-education-135th.yml](committee/senate-education-135th.yml) | committee | Senate Education Committee (135th GA) | 2 | 4v / 1i / 0o | — | 30 |
 | [senate-education-136th.yml](committee/senate-education-136th.yml) | committee | Senate Education Committee (136th GA) | 2 | 5v / 0i / 0o | — | 37 |
+| [senate-finance-136th.yml](committee/senate-finance-136th.yml) | committee | Senate Finance Committee (136th GA) | 2 | 2v / 0i / 0o | — | 16 |
 | [senate-government-oversight-135th.yml](committee/senate-government-oversight-135th.yml) | committee | Senate Government Oversight Committee (135th GA) | 2 | 6v / 0i / 1o | — | 39 |
 | [senate-government-oversight-136th.yml](committee/senate-government-oversight-136th.yml) | committee | Senate Government Oversight and Reform Committee (136th GA) | 2 | 4v / 1i / 0o | — | 20 |
 | [senate-health-136th.yml](committee/senate-health-136th.yml) | committee | Senate Health Committee (136th GA) | 2 | 2v / 0i / 0o | — | 17 |
@@ -1836,6 +1962,32 @@ Sorted by: kind, then alphabetically.
 | [135th-general-assembly.yml](general-assembly/135th-general-assembly.yml) | general-assembly | 135th Ohio General Assembly | 2 | 3v / 0i / 0o | 1v / 0i / 0o | 28 |
 | [136th-general-assembly.yml](general-assembly/136th-general-assembly.yml) | general-assembly | 136th Ohio General Assembly | 2 | 13v / 7i / 1o | 1v / 0i / 0o | 111 |
 | [137th-general-assembly.yml](general-assembly/137th-general-assembly.yml) | general-assembly | 137th Ohio General Assembly | 1 | 16v / 10i / 5o | — | 93 |
+| [hb-176-community-benefit-agreement-no-floor.yml](impact/hb-176-community-benefit-agreement-no-floor.yml) | impact | A data-center owner could meet the county community benefit agreement in HB 176 with a token payment, or avoid it by signing something first | 4 | 4v / 8i / 3o | 0v / 1i / 0o | 57 |
+| [hb-176-cost-allocation-no-enforcer.yml](impact/hb-176-cost-allocation-no-enforcer.yml) | impact | The rule in HB 176 that only data centers pay for their infrastructure has no enforcer outside electric tariffs and exempts every contract signed before it takes effect | 6 | 8v / 5i / 3o | 0v / 3i / 0o | 77 |
+| [hb-176-data-center-definition-split.yml](impact/hb-176-data-center-definition-split.yml) | impact | A campus of buildings under 25 megawatts each could take the abatement HB 176 allows while standing outside its data-center duties | 11 | 4v / 4i / 3o | 0v / 7i / 0o | 83 |
+| [hb-176-megawatt-tax-avoidance.yml](impact/hb-176-megawatt-tax-avoidance.yml) | impact | A data-center owner could keep an abatement and stay outside the megawatt tax in HB 176 by extending an older incentive or understating capacity | 6 | 6v / 8i / 4o | 0v / 3i / 0o | 74 |
+| [hb-176-nda-ban-exceptions.yml](impact/hb-176-nda-ban-exceptions.yml) | impact | Officials could still sign confidentiality agreements over data-center deals under HB 176 by fitting them into the open-meetings exceptions | 3 | 2v / 4i / 4o | 0v / 1i / 0o | 48 |
+| [hb-176-one-subject-exposure.yml](impact/hb-176-one-subject-exposure.yml) | impact | A litigant could attack the data-center half of HB 176 as a second subject the House never took up | 8 | 4v / 6i / 4o | 0v / 4i / 0o | 74 |
+| [hb-176-ownership-bar-no-look-through.yml](impact/hb-176-ownership-bar-no-look-through.yml) | impact | A listed foreign entity could own an Ohio data center through an unlisted subsidiary without breaching the ownership bar in HB 176 | 3 | 2v / 4i / 3o | 0v / 1i / 0o | 43 |
+| [hb-176-port-authority-leaseback-misdefined.yml](impact/hb-176-port-authority-leaseback-misdefined.yml) | impact | The port-authority leaseback ban in HB 176 defines a transaction that runs the opposite way from the one used to shelter construction costs | 4 | 3v / 4i / 3o | 0v / 1i / 0o | 46 |
+| [hb-176-property-tax-fund-all-or-nothing.yml](impact/hb-176-property-tax-fund-all-or-nothing.yml) | impact | Data-center sales tax would leave the GRF under HB 176 for a homeowner credit that pays only when it can pay every home in Ohio $150 | 6 | 8v / 4i / 3o | 0v / 3i / 0o | 65 |
+| [hb-176-sales-tax-exemption-without-offset.yml](impact/hb-176-sales-tax-exemption-without-offset.yml) | impact | A data center on an underused site, or one at or under 25 megawatts, could claim the 50% sales-tax exemption in HB 176 without offsetting any grid power | 5 | 6v / 4i / 3o | 0v / 2i / 0o | 65 |
+| [hb-176-sandbox-prosecution-bar.yml](impact/hb-176-sandbox-prosecution-bar.yml) | impact | A sandbox agreement could switch off prosecution of a state criminal statute for one firm, inviting a suspension-of-laws challenge to HB 176 | 6 | 4v / 6i / 4o | 0v / 3i / 0o | 64 |
+| [hb-176-sandbox-silence-and-secrecy.yml](impact/hb-176-sandbox-silence-and-secrecy.yml) | impact | A sandbox applicant could win a waiver before the public learns of it, and over an agency that misses a 30-day clock, under HB 176 | 7 | 9v / 4i / 3o | 0v / 5i / 0o | 75 |
+| [hb-176-sandbox-waiver-reach.yml](impact/hb-176-sandbox-waiver-reach.yml) | impact | A business could have almost any state law suspended for itself for up to seven years under HB 176 | 8 | 8v / 4i / 3o | 0v / 6i / 0o | 78 |
+| [hb-176-self-supply-paper-compliance.yml](impact/hb-176-self-supply-paper-compliance.yml) | impact | A large data center could meet the self-supply rule in HB 176 on paper with a purchase agreement, or step around it by size, site or timing | 5 | 6v / 5i / 3o | 0v / 3i / 0o | 69 |
+| [hb-176-water-duties-without-limits.yml](impact/hb-176-water-duties-without-limits.yml) | impact | A data center could meet the water and wastewater duties in HB 176 with estimates and reports, because the bill sets no limit to stay under | 7 | 8v / 3i / 3o | 0v / 5i / 0o | 70 |
+| [hb-413-appropriations-landing-in-allen-county.yml](impact/hb-413-appropriations-landing-in-allen-county.yml) | impact | HB 413 would send $250,000 to Apollo Career Center and restates $5.85 million of capital items in Lima and Allen County | 5 | 2v / 2i / 4o | 0v / 2i / 0o | 52 |
+| [hb-413-auditor-data-requests-and-distress-funding.yml](impact/hb-413-auditor-data-requests-and-distress-funding.yml) | impact | Every audited public office in Allen County could be asked for machine-readable fiscal records by the Auditor of State under HB 413 | 54 | 3v / 4i / 3o | 0v / 52i / 0o | 249 |
+| [hb-413-county-auditor-and-treasurer-duties.yml](impact/hb-413-county-auditor-and-treasurer-duties.yml) | impact | The Allen County auditor and treasurer would take on new certifications, a rewritten tax bill and a one-time homestead refund under HB 413 | 8 | 8v / 2i / 2o | 0v / 5i / 0o | 71 |
+| [hb-413-fire-and-ems-levies-kept-out-of-new-abatements.yml](impact/hb-413-fire-and-ems-levies-kept-out-of-new-abatements.yml) | impact | Township fire and EMS levies in Allen County would be collected on property newly abated by a city, village or the county under HB 413 | 30 | 5v / 6i / 3o | 0v / 15i / 12o | 160 |
+| [hb-413-levy-ballots-and-tax-bills-as-percentage-of-true-value.yml](impact/hb-413-levy-ballots-and-tax-bills-as-percentage-of-true-value.yml) | impact | Property tax levies of Allen County taxing units would be stated to voters as a percentage of true value from November 2028 under HB 413 | 44 | 5v / 4i / 3o | 0v / 41i / 0o | 209 |
+| [hb-413-local-expenditure-database-mandate.yml](impact/hb-413-local-expenditure-database-mandate.yml) | impact | Forty or more Allen County subdivisions would have to report spending and revenue to a state database, from existing resources, under HB 413 | 48 | 7v / 2i / 2o | 0v / 45i / 1o | 234 |
+| [hb-413-municipal-income-tax-ballot-revenue-estimate.yml](impact/hb-413-municipal-income-tax-ballot-revenue-estimate.yml) | impact | Lima, Delphos and the seven Allen County villages would have to state estimated first-year revenue on income tax measures from November 2028 under HB 413 | 13 | 3v / 1i / 4o | 0v / 1i / 9o | 72 |
+| [hb-413-school-district-income-tax-ballot-revenue-estimate.yml](impact/hb-413-school-district-income-tax-ballot-revenue-estimate.yml) | impact | Six school districts taxing income in Allen County would carry a first-year revenue estimate on their next income tax ballot under HB 413 | 10 | 4v / 1i / 4o | 0v / 7i / 0o | 65 |
+| [hb-413-taxpayer-stability-credit-conversion.yml](impact/hb-413-taxpayer-stability-credit-conversion.yml) | impact | The 2026 inside-millage rate cuts in Allen County would be restored and replaced by a parcel credit from tax year 2027 under HB 413 | 38 | 4v / 3i / 3o | 0v / 35i / 0o | 184 |
+| [hb-413-twenty-mill-floor-and-inflation-cap-reimbursement.yml](impact/hb-413-twenty-mill-floor-and-inflation-cap-reimbursement.yml) | impact | Allen County school districts at the 20-mill floor would see the floor recalculated and a one-time state reimbursement in FY 2028 under HB 413 | 18 | 7v / 3i / 5o | 0v / 3i / 12o | 113 |
+| [hb-413-vending-machine-food-sales-tax-exemption.yml](impact/hb-413-vending-machine-food-sales-tax-exemption.yml) | impact | Allen County and its transit authority would lose the sales tax on vending-machine food under HB 413 | 6 | 5v / 4i / 3o | 0v / 3i / 0o | 56 |
 | [hb-485-grade-5-12-fetal-development-instruction.yml](impact/hb-485-grade-5-12-fetal-development-instruction.yml) | impact | Ohio public school students in grades 5–12 would be shown fetal-development videos, including "Meet Baby Olivia", under HB 485 | 7 | 4v / 5i / 1o | 0v / 5i / 0o | 58 |
 | [hb-8-gender-identity-disclosure.yml](impact/hb-8-gender-identity-disclosure.yml) | impact | HB 8 requires schools to tell parents when a student asks to identify as another gender | 4 | 9v / 5i / 2o | 1v / 0i / 0o | 78 |
 | [license-sex-marker-requires-amended-birth-certificate.yml](impact/license-sex-marker-requires-amended-birth-certificate.yml) | impact | Transgender Ohioans can change the sex on a driver's license only through an amended birth certificate | 3 | 6v / 1i / 1o | 0v / 1i / 0o | 54 |
@@ -1851,10 +2003,16 @@ Sorted by: kind, then alphabetically.
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 0v / 1i / 0o | 39 |
 | [civil-rights.yml](issue-area/civil-rights.yml) | issue-area | Civil Rights and State Recognition | 3 | 2v / 1i / 0o | — | 18 |
 | [criminal-law.yml](issue-area/criminal-law.yml) | issue-area | Criminal Law | 3 | 1v / 1i / 0o | — | 16 |
+| [economic-development.yml](issue-area/economic-development.yml) | issue-area | Economic development | 7 | — | — | 23 |
 | [education.yml](issue-area/education.yml) | issue-area | Education | 32 | — | — | 72 |
+| [energy-and-utilities.yml](issue-area/energy-and-utilities.yml) | issue-area | Energy and utilities | 8 | — | — | 23 |
+| [environment.yml](issue-area/environment.yml) | issue-area | Environment | 6 | — | — | 19 |
 | [family-law.yml](issue-area/family-law.yml) | issue-area | Family Law | 2 | 1v / 1i / 0o | — | 13 |
 | [health-care.yml](issue-area/health-care.yml) | issue-area | Health Care | 8 | 1v / 1i / 0o | — | 26 |
 | [labor-relations.yml](issue-area/labor-relations.yml) | issue-area | Labor Relations | 5 | 2v / 1i / 0o | — | 22 |
+| [local-government-finance.yml](issue-area/local-government-finance.yml) | issue-area | Local government finance | 18 | — | — | 44 |
+| [regulatory-policy.yml](issue-area/regulatory-policy.yml) | issue-area | Regulatory policy | 13 | — | — | 33 |
+| [taxation.yml](issue-area/taxation.yml) | issue-area | Taxation | 25 | — | — | 59 |
 | [hb-136-house-referral-2025-03-05.yml](legislative-action/hb-136-house-referral-2025-03-05.yml) | legislative-action | HB 136 referred to House Judiciary, 2025-03-05 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
 | [hb-136-introduced-2025-02-25.yml](legislative-action/hb-136-introduced-2025-02-25.yml) | legislative-action | HB 136 introduced in the House, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-155-house-hearing-2025-05-06.yml](legislative-action/hb-155-house-hearing-2025-05-06.yml) | legislative-action | HB 155 first hearing in House Education, 2025-05-06 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 18 |
@@ -1868,6 +2026,8 @@ Sorted by: kind, then alphabetically.
 | [hb-172-house-hearing-2025-11-19.yml](legislative-action/hb-172-house-hearing-2025-11-19.yml) | legislative-action | HB 172 third hearing in House Health, 2025-11-19 | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 24 |
 | [hb-172-house-referral-2025-03-19.yml](legislative-action/hb-172-house-referral-2025-03-19.yml) | legislative-action | HB 172 referred to House Health, 2025-03-19 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-172-introduced-2025-03-12.yml](legislative-action/hb-172-introduced-2025-03-12.yml) | legislative-action | HB 172 introduced in the House, 2025-03-12 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
+| [hb-176-house-passage-2026-03-25.yml](legislative-action/hb-176-house-passage-2026-03-25.yml) | legislative-action | HB 176 passed by the House, 2026-03-25 | 98 | 3v / 0i / 0o | 96v / 0i / 0o | 421 |
+| [hb-176-senate-passage-2026-12-17.yml](legislative-action/hb-176-senate-passage-2026-12-17.yml) | legislative-action | HB 176 passed by the Senate, 2026-12-17 | 35 | 4v / 1i / 0o | 33v / 0i / 0o | 164 |
 | [hb-190-house-hearing-2025-04-29.yml](legislative-action/hb-190-house-hearing-2025-04-29.yml) | legislative-action | HB 190 first hearing in House Education, 2025-04-29 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 20 |
 | [hb-190-house-referral-2025-03-26.yml](legislative-action/hb-190-house-referral-2025-03-26.yml) | legislative-action | HB 190 referred to House Education, 2025-03-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
 | [hb-190-introduced-2025-03-24.yml](legislative-action/hb-190-introduced-2025-03-24.yml) | legislative-action | HB 190 introduced in the House, 2025-03-24 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
@@ -1892,6 +2052,10 @@ Sorted by: kind, then alphabetically.
 | [hb-327-introduced-2025-06-03.yml](legislative-action/hb-327-introduced-2025-06-03.yml) | legislative-action | HB 327 introduced in the House, 2025-06-03 | 5 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [hb-347-sent-to-governor-2026-12-01.yml](legislative-action/hb-347-sent-to-governor-2026-12-01.yml) | legislative-action | HB 347 sent to the Governor, 2026-12-01 | 2 | 2v / 2i / 0o | — | 22 |
 | [hb-347-signed-2026-12-11.yml](legislative-action/hb-347-signed-2026-12-11.yml) | legislative-action | HB 347 signed by the Governor, 2026-12-11 | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 26 |
+| [hb-413-house-committee-report-2026-05-20.yml](legislative-action/hb-413-house-committee-report-2026-05-20.yml) | legislative-action | HB 413 reported by House Finance, 2026-05-20 | 32 | 1v / 0i / 0o | 30v / 0i / 0o | 145 |
+| [hb-413-house-passage-2026-05-20.yml](legislative-action/hb-413-house-passage-2026-05-20.yml) | legislative-action | HB 413 passed by the House, 2026-05-20 | 99 | 2v / 0i / 0o | 97v / 0i / 0o | 423 |
+| [hb-413-senate-committee-report-2026-12-16.yml](legislative-action/hb-413-senate-committee-report-2026-12-16.yml) | legislative-action | HB 413 reported as a substitute by Senate Finance, 2026-12-16 | 16 | 2v / 0i / 1o | 14v / 0i / 0o | 81 |
+| [hb-413-senate-passage-2026-12-17.yml](legislative-action/hb-413-senate-passage-2026-12-17.yml) | legislative-action | HB 413 passed by the Senate, 2026-12-17 | 35 | 3v / 0i / 0o | 33v / 0i / 0o | 160 |
 | [hb-485-house-committee-report-2025-11-18.yml](legislative-action/hb-485-house-committee-report-2025-11-18.yml) | legislative-action | HB 485 reported by House Education, 2025-11-18 | 11 | 1v / 0i / 0o | 8v / 0i / 0o | 51 |
 | [hb-485-house-concurrence-2026-12-02.yml](legislative-action/hb-485-house-concurrence-2026-12-02.yml) | legislative-action | HB 485 House concurrence in Senate amendments, 2026-12-02 | 94 | 3v / 0i / 0o | 92v / 0i / 0o | 398 |
 | [hb-485-house-hearing-2025-10-07.yml](legislative-action/hb-485-house-hearing-2025-10-07.yml) | legislative-action | HB 485 first hearing in House Education, 2025-10-07 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 16 |
@@ -2154,17 +2318,68 @@ Sorted by: kind, then alphabetically.
 | [dave-yost.yml](official/dave-yost.yml) | official | Dave Yost, Attorney General of Ohio (to June 7, 2026) | 2 | 8v / 2i / 0o | 1v / 0i / 0o | 37 |
 | [mike-dewine.yml](official/mike-dewine.yml) | official | Mike DeWine, Governor of Ohio | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 40 |
 | [aclu-of-ohio.yml](organization/aclu-of-ohio.yml) | organization | ACLU of Ohio | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [allen-county-educational-service-center.yml](organization/allen-county-educational-service-center.yml) | organization | Allen County Educational Service Center | 1 | 2v / 1i / 1o | — | 15 |
+| [allen-county-regional-airport-authority.yml](organization/allen-county-regional-airport-authority.yml) | organization | Allen County Regional Airport Authority | 1 | 1v / 0i / 0o | — | 11 |
+| [allen-county-regional-transit-authority.yml](organization/allen-county-regional-transit-authority.yml) | organization | Allen County Regional Transit Authority | 1 | 2v / 2i / 0o | — | 18 |
+| [allen-county-transportation-improvement-district.yml](organization/allen-county-transportation-improvement-district.yml) | organization | Allen County Transportation Improvement District | 1 | 1v / 0i / 0o | — | 11 |
+| [allen-county-veterans-memorial-civic-and-convention-center.yml](organization/allen-county-veterans-memorial-civic-and-convention-center.yml) | organization | Allen County Veterans Memorial Civic and Convention Center | 1 | 1v / 0i / 0o | — | 11 |
+| [allen-county.yml](organization/allen-county.yml) | organization | Allen County | 1 | 7v / 0i / 3o | — | 51 |
+| [allen-east-local-school-district.yml](organization/allen-east-local-school-district.yml) | organization | Allen East Local School District | 1 | 2v / 0i / 1o | — | 22 |
+| [allen-soil-and-water-conservation-district.yml](organization/allen-soil-and-water-conservation-district.yml) | organization | Allen County Soil and Water Conservation District | 1 | 2v / 0i / 0o | — | 11 |
+| [allen-water-district.yml](organization/allen-water-district.yml) | organization | Allen Water District | 1 | 1v / 0i / 1o | — | 13 |
+| [amanda-township-allen-county.yml](organization/amanda-township-allen-county.yml) | organization | Amanda Township (Allen County) | 1 | 1v / 1i / 1o | — | 19 |
+| [american-township-allen-county.yml](organization/american-township-allen-county.yml) | organization | American Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [apollo-joint-vocational-school-district.yml](organization/apollo-joint-vocational-school-district.yml) | organization | Apollo Joint Vocational School District (Apollo Career Center) | 1 | 3v / 1i / 0o | — | 19 |
+| [auglaize-township-allen-county.yml](organization/auglaize-township-allen-county.yml) | organization | Auglaize Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [bath-local-school-district.yml](organization/bath-local-school-district.yml) | organization | Bath Local School District | 1 | 2v / 0i / 1o | — | 22 |
+| [bath-township-allen-county.yml](organization/bath-township-allen-county.yml) | organization | Bath Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [bluffton-exempted-village-school-district.yml](organization/bluffton-exempted-village-school-district.yml) | organization | Bluffton Exempted Village School District | 1 | 3v / 0i / 1o | — | 22 |
+| [bluffton-public-library.yml](organization/bluffton-public-library.yml) | organization | Bluffton Public Library | 1 | 2v / 1i / 1o | — | 16 |
+| [city-of-delphos.yml](organization/city-of-delphos.yml) | organization | City of Delphos | 1 | 2v / 1i / 1o | — | 19 |
+| [city-of-lima.yml](organization/city-of-lima.yml) | organization | City of Lima | 1 | 4v / 1i / 1o | — | 23 |
+| [columbus-grove-local-school-district.yml](organization/columbus-grove-local-school-district.yml) | organization | Columbus Grove Local School District | 1 | 3v / 0i / 1o | — | 22 |
+| [combined-allen-county-general-health-district.yml](organization/combined-allen-county-general-health-district.yml) | organization | Combined Allen County General Health District | 1 | 2v / 0i / 1o | — | 14 |
+| [delphos-city-school-district.yml](organization/delphos-city-school-district.yml) | organization | Delphos City School District | 1 | 3v / 0i / 1o | — | 22 |
+| [delphos-public-library.yml](organization/delphos-public-library.yml) | organization | Delphos Public Library | 1 | 2v / 1i / 1o | — | 16 |
+| [elida-local-school-district.yml](organization/elida-local-school-district.yml) | organization | Elida Local School District | 1 | 2v / 0i / 1o | — | 22 |
 | [governor-of-ohio.yml](organization/governor-of-ohio.yml) | organization | Governor of Ohio (the office) | 1 | 1v / 0i / 0o | — | 17 |
+| [jackson-township-allen-county.yml](organization/jackson-township-allen-county.yml) | organization | Jackson Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [johnny-appleseed-metropolitan-park-district.yml](organization/johnny-appleseed-metropolitan-park-district.yml) | organization | Johnny Appleseed Metropolitan Park District | 1 | 2v / 0i / 0o | — | 14 |
+| [lima-allen-county-regional-planning-commission.yml](organization/lima-allen-county-regional-planning-commission.yml) | organization | Lima-Allen County Regional Planning Commission | 1 | 1v / 0i / 0o | — | 11 |
+| [lima-city-school-district.yml](organization/lima-city-school-district.yml) | organization | Lima City School District | 1 | 2v / 0i / 1o | — | 22 |
+| [lima-public-library.yml](organization/lima-public-library.yml) | organization | Lima Public Library | 1 | 2v / 0i / 1o | — | 16 |
+| [marion-township-allen-county.yml](organization/marion-township-allen-county.yml) | organization | Marion Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [mental-health-and-recovery-services-board-of-allen-auglaize-and-hardin-counties.yml](organization/mental-health-and-recovery-services-board-of-allen-auglaize-and-hardin-counties.yml) | organization | Mental Health and Recovery Services Board of Allen, Auglaize, and Hardin Counties | 1 | 2v / 1i / 0o | — | 16 |
 | [miami-university.yml](organization/miami-university.yml) | organization | Miami University | 1 | 1v / 2i / 0o | — | 17 |
+| [monroe-township-allen-county.yml](organization/monroe-township-allen-county.yml) | organization | Monroe Township (Allen County) | 1 | 1v / 1i / 1o | — | 19 |
+| [north-central-ohio-solid-waste-district.yml](organization/north-central-ohio-solid-waste-district.yml) | organization | North Central Ohio Solid Waste District | 1 | — | — | 12 |
 | [ohio-attorney-general.yml](organization/ohio-attorney-general.yml) | organization | Ohio Attorney General | 2 | 8v / 6i / 1o | 1v / 0i / 0o | 56 |
 | [ohio-bureau-of-motor-vehicles.yml](organization/ohio-bureau-of-motor-vehicles.yml) | organization | Ohio Bureau of Motor Vehicles | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [ohio-chancellor-of-higher-education.yml](organization/ohio-chancellor-of-higher-education.yml) | organization | Chancellor of Higher Education (Ohio Department of Higher Education) | 11 | 17v / 8i / 2o | 10v / 0i / 0o | 157 |
 | [ohio-department-of-health.yml](organization/ohio-department-of-health.yml) | organization | Ohio Department of Health | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 21 |
+| [pandora-gilboa-local-school-district.yml](organization/pandora-gilboa-local-school-district.yml) | organization | Pandora-Gilboa Local School District | 1 | 3v / 0i / 1o | — | 22 |
+| [perry-local-school-district-allen-county.yml](organization/perry-local-school-district-allen-county.yml) | organization | Perry Local School District (Allen County) | 1 | 2v / 0i / 1o | — | 22 |
+| [perry-township-allen-county.yml](organization/perry-township-allen-county.yml) | organization | Perry Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [port-authority-of-allen-county.yml](organization/port-authority-of-allen-county.yml) | organization | Port Authority of Allen County | 1 | 1v / 0i / 0o | — | 11 |
+| [richland-township-allen-county.yml](organization/richland-township-allen-county.yml) | organization | Richland Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [shawnee-local-school-district.yml](organization/shawnee-local-school-district.yml) | organization | Shawnee Local School District | 1 | 2v / 0i / 1o | — | 22 |
+| [shawnee-township-allen-county.yml](organization/shawnee-township-allen-county.yml) | organization | Shawnee Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [spencer-township-allen-county.yml](organization/spencer-township-allen-county.yml) | organization | Spencer Township (Allen County) | 1 | 1v / 1i / 1o | — | 18 |
+| [spencerville-local-school-district.yml](organization/spencerville-local-school-district.yml) | organization | Spencerville Local School District | 1 | 3v / 0i / 1o | — | 22 |
 | [state-employment-relations-board.yml](organization/state-employment-relations-board.yml) | organization | State Employment Relations Board | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 26 |
 | [state-medical-board-of-ohio.yml](organization/state-medical-board-of-ohio.yml) | organization | State Medical Board of Ohio | 3 | 2v / 1i / 0o | 0v / 2i / 0o | 27 |
+| [sugar-creek-township-allen-county.yml](organization/sugar-creek-township-allen-county.yml) | organization | Sugar Creek Township (Allen County) | 1 | 1v / 1i / 1o | — | 19 |
 | [supreme-court-of-ohio.yml](organization/supreme-court-of-ohio.yml) | organization | Supreme Court of Ohio | 1 | 2v / 0i / 0o | — | 14 |
 | [us-court-of-appeals-sixth-circuit.yml](organization/us-court-of-appeals-sixth-circuit.yml) | organization | U.S. Court of Appeals for the Sixth Circuit | 1 | 1v / 0i / 0o | — | 12 |
 | [us-district-court-southern-district-of-ohio.yml](organization/us-district-court-southern-district-of-ohio.yml) | organization | U.S. District Court for the Southern District of Ohio | 1 | 2v / 0i / 0o | — | 15 |
+| [village-of-beaverdam.yml](organization/village-of-beaverdam.yml) | organization | Village of Beaverdam | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-bluffton.yml](organization/village-of-bluffton.yml) | organization | Village of Bluffton | 1 | 2v / 0i / 1o | — | 17 |
+| [village-of-cairo.yml](organization/village-of-cairo.yml) | organization | Village of Cairo | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-elida.yml](organization/village-of-elida.yml) | organization | Village of Elida | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-harrod.yml](organization/village-of-harrod.yml) | organization | Village of Harrod | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-lafayette.yml](organization/village-of-lafayette.yml) | organization | Village of Lafayette | 1 | 2v / 0i / 1o | — | 16 |
+| [village-of-spencerville.yml](organization/village-of-spencerville.yml) | organization | Village of Spencerville | 1 | 2v / 0i / 1o | — | 16 |
+| [waynesfield-goshen-local-school-district.yml](organization/waynesfield-goshen-local-school-district.yml) | organization | Waynesfield-Goshen Local School District | 1 | 3v / 0i / 1o | — | 23 |
 <!-- /REGEN -->
 
 ## Semantic index status

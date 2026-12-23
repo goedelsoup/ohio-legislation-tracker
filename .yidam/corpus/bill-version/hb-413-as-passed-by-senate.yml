@@ -1,0 +1,97 @@
+class: bill-version
+label: "HB 413 (136th GA) As Passed by the Senate"
+description: |
+  Version 06, Sub. H.B. 413, the current version, passed in the early hours of December 17, 2026
+  ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md);
+  [actions](../../catalog/lis-136-hb413-actions.md)). The House's eleven-page database bill became
+  a 685-page omnibus: the title amends 106 sections, amends and renumbers one, enacts ten, repeals
+  three and amends uncodified sections of HB 96, HB 186, HB 479, HB 730 and SB 450 [verified]. The
+  House has not concurred [verified]. If it does not before the 136th General Assembly ends, the
+  bill dies and nothing below takes effect [inference]. The Governor's line-item veto reaches the
+  appropriation items [inference].
+
+  Eighteen code changes are mapped here, the ones that land on a local government:
+
+  - **Expenditure database and audit data.** Amends
+    [113.77](../code-change/hb-413-passed-senate-amends-113-77.yml); enacts
+    [113.80](../code-change/hb-413-passed-senate-enacts-113-80.yml),
+    [113.81](../code-change/hb-413-passed-senate-enacts-113-81.yml),
+    [113.82](../code-change/hb-413-passed-senate-enacts-113-82.yml) and
+    [117.61](../code-change/hb-413-passed-senate-enacts-117-61.yml).
+
+  - **Property tax.** Amends and renumbers
+    [5705.316](../code-change/hb-413-passed-senate-amends-and-renumbers-5705-316.yml) as 319.305;
+    amends [319.301](../code-change/hb-413-passed-senate-amends-319-301.yml),
+    [319.303](../code-change/hb-413-passed-senate-amends-319-303.yml) and
+    [323.131](../code-change/hb-413-passed-senate-amends-323-131.yml); enacts
+    [5705.171](../code-change/hb-413-passed-senate-enacts-5705-171.yml).
+
+  - **Income tax ballots.** Amends [718.04](../code-change/hb-413-passed-senate-amends-718-04.yml)
+    and [5748.03](../code-change/hb-413-passed-senate-amends-5748-03.yml).
+
+  - **Tax increment financing and community reinvestment areas.** Amends
+    [5709.40](../code-change/hb-413-passed-senate-amends-5709-40.yml),
+    [5709.41](../code-change/hb-413-passed-senate-amends-5709-41.yml),
+    [5709.73](../code-change/hb-413-passed-senate-amends-5709-73.yml),
+    [5709.78](../code-change/hb-413-passed-senate-amends-5709-78.yml) and
+    [3735.67](../code-change/hb-413-passed-senate-amends-3735-67.yml).
+
+  - **Sales tax.** Amends [5739.02](../code-change/hb-413-passed-senate-amends-5739-02.yml).
+
+  Not mapped, though they bear on local governments [inference]: the rest of the database sections
+  (113.70 to 113.76, 113.78, 113.83, 113.84), 117.60, 323.08, 323.155, 323.158, 5705.31, 5715.34,
+  4503.06, 718.09, 718.10, 718.90, the school foundation sections 3317.022, 3317.29 and 3317.31,
+  the school facilities sections 3318.70 and 3318.71, the school district income tax sections
+  5748.02, 5748.021 and 5748.08, and 6111.021 to 6111.024 and 128.46. They were not compared with
+  current law. The remaining sections — state income and business taxes, state agencies, higher
+  education, licensing — are out of scope.
+
+  Uncodified sections have no code section to change and are recorded here [verified]:
+
+  - **Section 5.** $2,000,000 in FY 2027 to the Treasurer of State, GRF item 090411, Ohio
+    Checkbook.
+
+  - **Section 10.** To the Auditor of State: $750,000 (GRF 070403), and $5,000,000 each to Fund
+    5EO1 item 070614 and Fund 5EQ1 item 070615, the second of which may "assist local governments
+    with cybersecurity improvements".
+
+  - **Section 11.** $250,000 in FY 2027 of item 195595 to Apollo Career and Technical Center for
+    the Ohio Oil and Gas Career Jumpstart Program.
+
+  - **Section 23.** By August 1, 2027 the Tax Commissioner calculates what school districts lost
+    to the inflation cap credit for tax year 2026, and the state pays it from Fund 7108 by August
+    15, 2027.
+
+  - **Section 25.** A one-time homestead reduction, with county treasurers certifying amounts by
+    March 17 and September 9, 2027.
+
+  - **Section 31.** The taxpayer stability credit starts with tax year 2027 and county auditors
+    certify inside-millage data within thirty days of the effective date.
+
+  - **Sections 28, 29 and 34.** Ballot estimates from elections on or after November 1, 2028; the
+    vending exemption from the first month after the effective date; the tax increment financing
+    changes for ordinances and resolutions adopted on or after the effective date.
+
+  - **Capital items in Allen County** appear in the SB 450 and HB 730 sections the bill reprints:
+    for Ohio State's Lima campus, Science Building $1,000,000, Galvin Hall Phase 2 $300,000,
+    Elevator Upgrades $250,000 and Fire System Upgrades $450,000; Lima Town Square Park
+    $1,300,000; City of Lima Parks and Recreation Improvements $1,250,000; Greater Lima Region
+    Park Playground $100,000 and its Amphitheater Concession Stand $100,000; Lima Schoonover
+    Observatory Improvements $100,000; Allen County Memorial Hall Improvements $1,000,000. The
+    Senate text does not mark what it adds, so whether any of these is new or only restated from
+    the enacted capital acts is [open].
+
+  LSC totals the bill's appropriations at $97,900,000, of which $52,150,000 is GRF ([verified] —
+  [revised LSC note](../../catalog/lsc-136-hb413-fiscal-note-revised-sfin.md)). That note
+  describes the bill in committee; no note exists for this version, and whether the two texts
+  differ is [open].
+properties:
+  version_label: As Passed by the Senate
+  version_date: 2026-12-17
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: version-of
+  - target: hb-413-as-passed-by-house.yml
+    relationship: supersedes
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

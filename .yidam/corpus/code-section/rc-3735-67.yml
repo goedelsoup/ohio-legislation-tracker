@@ -1,0 +1,19 @@
+class: code-section
+label: "RC 3735.67 — Applying for exemption from taxation"
+description: |
+  The community reinvestment area exemption for new or remodeled structures. As in force the
+  exemption applies to every levy alike ([verified] — [RC 3735.67](../../catalog/orc-3735-67.md)).
+properties:
+  section_number: "3735.67"
+  chapter: "3735"
+  heading: "Applying for exemption from taxation"
+  current_as_of: 2025-09-30
+links:
+  - target: rc-5709-40.yml
+    relationship: cross-references
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

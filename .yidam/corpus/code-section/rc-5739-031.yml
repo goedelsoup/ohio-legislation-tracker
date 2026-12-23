@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 5739.031 — Direct payment permits"
+description: |
+  Direct payment permit holders report and pay sales and use tax themselves ([verified] — [RC
+  5739.031](../../catalog/orc-5739-031.md)).
+properties:
+  section_number: "5739.031"
+  chapter: "5739"
+  heading: "Direct payment permits"
+  current_as_of: 2023-10-03
+links:
+  - target: ../issue-area/taxation.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

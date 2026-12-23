@@ -1,0 +1,15 @@
+class: code-section
+label: "RC 113.80 — Definitions for the local government expenditure database"
+description: |
+  Not in the Revised Code. [HB 413](../bill/hb-413-136th.yml) as the Senate passed it would enact
+  it ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md)). It defines which bodies
+  are political subdivisions for the local database.
+properties:
+  section_number: "113.80"
+  chapter: "113"
+  heading: "Definitions for the local government expenditure database"
+links:
+  - target: ../issue-area/local-government-finance.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

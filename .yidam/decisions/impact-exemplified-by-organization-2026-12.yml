@@ -1,0 +1,44 @@
+id: impact-exemplified-by-organization-2026-12
+summary: Let an impact name the entities it reaches, by an `exemplified-by` edge from impact to organization
+amends: ontology
+context: |
+  An `impact` says who is affected in its `affected` property, which is prose. It could
+  point at a `code-change` and an `issue-area` and at nothing else. So the corpus could say
+  "school districts on the 20-mill floor" and could not say which ones, and no query could
+  start from a named township, village or district and return what a bill would do to it.
+
+  The elector asked on 2026-12-17 for a fiscal assessment of HB 413 (136th) "using Allen
+  County entities as exemplars", and chose, of the shapes offered, organization nodes for
+  the entities joined to impacts by a new edge.
+
+  `organization` already carries `org_type: local-government`. Until now no instance used
+  it, and no class pointed at `organization`.
+decision: |
+  `impact.ont.yml` declares one more out-edge: `exemplified-by`, target `organization`.
+
+  The edge is empirical, not structural. It claims that the effect the impact describes
+  reaches the entity named, and it carries a standing like any other empirical edge:
+  - `verified` where a cited source names the entity or states the fact that puts it inside
+    the affected class (a district the Department of Taxation lists at the 20-mill floor);
+  - `inference` where the entity is inside the class by its kind alone (every township is a
+    subdivision the database mandate covers).
+
+  An exemplar is a worked case. The edge does not say the entity is the only one reached,
+  the most affected, or representative of the state.
+rationale: |
+  **An edge and not a property.** A list of names in `affected` would be text. It could not
+  be traversed, could not be checked against a target class, and would drift from the
+  organization nodes that hold each entity's sourced figures.
+
+  **From the impact, not from the organization.** The impact is the claim; the entity is
+  what it is about. The existing organization edges (`testified-on`, `lobbied-on`) record
+  things an organization did. Being affected is not something it did.
+
+  **`exemplified-by`, not `affects`.** edge-policy-exhaustive-2026-11 used `affects` as its
+  example of a near-synonym of `concerns` that would split one query in two. `affects`
+  would also claim completeness: an impact that "affects" 40 named entities reads as though
+  it affects no others. `exemplified-by` says the set is a sample of a larger class.
+
+  **Cost.** None to the gate. `orphan-in` already reported the organizations nothing points
+  at, as information, before this edge existed; with it, an organization can for the first
+  time be cited. `mise run ci` passes with the edge declared and no instance using it.

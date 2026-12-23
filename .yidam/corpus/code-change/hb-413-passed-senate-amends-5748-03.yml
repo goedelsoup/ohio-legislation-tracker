@@ -1,0 +1,17 @@
+class: code-change
+label: "HB 413 (136th) As Passed by the Senate amends RC 5748.03"
+description: |
+  The school district income tax ballot adds "estimated to collect $_____ in the first year it is
+  levied" ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md), compared word for
+  word with [RC 5748.03](../../catalog/orc-5748-03.md)). The Tax Commissioner supplies the
+  estimate under the amended 5748.021 [verified]. Applies to elections on or after November 1,
+  2028 ([verified] — [Senate text](../../catalog/lis-136-hb413-06-ps.md), Section 28).
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/hb-413-as-passed-by-senate.yml
+    relationship: made-by
+  - target: ../code-section/rc-5748-03.yml
+    relationship: modifies
+  - target: ../code-change.ont.yml
+    relationship: instance-of

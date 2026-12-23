@@ -8,9 +8,11 @@ A version label ("As Enrolled") is never read.
 
 The actions are walked in the order they occurred. The originating chamber is the
 measure's prefix (HB/HJR: house; SB/SJR: senate). The state after the last action
-is the stage, with two facts from the version records applied on top: a
+is the stage, with three facts from the version records applied on top: a
+to-governor date makes a bill both chambers have passed `sent-to-governor`, a
 governor's signature date makes it `enacted`, and an effective date on or before
-the as-of date makes it `effective`.
+the as-of date makes it `effective`. LIS lists no presentment as an action, so the
+to-governor date is the only place it says so.
 
 Whether the first chamber owes a concurrence is read from the action texts, not from
 the actions' `amended` flag, which LIS leaves false on substitutes the first chamber
@@ -154,6 +156,9 @@ def compute(actions, record, origin, as_of):
     if introduced is None:
         return Result(None, None, "no introduction in the originating chamber")
     if not vetoed:
+        if stage == "passed-both-chambers" and any(
+                (r.get("to_governor_date") or "9999")[:10] <= as_of for r in record):
+            stage = "sent-to-governor"
         if any(r.get("governor_signed_date") for r in record):
             stage = "enacted"
         effective = [r["effective_date"][:10] for r in record if r.get("effective_date")]
@@ -198,6 +203,6 @@ def next_date(record, stage, as_of):
 def compatible(authored, computed):
     """An authored stage the source cannot contradict: `effective` is later than `enacted`
     when the record carries no effective date, `in-committee` covers `introduced`, and
-    `sent-to-governor` follows `passed-both-chambers`: LIS lists no presentment as an action."""
+    `sent-to-governor` follows `passed-both-chambers`: LIS may post the to-governor date late."""
     return (authored, computed) in {("effective", "enacted"), ("in-committee", "introduced"),
                                     ("sent-to-governor", "passed-both-chambers")}

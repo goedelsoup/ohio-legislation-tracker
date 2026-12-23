@@ -20,6 +20,9 @@ second-chamber passage the state is `awaiting-concurrence` (decision
 stage-awaiting-concurrence-2026-11) until the first chamber concurs or refuses. A
 conference is `in-conference` until both chambers agree to the report.
 
+A floor vote that fails makes the bill `failed` (SB 281, House, 46-48, December 2026).
+A later action, such as a passage on reconsideration, moves it on as any other would.
+
 A veto receipt makes the bill `vetoed`, and no signature date then overrides it.
 A line-item veto receipt or an item override changes nothing: the bill was
 signed, and the signature date says so.
@@ -48,6 +51,7 @@ RULES = [
     ("crpt", re.compile(r"^Reported( - (Substitute|Amended))*$"), "report"),
     ("crpt", re.compile(r"^Reported( - (Substitute|Amended))* - Re-referred to .+$"), "refer"),
     ("pass", re.compile(r"^(Passed|Passed - Amended|Adopted)$"), "passage"),
+    ("final", "Failed passage", "fail"),
     ("imm_consid", "Resolution for Immediate Adoption - Agreed To", "passage"),
     ("imm_consid", "Resolution for Immediate Adoption - Agreed to without objection", "ignore"),
     ("motion", "Informally passed", "ignore"),
@@ -123,6 +127,10 @@ def compute(actions, record, origin, as_of):
             else:
                 changed = changed or "Amended" in text
                 stage = "awaiting-concurrence" if changed else "passed-both-chambers"
+        elif tr == "fail":
+            if a.get("result") != "Failed":
+                return Result(None, None, "failed-passage action with result %r on %s" % (a.get("result"), day))
+            stage = "failed"
         elif tr == "concur":
             if not first:
                 return Result(None, None, "concurrence recorded in the second chamber on %s" % day)

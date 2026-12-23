@@ -1,0 +1,24 @@
+class: legislative-action
+label: "HB 413 — House concurs in Senate amendments, 2026-12-16"
+description: |
+  The House agreed to the Senate's changes, 55–39, so the bill passed both chambers in the text
+  [the Senate passed](../bill-version/hb-413-as-passed-by-senate.yml) ([verified] — [LIS measure
+  records](../../catalog/lis-136-measure-records.md), read 2026-12-23).
+
+  **The date is the legislative day.** LIS gives a `concurrence_date` of 2026-12-16 and files
+  the vote in the House journal of that day, session day 186. It stamps the entry at 18:32 on
+  December 17 [verified]. An LIS read earlier on December 17 had no concurrence, so LIS posted
+  this one late [inference].
+properties:
+  action_type: concurred
+  action_date: 2026-12-16
+  yeas: 55
+  nays: 39
+  journal_ref: chamber/136th_ga/ready_for_publication/journals/house/journal_h_20261612/actions/msg_507_24707.html
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

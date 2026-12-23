@@ -1,0 +1,27 @@
+class: legislative-action
+label: "HB 413 sent to the Governor, 2026-12-21"
+description: |
+  Sent to Governor DeWine after the [concurrence](hb-413-house-concurrence-2026-12-16.yml). LIS
+  gives the enrolled version a to-governor date of 2026-12-21 ([verified] — [LIS measure
+  records](../../catalog/lis-136-measure-records.md), read 2026-12-23).
+
+  Article II, Section 16 gives the governor ten days, Sundays excepted, to return the bill. If
+  it is not returned, it becomes law without signature unless adjournment prevents its return
+  ([verified] — [Art. II §16](../../catalog/ohio-const-art-2-sec-16.md)). Counting from December
+  22 and skipping Sunday, December 27, the tenth day is Friday, January 1, 2027 [inference].
+  That count assumes the presentment day itself is not counted, and that the New Year holiday
+  does not extend it. HB 413 carries appropriations, and the governor may disapprove items in an
+  appropriation bill and sign the rest ([verified] — same article).
+
+  As of the 2026-12-23 read LIS records no signature and no veto [verified]. LIS has posted both
+  days late, so that silence is weak evidence that he has not acted [inference].
+properties:
+  action_type: sent-to-governor
+  action_date: 2026-12-21
+links:
+  - target: ../bill/hb-413-136th.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislative-action.ont.yml
+    relationship: instance-of

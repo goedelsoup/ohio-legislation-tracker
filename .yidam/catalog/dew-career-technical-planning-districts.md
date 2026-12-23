@@ -7,6 +7,12 @@ ttl_days: 365
 location:
   - kind: url
     value: https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/State-Funding-For-Schools/Career-Technical-Funding/Ohio-CTPDs.pdf.aspx
+artifacts:
+  - sha256: 62f56311b407003f06c5d34a11ad2a9459d3dbec16287453e881c5d52a4df63a
+    bytes: 739428
+    media_type: application/pdf
+    retrieved: 2026-12-23
+    from: 0
 ---
 
 The state's map and table of career-technical planning districts, read 2026-12-23.

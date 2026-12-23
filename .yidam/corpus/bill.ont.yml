@@ -37,8 +37,16 @@ properties:
     description: Date of introduction.
   - name: stage
     type: string
-    values: [introduced, in-committee, reported, passed-originating-chamber, in-second-chamber, awaiting-concurrence, passed-both-chambers, in-conference, sent-to-governor, enacted, vetoed, veto-overridden, failed, effective]
-    description: Where the measure stands in its lifecycle as of stage_as_of.
+    values: [introduced, in-committee, reported, passed-originating-chamber, in-second-chamber, awaiting-concurrence, passed-both-chambers, in-conference, sent-to-governor, enacted, vetoed, veto-overridden, failed, died, effective]
+    description: |
+      Where the measure stands in its lifecycle as of stage_as_of. `failed` is a chamber's vote
+      against it; `died` is still pending when its assembly adjourned sine die. See decision
+      stage-died-2026-12.
+  - name: stage_reached
+    type: string
+    required: false
+    values: [introduced, in-committee, reported, passed-originating-chamber, in-second-chamber, awaiting-concurrence, in-conference]
+    description: The stage a `died` measure was in when its assembly adjourned; absent otherwise.
   - name: stage_as_of
     type: date
     description: The date the stage was last read from the legislature's record.

@@ -1,0 +1,48 @@
+id: stage-died-2026-12
+summary: Add `died` to the bill stages, for a measure still pending when its General Assembly adjourned sine die, and `stage_reached` for how far it had got
+amends: stage-awaiting-concurrence-2026-11
+context: |
+  stage-awaiting-concurrence-2026-11 left open whether the class should say `failed` at
+  adjournment, for every stage that is not final. The 136th General Assembly held its last
+  voting sessions on December 16 and into the morning of December 17, 2026, and its formal
+  adjournment is still to come. In the bundle read on 2026-12-23, 1,378 of its 1,566 measures
+  are pending [verified, lis-136-measure-records]:
+  - 1,193 introduced or in a first committee;
+  - 34 reported, with no floor vote;
+  - 146 in the second chamber;
+  - 5 awaiting concurrence.
+
+  `failed` already names something else. SB 281 is `failed` because the House voted it down,
+  46-48. HB 6 of the 135th was `failed` because it was never voted on. One word for both
+  hides which bills a chamber rejected.
+
+  Offered `died` or `failed` on 2026-12-23, the elector chose: "Add a \"died\" stage".
+decision: |
+  **A new stage value, `died`,** ordered after `failed`. A measure is `died` when its General
+  Assembly has adjourned sine die and it was then `introduced`, `in-committee`, `reported`,
+  `passed-originating-chamber`, `in-second-chamber`, `awaiting-concurrence` or `in-conference`.
+
+  **A new optional property, `stage_reached`,** holds that earlier stage. Only a `died` measure
+  carries it.
+
+  **`failed` means a chamber voted the measure down.** HB 6 of the 135th moves to `died`.
+
+  **What does not die.** A measure both chambers passed is past the assembly's part, so
+  `passed-both-chambers`, `sent-to-governor` and every later stage stand. So does `failed`.
+
+  **The trigger is the assembly's own node.** The extractor reads `adjourned` from the
+  `general-assembly` node. It applies the rule only when the bundle was read after that date.
+  With no `adjourned` date, nothing dies.
+rationale: |
+  **Not inferred from the calendar.** The last voting session is not adjournment, and a chamber
+  can meet again until it adjourns. The date comes from the journals, as the 135th's did, and is
+  recorded where a reader would look for it.
+
+  **After the date, not on it.** A bundle read on the day itself may predate that day's actions.
+
+  **`stage_reached`, not prose.** Generated nodes carry no analysis, and how far a bill got is
+  what a reader of a dead one asks first: a bill one concurrence vote short is not a bill that
+  never had a hearing. As a property it can be queried.
+
+  **Recomputed each run.** LIS posts some actions late. A later bundle that shows a passage or a
+  presentment moves the bill off `died` without a hand edit.

@@ -2,7 +2,7 @@
 name: "LIS measure records and actions, 136th General Assembly bills and joint resolutions"
 description: "Every 136th GA bill and joint resolution's LIS version records and actions list, read 2026-11-17 and bundled as one JSON object keyed by measure number: 1,555 measures, 2,612 version records, 4,746 actions. The source of every generated bill and legislator node."
 type: dataset
-retrieved: 2026-12-17
+retrieved: 2026-12-23
 ttl_days: 7
 location:
   - kind: url_template
@@ -26,6 +26,11 @@ artifacts:
     bytes: 17036613
     media_type: application/json
     retrieved: 2026-12-17
+    from: 0
+  - sha256: 94b08c822d32764ada258faf0f89bdd3e43577f9e37d9405d81460f8105d9726
+    bytes: 18068060
+    media_type: application/json
+    retrieved: 2026-12-23
     from: 0
 ---
 
@@ -52,6 +57,9 @@ artifact, and every generated edge's `source` keeps resolving to this entry.
   cosponsors as LIS member records (`member_lpid`, name, chamber, district, party), subjects,
   and three dates: governor's signature, effective date and concurrence date. 99 measures
   carry a signature date.
+- **An effective date can come with exceptions.** `effective_date` holds one date, and
+  `effective_date_notes` states others in prose. HB 58 carries 2028-03-12 and the note
+  "Certain provisions effective March 12, 2027".
 - **Per action:** time occurred, chamber, an `action_code` whose family names the kind
   (`intro`, `refer`, `crpt`, `pass`, `concur`, `confer`, `govern`, ...), action text, result,
   and roll-call `yeas` and `nays` as member ids where a vote was taken.

@@ -5,7 +5,7 @@ description: |
   Commission for FY 2026-27". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 1 primary sponsor and 39 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
+  its fixed rule from the actions as of 2026-12-23. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: HB 80
@@ -15,7 +15,7 @@ properties:
   short_title: Make appropriations for the Industrial Commission for FY 2026-27
   introduced: 2025-02-10
   stage: effective
-  stage_as_of: 2026-12-17
+  stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

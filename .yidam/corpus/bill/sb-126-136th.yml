@@ -5,7 +5,7 @@ description: |
   logistics business items". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 2 primary sponsors and 0 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
+  its fixed rule from the actions as of 2026-12-23. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 126
@@ -15,7 +15,7 @@ properties:
   short_title: Exempt from sales and use tax certain logistics business items
   introduced: 2025-02-25
   stage: in-committee
-  stage_as_of: 2026-12-17
+  stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

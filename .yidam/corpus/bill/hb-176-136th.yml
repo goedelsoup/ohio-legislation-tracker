@@ -4,8 +4,8 @@ description: |
   House Bill 176 of the 136th General Assembly, "Establish a universal regulatory sandbox
   program". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 41 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 30 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-23. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 176
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Establish a universal regulatory sandbox program
   introduced: 2025-03-12
-  stage: awaiting-concurrence
-  stage_as_of: 2026-12-17
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -32,14 +32,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/tim-barhorst.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/sean-brennan.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/darnell-brewer.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -63,19 +55,7 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/derrick-hall.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
   - target: ../legislator/thomas-hall.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/latyna-humphrey.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/dontavius-jarrells.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -84,14 +64,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/mark-johnson.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/jeff-lare.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/crystal-lett.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -127,10 +99,6 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/elgin-rogers-jr.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
   - target: ../legislator/jodi-salvo.yml
     relationship: sponsored-by
     claim_tag: verified
@@ -140,18 +108,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/jean-schmidt.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/mark-sigrist.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/veronica-sims.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/jason-stephens.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

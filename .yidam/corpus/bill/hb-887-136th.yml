@@ -5,7 +5,7 @@ description: |
   prediction markets". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
   ohio-legislature-lis extractor: 1 primary sponsor and 3 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
+  its fixed rule from the actions as of 2026-12-23. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: HB 887
@@ -15,7 +15,7 @@ properties:
   short_title: "Prohibit public official, employee use of prediction markets"
   introduced: 2026-05-12
   stage: in-committee
-  stage_as_of: 2026-12-17
+  stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in

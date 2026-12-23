@@ -4,8 +4,8 @@ description: |
   Senate Bill 224 of the 136th General Assembly, "Make changes to the telemarketing law".
   Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 1 primary sponsor and 17 cosponsors, and a stage computed by
-  its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first hand
+  ohio-legislature-lis extractor: 1 primary sponsor and 22 cosponsors, and a stage computed by
+  its fixed rule from the actions as of 2026-12-23. Nothing here is analysis; the first hand
   edit makes this node authored.
 properties:
   number: SB 224
@@ -14,8 +14,8 @@ properties:
   originating_chamber: senate
   short_title: Make changes to the telemarketing law
   introduced: 2025-06-18
-  stage: in-second-chamber
-  stage_as_of: 2026-12-17
+  stage: awaiting-concurrence
+  stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -23,7 +23,27 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
+  - target: ../legislator/sean-brennan.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/angela-king.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/brian-lampton.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
   - target: ../legislator/adam-mathews.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/diane-mullins.yml
+    relationship: sponsored-by
+    claim_tag: verified
+    source: lis-136-measure-records
+  - target: ../legislator/josh-williams.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

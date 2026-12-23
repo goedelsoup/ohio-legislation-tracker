@@ -4,8 +4,8 @@ description: |
   House Bill 188 of the 136th General Assembly, "Create the Ohio Israel Trade and Innovation
   Partnership". Generated from the LIS record and actions list in
   [lis-136-measure-records](../../catalog/lis-136-measure-records.md) by the
-  ohio-legislature-lis extractor: 2 primary sponsors and 49 cosponsors, and a stage computed
-  by its fixed rule from the actions as of 2026-12-17. Nothing here is analysis; the first
+  ohio-legislature-lis extractor: 2 primary sponsors and 43 cosponsors, and a stage computed
+  by its fixed rule from the actions as of 2026-12-23. Nothing here is analysis; the first
   hand edit makes this node authored.
 properties:
   number: HB 188
@@ -14,8 +14,8 @@ properties:
   originating_chamber: house
   short_title: Create the Ohio Israel Trade and Innovation Partnership
   introduced: 2025-03-19
-  stage: awaiting-concurrence
-  stage_as_of: 2026-12-17
+  stage: passed-both-chambers
+  stage_as_of: 2026-12-23
 links:
   - target: ../general-assembly/136th-general-assembly.yml
     relationship: introduced-in
@@ -36,14 +36,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/adam-bird.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/sean-brennan.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/karen-brownlee.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -80,14 +72,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/james-hoops.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/dani-isaacsohn.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/dontavius-jarrells.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
@@ -131,10 +115,6 @@ links:
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records
-  - target: ../legislator/beryl-piccolantonio.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
   - target: ../legislator/justin-pizzulli.yml
     relationship: sponsored-by
     claim_tag: verified
@@ -144,10 +124,6 @@ links:
     claim_tag: verified
     source: lis-136-measure-records
   - target: ../legislator/tracy-richardson.yml
-    relationship: sponsored-by
-    claim_tag: verified
-    source: lis-136-measure-records
-  - target: ../legislator/allison-russo.yml
     relationship: sponsored-by
     claim_tag: verified
     source: lis-136-measure-records

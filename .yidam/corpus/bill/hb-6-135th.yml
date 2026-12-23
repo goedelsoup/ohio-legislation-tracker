@@ -29,9 +29,9 @@ description: |
   [HB 6 As Reported](../../catalog/lis-135-hb6-01-rh.md)). HB 68 took HB 6's committee
   text, not its introduced text.
 
-  The stage `failed` records that the bill died with the 135th General Assembly at its
-  sine die adjournment on 2024-12-30, with no action after May 2023 [inference]. A tracker
-  reading `failed` alone would miss that its policy was enacted.
+  The stage `died` records that the bill was still pending when the 135th General Assembly
+  adjourned sine die on 2024-12-30, with no action after its committee report in May 2023
+  [inference]. A tracker reading `died` alone would miss that its policy was enacted.
 properties:
   number: HB 6
   lis_path: /api/v2/general_assembly_135/legislation/hb6/
@@ -39,7 +39,8 @@ properties:
   originating_chamber: house
   short_title: Save Women's Sports Act
   introduced: 2023-02-15
-  stage: failed
+  stage: died
+  stage_reached: reported
   stage_as_of: 2026-11-04
 links:
   - target: ../general-assembly/135th-general-assembly.yml

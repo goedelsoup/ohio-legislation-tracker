@@ -15,4 +15,19 @@ artifacts:
     from: 0
 ---
 
-Drafted, not yet read.
+## What it establishes
+
+Read 2026-12-23 from the stored artifact.
+
+- **Land held for a future public use.** Land acquired for a specified exempt use is exempt
+  though the use has not begun, until the purpose is abandoned, efforts toward it cease, or
+  the land is put to a use that would not qualify.
+
+## What it does not establish
+
+That holding land with no stated plan is enough. The copy is an unofficial reprint of the
+opinion.
+
+## Currency
+
+Current as of 2026-12-23.

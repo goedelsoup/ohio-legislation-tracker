@@ -36,6 +36,36 @@ Read 2026-12-23 from the stored artifact.
 - **Land not coded exempt.** 19 of the 160, of which 16 are charged some tax. Their dates run
   from 1992 to 2025, none in 2009.
 
+## The sixteen taxed township parcels
+
+Tax charged is from the file and totals $1,869.76; for some it is mostly special assessments.
+Use is read from Esri aerial photos with the Ohio Department of Natural Resources' parcel
+outlines drawn on, checked 2026-12-23; the photos date from April to November 2025, except Ada
+Road, March 2021. The last column applies [RC 5709.08](orc-5709-08.md) and
+[5709.14](orc-5709-14.md) to what the photos show and is [inference] throughout.
+
+| Parcel | Township | Tax charged | What is there | Exemption |
+|---|---|---|---|---|
+| 26-2900-03-002.003 | Sugar Creek | $92.10 | Hadding Cemetery, named in the legal description | likely |
+| 38-2300-01-004.001 | Jackson | $59.20 | Graves, beside the exempt graveyard on Ada Road | likely |
+| 48-2000-04-008.001 | Auglaize | $188.10 | Part of the township building and yard; the rest is exempt | likely |
+| 46-1412-02-014.001 | Shawnee | $15.82 | Corner of the Dixie Highway intersection | likely, as road |
+| 46-1412-03-003.001 | Shawnee | $4.60 | Same intersection | likely, as road |
+| 46-2305-01-002.001 | Shawnee | $4.60 | Same intersection | likely, as road |
+| 46-2305-02-001.001 | Shawnee | $14.34 | Same intersection | likely, as road |
+| 36-0712-12-004.000 | American | $485.88 | Lawn and shed behind the exempt 105 West Main Street building | plausible |
+| 38-2111-02-005.000 | Jackson | $89.60 | Grass and trees near Lafayette Cemetery | plausible |
+| 38-2111-02-006.000 | Jackson | $47.06 | Strip along Lafayette Cemetery | plausible |
+| 47-1600-04-008.002 | Perry | $82.40 | Lawn and trees beside the exempt township buildings | plausible |
+| 35-1000-02-008.001 | Marion | $72.12 | Narrow strip beside an exempt township parcel | plausible |
+| 37-3600-04-012.000 | Bath | $235.36 | Empty mowed lot, acquired February 2025 | unknown |
+| 48-3300-02-002.000 | Auglaize | $64.86 | Woods and grass, no visible use | unknown |
+| 46-1505-03-003.000 | Shawnee | $382.46 | Cropland, valued by the county as farmland | doubtful |
+| 47-0708-01-005.001 | Perry | $31.26 | Equipment that looks like the neighbor's | doubtful |
+
+One comparison: American Township's 4.54 acres at 4239 Elida Road, acquired in 2022, was coded
+farmland in the state's May 2023 parcel layer and is coded exempt in this file.
+
 ## What it does not establish
 
 Earlier transfers. The file gives only the latest one, so land a township acquired in 2009 and

@@ -1,0 +1,23 @@
+class: impact
+label: SB 113 — Schools gain an officer option, with conditions
+description: |
+  [inference] A school could arrange coverage through a law enforcement agreement. Township
+  trustees would have to authorize township service. Staffing and training depend on uptake,
+  and the school keeps disciplinary decisions.
+
+  Proposed RC [505.431](../code-change/sb-113-enrolled-amends-505-431.yml), [3313.951](../code-change/sb-113-enrolled-amends-3313-951.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Chartered nonpublic schools and township police
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-505-431.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3313-951.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

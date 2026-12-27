@@ -1,0 +1,21 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3314.0810 — Alternative community school enrollment
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3314.0810.
+  From 2026–27 allow schools meeting the 2021–22 opening, shared sponsor and remote model tests,
+  or schools run by the same management company as a qualifying school, to use their attendance
+  policies and report the lesser of the enrollment cap or one sixth based on attendance plus one
+  sixth per credit earned up to five credits. Require recovery of reviewed overpayments.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3314-0810.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

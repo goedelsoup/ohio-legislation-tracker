@@ -1,0 +1,23 @@
+class: code-change
+label: SB 113 enrolled amends RC 3319.316 — Fingerprint notifications
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3319.316.
+  Renumber the two notification groups under (A). Permit written designation to the state board
+  of a contractor or agent to receive arrest or conviction notices. Apply the corresponding
+  public office or private party requirements to employers and designees.
+
+  [verified] The prior wording matches the [Ohio Revised
+  Code](../../catalog/orc-sb113-2026-12-27.md) effective 2024-10-24.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3319-316.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

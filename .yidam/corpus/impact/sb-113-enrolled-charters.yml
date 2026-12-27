@@ -1,0 +1,26 @@
+class: impact
+label: SB 113 — School changes can trigger a new charter
+description: |
+  [inference] A move or ownership change could interrupt charter continuity even if
+  instruction continues. Operators would need to coordinate notice and reissue. Families gain
+  a defined state complaint process, with correction and hearing procedures before revocation.
+
+  Proposed RC [3301.16](../code-change/sb-113-enrolled-amends-3301-16.yml), [3301.165](../code-change/sb-113-enrolled-enacts-3301-165.yml), [3301.166](../code-change/sb-113-enrolled-enacts-3301-166.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Nonpublic school operators and families
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3301-16.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3301-165.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3301-166.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

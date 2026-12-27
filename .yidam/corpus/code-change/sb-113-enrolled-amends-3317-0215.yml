@@ -1,0 +1,23 @@
+class: code-change
+label: SB 113 enrolled amends RC 3317.0215 — Catastrophic cost pool
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3317.0215.
+  For community and STEM schools cut the FY 2027 special education withholding rate from 5% to
+  2.5%. Continue 2.5% from FY 2028 using the 3317.022 base in place of a future legislative
+  determination. Preserve proportional refunds of unused funds and leave district rules intact.
+
+  [verified] The prior wording matches the [Ohio Revised
+  Code](../../catalog/orc-sb113-2026-12-27.md) effective 2025-09-30.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3317-0215.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

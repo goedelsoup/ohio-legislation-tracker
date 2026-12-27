@@ -1,0 +1,24 @@
+class: impact
+label: SB 113 — A school’s choice of test travels to state admissions
+description: |
+  [inference] A student taking the Classic Learning Test at school could use it at a state
+  institution requiring a listed exam, avoiding another exam solely to satisfy that test
+  choice. The provision neither mandates testing at test-optional institutions nor guarantees
+  admission.
+
+  Proposed RC [3301.0712](../code-change/sb-113-enrolled-amends-3301-0712.yml), [3345.065](../code-change/sb-113-enrolled-enacts-3345-065.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Eleventh graders and state university admissions offices
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3301-0712.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3345-065.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

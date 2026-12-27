@@ -1,0 +1,23 @@
+class: impact
+label: SB 113 — Students can use qualifying resources without a district contract
+description: |
+  [inference] A district could allow access without negotiating a contract under these
+  sections. It would still need to check the provider’s eligibility and the 3319.326(G)
+  exception before relying on the exclusion.
+
+  Proposed RC [3319.325](../code-change/sb-113-enrolled-amends-3319-325.yml), [3319.328](../code-change/sb-113-enrolled-enacts-3319-328.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Students, districts and free course providers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3319-325.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3319-328.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

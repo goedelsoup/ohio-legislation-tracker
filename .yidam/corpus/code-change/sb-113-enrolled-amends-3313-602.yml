@@ -1,0 +1,23 @@
+class: code-change
+label: SB 113 enrolled amends RC 3313.602 — Pledge policy relocation
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3313.602.
+  Remove the local choice whether to schedule recitation, teacher-time protection and specific
+  anti-intimidation language from former (A). Renumber the democracy, ethics and Veterans Day
+  provisions. New 3313.6039 supplies the daily policy and voluntary participation rule.
+
+  [verified] The prior wording matches the [Ohio Revised
+  Code](../../catalog/orc-sb113-2026-12-27.md) effective 2009-10-16.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3313-602.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

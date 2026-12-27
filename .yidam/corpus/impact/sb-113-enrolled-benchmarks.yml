@@ -1,0 +1,27 @@
+class: impact
+label: SB 113 — National comparisons come before a statewide testing decision
+description: |
+  [inference] The department would need outside expertise and a vendor review even if no pilot
+  qualifies. Volunteer schools could test national comparisons alongside state performance. A
+  statewide switch depends on the director’s later decision, and trend breaks could limit
+  comparisons.
+
+  Proposed RC [3301.0750](../code-change/sb-113-enrolled-enacts-3301-0750.yml), [3301.0751](../code-change/sb-113-enrolled-enacts-3301-0751.yml), [3301.0752](../code-change/sb-113-enrolled-enacts-3301-0752.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Department staff, participating schools and families
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-enacts-3301-0750.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3301-0751.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3301-0752.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

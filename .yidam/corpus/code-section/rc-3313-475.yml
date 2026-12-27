@@ -24,8 +24,9 @@ description: |
   [HB 798's](../code-change/hb-798-introduced-enacts-3313-475.yml) enactments to
   [SB 113's](../code-change/sb-113-passed-senate-enacts-3313-475.yml).
 
-  In SB 113's text, (C) cites Chapter 3323 (special education) and 3301.0731 (English
-  learners). Neither is seeded here.
+  [verified] The [enrolled version](../../catalog/lis-136-sb113-05-en.md) preserves
+  the references to Chapter 3323 and 3301.0731 and adds student organizations to (C).
+  See the [enrolled change](../code-change/sb-113-enrolled-enacts-3313-475.yml).
 properties:
   section_number: "3313.475"
   chapter: "3313"

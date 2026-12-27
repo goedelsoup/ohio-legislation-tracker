@@ -1,0 +1,21 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3301.166 — Charter review and enforcement
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3301.166.
+  Publish procedures by October 1. Initial applications run November 1 through January 15 with
+  up to 24 months to finish. Require at least two first-year visits, oversight, complaint review
+  and hearing rights before revocation. Set reissue, accreditation departure and optional
+  one-year shutdown suspension procedures.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3301-166.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

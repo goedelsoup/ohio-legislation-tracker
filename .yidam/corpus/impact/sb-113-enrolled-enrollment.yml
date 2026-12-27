@@ -1,0 +1,20 @@
+class: impact
+label: SB 113 — Credits can affect reported enrollment
+description: |
+  [inference] Under the alternative, full attendance for a full year plus three credits yields
+  four sixths of an FTE. Five credits would reach one FTE. A school would need credit records
+  as well as attendance to support its claim or risk repayment.
+
+  Proposed RC [3314.0810](../code-change/sb-113-enrolled-enacts-3314-0810.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Eligible community schools and state auditors
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-enacts-3314-0810.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

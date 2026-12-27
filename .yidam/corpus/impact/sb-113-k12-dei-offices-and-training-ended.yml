@@ -37,8 +37,11 @@ description: |
     Nothing in the corpus counts them.
   - What "diversity, equity, and inclusion" covers. The section does not define it, and the
     Director's complaint standards would shape it.
-  - Whether the House passes the bill before the 136th General Assembly ends on
-    December 31, 2026. Until it does, nothing here takes effect.
+
+  [verified] The [House passed the bill](../legislative-action/sb-113-house-passage-2026-12-16.yml).
+  The [enrolled text](../../catalog/lis-136-sb113-05-en.md) retains the six restrictions
+  and adds student organizations to (C). See [board obligations](sb-113-enrolled-complaints.yml)
+  for the enrolled version [inference].
 properties:
   affected: staff in DEI-designated roles at Ohio's public school districts, community schools and STEM schools, and the students those offices and trainings serve
   direction: burden

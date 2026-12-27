@@ -1,0 +1,22 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3301.165 — Chartered nonpublic school operations
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3301.165.
+  Set a three-grade or fifteen-student entry threshold, training, plan and site review. Allow
+  approved accreditation or specified operating rules with exceptions. Require a representative
+  advisory committee. Location, ownership, name, merger or annex changes void the charter and
+  require notice within five business days. Grade changes and closures require advance notice.
+  Provide corrective action and waiver routes.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3301-165.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

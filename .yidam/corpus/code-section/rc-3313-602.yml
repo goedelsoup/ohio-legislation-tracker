@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3313.602 — Pledge of allegiance - principles of democracy and ethics - Veterans' day observance.
+description: |
+  [verified] The [Ohio Revised Code](../../catalog/orc-sb113-2026-12-27.md) publishes this
+  section effective 2009-10-16. Its text matches the prior wording reprinted in the [enrolled
+  text](../../catalog/lis-136-sb113-05-en.md) of SB 113.
+properties:
+  section_number: '3313.602'
+  chapter: '3313'
+  heading: Pledge of allegiance - principles of democracy and ethics - Veterans' day observance.
+  current_as_of: '2009-10-16'
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

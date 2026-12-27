@@ -1,0 +1,19 @@
+class: impact
+label: SB 113 — Schools gain a month for kindergarten reading checks
+description: |
+  [inference] Schools could spread assessments over October. If a school uses the extra time,
+  some results could arrive later. Other diagnostic deadlines would stay put.
+
+  Proposed RC [3301.0715](../code-change/sb-113-enrolled-amends-3301-0715.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Kindergarten teachers and pupils
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3301-0715.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

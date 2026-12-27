@@ -1,0 +1,29 @@
+class: impact
+label: SB 113 — Daily scheduling would be mandatory, participation voluntary
+description: |
+  [inference] Schools that currently omit the Pledge would need daily time and a public
+  policy. A student or employee could decline. The replacement drops the explicit peer-
+  intimidation provision, so local policy wording merits review.
+
+  Proposed RC [3313.602](../code-change/sb-113-enrolled-amends-3313-602.yml), [3313.6039](../code-change/sb-113-enrolled-enacts-3313-6039.yml), [3314.03](../code-change/sb-113-enrolled-amends-3314-03.yml), [3326.11](../code-change/sb-113-enrolled-amends-3326-11.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: District, community and STEM school students and teachers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3313-602.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3313-6039.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3314-03.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3326-11.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

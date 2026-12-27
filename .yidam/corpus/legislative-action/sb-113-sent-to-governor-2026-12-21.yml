@@ -21,8 +21,10 @@ description: |
   excepted there too [inference]. So January 1 is the earliest the time could run out, not a
   sure end.
 
-  As of the 2026-12-23 read LIS records no signature and no veto [verified]. LIS has posted both
-  days late, so that silence is weak evidence that he has not acted [inference].
+  [verified] On December 27 the [sixth LIS version](../../catalog/lis-136-sb113-api-record.md)
+  is [As Enrolled](../bill-version/sb-113-enrolled.yml), with signature and effective date
+  blank. The [action list](../../catalog/lis-136-sb113-actions.md) is unchanged since
+  December 21. [inference] Reporting delays mean this cannot establish executive inaction.
 properties:
   action_type: sent-to-governor
   action_date: 2026-12-21

@@ -1,0 +1,20 @@
+class: impact
+label: SB 113 — Less special education funding would be withheld up front
+description: |
+  [inference] On an unchanged $100,000 eligible FY 2027 base without other limits, withholding
+  falls from $5,000 to $2,500. The $2,500 difference is initial cash flow. Pool claims and
+  proportional returns of unused funds determine the net effect.
+
+  Proposed RC [3317.0215](../code-change/sb-113-enrolled-amends-3317-0215.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Community and STEM schools
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3317-0215.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

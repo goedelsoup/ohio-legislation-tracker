@@ -1850,7 +1850,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-enrolled-amends-3301-0715.yml](code-change/sb-113-enrolled-amends-3301-0715.yml) | code-change | SB 113 enrolled amends RC 3301.0715 — Kindergarten reading | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-113-enrolled-amends-3301-16.yml](code-change/sb-113-enrolled-amends-3301-16.yml) | code-change | SB 113 enrolled amends RC 3301.16 — Charter conditions | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [sb-113-enrolled-amends-3310-52.yml](code-change/sb-113-enrolled-amends-3310-52.yml) | code-change | SB 113 enrolled amends RC 3310.52 — Virtual scholarship services | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
-| [sb-113-enrolled-amends-3313-411.yml](code-change/sb-113-enrolled-amends-3313-411.yml) | code-change | SB 113 enrolled amends RC 3313.411 — Unused school facilities | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [sb-113-enrolled-amends-3313-411.yml](code-change/sb-113-enrolled-amends-3313-411.yml) | code-change | SB 113 enrolled amends RC 3313.411 — Unused school facilities | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 27 |
 | [sb-113-enrolled-amends-3313-473.yml](code-change/sb-113-enrolled-amends-3313-473.yml) | code-change | SB 113 enrolled amends RC 3313.473 — Parental authorization | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 24 |
 | [sb-113-enrolled-amends-3313-602.yml](code-change/sb-113-enrolled-amends-3313-602.yml) | code-change | SB 113 enrolled amends RC 3313.602 — Pledge policy relocation | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
 | [sb-113-enrolled-amends-3313-603.yml](code-change/sb-113-enrolled-amends-3313-603.yml) | code-change | SB 113 enrolled amends RC 3313.603 — Physical education waiver | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
@@ -1872,7 +1872,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-enrolled-enacts-3301-0752.yml](code-change/sb-113-enrolled-enacts-3301-0752.yml) | code-change | SB 113 enrolled enacts RC 3301.0752 — Voluntary hybrid test pilot | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
 | [sb-113-enrolled-enacts-3301-165.yml](code-change/sb-113-enrolled-enacts-3301-165.yml) | code-change | SB 113 enrolled enacts RC 3301.165 — Chartered nonpublic school operations | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [sb-113-enrolled-enacts-3301-166.yml](code-change/sb-113-enrolled-enacts-3301-166.yml) | code-change | SB 113 enrolled enacts RC 3301.166 — Charter review and enforcement | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
-| [sb-113-enrolled-enacts-3313-475.yml](code-change/sb-113-enrolled-enacts-3313-475.yml) | code-change | SB 113 enrolled enacts RC 3313.475 — District DEI policy and complaints | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [sb-113-enrolled-enacts-3313-475.yml](code-change/sb-113-enrolled-enacts-3313-475.yml) | code-change | SB 113 enrolled enacts RC 3313.475 — District DEI policy and complaints | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [sb-113-enrolled-enacts-3313-6039.yml](code-change/sb-113-enrolled-enacts-3313-6039.yml) | code-change | SB 113 enrolled enacts RC 3313.6039 — Daily Pledge policy | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 20 |
 | [sb-113-enrolled-enacts-3314-0810.yml](code-change/sb-113-enrolled-enacts-3314-0810.yml) | code-change | SB 113 enrolled enacts RC 3314.0810 — Alternative community school enrollment | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
 | [sb-113-enrolled-enacts-3319-2215.yml](code-change/sb-113-enrolled-enacts-3319-2215.yml) | code-change | SB 113 enrolled enacts RC 3319.2215 — Educator license credit | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
@@ -2175,7 +2175,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-enrolled-pe.yml](impact/sb-113-enrolled-pe.yml) | impact | SB 113 — Outside athletics can free a PE slot | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
 | [sb-113-enrolled-pledge.yml](impact/sb-113-enrolled-pledge.yml) | impact | SB 113 — Daily scheduling would be mandatory, participation voluntary | 6 | 0v / 1i / 0o | 0v / 4i / 0o | 29 |
 | [sb-113-enrolled-pool.yml](impact/sb-113-enrolled-pool.yml) | impact | SB 113 — Less special education funding would be withheld up front | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
-| [sb-113-enrolled-property.yml](impact/sb-113-enrolled-property.yml) | impact | SB 113 — More schools can compete for unused district property | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-property.yml](impact/sb-113-enrolled-property.yml) | impact | SB 113 — More schools can compete for unused district property | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 21 |
 | [sb-113-enrolled-reading.yml](impact/sb-113-enrolled-reading.yml) | impact | SB 113 — Schools gain a month for kindergarten reading checks | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 19 |
 | [sb-113-enrolled-tests.yml](impact/sb-113-enrolled-tests.yml) | impact | SB 113 — A school’s choice of test travels to state admissions | 4 | 0v / 1i / 0o | 0v / 2i / 0o | 24 |
 | [sb-113-k12-dei-offices-and-training-ended.yml](impact/sb-113-k12-dei-offices-and-training-ended.yml) | impact | Ohio school districts, community schools and STEM schools would end DEI training and offices under SB 113 | 5 | 6v / 7i / 1o | 0v / 3i / 0o | 62 |

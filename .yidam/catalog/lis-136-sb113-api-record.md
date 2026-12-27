@@ -1,8 +1,8 @@
 ---
 name: "LIS API legislation record, S.B. 113 of the 136th GA"
-description: "The LIS JSON record for SB 113, read 2026-11-04, 2026-12-14, 2026-12-17 and 2026-12-21: by the last read five versions, the fifth As Passed by the House, carrying a concurrence date of 2026-12-16; no enrolled version, presentment, signing or effective date."
+description: "LIS versions of SB 113 through enrollment, including concurrence, presentment and executive date fields."
 type: dataset
-retrieved: 2026-12-17
+retrieved: 2026-12-27
 ttl_days: 3650
 location:
   - kind: url
@@ -27,6 +27,11 @@ artifacts:
     bytes: 19774
     media_type: application/json
     retrieved: 2026-12-21
+    from: 0
+  - sha256: a8e7216780bea9f2e6a03fcf617bb7e8bfb62e2a62d42faf388fd3ba7aeb6fe1
+    bytes: 27095
+    media_type: application/json
+    retrieved: 2026-12-27
     from: 0
 ---
 
@@ -56,3 +61,7 @@ The record has five versions. The new one is 04, As Passed by the House, `revno`
 with the same long title as the House committee's version and `concurrence_date:
 2026-12-16`. No As Enrolled version is posted, and no version carries a to-governor date,
 a governor's signing date or an effective date. LIS has not recorded presentment.
+
+## December 27, 2026
+
+The sixth version is 05_EN, revision 1527166. Concurrence December 16, sent December 21. Both governor_signed_date and effective_date are null.

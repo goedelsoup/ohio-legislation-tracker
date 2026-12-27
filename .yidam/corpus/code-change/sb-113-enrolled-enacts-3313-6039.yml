@@ -1,0 +1,20 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3313.6039 — Daily Pledge policy
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3313.6039.
+  Require city, local, exempted village and joint vocational boards to set daily time and
+  manner, publish the policy and post it online if they have a website. No person may be
+  compelled. Preserve statutory wording and encourage flag lessons.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3313-6039.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

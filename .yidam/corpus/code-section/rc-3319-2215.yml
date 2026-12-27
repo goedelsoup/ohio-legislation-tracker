@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3319.2215 — Educator license credit (proposed)
+description: |
+  [verified] Section 1 of the [enrolled text](../../catalog/lis-136-sb113-05-en.md) of SB 113
+  proposes this number for educator license credit. The proposed text is tracked separately from
+  law in force.
+properties:
+  section_number: '3319.2215'
+  chapter: '3319'
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

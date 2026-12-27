@@ -1,0 +1,20 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3323.015 — Scholarship provider on IEP team
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3323.015. If
+  a parent or guardian elects a representative of the student’s autism or Jon Peterson
+  scholarship provider, the resident district must include that representative on the
+  individualized education program team. Require a standard optional authorization form online.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3323-015.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

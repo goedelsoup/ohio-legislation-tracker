@@ -1,0 +1,56 @@
+class: bill-version
+label: SB 113 (136th GA), As Enrolled
+description: |
+  [verified] The version date is the legislative day of [final concurrence](../legislative-action/sb-113-senate-concurrence-2026-12-16.yml).
+  [verified] The [enrolled text](../../catalog/lis-136-sb113-05-en.md) sent December 21 contains
+  21 amendments and 12 enactments. All 21 pre-amendment texts match the published [Ohio Revised
+  Code](../../catalog/orc-sb113-2026-12-27.md) on December 27. Section 6 treats 3301.0715 and
+  3326.11 as composites of HB 455 and SB 19. Section 2 repeals the replaced texts, not the
+  sections outright.
+
+  [verified] All 33 Code provisions match the House committee and House passage texts. Compared
+  with the [Senate version](sb-113-as-passed-by-senate.yml), 3313.475 keeps the six policy
+  prohibitions and complaint process and adds student organizations to (C). The seven-topic
+  license credit restriction in 3319.2215 is separate. Section 5 names 3313.602, 3313.6039,
+  3314.03 and 3326.11 the Pledge of Allegiance Act.
+
+  **Outside the Code.** [verified] Sections 3–4 replace HB 96 §265.210. Only FY 2027 funds left
+  from the up-to-$51,023,465 reserve after full 3317.11 reimbursement may be used for actual,
+  otherwise unfunded expenses of assigned 3312.01(C) initiatives. Centers must apply and the
+  department controls payment. [inference] This offers contingent relief without guaranteeing a
+  surplus or increasing the reserve.
+
+  **Who would be affected** [inference]
+  - [Schools gain an officer option, with conditions](../impact/sb-113-enrolled-officers.yml) — 505.431, 3313.951
+  - [A school’s choice of test travels to state admissions](../impact/sb-113-enrolled-tests.yml) — 3301.0712, 3345.065
+  - [Schools gain a month for kindergarten reading checks](../impact/sb-113-enrolled-reading.yml) — 3301.0715
+  - [National comparisons come before a statewide testing decision](../impact/sb-113-enrolled-benchmarks.yml) — 3301.0750, 3301.0751, 3301.0752
+  - [School changes can trigger a new charter](../impact/sb-113-enrolled-charters.yml) — 3301.16, 3301.165, 3301.166
+  - [Parents gain a seat for their provider and a say in virtual services](../impact/sb-113-enrolled-iep.yml) — 3310.52, 3323.015
+  - [More schools can compete for unused district property](../impact/sb-113-enrolled-property.yml) — 3313.411
+  - [A missing permission response changes the lesson](../impact/sb-113-enrolled-consent.yml) — 3313.473
+  - [Boards would have to hear DEI complaints](../impact/sb-113-enrolled-complaints.yml) — 3313.475, 3314.03, 3326.11
+  - [Daily scheduling would be mandatory, participation voluntary](../impact/sb-113-enrolled-pledge.yml) — 3313.602, 3313.6039, 3314.03, 3326.11
+  - [Outside athletics can free a PE slot](../impact/sb-113-enrolled-pe.yml) — 3313.603
+  - [One summer filing replaces separate plan paperwork](../impact/sb-113-enrolled-councils.yml) — 3313.821
+  - [Districts can pool grant work but lose a parallel application](../impact/sb-113-enrolled-grants.yml) — 3313.843
+  - [Credits can affect reported enrollment](../impact/sb-113-enrolled-enrollment.yml) — 3314.0810
+  - [Less special education funding would be withheld up front](../impact/sb-113-enrolled-pool.yml) — 3317.0215
+  - [One early exam pass can remove two coursework hurdles](../impact/sb-113-enrolled-licenses.yml) — 3319.2210, 3319.24
+  - [Some training would no longer count for licensure](../impact/sb-113-enrolled-credit.yml) — 3319.2215
+  - [Employers can route arrest notices through agents](../impact/sb-113-enrolled-alerts.yml) — 3319.316, 3319.391, 3327.10
+  - [Students can use qualifying resources without a district contract](../impact/sb-113-enrolled-access.yml) — 3319.325, 3319.328
+properties:
+  version_date: 2026-12-16
+  version_label: As Enrolled
+links:
+  - target: ../bill/sb-113-136th.yml
+    relationship: version-of
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../bill-version/sb-113-as-passed-by-senate.yml
+    relationship: supersedes
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../bill-version.ont.yml
+    relationship: instance-of

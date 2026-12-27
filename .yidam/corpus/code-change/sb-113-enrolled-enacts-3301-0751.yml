@@ -1,0 +1,21 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3301.0751 — Hybrid assessment feasibility
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3301.0751.
+  Require a request for information by April 15, 2027 on a single administration producing state
+  results and independently validated national comparisons. Require cost, time, accessibility
+  and technical evidence, a summary to education committees by June 4 and a presentation by June
+  8. A pilot depends on qualification.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3301-0751.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

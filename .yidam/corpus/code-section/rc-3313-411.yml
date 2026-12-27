@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3313.411 — Lease or sale of unused school facilities.
+description: |
+  [verified] The [Ohio Revised Code](../../catalog/orc-sb113-2026-12-27.md) publishes this
+  section effective 2026-10-09. Its text matches the prior wording reprinted in the [enrolled
+  text](../../catalog/lis-136-sb113-05-en.md) of SB 113.
+properties:
+  section_number: '3313.411'
+  chapter: '3313'
+  heading: Lease or sale of unused school facilities.
+  current_as_of: '2026-10-09'
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

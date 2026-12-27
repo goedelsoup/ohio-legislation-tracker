@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3319.2210 — One-year out-of-state educator license.
+description: |
+  [verified] The [Ohio Revised Code](../../catalog/orc-sb113-2026-12-27.md) publishes this
+  section effective 2024-10-24. Its text matches the prior wording reprinted in the [enrolled
+  text](../../catalog/lis-136-sb113-05-en.md) of SB 113.
+properties:
+  section_number: '3319.2210'
+  chapter: '3319'
+  heading: One-year out-of-state educator license.
+  current_as_of: '2024-10-24'
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

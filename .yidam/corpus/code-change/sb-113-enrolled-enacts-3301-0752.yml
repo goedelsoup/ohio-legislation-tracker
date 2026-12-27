@@ -1,0 +1,21 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3301.0752 — Voluntary hybrid test pilot
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3301.0752.
+  If a response meets 3301.0751(C), select a provider weighting shorter test time, run a
+  voluntary representative 2027–28 pilot and evaluate by June 15, 2028. The director decides
+  whether to expand. If yes, assist schools in 2028–29 and implement statewide in 2029–30. Flag
+  breaks in historical comparisons.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3301-0752.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

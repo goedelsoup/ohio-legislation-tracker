@@ -1,0 +1,14 @@
+class: code-section
+label: RC 3323.015 — Scholarship provider on IEP team (proposed)
+description: |
+  [verified] Section 1 of the [enrolled text](../../catalog/lis-136-sb113-05-en.md) of SB 113
+  proposes this number for scholarship provider on iep team. The proposed text is tracked
+  separately from law in force.
+properties:
+  section_number: '3323.015'
+  chapter: '3323'
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

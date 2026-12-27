@@ -1,0 +1,19 @@
+class: impact
+label: SB 113 — One summer filing replaces separate plan paperwork
+description: |
+  [inference] Councils and boards could combine reporting, but would have to coordinate
+  signoff over summer. Quarterly meetings would continue.
+
+  Proposed RC [3313.821](../code-change/sb-113-enrolled-amends-3313-821.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Business advisory councils and boards
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3313-821.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

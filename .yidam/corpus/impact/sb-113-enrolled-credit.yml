@@ -1,0 +1,20 @@
+class: impact
+label: SB 113 — Some training would no longer count for licensure
+description: |
+  [inference] Teachers planning to use covered coursework may need replacement credits.
+  Committees would need to distinguish the special education and accommodations exception.
+  Denial of credit alone does not prohibit attendance.
+
+  Proposed RC [3319.2215](../code-change/sb-113-enrolled-enacts-3319-2215.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Educators and local professional development committees
+  direction: burden
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-enacts-3319-2215.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

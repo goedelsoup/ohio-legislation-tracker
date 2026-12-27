@@ -1,0 +1,24 @@
+class: code-change
+label: SB 113 enrolled amends RC 3313.843 — Service center grant authority
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3313.843.
+  Authorize educational service centers to administer, lead or serve funded consortia and act
+  for participating districts. Consortium applications require formal agreement by at least two
+  district boards. Bar separate applications for the same funds when the center acts as agent or
+  applies. Original grantees retain responsibility.
+
+  [verified] The prior wording matches the [Ohio Revised
+  Code](../../catalog/orc-sb113-2026-12-27.md) effective 2023-10-03.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3313-843.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

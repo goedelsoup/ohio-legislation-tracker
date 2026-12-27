@@ -1100,7 +1100,7 @@ Sorted by: kind, then alphabetically.
 | [sb-110-136th.yml](bill/sb-110-136th.yml) | bill | SB 110 (136th GA) — Modify tax credits under the rural business growth program | 4 | — | 2v / 0i / 0o | 31 |
 | [sb-111-136th.yml](bill/sb-111-136th.yml) | bill | SB 111 (136th GA) — Designate Henrietta Lacks Day | 57 | — | 55v / 0i / 0o | 243 |
 | [sb-112-136th.yml](bill/sb-112-136th.yml) | bill | SB 112 (136th GA) — Establish appointment procedures for constitutional convention | 4 | — | 2v / 0i / 0o | 31 |
-| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 23v / 9i / 2o | 2v / 0i / 0o | 156 |
+| [sb-113-136th.yml](bill/sb-113-136th.yml) | bill | SB 113 (136th GA) — prohibit diversity, equity, and inclusion in public schools | 5 | 22v / 9i / 1o | 2v / 0i / 0o | 156 |
 | [sb-114-136th.yml](bill/sb-114-136th.yml) | bill | SB 114 (136th GA) — Prohibit law enforcement from using quotas for arrests, citations | 100 | — | 98v / 0i / 0o | 415 |
 | [sb-115-136th.yml](bill/sb-115-136th.yml) | bill | SB 115 (136th GA) — Revise the Securities Law | 6 | — | 4v / 0i / 0o | 39 |
 | [sb-116-136th.yml](bill/sb-116-136th.yml) | bill | SB 116 (136th GA) — Reduce tangible personal property tax for pipe-line companies | 3 | — | 1v / 0i / 0o | 27 |
@@ -1630,6 +1630,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-as-introduced.yml](bill-version/sb-113-as-introduced.yml) | bill-version | SB 113 (136th GA), As Introduced | 2 | 2v / 0i / 0o | — | 23 |
 | [sb-113-as-passed-by-senate.yml](bill-version/sb-113-as-passed-by-senate.yml) | bill-version | SB 113 (136th GA), As Passed by the Senate (Sub.) | 2 | 2v / 1i / 0o | — | 30 |
 | [sb-113-as-reported-by-senate-committee.yml](bill-version/sb-113-as-reported-by-senate-committee.yml) | bill-version | SB 113 (136th GA), As Reported by the Senate Education Committee (Sub.) | 2 | 1v / 0i / 0o | — | 23 |
+| [sb-113-enrolled.yml](bill-version/sb-113-enrolled.yml) | bill-version | SB 113 (136th GA), As Enrolled | 3 | 4v / 2i / 0o | 2v / 0i / 0o | 56 |
 | [sb-214-as-enrolled.yml](bill-version/sb-214-as-enrolled.yml) | bill-version | SB 214 (136th GA), As Enrolled | 2 | 2v / 0i / 0o | — | 17 |
 | [sb-274-as-introduced.yml](bill-version/sb-274-as-introduced.yml) | bill-version | SB 274 (136th GA) As Introduced | 2 | 1v / 0i / 0o | — | 13 |
 | [sb-34-as-introduced.yml](bill-version/sb-34-as-introduced.yml) | bill-version | SB 34 (136th) — As Introduced | 2 | 1v / 0i / 0o | — | 15 |
@@ -1845,6 +1846,39 @@ Sorted by: kind, then alphabetically.
 | [sb-1-enrolled-enacts-3345-88.yml](code-change/sb-1-enrolled-enacts-3345-88.yml) | code-change | SB 1 As Enrolled enacts RC 3345.88 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-104-house-passed-enacts-3319-90.yml](code-change/sb-104-house-passed-enacts-3319-90.yml) | code-change | SB 104 (135th) enacts RC 3319.90 | 3 | 1v / 0i / 0o | — | 15 |
 | [sb-104-house-passed-enacts-3345-90.yml](code-change/sb-104-house-passed-enacts-3345-90.yml) | code-change | SB 104 (135th) enacts RC 3345.90 | 3 | 1v / 0i / 0o | — | 15 |
+| [sb-113-enrolled-amends-3301-0712.yml](code-change/sb-113-enrolled-amends-3301-0712.yml) | code-change | SB 113 enrolled amends RC 3301.0712 — College admissions tests | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [sb-113-enrolled-amends-3301-0715.yml](code-change/sb-113-enrolled-amends-3301-0715.yml) | code-change | SB 113 enrolled amends RC 3301.0715 — Kindergarten reading | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3301-16.yml](code-change/sb-113-enrolled-amends-3301-16.yml) | code-change | SB 113 enrolled amends RC 3301.16 — Charter conditions | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-3310-52.yml](code-change/sb-113-enrolled-amends-3310-52.yml) | code-change | SB 113 enrolled amends RC 3310.52 — Virtual scholarship services | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3313-411.yml](code-change/sb-113-enrolled-amends-3313-411.yml) | code-change | SB 113 enrolled amends RC 3313.411 — Unused school facilities | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 27 |
+| [sb-113-enrolled-amends-3313-473.yml](code-change/sb-113-enrolled-amends-3313-473.yml) | code-change | SB 113 enrolled amends RC 3313.473 — Parental authorization | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [sb-113-enrolled-amends-3313-602.yml](code-change/sb-113-enrolled-amends-3313-602.yml) | code-change | SB 113 enrolled amends RC 3313.602 — Pledge policy relocation | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3313-603.yml](code-change/sb-113-enrolled-amends-3313-603.yml) | code-change | SB 113 enrolled amends RC 3313.603 — Physical education waiver | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3313-821.yml](code-change/sb-113-enrolled-amends-3313-821.yml) | code-change | SB 113 enrolled amends RC 3313.821 — Business advisory reporting | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-3313-843.yml](code-change/sb-113-enrolled-amends-3313-843.yml) | code-change | SB 113 enrolled amends RC 3313.843 — Service center grant authority | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 24 |
+| [sb-113-enrolled-amends-3313-951.yml](code-change/sb-113-enrolled-amends-3313-951.yml) | code-change | SB 113 enrolled amends RC 3313.951 — School resource officer agreements | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3314-03.yml](code-change/sb-113-enrolled-amends-3314-03.yml) | code-change | SB 113 enrolled amends RC 3314.03 — Community school coverage | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-3317-0215.yml](code-change/sb-113-enrolled-amends-3317-0215.yml) | code-change | SB 113 enrolled amends RC 3317.0215 — Catastrophic cost pool | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3319-2210.yml](code-change/sb-113-enrolled-amends-3319-2210.yml) | code-change | SB 113 enrolled amends RC 3319.2210 — Out-of-state license | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-3319-24.yml](code-change/sb-113-enrolled-amends-3319-24.yml) | code-change | SB 113 enrolled amends RC 3319.24 — License transition | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3319-316.yml](code-change/sb-113-enrolled-amends-3319-316.yml) | code-change | SB 113 enrolled amends RC 3319.316 — Fingerprint notifications | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3319-325.yml](code-change/sb-113-enrolled-amends-3319-325.yml) | code-change | SB 113 enrolled amends RC 3319.325 — Open-access education partners | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-amends-3319-391.yml](code-change/sb-113-enrolled-amends-3319-391.yml) | code-change | SB 113 enrolled amends RC 3319.391 — School employee checks | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-3326-11.yml](code-change/sb-113-enrolled-amends-3326-11.yml) | code-change | SB 113 enrolled amends RC 3326.11 — STEM school coverage | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-3327-10.yml](code-change/sb-113-enrolled-amends-3327-10.yml) | code-change | SB 113 enrolled amends RC 3327.10 — Driver checks | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-amends-505-431.yml](code-change/sb-113-enrolled-amends-505-431.yml) | code-change | SB 113 enrolled amends RC 505.431 — Township police | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sb-113-enrolled-enacts-3301-0750.yml](code-change/sb-113-enrolled-enacts-3301-0750.yml) | code-change | SB 113 enrolled enacts RC 3301.0750 — National proficiency comparison | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 20 |
+| [sb-113-enrolled-enacts-3301-0751.yml](code-change/sb-113-enrolled-enacts-3301-0751.yml) | code-change | SB 113 enrolled enacts RC 3301.0751 — Hybrid assessment feasibility | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
+| [sb-113-enrolled-enacts-3301-0752.yml](code-change/sb-113-enrolled-enacts-3301-0752.yml) | code-change | SB 113 enrolled enacts RC 3301.0752 — Voluntary hybrid test pilot | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
+| [sb-113-enrolled-enacts-3301-165.yml](code-change/sb-113-enrolled-enacts-3301-165.yml) | code-change | SB 113 enrolled enacts RC 3301.165 — Chartered nonpublic school operations | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sb-113-enrolled-enacts-3301-166.yml](code-change/sb-113-enrolled-enacts-3301-166.yml) | code-change | SB 113 enrolled enacts RC 3301.166 — Charter review and enforcement | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
+| [sb-113-enrolled-enacts-3313-475.yml](code-change/sb-113-enrolled-enacts-3313-475.yml) | code-change | SB 113 enrolled enacts RC 3313.475 — District DEI policy and complaints | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 28 |
+| [sb-113-enrolled-enacts-3313-6039.yml](code-change/sb-113-enrolled-enacts-3313-6039.yml) | code-change | SB 113 enrolled enacts RC 3313.6039 — Daily Pledge policy | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 20 |
+| [sb-113-enrolled-enacts-3314-0810.yml](code-change/sb-113-enrolled-enacts-3314-0810.yml) | code-change | SB 113 enrolled enacts RC 3314.0810 — Alternative community school enrollment | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
+| [sb-113-enrolled-enacts-3319-2215.yml](code-change/sb-113-enrolled-enacts-3319-2215.yml) | code-change | SB 113 enrolled enacts RC 3319.2215 — Educator license credit | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 21 |
+| [sb-113-enrolled-enacts-3319-328.yml](code-change/sb-113-enrolled-enacts-3319-328.yml) | code-change | SB 113 enrolled enacts RC 3319.328 — Access without a contract | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 19 |
+| [sb-113-enrolled-enacts-3323-015.yml](code-change/sb-113-enrolled-enacts-3323-015.yml) | code-change | SB 113 enrolled enacts RC 3323.015 — Scholarship provider on IEP team | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 20 |
+| [sb-113-enrolled-enacts-3345-065.yml](code-change/sb-113-enrolled-enacts-3345-065.yml) | code-change | SB 113 enrolled enacts RC 3345.065 — Admissions test acceptance | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 19 |
 | [sb-113-introduced-enacts-3313-475.yml](code-change/sb-113-introduced-enacts-3313-475.yml) | code-change | SB 113 (136th) As Introduced enacts RC 3313.475 (proposed) | 3 | 1v / 0i / 0o | — | 23 |
 | [sb-113-passed-senate-amends-3314-03.yml](code-change/sb-113-passed-senate-amends-3314-03.yml) | code-change | SB 113 (136th) As Passed by the Senate amends RC 3314.03 (proposed) | 3 | 1v / 1i / 0o | — | 18 |
 | [sb-113-passed-senate-amends-3326-11.yml](code-change/sb-113-passed-senate-amends-3326-11.yml) | code-change | SB 113 (136th) As Passed by the Senate amends RC 3326.11 (proposed) | 3 | 2v / 0i / 0o | — | 17 |
@@ -1923,21 +1957,48 @@ Sorted by: kind, then alphabetically.
 | [rc-323-131.yml](code-section/rc-323-131.yml) | code-section | RC 323.131 — Form and contents of tax bill | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-323-155.yml](code-section/rc-323-155.yml) | code-section | RC 323.155 — Tax bill to reflect reductions | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-323-158.yml](code-section/rc-323-158.yml) | code-section | RC 323.158 — Partial real property tax exemption | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3301-0712.yml](code-section/rc-3301-0712.yml) | code-section | RC 3301.0712 — College and work ready assessment system. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3301-0715.yml](code-section/rc-3301-0715.yml) | code-section | RC 3301.0715 — District board to administer diagnostic assessments - intervention services. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3301-0718.yml](code-section/rc-3301-0718.yml) | code-section | RC 3301.0718 — Health education standards and curricula | 2 | 4v / 0i / 0o | — | 25 |
+| [rc-3301-0750.yml](code-section/rc-3301-0750.yml) | code-section | RC 3301.0750 — National proficiency comparison (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3301-0751.yml](code-section/rc-3301-0751.yml) | code-section | RC 3301.0751 — Hybrid assessment feasibility (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3301-0752.yml](code-section/rc-3301-0752.yml) | code-section | RC 3301.0752 — Voluntary hybrid test pilot (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3301-16.yml](code-section/rc-3301-16.yml) | code-section | RC 3301.16 — Classifying and chartering school districts and individual schools. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3301-165.yml](code-section/rc-3301-165.yml) | code-section | RC 3301.165 — Chartered nonpublic school operations (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3301-166.yml](code-section/rc-3301-166.yml) | code-section | RC 3301.166 — Charter review and enforcement (proposed) | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3302-07.yml](code-section/rc-3302-07.yml) | code-section | RC 3302.07 — Innovative education pilot program waivers | 2 | 3v / 0i / 0o | — | 23 |
+| [rc-3310-52.yml](code-section/rc-3310-52.yml) | code-section | RC 3310.52 — Jon Peterson special needs scholarship program. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3313-411.yml](code-section/rc-3313-411.yml) | code-section | RC 3313.411 — Lease or sale of unused school facilities. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3313-473.yml](code-section/rc-3313-473.yml) | code-section | RC 3313.473 — Parental involvement policy | 2 | 6v / 2i / 0o | — | 46 |
-| [rc-3313-475.yml](code-section/rc-3313-475.yml) | code-section | RC 3313.475 — District DEI-prohibition policy (proposed by SB 113; not in force) | 2 | 2v / 1i / 0o | — | 38 |
+| [rc-3313-475.yml](code-section/rc-3313-475.yml) | code-section | RC 3313.475 — District DEI-prohibition policy (proposed by SB 113; not in force) | 2 | 3v / 1i / 0o | — | 39 |
 | [rc-3313-5320.yml](code-section/rc-3313-5320.yml) | code-section | RC 3313.5320 — Interscholastic single-sex teams | 2 | 5v / 2i / 0o | — | 35 |
+| [rc-3313-602.yml](code-section/rc-3313-602.yml) | code-section | RC 3313.602 — Pledge of allegiance - principles of democracy and ethics - Veterans' day observance. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3313-603.yml](code-section/rc-3313-603.yml) | code-section | RC 3313.603 — Requirements for high school graduation; workforce or college preparatory units. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3313-6034.yml](code-section/rc-3313-6034.yml) | code-section | RC 3313.6034 — Academic intervention services | 2 | 5v / 4i / 1o | — | 37 |
+| [rc-3313-6039.yml](code-section/rc-3313-6039.yml) | code-section | RC 3313.6039 — Daily Pledge policy (proposed) | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3313-802.yml](code-section/rc-3313-802.yml) | code-section | RC 3313.802 — Classroom display of founding documents (proposed by SB 34; not in force) | 2 | 2v / 1i / 0o | — | 23 |
+| [rc-3313-821.yml](code-section/rc-3313-821.yml) | code-section | RC 3313.821 — Standards for the operation of business advisory councils. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3313-843.yml](code-section/rc-3313-843.yml) | code-section | RC 3313.843 — Agreement for educational service center to provide services to city or exempted village district. | 2 | 1v / 0i / 0o | — | 18 |
+| [rc-3313-951.yml](code-section/rc-3313-951.yml) | code-section | RC 3313.951 — Qualifications for school resource officers. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3314-03.yml](code-section/rc-3314-03.yml) | code-section | RC 3314.03 — Community school sponsor contracts | 4 | 6v / 1i / 0o | 2v / 0i / 0o | 42 |
+| [rc-3314-0810.yml](code-section/rc-3314-0810.yml) | code-section | RC 3314.0810 — Alternative community school enrollment (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3317-0215.yml](code-section/rc-3317-0215.yml) | code-section | RC 3317.0215 — Catastrophic cost pool. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3317-022.yml](code-section/rc-3317-022.yml) | code-section | RC 3317.022 — Formulas for state operating funds to school districts, schools, and scholarships | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3317-29.yml](code-section/rc-3317-29.yml) | code-section | RC 3317.29 — Quality independent STEM school support program | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3317-31.yml](code-section/rc-3317-31.yml) | code-section | RC 3317.31 — Community and STEM school facilities payments | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3318-70.yml](code-section/rc-3318-70.yml) | code-section | RC 3318.70 — Funding to assist STEM schools in the acquisition of classroom facilities | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-3318-71.yml](code-section/rc-3318-71.yml) | code-section | RC 3318.71 — Guidelines for acquisition of classroom facilities to be used for a joint science, technology, engineering, and mathematics education programs | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3319-2210.yml](code-section/rc-3319-2210.yml) | code-section | RC 3319.2210 — One-year out-of-state educator license. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3319-2215.yml](code-section/rc-3319-2215.yml) | code-section | RC 3319.2215 — Educator license credit (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3319-24.yml](code-section/rc-3319-24.yml) | code-section | RC 3319.24 — Coursework in teaching reading and phonics required for certain initial provisional license applicants. | 2 | 1v / 0i / 0o | — | 18 |
+| [rc-3319-316.yml](code-section/rc-3319-316.yml) | code-section | RC 3319.316 — Participation in retained applicant fingerprint database. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3319-325.yml](code-section/rc-3319-325.yml) | code-section | RC 3319.325 — Student data and technology provider definitions. | 2 | 1v / 0i / 0o | — | 16 |
+| [rc-3319-328.yml](code-section/rc-3319-328.yml) | code-section | RC 3319.328 — Access without a contract (proposed) | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3319-391.yml](code-section/rc-3319-391.yml) | code-section | RC 3319.391 — Applicants and new hires subject to criminal records check provisions. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3319-90.yml](code-section/rc-3319-90.yml) | code-section | RC 3319.90 — Single-sex facilities and accommodations (schools) | 2 | 4v / 0i / 0o | — | 25 |
+| [rc-3323-015.yml](code-section/rc-3323-015.yml) | code-section | RC 3323.015 — Scholarship provider on IEP team (proposed) | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3326-11.yml](code-section/rc-3326-11.yml) | code-section | RC 3326.11 — STEM school statutory compliance | 4 | 5v / 1i / 0o | 2v / 0i / 0o | 39 |
+| [rc-3327-10.yml](code-section/rc-3327-10.yml) | code-section | RC 3327.10 — Qualifications of drivers. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-3329-11.yml](code-section/rc-3329-11.yml) | code-section | RC 3329.11 — Online library database providers to schools (proposed by HB 583) | 2 | 4v / 1i / 0o | — | 26 |
 | [rc-3333-045.yml](code-section/rc-3333-045.yml) | code-section | RC 3333.045 — Board of trustees training | 5 | 1v / 0i / 0o | 3v / 0i / 0o | 26 |
 | [rc-3333-59.yml](code-section/rc-3333-59.yml) | code-section | RC 3333.59 — Bonds | 2 | 1v / 0i / 0o | — | 15 |
@@ -1953,6 +2014,7 @@ Sorted by: kind, then alphabetically.
 | [rc-3345-0218.yml](code-section/rc-3345-0218.yml) | code-section | RC 3345.0218 — Intellectual diversity rights information and complaint process | 4 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
 | [rc-3345-0219.yml](code-section/rc-3345-0219.yml) | code-section | RC 3345.0219 — Policy and report guidelines | 11 | 1v / 0i / 0o | 9v / 0i / 0o | 50 |
 | [rc-3345-029.yml](code-section/rc-3345-029.yml) | code-section | RC 3345.029 — Syllabus requirements | 2 | 1v / 0i / 0o | — | 14 |
+| [rc-3345-065.yml](code-section/rc-3345-065.yml) | code-section | RC 3345.065 — Admissions test acceptance (proposed) | 2 | 1v / 0i / 0o | — | 14 |
 | [rc-3345-382.yml](code-section/rc-3345-382.yml) | code-section | RC 3345.382 — American civic literacy course requirement | 2 | 4v / 1i / 0o | — | 29 |
 | [rc-3345-45.yml](code-section/rc-3345-45.yml) | code-section | RC 3345.45 — Standards for instructional workloads for faculty; faculty workload policy; conditions for research funding | 2 | 1v / 0i / 0o | — | 19 |
 | [rc-3345-451.yml](code-section/rc-3345-451.yml) | code-section | RC 3345.451 — Student and peer faculty evaluations | 2 | 1v / 0i / 0o | — | 14 |
@@ -1994,6 +2056,7 @@ Sorted by: kind, then alphabetically.
 | [rc-4941-04.yml](code-section/rc-4941-04.yml) | code-section | RC 4941.04 — Data center tariffs | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-4941-05.yml](code-section/rc-4941-05.yml) | code-section | RC 4941.05 — Existing data centers | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-4941-06.yml](code-section/rc-4941-06.yml) | code-section | RC 4941.06 — Public Utilities Commission rules on data centers | 2 | 1v / 0i / 0o | — | 15 |
+| [rc-505-431.yml](code-section/rc-505-431.yml) | code-section | RC 505.431 — Resolution to provide police protection to other public entity. | 2 | 1v / 0i / 0o | — | 16 |
 | [rc-5122-04.yml](code-section/rc-5122-04.yml) | code-section | RC 5122.04 — Outpatient mental health services for minors without parental consent | 2 | 3v / 1i / 0o | — | 33 |
 | [rc-5703-60.yml](code-section/rc-5703-60.yml) | code-section | RC 5703.60 — Petition for reassessment | 2 | 1v / 0i / 0o | — | 15 |
 | [rc-5705-171.yml](code-section/rc-5705-171.yml) | code-section | RC 5705.171 — Millage expressed as a percentage of true value in election notices and ballots | 2 | 1v / 0i / 0o | — | 15 |
@@ -2096,7 +2159,26 @@ Sorted by: kind, then alphabetically.
 | [sb-1-post-tenure-review.yml](impact/sb-1-post-tenure-review.yml) | impact | Tenured faculty at Ohio's public universities made subject to SB 1 post-tenure review | 4 | 7v / 2i / 1o | 2v / 0i / 0o | 49 |
 | [sb-1-public-course-syllabi.yml](impact/sb-1-public-course-syllabi.yml) | impact | Students and the public can read every undergraduate syllabus at Ohio's public colleges before enrolling | 3 | 6v / 3i / 2o | 1v / 0i / 0o | 59 |
 | [sb-104-restrooms-by-biological-sex.yml](impact/sb-104-restrooms-by-biological-sex.yml) | impact | Transgender students barred from restrooms matching their gender identity under SB 104 | 4 | 9v / 4i / 3o | 2v / 0i / 0o | 67 |
-| [sb-113-k12-dei-offices-and-training-ended.yml](impact/sb-113-k12-dei-offices-and-training-ended.yml) | impact | Ohio school districts, community schools and STEM schools would end DEI training and offices under SB 113 | 5 | 5v / 6i / 1o | 0v / 3i / 0o | 59 |
+| [sb-113-enrolled-access.yml](impact/sb-113-enrolled-access.yml) | impact | SB 113 — Students can use qualifying resources without a district contract | 4 | 0v / 1i / 0o | 0v / 2i / 0o | 23 |
+| [sb-113-enrolled-alerts.yml](impact/sb-113-enrolled-alerts.yml) | impact | SB 113 — Employers can route arrest notices through agents | 5 | 0v / 1i / 0o | 0v / 3i / 0o | 26 |
+| [sb-113-enrolled-benchmarks.yml](impact/sb-113-enrolled-benchmarks.yml) | impact | SB 113 — National comparisons come before a statewide testing decision | 5 | 0v / 1i / 0o | 0v / 3i / 0o | 27 |
+| [sb-113-enrolled-charters.yml](impact/sb-113-enrolled-charters.yml) | impact | SB 113 — School changes can trigger a new charter | 5 | 0v / 1i / 0o | 0v / 3i / 0o | 26 |
+| [sb-113-enrolled-complaints.yml](impact/sb-113-enrolled-complaints.yml) | impact | SB 113 — Boards would have to hear DEI complaints | 5 | 0v / 1i / 0o | 0v / 3i / 0o | 27 |
+| [sb-113-enrolled-consent.yml](impact/sb-113-enrolled-consent.yml) | impact | SB 113 — A missing permission response changes the lesson | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-councils.yml](impact/sb-113-enrolled-councils.yml) | impact | SB 113 — One summer filing replaces separate plan paperwork | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 19 |
+| [sb-113-enrolled-credit.yml](impact/sb-113-enrolled-credit.yml) | impact | SB 113 — Some training would no longer count for licensure | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-enrollment.yml](impact/sb-113-enrolled-enrollment.yml) | impact | SB 113 — Credits can affect reported enrollment | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-grants.yml](impact/sb-113-enrolled-grants.yml) | impact | SB 113 — Districts can pool grant work but lose a parallel application | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-iep.yml](impact/sb-113-enrolled-iep.yml) | impact | SB 113 — Parents gain a seat for their provider and a say in virtual services | 4 | 0v / 1i / 0o | 0v / 2i / 0o | 24 |
+| [sb-113-enrolled-licenses.yml](impact/sb-113-enrolled-licenses.yml) | impact | SB 113 — One early exam pass can remove two coursework hurdles | 4 | 0v / 1i / 0o | 0v / 2i / 0o | 23 |
+| [sb-113-enrolled-officers.yml](impact/sb-113-enrolled-officers.yml) | impact | SB 113 — Schools gain an officer option, with conditions | 4 | 0v / 1i / 0o | 0v / 2i / 0o | 23 |
+| [sb-113-enrolled-pe.yml](impact/sb-113-enrolled-pe.yml) | impact | SB 113 — Outside athletics can free a PE slot | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-pledge.yml](impact/sb-113-enrolled-pledge.yml) | impact | SB 113 — Daily scheduling would be mandatory, participation voluntary | 6 | 0v / 1i / 0o | 0v / 4i / 0o | 29 |
+| [sb-113-enrolled-pool.yml](impact/sb-113-enrolled-pool.yml) | impact | SB 113 — Less special education funding would be withheld up front | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [sb-113-enrolled-property.yml](impact/sb-113-enrolled-property.yml) | impact | SB 113 — More schools can compete for unused district property | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 21 |
+| [sb-113-enrolled-reading.yml](impact/sb-113-enrolled-reading.yml) | impact | SB 113 — Schools gain a month for kindergarten reading checks | 3 | 0v / 1i / 0o | 0v / 1i / 0o | 19 |
+| [sb-113-enrolled-tests.yml](impact/sb-113-enrolled-tests.yml) | impact | SB 113 — A school’s choice of test travels to state admissions | 4 | 0v / 1i / 0o | 0v / 2i / 0o | 24 |
+| [sb-113-k12-dei-offices-and-training-ended.yml](impact/sb-113-k12-dei-offices-and-training-ended.yml) | impact | Ohio school districts, community schools and STEM schools would end DEI training and offices under SB 113 | 5 | 6v / 7i / 1o | 0v / 3i / 0o | 62 |
 | [transgender-girls-excluded-from-girls-teams.yml](impact/transgender-girls-excluded-from-girls-teams.yml) | impact | Transgender girls excluded from girls' interscholastic teams | 3 | 6v / 3i / 2o | 0v / 1i / 0o | 39 |
 | [civil-rights.yml](issue-area/civil-rights.yml) | issue-area | Civil Rights and State Recognition | 3 | 2v / 1i / 0o | — | 18 |
 | [criminal-law.yml](issue-area/criminal-law.yml) | issue-area | Criminal Law | 3 | 1v / 1i / 0o | — | 16 |
@@ -2237,7 +2319,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-house-committee-report-2026-12-15.yml](legislative-action/sb-113-house-committee-report-2026-12-15.yml) | legislative-action | SB 113 reported by House Education, 2026-12-15 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 37 |
 | [sb-113-house-hearing-2026-12-08.yml](legislative-action/sb-113-house-hearing-2026-12-08.yml) | legislative-action | SB 113 first hearing in House Education, 2026-12-08 | 3 | 4v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [sb-113-house-introduction-2026-11-24.yml](legislative-action/sb-113-house-introduction-2026-11-24.yml) | legislative-action | SB 113 introduced in the House, 2026-11-24 | 2 | 1v / 0i / 0o | — | 15 |
-| [sb-113-house-passage-2026-12-16.yml](legislative-action/sb-113-house-passage-2026-12-16.yml) | legislative-action | SB 113 passed by the House, 2026-12-16 | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 42 |
+| [sb-113-house-passage-2026-12-16.yml](legislative-action/sb-113-house-passage-2026-12-16.yml) | legislative-action | SB 113 passed by the House, 2026-12-16 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 42 |
 | [sb-113-house-referral-2026-12-02.yml](legislative-action/sb-113-house-referral-2026-12-02.yml) | legislative-action | SB 113 referred to House Education, 2026-12-02 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-introduced-2025-02-25.yml](legislative-action/sb-113-introduced-2025-02-25.yml) | legislative-action | SB 113 introduced in the Senate, 2025-02-25 | 4 | 1v / 0i / 0o | 1v / 0i / 0o | 19 |
 | [sb-113-senate-committee-report-2026-11-18.yml](legislative-action/sb-113-senate-committee-report-2026-11-18.yml) | legislative-action | SB 113 reported by Senate Education, 2026-11-18 | 11 | 2v / 0i / 0o | 9v / 0i / 0o | 55 |
@@ -2247,7 +2329,7 @@ Sorted by: kind, then alphabetically.
 | [sb-113-senate-hearing-2026-05-19.yml](legislative-action/sb-113-senate-hearing-2026-05-19.yml) | legislative-action | SB 113 third hearing in Senate Education, 2026-05-19 | 3 | 2v / 0i / 0o | 1v / 0i / 0o | 22 |
 | [sb-113-senate-passage-2026-11-18.yml](legislative-action/sb-113-senate-passage-2026-11-18.yml) | legislative-action | SB 113 passed by the Senate, 2026-11-18 | 34 | 2v / 0i / 0o | 32v / 0i / 0o | 150 |
 | [sb-113-senate-referral-2025-02-26.yml](legislative-action/sb-113-senate-referral-2025-02-26.yml) | legislative-action | SB 113 referred to Senate Education, 2025-02-26 | 3 | 1v / 0i / 0o | 1v / 0i / 0o | 18 |
-| [sb-113-sent-to-governor-2026-12-21.yml](legislative-action/sb-113-sent-to-governor-2026-12-21.yml) | legislative-action | SB 113 sent to the Governor, 2026-12-21 | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 35 |
+| [sb-113-sent-to-governor-2026-12-21.yml](legislative-action/sb-113-sent-to-governor-2026-12-21.yml) | legislative-action | SB 113 sent to the Governor, 2026-12-21 | 2 | 4v / 3i / 1o | 1v / 0i / 0o | 37 |
 | [sb-214-house-committee-report-2026-11-10.yml](legislative-action/sb-214-house-committee-report-2026-11-10.yml) | legislative-action | SB 214 reported as a substitute by House Public Safety, 2026-11-10 | 4 | 2v / 0i / 0o | 2v / 0i / 0o | 28 |
 | [sb-214-house-introduction-2026-03-30.yml](legislative-action/sb-214-house-introduction-2026-03-30.yml) | legislative-action | SB 214 introduced in the House, 2026-03-30 | 2 | 1v / 1i / 0o | — | 14 |
 | [sb-214-house-passage-2026-11-10.yml](legislative-action/sb-214-house-passage-2026-11-10.yml) | legislative-action | SB 214 passed by the House, 2026-11-10 | 19 | 1v / 0i / 0o | 17v / 0i / 0o | 87 |

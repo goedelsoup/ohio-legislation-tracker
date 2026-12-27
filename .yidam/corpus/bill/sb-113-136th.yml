@@ -15,9 +15,9 @@ description: |
   on November 18, and the Senate
   [passed it as amended, 21–10](../legislative-action/sb-113-senate-passage-2026-11-18.yml),
   that evening ([verified] — [actions](../../catalog/lis-136-sb113-actions.md)). No House
-  action is recorded as of November 19.
+  action was recorded as of November 19.
 
-  **What it would do.** It carries SB 1's DEI ban down to K-12. As introduced, a new RC 3313.475 would have
+  **Introduced version.** As introduced, a new RC 3313.475 would have
   every district, community school, STEM school and college-preparatory boarding school
   adopt, within ninety days, a policy barring DEI training, DEI offices old and new, DEI in
   job descriptions, consultants who promote admissions or hiring on the basis of race, sex,
@@ -49,8 +49,7 @@ description: |
   he held it until then is still not on the record; timing it to the last weeks of his
   term and of the General Assembly is [inference].
 
-  **What is left.** The House has until December 31, 2026 to pass it unchanged, or the bill
-  dies with the 136th General Assembly [inference]. Its House twin,
+  **House consideration.** Its House twin,
   [HB 155](hb-155-136th.yml), has not moved since May 2025, and its sponsor
   [Beth Lear](../legislator/beth-lear.yml) lost the SD 19 primary ([verified] — see
   [Brenner](../legislator/andrew-brenner.yml)). A House amendment would send it back for
@@ -102,28 +101,29 @@ description: |
   [Statehouse News Bureau](../../catalog/statenews-2026-12-17-sb113-passes.md),
   [Columbus Dispatch](../../catalog/dispatch-2026-12-17-final-votes.md)).
 
-  **What the House changed.** The Statehouse News Bureau reports that the House narrowed the
-  DEI restrictions to teacher professional development, exempted special education training,
-  and folded in Rep. [Sean Brennan](../legislator/sean-brennan.yml)'s daily Pledge of
-  Allegiance bill. The Dispatch adds private schools as buyers of vacant school buildings.
-  The House long title amends 21 sections and enacts 12, amends an HB 96 earmark, and names
-  The Pledge of Allegiance Act ([verified] — record). The House text has not been read here
-  past its long title, so the code-changes of the version the governor receives are not
-  mapped [open]. LIS's roll calls, posted by December 21, give House Education's report
+  **What reached the governor.** The [enrolled version](../bill-version/sb-113-enrolled.yml)
+  maps 21 amendments, 12 new sections and an uncodified HB 96 reimbursement provision.
+  [verified] Contrary to the narrower account in the Statehouse News Bureau report,
+  [3313.475](../code-change/sb-113-enrolled-enacts-3313-475.yml) retains the district
+  policy and hearing requirements. It adds student organizations to the savings clause.
+  [3319.2215](../code-change/sb-113-enrolled-enacts-3319-2215.yml) separately restricts
+  licensure credit and preserves approval for special education and disability accommodations
+  ([House and enrolled texts](../../catalog/lis-136-sb113-05-en.md)). The package also
+  includes [daily voluntary recitation](../impact/sb-113-enrolled-pledge.yml) and
+  [access to unused facilities](../impact/sb-113-enrolled-property.yml) [inference].
+
+  LIS's roll calls, posted by December 21, give House Education's report
   9–3, House passage 56–40 and Senate concurrence 22–10, all filed under the legislative
   day of December 16 ([verified] — [actions](../../catalog/lis-136-sb113-actions.md); see
   the [report](../legislative-action/sb-113-house-committee-report-2026-12-15.yml)).
-  Brennan voted nay in committee and on the floor.
+  Rep. [Sean Brennan](../legislator/sean-brennan.yml) voted nay in committee and on the floor.
 
-  **What is left is the governor.** The final sessions of the 136th General Assembly ended in
-  the early hours of December 17 ([verified] — Dispatch). Whether DeWine signs SB 113, vetoes
-  it, or lets it become law without his signature is [open]. A veto could not now be overridden
-  by this General Assembly [inference]. The bill was [sent to
-  him](../legislative-action/sb-113-sent-to-governor-2026-12-21.yml) on December 21 ([verified]
-  — [LIS measure records](../../catalog/lis-136-measure-records.md), read 2026-12-23), so his
-  ten days, Sundays excepted, run to Friday, January 1, 2027 [inference — see that node for the
-  count, and for how adjournment could extend his time to veto]. LIS posted the presentment after its December 21 read here, which had none. As of
-  December 23 it records no signature and no veto [verified].
+  **Governor review.** [verified] The [enrolled record](../../catalog/lis-136-sb113-api-record.md)
+  shows [presentment on December 21](../legislative-action/sb-113-sent-to-governor-2026-12-21.yml).
+  On December 27 it still gives no signature or effective date, and the
+  [actions](../../catalog/lis-136-sb113-actions.md) show no veto. [open] The outcome remains
+  unconfirmed. [inference] January 1 is a review date. Adjournment could change the return
+  period, as explained in the presentment record.
 
   As introduced, its reprint of RC 3314.03 predates HB 8's and SB 104's amendments, while HB 155's includes
   them ([verified] — [HB 155 text](../../catalog/lis-136-hb155-00-in.md); see
@@ -137,7 +137,7 @@ properties:
   short_title: Prohibit diversity, equity, and inclusion in public schools
   introduced: 2025-02-25
   stage: sent-to-governor
-  stage_as_of: 2026-12-23
+  stage_as_of: 2026-12-27
   next_date: 2027-01-01
 links:
   - target: ../general-assembly/136th-general-assembly.yml

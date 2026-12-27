@@ -1,0 +1,22 @@
+class: code-change
+label: SB 113 enrolled amends RC 3319.2210 — Out-of-state license
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3319.2210.
+  Waive 3319.24 reading coursework for the one-year nonrenewable license if the applicant passed
+  Ohio’s foundations of reading exam on the first try before receiving the license.
+
+  [verified] The prior wording matches the [Ohio Revised
+  Code](../../catalog/orc-sb113-2026-12-27.md) effective 2024-10-24.
+properties:
+  change_type: amend
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3319-2210.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

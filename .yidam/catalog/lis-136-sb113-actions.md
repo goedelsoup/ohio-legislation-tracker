@@ -2,7 +2,7 @@
 name: "LIS API actions, S.B. 113 (136th GA)"
 description: "The LIS actions list for SB 113: from introduction on 2025-02-25 to Senate passage as amended, 21–10, on 2026-11-18, with the roll call for each vote; then House introduction on 2026-11-24 and referral to House Education on 2026-12-02 (read 2026-12-03); by the 2026-12-21 read, the House committee's 9–3 report and 56–40 passage and the Senate's 22–10 concurrence, all on the legislative day of 2026-12-16."
 type: dataset
-retrieved: 2026-11-19
+retrieved: 2026-12-27
 ttl_days: 30
 location:
   - kind: url
@@ -94,3 +94,7 @@ stamp falls a day after the Statehouse News Bureau reported it.
   day, the day the report reached the floor. Whether the committee voted at its December 15
   meeting or on December 16 is not in this list.
 - **Presentment or the governor's action.** Neither is listed.
+
+## December 27, 2026
+
+Bytes unchanged since December 21. The newest journal action is concurrence. Presentment is a field on the enrolled record.

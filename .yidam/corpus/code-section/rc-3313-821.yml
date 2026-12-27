@@ -1,0 +1,16 @@
+class: code-section
+label: RC 3313.821 — Standards for the operation of business advisory councils.
+description: |
+  [verified] The [Ohio Revised Code](../../catalog/orc-sb113-2026-12-27.md) publishes this
+  section effective 2023-10-03. Its text matches the prior wording reprinted in the [enrolled
+  text](../../catalog/lis-136-sb113-05-en.md) of SB 113.
+properties:
+  section_number: '3313.821'
+  chapter: '3313'
+  heading: Standards for the operation of business advisory councils.
+  current_as_of: '2023-10-03'
+links:
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../code-section.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: impact
+label: SB 113 — Parents gain a seat for their provider and a say in virtual services
+description: |
+  [inference] A family using an autism or Jon Peterson scholarship could bring its provider
+  into IEP decisions without district discretion over that choice. The separate virtual-
+  service agreement rule reaches Jon Peterson services. Providers would need to reach
+  agreement before remote delivery.
+
+  Proposed RC [3310.52](../code-change/sb-113-enrolled-amends-3310-52.yml), [3323.015](../code-change/sb-113-enrolled-enacts-3323-015.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Scholarship families, providers and resident districts
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3310-52.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-enacts-3323-015.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

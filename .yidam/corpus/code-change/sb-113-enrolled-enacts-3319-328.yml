@@ -1,0 +1,19 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3319.328 — Access without a contract
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3319.328.
+  Clarify that 3319.325 through 3319.327 neither require a district contract as a precondition
+  to student use of qualifying open-access resources nor prohibit such use.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3319-328.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

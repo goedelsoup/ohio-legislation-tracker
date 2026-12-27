@@ -1,0 +1,26 @@
+class: impact
+label: SB 113 — Employers can route arrest notices through agents
+description: |
+  [inference] An employer could delegate receipt in writing but would need to manage access
+  and compliance. Renumbering preserves the notification path for nonlicensed employees and
+  drivers without adding a new screening category.
+
+  Proposed RC [3319.316](../code-change/sb-113-enrolled-amends-3319-316.yml), [3319.391](../code-change/sb-113-enrolled-amends-3319-391.yml), [3327.10](../code-change/sb-113-enrolled-amends-3327-10.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: School employers, screening agents and drivers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3319-316.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3319-391.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3327-10.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

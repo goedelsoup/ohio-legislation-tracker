@@ -1,0 +1,20 @@
+class: impact
+label: SB 113 — Outside athletics can free a PE slot
+description: |
+  [inference] Where a board adopts the expanded waiver, qualifying athletes could substitute
+  another half-unit course after documenting participation. This changes the timetable without
+  eliminating the substitute credit requirement.
+
+  Proposed RC [3313.603](../code-change/sb-113-enrolled-amends-3313-603.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: High school students and school boards
+  direction: benefit
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3313-603.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

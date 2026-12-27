@@ -1,0 +1,21 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3319.2215 — Educator license credit
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3319.2215.
+  Bar local committee approval of licensure or renewal units or coursework covering cultural
+  competency or responsive teaching, DEI, systemic racism, classroom equity, gender identity or
+  transgender student support, equity-centered leadership or implicit bias. Preserve approval
+  authority for special education or disability accommodations.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3319-2215.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

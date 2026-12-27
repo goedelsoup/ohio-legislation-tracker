@@ -1,0 +1,19 @@
+class: code-change
+label: SB 113 enrolled enacts RC 3345.065 — Admissions test acceptance
+description: |
+  [verified] [enrolled text](../../catalog/lis-136-sb113-05-en.md), §1, proposed RC 3345.065. A
+  state institution of higher education requiring a listed 3301.0712(B)(1) exam for admission
+  must accept all listed exams. The trigger is an existing test requirement.
+properties:
+  change_type: enact
+links:
+  - target: ../bill-version/sb-113-enrolled.yml
+    relationship: made-by
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-section/rc-3345-065.yml
+    relationship: modifies
+    claim_tag: verified
+    source: lis-136-sb113-05-en
+  - target: ../code-change.ont.yml
+    relationship: instance-of

@@ -1,0 +1,27 @@
+class: impact
+label: SB 113 — Boards would have to hear DEI complaints
+description: |
+  [inference] Officials would need to review training, hiring language and contracts and
+  prepare a hearing process within the new policy regime. Families and employees gain a route
+  to challenge violations. Student clubs do not have to close under this clause. Actual
+  caseload depends on complaints.
+
+  Proposed RC [3313.475](../code-change/sb-113-enrolled-enacts-3313-475.yml), [3314.03](../code-change/sb-113-enrolled-amends-3314-03.yml), [3326.11](../code-change/sb-113-enrolled-amends-3326-11.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: District, community and STEM school officials, families and staff
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-enacts-3313-475.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3314-03.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3326-11.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

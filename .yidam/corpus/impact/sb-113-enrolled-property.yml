@@ -1,0 +1,21 @@
+class: impact
+label: SB 113 — More schools can compete for unused district property
+description: |
+  [inference] Districts would need to include local chartered nonpublic schools in offers.
+  After the priority tier, a school competing to buy could bid at auction. A school competing
+  to lease would face a lottery. A buyer planning to move again within five years would have
+  a narrower pool of eligible buyers if it needed to resell.
+
+  Proposed RC [3313.411](../code-change/sb-113-enrolled-amends-3313-411.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Districts and prospective school tenants or buyers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3313-411.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

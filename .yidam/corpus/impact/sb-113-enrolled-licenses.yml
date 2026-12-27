@@ -1,0 +1,23 @@
+class: impact
+label: SB 113 — One early exam pass can remove two coursework hurdles
+description: |
+  [inference] An applicant who passes on the first try before the temporary license could
+  avoid reading coursework at entry and conversion. Passing later would miss the timing
+  condition.
+
+  Proposed RC [3319.2210](../code-change/sb-113-enrolled-amends-3319-2210.yml), [3319.24](../code-change/sb-113-enrolled-amends-3319-24.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Out-of-state educators
+  direction: benefit
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3319-2210.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../code-change/sb-113-enrolled-amends-3319-24.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of

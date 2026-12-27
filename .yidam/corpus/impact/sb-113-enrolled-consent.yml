@@ -1,0 +1,20 @@
+class: impact
+label: SB 113 — A missing permission response changes the lesson
+description: |
+  [inference] Schools would have to track affirmative permission and offer alternatives even
+  for unanswered requests. A student whose parent stays silent could miss covered instruction.
+  The fetal development exclusion limits this particular consent rule.
+
+  Proposed RC [3313.473](../code-change/sb-113-enrolled-amends-3313-473.yml) in the [enrolled bill](../../catalog/lis-136-sb113-05-en.md).
+properties:
+  affected: Grades 4–8 pupils, parents and district teachers
+  direction: mixed
+  claim_tag: inference
+links:
+  - target: ../code-change/sb-113-enrolled-amends-3313-473.yml
+    relationship: arises-from
+    claim_tag: inference
+  - target: ../issue-area/education.yml
+    relationship: concerns
+  - target: ../impact.ont.yml
+    relationship: instance-of
